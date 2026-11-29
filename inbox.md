@@ -41,24 +41,23 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
-- 2026-11-29 · https://www.instagram.com/share/BAjy_6NN9a → staged: place-jean-jaures-romans-sur-isere (Place Jean-Jaurès (Agence APS + Chabal Architectes), Romans-sur-Isère)
-- 2026-11-28 · https://www.instagram.com/share/Fc4y5IGgv → staged: mahou-calderon-park-madrid (Mahou-Calderón Park (Burgos & Garrido + Porras-Isla), Madrid)
-- 2026-11-28 · https://www.instagram.com/share/INYNU-53H → staged: detura-park-kuala-lumpur (Detura Park / Taman Kejiranan PPR Desa Tun Razak (Eleena Jamil Architect), Kuala Lumpur)
-- 2026-11-28 · https://www.instagram.com/share/BAWaAdz106 → staged: alexandra-road-estate-london (Alexandra Road Estate landscape (Janet Jack), London)
-- 2026-11-28 · https://www.instagram.com/share/BAWdO1AffD → staged: glenstone-museum-landscape-potomac (Glenstone Museum Landscape (PWP), Potomac MD)
-- 2026-11-28 · https://www.instagram.com/share/FDfqOHuDt → staged: parc-de-la-raude-tassin (Parc de la Raude (Baseland + Vurpas), Tassin-la-Demi-Lune)
-- 2026-11-28 · https://www.instagram.com/share/BABR4bUc5t → update: medellin-tejiendo-hogares-playgrounds (เพิ่มแหล่งข้อมูลโพสต์รางวัล Bienal de Urbanismo de México 2026)
-- 2026-11-26 · https://www.instagram.com/p/DgKDDE0kcz8/?img_index=6&gwpx=ODM3NGFmdWc2bThx → staged: hongyuan-headquarters-square-beijing (Hongyuan Headquarters Square (UJ design), Beijing)
-- 2026-11-23 · https://www.instagram.com/p/DgCV2ZyCEiP/?img_index=3&lqvp=MmdwY2JlOXM3NjE1 → staged: smk-museum-garden-copenhagen (Statens Museum for Kunst Museum Garden, Copenhagen (Karres en Brands + POLYFORM))
-- 2026-11-24 · https://www.instagram.com/p/Df0hhLsiqzk/?bqrl=MWRvbmFsNDZ5MDVkaQ== → staged: opera-park-copenhagen (The Opera Park (Cobe), Copenhagen)
-- 2026-11-24 · https://www.instagram.com/p/DgCnOP7kd3h/?img_index=7&cnvx=cHYxdzBkbnh6OHU0 → staged: genbudo-park-toyooka (Genbudo Park (CASE-REAL), Toyooka)
-- 2026-11-24 · https://www.instagram.com/p/Df_rGG3EV3s/?img_index=5&lqvp=aXE2cjluNnJwOTk4 → staged: daggett-park-san-francisco (Daggett Park (CMG Landscape Architecture), San Francisco)
-- 2026-11-24 · https://www.instagram.com/p/Df_eoayG7i8/?img_index=6&hvrq=ZWozZ204YjN3d3pw → staged: umekita-park-grand-green-osaka (Umekita Park / Grand Green Osaka (GGN + Nikken Sekkei), Osaka)
-- 2026-11-24 · https://www.facebook.com/share/p/1A5LTmWDC4/ → staged: warsaw-uprising-mound-park (Park at the Warsaw Uprising Mound (Archigrest + topoScape), Warsaw)
-- 2026-11-25 · https://www.facebook.com/share/p/18zQwiJ34z/?mibextid=wwXIfr → staged: ortobene-forest-path-nuoro (Monte Ortobene Forest Path (Pasquale Murru) — Nuoro, Sardinia)
-- 2026-11-25 · https://www.instagram.com/p/DgIni98EQG9/?img_index=10&evlk=YnpjcnFrc29sN3Bm → staged: 1881-park-windler-aurora (1881 Park (1881 Heritage Farm Park, Windler) — Aurora, Colorado)
-
 ## ดำเนินการแล้ว
 
+- 2026-11-29 · https://www.instagram.com/share/BAjy_6NN9a → ขึ้นเว็บแล้ว: place-jean-jaures-romans-sur-isere
+- 2026-11-29 · https://www.instagram.com/share/Fc4y5IGgv → ขึ้นเว็บแล้ว: mahou-calderon-park-madrid
+- 2026-11-29 · https://www.instagram.com/share/INYNU-53H → ขึ้นเว็บแล้ว: detura-park-kuala-lumpur
+- 2026-11-29 · https://www.instagram.com/share/BAWaAdz106 → ขึ้นเว็บแล้ว: alexandra-road-estate-london
+- 2026-11-29 · https://www.instagram.com/share/BAWdO1AffD → ขึ้นเว็บแล้ว: glenstone-museum-landscape-potomac
+- 2026-11-29 · https://www.instagram.com/share/FDfqOHuDt → ขึ้นเว็บแล้ว: parc-de-la-raude-tassin
+- 2026-11-29 · https://www.instagram.com/share/BABR4bUc5t → อัปเดตแล้ว: medellin-tejiendo-hogares-playgrounds
+- 2026-11-29 · https://www.instagram.com/p/DgKDDE0kcz8/?img_index=6&gwpx=ODM3NGFmdWc2bThx → ขึ้นเว็บแล้ว: hongyuan-headquarters-square-beijing
+- 2026-11-29 · https://www.instagram.com/p/DgCV2ZyCEiP/?img_index=3&lqvp=MmdwY2JlOXM3NjE1 → ขึ้นเว็บแล้ว: smk-museum-garden-copenhagen
+- 2026-11-29 · https://www.instagram.com/p/Df0hhLsiqzk/?bqrl=MWRvbmFsNDZ5MDVkaQ== → ขึ้นเว็บแล้ว: opera-park-copenhagen
+- 2026-11-29 · https://www.instagram.com/p/DgCnOP7kd3h/?img_index=7&cnvx=cHYxdzBkbnh6OHU0 → ขึ้นเว็บแล้ว: genbudo-park-toyooka
+- 2026-11-29 · https://www.instagram.com/p/Df_rGG3EV3s/?img_index=5&lqvp=aXE2cjluNnJwOTk4 → ขึ้นเว็บแล้ว: daggett-park-san-francisco
+- 2026-11-29 · https://www.instagram.com/p/Df_eoayG7i8/?img_index=6&hvrq=ZWozZ204YjN3d3pw → ขึ้นเว็บแล้ว: umekita-park-grand-green-osaka
+- 2026-11-29 · https://www.facebook.com/share/p/1A5LTmWDC4/ → ขึ้นเว็บแล้ว: warsaw-uprising-mound-park
+- 2026-11-29 · https://www.facebook.com/share/p/18zQwiJ34z/?mibextid=wwXIfr → ขึ้นเว็บแล้ว: ortobene-forest-path-nuoro
+- 2026-11-29 · https://www.instagram.com/p/DgIni98EQG9/?img_index=10&evlk=YnpjcnFrc29sN3Bm → ขึ้นเว็บแล้ว: 1881-park-windler-aurora
 - 2026-11-28 · https://www.instagram.com/share/BAUs89LNAK → ข้าม: Sa Casa ที่อิบิซา (Stefano Boeri Architetti) เป็นโครงการเคหะที่ยังไม่สร้างเสร็จ (Year: Ongoing)
 - 2026-11-26 · https://www.instagram.com/p/DfkqC0KiVdJ/?img_index=2&gwpx=MW44ZmFvZ29oNHhzaA== → ข้าม: เป็นโพสต์โฆษณาพื้นยาง Ecotime ของสนามเด็กเล่นคอนโดที่ไม่ระบุชื่อโครงการ ผู้ออกแบบ หรือที่ตั้ง
