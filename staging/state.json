@@ -228,6 +228,17 @@
     "parc-de-la-raude-tassin"
    ],
    "note": "Second run on 2026-11-28. Local container network still blocked; research done via the Firecrawl/Composio remote sandbox + WebSearch (its WAF refuses some command strings; used plain simple commands, no encoding workarounds). Resolved 8 IG share links via 302 redirects; captions read from page metadata. 5 staged from inbox (Spain, Malaysia, UK, USA, France); Medellín Tejiendo Hogares award post queued as source-only update (award unconfirmed); Sa Casa Ibiza skipped (unbuilt); Place Jean-Jaurès Romans-sur-Isère left pending (quota). Images could mostly not be viewed: captions for Mahou-Calderón (metalocus), Detura (EJA) photos are generic; Glenstone captions from LAF/ASLA publisher captions; Alexandra Road uses Google Arts & Culture lh3 URLs (may expire). Older pending links not rechecked."
+  },
+  {
+   "date": "2026-11-29",
+   "staged": [
+    "urban-carpet-xuhui-midtown-shanghai",
+    "olivers-yard-courtyard-london",
+    "bsd-urbanatura-eco-green-park-tangerang",
+    "place-jean-jaures-romans-sur-isere",
+    "rio-maipo-wetland-nature-sanctuary-santo-domingo"
+   ],
+   "note": "Local container network still blocked except instagram.com; research via Composio remote sandbox (its WAF refuses some command strings, e.g. curl -A, multiple curls with quotes). ig_read.js worked; 4 share links landed on login but the shortcode in the redirect was read with /p/ URLs. 6 new app links: 3 staged (Urban Carpet, Oliver's Yard, BSD Urbanatura), Paley Park queued as source update, Deakin garden and Bebe's/Rimram left pending. Place Jean-Jaurès (pending recheck) staged. Praça Saldanha Marinho rechecked, still pending (checks 2). Río Maipo Wetland (LILA) added from press. Photos not viewed visually (transfer too costly); captions follow publisher captions (mooool, SIURA, LILA filenames) or are neutral for Oliver's Yard / Jean-Jaurès."
   }
  ]
 }
