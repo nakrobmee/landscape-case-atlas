@@ -239,6 +239,17 @@
     "rio-maipo-wetland-nature-sanctuary-santo-domingo"
    ],
    "note": "Local container network still blocked except instagram.com; research via Composio remote sandbox (its WAF refuses some command strings, e.g. curl -A, multiple curls with quotes). ig_read.js worked; 4 share links landed on login but the shortcode in the redirect was read with /p/ URLs. 6 new app links: 3 staged (Urban Carpet, Oliver's Yard, BSD Urbanatura), Paley Park queued as source update, Deakin garden and Bebe's/Rimram left pending. Place Jean-Jaurès (pending recheck) staged. Praça Saldanha Marinho rechecked, still pending (checks 2). Río Maipo Wetland (LILA) added from press. Photos not viewed visually (transfer too costly); captions follow publisher captions (mooool, SIURA, LILA filenames) or are neutral for Oliver's Yard / Jean-Jaurès."
+  },
+  {
+   "date": "2026-11-30",
+   "staged": [
+    "benchasiri-park-bangkok",
+    "taichung-central-park",
+    "karura-forest-nairobi",
+    "borisova-gradina-sofia",
+    "cinta-costera-panama-city"
+   ],
+   "note": "Local network still blocked except instagram.com; research via Composio remote sandbox. 2 new app links: Benchasiri Park (th.wikipedia) staged; Shenyang CR Land Zhonghuan Yuefu (Change Studio, via ig_read) left pending — exact site location not found (LILA map link points to a different Heping-district project). Alnarp Rehabilitation Garden researched but dropped (garden location on campus not verifiable); Lunuganga and Skogskyrkogården already published. Older pending links not rechecked. Photos not viewed visually; captions from Commons titles/descriptions and ArchDaily filenames, so some are generic."
   }
  ]
 }
