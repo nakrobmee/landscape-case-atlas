@@ -39,9 +39,16 @@
 - https://www.instagram.com/p/Df3RJrlDPQD/?img_index=6&knvt=dndjbHptbHhveHJt | 땅의 정원 (Garden of the Land) — ออกแบบโดย 김종보 (นิตยสาร 환경과조경 ฉบับ พ.ย. 2026) — ยังรอดำเนินการ: คำบรรยาย IG ไม่ระบุที่ตั้ง ขนาด และปี ต้องหาบทความในนิตยสาร Landscape Architecture Korea เพื่อยืนยัน (24 พ.ย. ครบโควตา 5 โครงการ) (ตรวจล่าสุด 2026-11-24)
 
 - https://www.instagram.com/share/BAYgWFqMzt | Shenyang CR Land Zhonghuan Yuefu Exhibition Hall (Change Studio) — ยังรอดำเนินการ: ยืนยันโครงการจาก mooool/archiposition/LILA ได้ (9,000 ตร.ม., ปี 2024) แต่ยังหาตำแหน่งที่ตั้งแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-11-30)
+- https://www.instagram.com/share/_qjgf8H03 | La Possonnière Town Hall Square (Résonance Urbanisme & Paysage), ฝรั่งเศส — ยังรอดำเนินการ: คำบรรยาย IG ระบุโครงการปี 2021–2026 แต่ยังไม่พบหน้าโครงการของ Résonance หรือข่าวเทศบาลที่ยืนยันการแล้วเสร็จและชุดภาพ (ตรวจล่าสุด 2026-12-01)
+- https://www.instagram.com/share/BAG7zMAAae | Hefei Vanke Langshi Senyu (A&N Shangyuan Landscape), เหอเฝย — ยังรอดำเนินการ: ยังไม่พบหน้าโครงการที่ยืนยันขนาด ที่ตั้ง และชุดภาพ (1 ธ.ค. ครบโควตา) (ตรวจล่าสุด 2026-12-01)
+- https://www.instagram.com/share/BAQCVaAKxK | สวนบนสนามเทนนิสเก่าของ Ann-Maree Winter (Timothy Mitchell), ออสเตรเลีย — ยังรอดำเนินการ: เป็นสวนส่วนตัวที่ยังไม่ระบุเมือง ปี และขนาด ต้องหาแหล่งยืนยัน (ตรวจล่าสุด 2026-12-01)
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-01 · https://www.tclf.org/miller-garden → staged: miller-garden-columbus-indiana (Miller House and Garden)
+- 2026-12-01 · https://www.instagram.com/share/BAYdlIdmxb → staged: san-gabriel-river-center-demonstration-gardens (San Gabriel River Center and Demonstration Gardens)
+- 2026-12-01 · https://www.instagram.com/share/BAOtRzfdGV → staged: yuecheng-courtyard-kindergarten-beijing (YueCheng Courtyard Kindergarten)
+- 2026-12-01 · https://www.instagram.com/share/BBPP62MEfK → staged: parc-de-l-etang-vernier (Parc de l'Étang)
 - 2026-11-30 · https://th.wikipedia.org/wiki/อุทยานเบญจสิริ → staged: benchasiri-park-bangkok (Benchasiri Park)
 
 ## ดำเนินการแล้ว

@@ -250,6 +250,17 @@
     "cinta-costera-panama-city"
    ],
    "note": "Local network still blocked except instagram.com; research via Composio remote sandbox. 2 new app links: Benchasiri Park (th.wikipedia) staged; Shenyang CR Land Zhonghuan Yuefu (Change Studio, via ig_read) left pending — exact site location not found (LILA map link points to a different Heping-district project). Alnarp Rehabilitation Garden researched but dropped (garden location on campus not verifiable); Lunuganga and Skogskyrkogården already published. Older pending links not rechecked. Photos not viewed visually; captions from Commons titles/descriptions and ArchDaily filenames, so some are generic."
+  },
+  {
+   "date": "2026-12-01",
+   "staged": [
+    "miller-garden-columbus-indiana",
+    "san-gabriel-river-center-demonstration-gardens",
+    "parc-de-l-etang-vernier",
+    "yuecheng-courtyard-kindergarten-beijing",
+    "ngare-ndare-community-garden"
+   ],
+   "note": "Local container network still blocked except instagram.com; research via Composio remote sandbox (WAF refuses some multi-curl/quoted commands; a small urllib helper script worked). 7 new app links: 4 staged (Miller Garden via TCLF, San Gabriel River Center, YueCheng Kindergarten, Parc de l'Étang); La Possonnière square, Hefei Vanke Langshi Senyu and the Ann-Maree Winter tennis-court garden left pending (checks 1). Ngare Ndare Community Garden (Kenya, LILA 2026 shortlist) added from press. Wikimedia originals hit 429 rate limits, so only thumbnail URLs kept. Photos not viewed visually (contact-sheet transfer too large); captions are publisher/Commons-based and partly generic. Older pending links not rechecked."
   }
  ]
 }
