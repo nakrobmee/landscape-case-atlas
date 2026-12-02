@@ -261,6 +261,17 @@
     "ngare-ndare-community-garden"
    ],
    "note": "Local container network still blocked except instagram.com; research via Composio remote sandbox (WAF refuses some multi-curl/quoted commands; a small urllib helper script worked). 7 new app links: 4 staged (Miller Garden via TCLF, San Gabriel River Center, YueCheng Kindergarten, Parc de l'Étang); La Possonnière square, Hefei Vanke Langshi Senyu and the Ann-Maree Winter tennis-court garden left pending (checks 1). Ngare Ndare Community Garden (Kenya, LILA 2026 shortlist) added from press. Wikimedia originals hit 429 rate limits, so only thumbnail URLs kept. Photos not viewed visually (contact-sheet transfer too large); captions are publisher/Commons-based and partly generic. Older pending links not rechecked."
+  },
+  {
+   "date": "2026-12-02",
+   "staged": [
+    "argen-nature-restoration-wangen",
+    "living-in-neuss-weckhoven",
+    "paseo-puerta-de-tierra-san-juan",
+    "samir-kassir-square-beirut",
+    "rwanda-institute-for-conservation-agriculture-bugesera"
+   ],
+   "note": "Local network blocked; research via Composio remote sandbox with 5 parallel subagents. 4 new app links: Argen (Wangen) and Living in Weckhoven staged; Waitangi Park (published) queued award update (NZILA Enduring Landscape 2026, from NZILA showcase via search snippet); Heerhugowaard 1865 (DELVA) left pending — no project page found. Press picks: Paseo Puerta de Tierra (Puerto Rico), Samir Kassir Square (Lebanon), RICA (Rwanda). Weckhoven has 12 photos and no drawings; RICA 14 photos. Most captions not visually checked. Older pending links not rechecked (quota full)."
   }
  ]
 }

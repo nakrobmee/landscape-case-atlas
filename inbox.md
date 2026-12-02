@@ -42,9 +42,13 @@
 - https://www.instagram.com/share/_qjgf8H03 | La Possonnière Town Hall Square (Résonance Urbanisme & Paysage), ฝรั่งเศส — ยังรอดำเนินการ: คำบรรยาย IG ระบุโครงการปี 2021–2026 แต่ยังไม่พบหน้าโครงการของ Résonance หรือข่าวเทศบาลที่ยืนยันการแล้วเสร็จและชุดภาพ (ตรวจล่าสุด 2026-12-01)
 - https://www.instagram.com/share/BAG7zMAAae | Hefei Vanke Langshi Senyu (A&N Shangyuan Landscape), เหอเฝย — ยังรอดำเนินการ: ยังไม่พบหน้าโครงการที่ยืนยันขนาด ที่ตั้ง และชุดภาพ (1 ธ.ค. ครบโควตา) (ตรวจล่าสุด 2026-12-01)
 - https://www.instagram.com/share/BAQCVaAKxK | สวนบนสนามเทนนิสเก่าของ Ann-Maree Winter (Timothy Mitchell), ออสเตรเลีย — ยังรอดำเนินการ: เป็นสวนส่วนตัวที่ยังไม่ระบุเมือง ปี และขนาด ต้องหาแหล่งยืนยัน (ตรวจล่าสุด 2026-12-01)
+- https://www.instagram.com/p/DgalvclCGUP/ | Heerhugowaard 1865 (DELVA), เนเธอร์แลนด์ — ยังรอดำเนินการ: คำบรรยาย IG บรรยายสวนบนหลังคาส่วนกลาง แต่ยังไม่พบหน้าโครงการหรือข่าวที่ยืนยันการแล้วเสร็จ ที่ตั้ง และชุดภาพ (ตรวจล่าสุด 2026-12-02)
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-02 · https://www.instagram.com/p/DgaTowPDtGb/ → staged: argen-nature-restoration-wangen (Argen Nature Restoration)
+- 2026-12-02 · https://www.instagram.com/p/DgamQjAEeSu/ → staged: living-in-neuss-weckhoven (Living in Neuss-Weckhoven)
+- 2026-12-02 · https://www.instagram.com/share/EJlWQhZ3H → update: waitangi-park-wellington (เพิ่มรางวัล NZILA Enduring Landscape 2026)
 - 2026-12-01 · https://www.tclf.org/miller-garden → staged: miller-garden-columbus-indiana (Miller House and Garden)
 - 2026-12-01 · https://www.instagram.com/share/BAYdlIdmxb → staged: san-gabriel-river-center-demonstration-gardens (San Gabriel River Center and Demonstration Gardens)
 - 2026-12-01 · https://www.instagram.com/share/BAOtRzfdGV → staged: yuecheng-courtyard-kindergarten-beijing (YueCheng Courtyard Kindergarten)
