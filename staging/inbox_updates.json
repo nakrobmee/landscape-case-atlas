@@ -1,1 +1,27 @@
-[]
+[
+ {
+  "date": "2026-12-02",
+  "inbox_url": "https://www.instagram.com/share/EJlWQhZ3H",
+  "project_id": "waitangi-park-wellington",
+  "url": "https://www.instagram.com/p/DgWjMdND3Z7/",
+  "add_sources": [
+   {
+    "title": "Instagram — @athfieldarchitects (Enduring Landscape Award, NZILA 2026)",
+    "url": "https://www.instagram.com/p/DgWjMdND3Z7/"
+   },
+   {
+    "title": "NZILA Showcase — Waitangi Park",
+    "url": "https://nzila.co.nz/showcase/waitangi-park"
+   }
+  ],
+  "add_images": [],
+  "add_research": [],
+  "field_changes": {
+   "awards": [
+    "NZIA Supreme Award 2007 (New Zealand Institute of Architects)",
+    "Resene NZILA Tuia Pito Ora Awards 2026 — Enduring Landscape (Joint Category Winner)"
+   ]
+  },
+  "note_th": "เพิ่มรางวัล Enduring Landscape จาก NZILA ปี 2026 (ผู้ชนะร่วมในหมวด) ซึ่งยกย่องว่าสวนยังคงทำหน้าที่ได้ดีหลังเปิดใช้งานเกือบ 20 ปี พร้อมลิงก์โพสต์ของ Athfield Architects"
+ }
+]
