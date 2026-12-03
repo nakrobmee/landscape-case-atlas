@@ -43,9 +43,13 @@
 - https://www.instagram.com/share/BAG7zMAAae | Hefei Vanke Langshi Senyu (A&N Shangyuan Landscape), เหอเฝย — ยังรอดำเนินการ: ยังไม่พบหน้าโครงการที่ยืนยันขนาด ที่ตั้ง และชุดภาพ (1 ธ.ค. ครบโควตา) (ตรวจล่าสุด 2026-12-01)
 - https://www.instagram.com/share/BAQCVaAKxK | สวนบนสนามเทนนิสเก่าของ Ann-Maree Winter (Timothy Mitchell), ออสเตรเลีย — ยังรอดำเนินการ: เป็นสวนส่วนตัวที่ยังไม่ระบุเมือง ปี และขนาด ต้องหาแหล่งยืนยัน (ตรวจล่าสุด 2026-12-01)
 - https://www.instagram.com/p/DgalvclCGUP/ | Heerhugowaard 1865 (DELVA), เนเธอร์แลนด์ — ยังรอดำเนินการ: คำบรรยาย IG บรรยายสวนบนหลังคาส่วนกลาง แต่ยังไม่พบหน้าโครงการหรือข่าวที่ยืนยันการแล้วเสร็จ ที่ตั้ง และชุดภาพ (ตรวจล่าสุด 2026-12-02)
+- https://www.instagram.com/p/DgN2Drwo5ka/?img_index=7&gwpx=OGJxOXY5aHVxMHk1 | Parque San Francisco, Malagueño, Córdoba (IASE) — ยังรอดำเนินการ: พบข่าว Ente Metropolitano Córdoba ว่าเริ่มก่อสร้างเมื่อ 28 พ.ค. 2026 (กำหนด 90 วัน) แต่ยังไม่พบข่าวเปิดใช้และแหล่งที่ยืนยันว่า IASE เป็นผู้ออกแบบ (ตรวจล่าสุด 2026-12-03)
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-03 · https://www.instagram.com/p/DgXCCJWky2g/?img_index=7&lqvp=MXdnajcyd2I0NnhrZA== → staged: place-hotel-de-ville-urban-forest-paris (Urban Forest of the Hôtel de Ville Forecourt)
+- 2026-12-03 · https://www.instagram.com/p/DgcDYyxiD9z/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ== → staged: tagensbo-school-copenhagen (Tagensbo School – Velkommen til Kvarterhuset)
+- 2026-12-03 · https://www.instagram.com/p/Dgc1QB7icr2/?img_index=5&evlk=OTNrNmI4MGw5a3B2 → staged: highland-bridge-saint-paul (Highland Bridge: Healing through Hydrology)
 - 2026-12-02 · https://www.instagram.com/p/DgaTowPDtGb/ → staged: argen-nature-restoration-wangen (Argen Nature Restoration)
 - 2026-12-02 · https://www.instagram.com/p/DgamQjAEeSu/ → staged: living-in-neuss-weckhoven (Living in Neuss-Weckhoven)
 - 2026-12-02 · https://www.instagram.com/share/EJlWQhZ3H → update: waitangi-park-wellington (เพิ่มรางวัล NZILA Enduring Landscape 2026)
