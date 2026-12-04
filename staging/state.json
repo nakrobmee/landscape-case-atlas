@@ -283,6 +283,17 @@
     "entoto-park-addis-ababa"
    ],
    "note": "Local network blocked except instagram.com; research via 6 subagents using WebSearch/WebFetch + Composio remote sandbox. 4 new app links: Paris Hôtel de Ville urban forest, Tagensbo School (MASU Planning, per kk.dk notat; only 2 photos + 1 illustration, no area) and Highland Bridge staged; Parque San Francisco Malagueño left pending (construction start May 2026 only; IASE authorship unconfirmed). Press picks: Pearling Path Muharraq (Bahrain), Entoto Park (Ethiopia; area = whole natural park, no designer published). Highland Bridge NREL solar report dropped as off-topic research. Photos not viewed visually for most; many captions generic. Older pending links not rechecked."
+  },
+  {
+   "date": "2026-12-04",
+   "staged": [
+    "tmc-helix-park-houston",
+    "bangchak-under-highway-park-bangkok",
+    "parque-la-libertad-costa-rica",
+    "voringsfossen-national-tourist-route",
+    "tahrir-square-redevelopment-cairo"
+   ],
+   "note": "Local network blocked except instagram.com; research via 6 subagents with WebSearch + Composio remote sandbox (intermittent 403s). 4 new app links: TMC Helix Park and Bangchak Under Highway Park staged; Medellín Tejiendo Hogares (published) queued award update (Mención IFLA + mención honorífica, VII BLAP 2026, confirmed by Edomex Al Día); Changsha Luyin Qingzhuhu left pending (project confirmed on mooool but exact site location not found). Press picks: Parque La Libertad (Costa Rica), Vøringsfossen (Norway), Tahrir Square redevelopment (Egypt). Bangchak has 0 drawings and generic photo captions; Tahrir 0 drawings, no area; Bangchak coordinates inferred from OSM ramp loop. Edomex article also says Memorias del Agua (Rionegro) won 1st place in public-space subcategory + honourable mention at VII BLAP — useful for the pending Rionegro links (not rechecked today). Older pending links not rechecked."
   }
  ]
 }
