@@ -19,6 +19,7 @@
 
 ## กำลังตรวจสอบ (ยังยืนยันข้อมูลไม่ได้ — งานรายวันจะตรวจซ้ำ)
 
+- https://www.instagram.com/p/DgerA-XEZ8U/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ== | Changsha Luyin Qingzhuhu (长沙麓隐青竹湖, Weimar Group) — ยังรอดำเนินการ: ยืนยันโครงการจาก mooool ได้ (ภูมิทัศน์ราว 20,000 ตร.ม., เปิด ส.ค. 2024) แต่ยังหาพิกัดที่ตั้งที่แน่นอนไม่ได้ (ตรวจล่าสุด 2026-12-04)
 - https://www.instagram.com/p/DewQdUWDgvi/?rpxt=YjIxd3hoN3dleGJi | Climate Courtyard at Statholdervej — ยังคงรอดำเนินการ: ค้นซ้ำเมื่อ 2 พ.ย. 2026 แล้วยังไม่พบหน้าโครงการหรือภาพที่ลิงก์ใช้ได้ พบเฉพาะโครงการอื่นของ MASU ในโคเปนเฮเกน
 - https://www.instagram.com/p/De-cDePkYEr/?img_index=8&obrf=MXJiYjRkMHh4MHlkdg== | Parque Cuscatlán Master Plan, San Salvador — ยังคงรอดำเนินการ: ค้นซ้ำเมื่อ 2 พ.ย. 2026 ยืนยันการปรับปรุงสวนที่เปิดปี 2019 ได้ แต่ยังไม่พบบทบาทของ UDEB และส่วนของแผนแม่บทที่สร้างจริง
 - https://www.instagram.com/p/De0-F_lEdjn/?img_index=10&cplk=aW52bWkwY3p0bnFn | Amphia Hospital, Breda — ยังคงรอดำเนินการ: ค้นซ้ำเมื่อ 4 พ.ย. 2026 พบบทความ Boomzorg ที่ระบุ Ruud Dubbeld (MTD Landschapsarchitecten) เป็นผู้ออกแบบงานปลูก แต่บทความไม่มีวันที่และยังไม่มีแหล่งที่สองยืนยัน
@@ -47,6 +48,9 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-04 · https://www.instagram.com/p/DgdpYzNFJJP/?img_index=2&knvt=aGdwbDE5ZW9nNHBi → staged: tmc-helix-park-houston (TMC Helix Park)
+- 2026-12-04 · https://www.instagram.com/p/Dge3ZEPDVah/?img_index=10&hvrq=MWZqNmNvNWU1a3Uwcg== → staged: bangchak-under-highway-park-bangkok (Bangchak Under Highway Park)
+- 2026-12-04 · https://www.instagram.com/p/DfsLXxnlWuY/?img_index=8&bqrl=MXZxMjd4eWJ6MWZjdw== → update: medellin-tejiendo-hogares-playgrounds (เพิ่มรางวัล Mención IFLA และรางวัลชมเชย VII BLAP 2026)
 - 2026-12-03 · https://www.instagram.com/p/DgXCCJWky2g/?img_index=7&lqvp=MXdnajcyd2I0NnhrZA== → staged: place-hotel-de-ville-urban-forest-paris (Urban Forest of the Hôtel de Ville Forecourt)
 - 2026-12-03 · https://www.instagram.com/p/DgcDYyxiD9z/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ== → staged: tagensbo-school-copenhagen (Tagensbo School – Velkommen til Kvarterhuset)
 - 2026-12-03 · https://www.instagram.com/p/Dgc1QB7icr2/?img_index=5&evlk=OTNrNmI4MGw5a3B2 → staged: highland-bridge-saint-paul (Highland Bridge: Healing through Hydrology)
