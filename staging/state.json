@@ -294,6 +294,17 @@
     "tahrir-square-redevelopment-cairo"
    ],
    "note": "Local network blocked except instagram.com; research via 6 subagents with WebSearch + Composio remote sandbox (intermittent 403s). 4 new app links: TMC Helix Park and Bangchak Under Highway Park staged; Medellín Tejiendo Hogares (published) queued award update (Mención IFLA + mención honorífica, VII BLAP 2026, confirmed by Edomex Al Día); Changsha Luyin Qingzhuhu left pending (project confirmed on mooool but exact site location not found). Press picks: Parque La Libertad (Costa Rica), Vøringsfossen (Norway), Tahrir Square redevelopment (Egypt). Bangchak has 0 drawings and generic photo captions; Tahrir 0 drawings, no area; Bangchak coordinates inferred from OSM ramp loop. Edomex article also says Memorias del Agua (Rionegro) won 1st place in public-space subcategory + honourable mention at VII BLAP — useful for the pending Rionegro links (not rechecked today). Older pending links not rechecked."
+  },
+  {
+   "date": "2026-12-05",
+   "staged": [
+    "stigsborg-nature-park-aalborg",
+    "leopoldskazerne-gent",
+    "cratera-de-colonia-reurbanization-sao-paulo",
+    "panyu-park-shanghai",
+    "chiveve-river-green-park-beira"
+   ],
+   "note": "Local network blocked except instagram.com; research via 5 subagents using WebSearch + Composio remote sandbox (intermittent 403s). 6 new app links: Stigsborg Nature Park, Leopoldskazerne, Cratera de Colônia, Panyu Park staged; Baltorpparken and Emaljehaven Plads already published -> source updates queued. Press pick: Chiveve River Green Urban Park (Mozambique; no named landscape architect, 0 drawings). Panyu 0 drawings (press photos only). Photo captions not visually checked for any project. Stigsborg year 2025 inferred (SLA period 2019-2027); Leopoldskazerne year 2024 inferred from provincial brochure. Older pending links not rechecked."
   }
  ]
 }

@@ -48,6 +48,12 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-05 · https://www.instagram.com/p/DgfsX9mCGqD/?img_index=10&bqrl=ZDhwbnUzcWw4eGhs → update: baltorpparken-ballerup (เพิ่มโพสต์ IG เป็นแหล่งอ้างอิง)
+- 2026-12-05 · https://www.instagram.com/p/Dghrq05DRCy/?img_index=7&evlk=MWwyNTJhNDQzYjkxNw== → staged: stigsborg-nature-park-aalborg (Stigsborg Nature Park)
+- 2026-12-05 · https://www.instagram.com/p/DggM2f1k13C/?img_index=4&cnvx=MTQxZ3cxNTRpNnZ6Nw== → staged: panyu-park-shanghai (Panyu Park)
+- 2026-12-05 · https://www.instagram.com/p/DgheHGmlcuI/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ== → update: emaljehaven-plads-copenhagen (เพิ่มบทความ Landezine และโพสต์ IG เป็นแหล่งอ้างอิง)
+- 2026-12-05 · https://www.instagram.com/p/Dgfgi17lf-6/?img_index=2&jplx=ZmJ2aHdyZHNjM2M2 → staged: cratera-de-colonia-reurbanization-sao-paulo (Cratera de Colônia Reurbanization – Praça Cívica and Praça Bem-te-Vi)
+- 2026-12-05 · https://www.instagram.com/p/DgfoVSsFGnd/?img_index=5&lqvp=MTQ1anMxcm5maGV1Yg== → staged: leopoldskazerne-gent (Leopoldskazerne Redevelopment)
 - 2026-12-04 · https://www.instagram.com/p/DgdpYzNFJJP/?img_index=2&knvt=aGdwbDE5ZW9nNHBi → staged: tmc-helix-park-houston (TMC Helix Park)
 - 2026-12-04 · https://www.instagram.com/p/Dge3ZEPDVah/?img_index=10&hvrq=MWZqNmNvNWU1a3Uwcg== → staged: bangchak-under-highway-park-bangkok (Bangchak Under Highway Park)
 - 2026-12-04 · https://www.instagram.com/p/DfsLXxnlWuY/?img_index=8&bqrl=MXZxMjd4eWJ6MWZjdw== → update: medellin-tejiendo-hogares-playgrounds (เพิ่มรางวัล Mención IFLA และรางวัลชมเชย VII BLAP 2026)
