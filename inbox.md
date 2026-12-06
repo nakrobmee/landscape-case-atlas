@@ -48,30 +48,30 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
-- 2026-12-06 · https://www.instagram.com/p/DghhKDJlx15/?img_index=5&lqvp=MWxrZDQ0cDBrYXN2YQ== → staged: ziegeleipark-horw (Ziegeleipark)
-- 2026-12-05 · https://www.instagram.com/p/DgfsX9mCGqD/?img_index=10&bqrl=ZDhwbnUzcWw4eGhs → update: baltorpparken-ballerup (เพิ่มโพสต์ IG เป็นแหล่งอ้างอิง)
-- 2026-12-05 · https://www.instagram.com/p/Dghrq05DRCy/?img_index=7&evlk=MWwyNTJhNDQzYjkxNw== → staged: stigsborg-nature-park-aalborg (Stigsborg Nature Park)
-- 2026-12-05 · https://www.instagram.com/p/DggM2f1k13C/?img_index=4&cnvx=MTQxZ3cxNTRpNnZ6Nw== → staged: panyu-park-shanghai (Panyu Park)
-- 2026-12-05 · https://www.instagram.com/p/DgheHGmlcuI/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ== → update: emaljehaven-plads-copenhagen (เพิ่มบทความ Landezine และโพสต์ IG เป็นแหล่งอ้างอิง)
-- 2026-12-05 · https://www.instagram.com/p/Dgfgi17lf-6/?img_index=2&jplx=ZmJ2aHdyZHNjM2M2 → staged: cratera-de-colonia-reurbanization-sao-paulo (Cratera de Colônia Reurbanization – Praça Cívica and Praça Bem-te-Vi)
-- 2026-12-05 · https://www.instagram.com/p/DgfoVSsFGnd/?img_index=5&lqvp=MTQ1anMxcm5maGV1Yg== → staged: leopoldskazerne-gent (Leopoldskazerne Redevelopment)
-- 2026-12-04 · https://www.instagram.com/p/DgdpYzNFJJP/?img_index=2&knvt=aGdwbDE5ZW9nNHBi → staged: tmc-helix-park-houston (TMC Helix Park)
-- 2026-12-04 · https://www.instagram.com/p/Dge3ZEPDVah/?img_index=10&hvrq=MWZqNmNvNWU1a3Uwcg== → staged: bangchak-under-highway-park-bangkok (Bangchak Under Highway Park)
-- 2026-12-04 · https://www.instagram.com/p/DfsLXxnlWuY/?img_index=8&bqrl=MXZxMjd4eWJ6MWZjdw== → update: medellin-tejiendo-hogares-playgrounds (เพิ่มรางวัล Mención IFLA และรางวัลชมเชย VII BLAP 2026)
-- 2026-12-03 · https://www.instagram.com/p/DgXCCJWky2g/?img_index=7&lqvp=MXdnajcyd2I0NnhrZA== → staged: place-hotel-de-ville-urban-forest-paris (Urban Forest of the Hôtel de Ville Forecourt)
-- 2026-12-03 · https://www.instagram.com/p/DgcDYyxiD9z/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ== → staged: tagensbo-school-copenhagen (Tagensbo School – Velkommen til Kvarterhuset)
-- 2026-12-03 · https://www.instagram.com/p/Dgc1QB7icr2/?img_index=5&evlk=OTNrNmI4MGw5a3B2 → staged: highland-bridge-saint-paul (Highland Bridge: Healing through Hydrology)
-- 2026-12-02 · https://www.instagram.com/p/DgaTowPDtGb/ → staged: argen-nature-restoration-wangen (Argen Nature Restoration)
-- 2026-12-02 · https://www.instagram.com/p/DgamQjAEeSu/ → staged: living-in-neuss-weckhoven (Living in Neuss-Weckhoven)
-- 2026-12-02 · https://www.instagram.com/share/EJlWQhZ3H → update: waitangi-park-wellington (เพิ่มรางวัล NZILA Enduring Landscape 2026)
-- 2026-12-01 · https://www.tclf.org/miller-garden → staged: miller-garden-columbus-indiana (Miller House and Garden)
-- 2026-12-01 · https://www.instagram.com/share/BAYdlIdmxb → staged: san-gabriel-river-center-demonstration-gardens (San Gabriel River Center and Demonstration Gardens)
-- 2026-12-01 · https://www.instagram.com/share/BAOtRzfdGV → staged: yuecheng-courtyard-kindergarten-beijing (YueCheng Courtyard Kindergarten)
-- 2026-12-01 · https://www.instagram.com/share/BBPP62MEfK → staged: parc-de-l-etang-vernier (Parc de l'Étang)
-- 2026-11-30 · https://th.wikipedia.org/wiki/อุทยานเบญจสิริ → staged: benchasiri-park-bangkok (Benchasiri Park)
 
 ## ดำเนินการแล้ว
 
+- 2026-12-06 · https://www.instagram.com/p/DghhKDJlx15/?img_index=5&lqvp=MWxrZDQ0cDBrYXN2YQ== → ขึ้นเว็บแล้ว: ziegeleipark-horw
+- 2026-12-06 · https://www.instagram.com/p/DgfsX9mCGqD/?img_index=10&bqrl=ZDhwbnUzcWw4eGhs → อัปเดตแล้ว: baltorpparken-ballerup
+- 2026-12-06 · https://www.instagram.com/p/Dghrq05DRCy/?img_index=7&evlk=MWwyNTJhNDQzYjkxNw== → ขึ้นเว็บแล้ว: stigsborg-nature-park-aalborg
+- 2026-12-06 · https://www.instagram.com/p/DggM2f1k13C/?img_index=4&cnvx=MTQxZ3cxNTRpNnZ6Nw== → ขึ้นเว็บแล้ว: panyu-park-shanghai
+- 2026-12-06 · https://www.instagram.com/p/DgheHGmlcuI/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ== → อัปเดตแล้ว: emaljehaven-plads-copenhagen
+- 2026-12-06 · https://www.instagram.com/p/Dgfgi17lf-6/?img_index=2&jplx=ZmJ2aHdyZHNjM2M2 → ขึ้นเว็บแล้ว: cratera-de-colonia-reurbanization-sao-paulo
+- 2026-12-06 · https://www.instagram.com/p/DgfoVSsFGnd/?img_index=5&lqvp=MTQ1anMxcm5maGV1Yg== → ขึ้นเว็บแล้ว: leopoldskazerne-gent
+- 2026-12-06 · https://www.instagram.com/p/DgdpYzNFJJP/?img_index=2&knvt=aGdwbDE5ZW9nNHBi → ขึ้นเว็บแล้ว: tmc-helix-park-houston
+- 2026-12-06 · https://www.instagram.com/p/Dge3ZEPDVah/?img_index=10&hvrq=MWZqNmNvNWU1a3Uwcg== → ขึ้นเว็บแล้ว: bangchak-under-highway-park-bangkok
+- 2026-12-06 · https://www.instagram.com/p/DfsLXxnlWuY/?img_index=8&bqrl=MXZxMjd4eWJ6MWZjdw== → อัปเดตแล้ว: medellin-tejiendo-hogares-playgrounds
+- 2026-12-06 · https://www.instagram.com/p/DgXCCJWky2g/?img_index=7&lqvp=MXdnajcyd2I0NnhrZA== → ขึ้นเว็บแล้ว: place-hotel-de-ville-urban-forest-paris
+- 2026-12-06 · https://www.instagram.com/p/DgcDYyxiD9z/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ== → ขึ้นเว็บแล้ว: tagensbo-school-copenhagen
+- 2026-12-06 · https://www.instagram.com/p/Dgc1QB7icr2/?img_index=5&evlk=OTNrNmI4MGw5a3B2 → ขึ้นเว็บแล้ว: highland-bridge-saint-paul
+- 2026-12-06 · https://www.instagram.com/p/DgaTowPDtGb/ → ขึ้นเว็บแล้ว: argen-nature-restoration-wangen
+- 2026-12-06 · https://www.instagram.com/p/DgamQjAEeSu/ → ขึ้นเว็บแล้ว: living-in-neuss-weckhoven
+- 2026-12-06 · https://www.instagram.com/share/EJlWQhZ3H → อัปเดตแล้ว: waitangi-park-wellington
+- 2026-12-06 · https://www.tclf.org/miller-garden → ขึ้นเว็บแล้ว: miller-garden-columbus-indiana
+- 2026-12-06 · https://www.instagram.com/share/BAYdlIdmxb → ขึ้นเว็บแล้ว: san-gabriel-river-center-demonstration-gardens
+- 2026-12-06 · https://www.instagram.com/share/BAOtRzfdGV → ขึ้นเว็บแล้ว: yuecheng-courtyard-kindergarten-beijing
+- 2026-12-06 · https://www.instagram.com/share/BBPP62MEfK → ขึ้นเว็บแล้ว: parc-de-l-etang-vernier
+- 2026-12-06 · https://th.wikipedia.org/wiki/อุทยานเบญจสิริ → ขึ้นเว็บแล้ว: benchasiri-park-bangkok
 - 2026-11-29 · https://www.instagram.com/share/BAjy_6NN9a → ขึ้นเว็บแล้ว: place-jean-jaures-romans-sur-isere
 - 2026-11-29 · https://www.instagram.com/share/Fc4y5IGgv → ขึ้นเว็บแล้ว: mahou-calderon-park-madrid
 - 2026-11-29 · https://www.instagram.com/share/INYNU-53H → ขึ้นเว็บแล้ว: detura-park-kuala-lumpur

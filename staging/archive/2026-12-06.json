@@ -1734,19 +1734,19 @@
   },
   "images": [
    {
-    "url": "https://uda.gov.lk/beddagana/assets/img/map.png",
-    "type": "plan",
-    "caption": "แผนที่ผังบริเวณสวนสำหรับผู้เยี่ยมชม จากหน้าแผนที่ของเว็บไซต์สวน (หน้าดังกล่าวระบุจุดสำคัญ เช่น บ่อเป็ด เส้นทางเดินป่าพรุ หอดูนก และศูนย์ข้อมูล)",
-    "credit": "Urban Development Authority (UDA), Sri Lanka",
-    "source": "https://uda.gov.lk/beddagana/map.html"
-   },
-   {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Bridge_over_Nature.jpg/1280px-Bridge_over_Nature.jpg",
     "type": "photo",
     "caption": "ทางเดินไม้ยกระดับ (สะพาน) ทอดข้ามพื้นที่ดินเลนชุ่มน้ำ ทำให้เดินชมได้โดยไม่ถมดิน",
     "credit": "Rashod Sithumka (CC BY-SA 4.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Bridge_over_Nature.jpg",
     "year": "2019"
+   },
+   {
+    "url": "https://uda.gov.lk/beddagana/assets/img/map.png",
+    "type": "plan",
+    "caption": "แผนที่ผังบริเวณสวนสำหรับผู้เยี่ยมชม จากหน้าแผนที่ของเว็บไซต์สวน (หน้าดังกล่าวระบุจุดสำคัญ เช่น บ่อเป็ด เส้นทางเดินป่าพรุ หอดูนก และศูนย์ข้อมูล)",
+    "credit": "Urban Development Authority (UDA), Sri Lanka",
+    "source": "https://uda.gov.lk/beddagana/map.html"
    },
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Diyawanna_Lake.jpg/1280px-Diyawanna_Lake.jpg",
@@ -2201,19 +2201,19 @@
   ],
   "images": [
    {
-    "url": "https://i0.wp.com/thegardenhistory.blog/wp-content/uploads/2022/11/image-17.jpeg",
-    "type": "plan",
-    "caption": "ผังสวนของ Babylonstoren แสดงระบบกริดสี่เหลี่ยมที่แบ่งสวนออกเป็นบล็อกพืชพรรณต่าง ๆ ตามแนวแกนของอาคารฟาร์มเดิม",
-    "credit": "The Garden History Blog (garden plan; original source not stated)",
-    "source": "https://thegardenhistory.blog/2022/11/29/babylonstoren-an-historic-garden-in-the-making-2"
-   },
-   {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/DSC04935_BABYLONSTOREN_%2816094034029%29.jpg/1280px-DSC04935_BABYLONSTOREN_%2816094034029%29.jpg",
     "type": "photo",
     "caption": "ภาพมุมกว้างของสวนผักผลไม้แบบเป็นทางการ โดยมีเทือกเขาฉากหลังของหุบเขา Drakenstein",
     "credit": "Heribert Bechen (CC BY-SA 2.0)",
     "source": "https://commons.wikimedia.org/wiki/File:DSC04935_BABYLONSTOREN_(16094034029).jpg",
     "year": "2015"
+   },
+   {
+    "url": "https://i0.wp.com/thegardenhistory.blog/wp-content/uploads/2022/11/image-17.jpeg",
+    "type": "plan",
+    "caption": "ผังสวนของ Babylonstoren แสดงระบบกริดสี่เหลี่ยมที่แบ่งสวนออกเป็นบล็อกพืชพรรณต่าง ๆ ตามแนวแกนของอาคารฟาร์มเดิม",
+    "credit": "The Garden History Blog (garden plan; original source not stated)",
+    "source": "https://thegardenhistory.blog/2022/11/29/babylonstoren-an-historic-garden-in-the-making-2"
    },
    {
     "url": "https://i0.wp.com/thegardenhistory.blog/wp-content/uploads/2022/11/screenshot-98.png",

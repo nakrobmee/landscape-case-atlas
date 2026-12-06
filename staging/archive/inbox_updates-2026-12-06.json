@@ -1,0 +1,88 @@
+[
+ {
+  "date": "2026-12-02",
+  "inbox_url": "https://www.instagram.com/share/EJlWQhZ3H",
+  "project_id": "waitangi-park-wellington",
+  "url": "https://www.instagram.com/p/DgWjMdND3Z7/",
+  "add_sources": [
+   {
+    "title": "Instagram — @athfieldarchitects (Enduring Landscape Award, NZILA 2026)",
+    "url": "https://www.instagram.com/p/DgWjMdND3Z7/"
+   },
+   {
+    "title": "NZILA Showcase — Waitangi Park",
+    "url": "https://nzila.co.nz/showcase/waitangi-park"
+   }
+  ],
+  "add_images": [],
+  "add_research": [],
+  "field_changes": {
+   "awards": [
+    "NZIA Supreme Award 2007 (New Zealand Institute of Architects)",
+    "Resene NZILA Tuia Pito Ora Awards 2026 — Enduring Landscape (Joint Category Winner)"
+   ]
+  },
+  "note_th": "เพิ่มรางวัล Enduring Landscape จาก NZILA ปี 2026 (ผู้ชนะร่วมในหมวด) ซึ่งยกย่องว่าสวนยังคงทำหน้าที่ได้ดีหลังเปิดใช้งานเกือบ 20 ปี พร้อมลิงก์โพสต์ของ Athfield Architects"
+ },
+ {
+  "date": "2026-12-04",
+  "inbox_url": "https://www.instagram.com/p/DfsLXxnlWuY/?img_index=8&bqrl=MXZxMjd4eWJ6MWZjdw==",
+  "project_id": "medellin-tejiendo-hogares-playgrounds",
+  "url": "https://www.instagram.com/p/DfsLXxnlWuY/",
+  "add_sources": [
+   {
+    "title": "Instagram — @alejandrorestrepomontoya (VII Bienal Latinoamericana de Arquitectura de Paisaje 2026)",
+    "url": "https://www.instagram.com/p/DfsLXxnlWuY/"
+   },
+   {
+    "title": "Edomex Al Día — La Rehabilitación Socioambiental del Canal Nacional es el ganador de la VII BLAP 2026",
+    "url": "https://edomexaldia.com/la-rehabilitacion-socioambiental-del-canal-nacional-en-mexico-es-el-ganador-de-la-vii-bienal-latinoamericana-de-arquitectura-de-paisaje-blap-2026/"
+   }
+  ],
+  "add_images": [],
+  "add_research": [],
+  "field_changes": {
+   "awards": [
+    "Mención IFLA 2026 (IFLA Américas), VII Bienal Latinoamericana de Arquitectura de Paisaje (BLAP 2026)",
+    "Mención honorífica, subcategoría Espacio público, parques y áreas recreativas (obra construida), VII BLAP 2026"
+   ]
+  },
+  "note_th": "เพิ่มรางวัล Mención IFLA 2026 และรางวัลชมเชยประเภทพื้นที่สาธารณะ สวน และพื้นที่นันทนาการ (งานที่สร้างแล้ว) จาก VII Bienal Latinoamericana de Arquitectura de Paisaje 2026 (ยืนยันจากข่าว Edomex Al Día) — ช่อง awards เดิมว่าง จึงใส่ทั้งสองรางวัล"
+ },
+ {
+  "date": "2026-12-05",
+  "inbox_url": "https://www.instagram.com/p/DgfsX9mCGqD/?img_index=10&bqrl=ZDhwbnUzcWw4eGhs",
+  "project_id": "baltorpparken-ballerup",
+  "url": "https://www.instagram.com/p/DgfsX9mCGqD/",
+  "add_sources": [
+   {
+    "title": "Instagram — @danish_landscape_architects (Baltorpparken)",
+    "url": "https://www.instagram.com/p/DgfsX9mCGqD/"
+   }
+  ],
+  "add_images": [],
+  "add_research": [],
+  "field_changes": {},
+  "note_th": "โครงการนี้ขึ้นเว็บแล้ว เพิ่มโพสต์ของ @danish_landscape_architects เป็นแหล่งอ้างอิง (ยืนยันแนวคิดขอบเมืองสำหรับคน–ใจกลางสีเขียวน้ำเงินสำหรับสัตว์และพืช และการนำแผ่นปูเก่าของเทศบาลมาปูแบบ crazy paving)"
+ },
+ {
+  "date": "2026-12-05",
+  "inbox_url": "https://www.instagram.com/p/DgheHGmlcuI/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ==",
+  "project_id": "emaljehaven-plads-copenhagen",
+  "url": "https://www.instagram.com/p/DgheHGmlcuI/",
+  "add_sources": [
+   {
+    "title": "Landezine — Emaljehaven Plads by Adept Architects",
+    "url": "https://landezine.com/emaljehaven-plads-by-adept-architects/"
+   },
+   {
+    "title": "Instagram — @landezine_com (Emaljehaven Plads)",
+    "url": "https://www.instagram.com/p/DgheHGmlcuI/"
+   }
+  ],
+  "add_images": [],
+  "add_research": [],
+  "field_changes": {},
+  "note_th": "โครงการนี้ขึ้นเว็บแล้ว เพิ่มบทความ Landezine (ภาพโดย Morten Aagaard Krogh) และโพสต์ IG เป็นแหล่งอ้างอิง"
+ }
+]

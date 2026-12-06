@@ -744,19 +744,19 @@
   },
   "images": [
    {
-    "url": "https://lalibertadcr.org/wp-content/uploads/2023/05/mapa-bg.png",
-    "type": "plan",
-    "caption": "แผนที่พื้นที่สวน La Libertad ขนาด 32 เฮกตาร์ ที่ใช้เป็นฐานของแผนที่แบบอินเทอร์แอคทีฟบนเว็บไซต์มูลนิธิ (แสดงตำแหน่งหอประชุม ลานนิทรรศการ สนามกีฬา ทางจักรยาน โดม บึงน้ำ สวนพฤกษศาสตร์ชุมชน และเรือนเพาะชำ)",
-    "credit": "Fundación Parque La Libertad",
-    "source": "https://lalibertadcr.org/mapa-del-parque/"
-   },
-   {
     "url": "https://ticotimes.net/wp-content/uploads/2014/10/141010libertad9.jpg",
     "type": "photo",
     "caption": "สวน La Libertad ในปี 2014 หลังการฟื้นฟูพื้นที่อดีตโรงงานปูนซีเมนต์มาราว 6 ปี (ภาพหลักของบทความ The Tico Times)",
     "credit": "Robert Isenberg / The Tico Times",
     "source": "https://ticotimes.net/2014/10/12/parque-la-libertad-a-community-oasis-in-desamparados",
     "year": 2014
+   },
+   {
+    "url": "https://lalibertadcr.org/wp-content/uploads/2023/05/mapa-bg.png",
+    "type": "plan",
+    "caption": "แผนที่พื้นที่สวน La Libertad ขนาด 32 เฮกตาร์ ที่ใช้เป็นฐานของแผนที่แบบอินเทอร์แอคทีฟบนเว็บไซต์มูลนิธิ (แสดงตำแหน่งหอประชุม ลานนิทรรศการ สนามกีฬา ทางจักรยาน โดม บึงน้ำ สวนพฤกษศาสตร์ชุมชน และเรือนเพาะชำ)",
+    "credit": "Fundación Parque La Libertad",
+    "source": "https://lalibertadcr.org/mapa-del-parque/"
    },
    {
     "url": "https://ticotimes.net/wp-content/uploads/2014/10/141010libertad1.jpg",
