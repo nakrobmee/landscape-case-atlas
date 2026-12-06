@@ -305,6 +305,17 @@
     "chiveve-river-green-park-beira"
    ],
    "note": "Local network blocked except instagram.com; research via 5 subagents using WebSearch + Composio remote sandbox (intermittent 403s). 6 new app links: Stigsborg Nature Park, Leopoldskazerne, Cratera de Colônia, Panyu Park staged; Baltorpparken and Emaljehaven Plads already published -> source updates queued. Press pick: Chiveve River Green Urban Park (Mozambique; no named landscape architect, 0 drawings). Panyu 0 drawings (press photos only). Photo captions not visually checked for any project. Stigsborg year 2025 inferred (SLA period 2019-2027); Leopoldskazerne year 2024 inferred from provincial brochure. Older pending links not rechecked."
+  },
+  {
+   "date": "2026-12-06",
+   "staged": [
+    "ziegeleipark-horw",
+    "iloilo-river-esplanade-iloilo-city",
+    "beddagana-wetland-park-kotte",
+    "costanera-asuncion",
+    "babylonstoren-garden-paarl"
+   ],
+   "note": "Local network blocked except instagram.com; research via 5 subagents using WebSearch + Composio remote sandbox (frequent 403 retries). 1 new app link (submitted twice): Ziegeleipark Horw (Studio Vulkan) staged — confirmed built via Immobilia/AGZ 2023 article; no completion year, no area, only 2 photos + 1 housing top-view drawing, no boundary. Press picks: Iloilo River Esplanade (PH, 0 drawings), Beddagana Wetland Park (LK, visitor map as plan, 4 papers excluded because journal host down), Costanera de Asunción (PY, 0 drawings, year 2013 vs 2012 conflict, no landscape firm named), Babylonstoren (ZA, coordinates estimated inside garden, 2 blog images of unclear copyright). Captions mostly from Commons titles, not visually checked. Older pending links not rechecked (quota)."
   }
  ]
 }

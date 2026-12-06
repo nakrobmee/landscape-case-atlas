@@ -48,6 +48,7 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-06 · https://www.instagram.com/p/DghhKDJlx15/?img_index=5&lqvp=MWxrZDQ0cDBrYXN2YQ== → staged: ziegeleipark-horw (Ziegeleipark)
 - 2026-12-05 · https://www.instagram.com/p/DgfsX9mCGqD/?img_index=10&bqrl=ZDhwbnUzcWw4eGhs → update: baltorpparken-ballerup (เพิ่มโพสต์ IG เป็นแหล่งอ้างอิง)
 - 2026-12-05 · https://www.instagram.com/p/Dghrq05DRCy/?img_index=7&evlk=MWwyNTJhNDQzYjkxNw== → staged: stigsborg-nature-park-aalborg (Stigsborg Nature Park)
 - 2026-12-05 · https://www.instagram.com/p/DggM2f1k13C/?img_index=4&cnvx=MTQxZ3cxNTRpNnZ6Nw== → staged: panyu-park-shanghai (Panyu Park)
