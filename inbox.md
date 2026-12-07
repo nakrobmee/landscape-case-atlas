@@ -48,9 +48,18 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-07 · https://landezine.com/tasinge-plads-by-lytt/ → staged: tasinge-plads-copenhagen (Tåsinge Plads)
+- 2026-12-07 · https://en.chateauversailles.fr/discover/estate/gardens → staged: gardens-of-versailles (Gardens of Versailles)
+- 2026-12-07 · https://www.royalparks.org.uk/visit/parks/hyde-park → staged: hyde-park-london (Hyde Park)
+- 2026-12-07 · https://www.nparks.gov.sg/sbg → staged: singapore-botanic-gardens (Singapore Botanic Gardens)
+- 2026-12-07 · https://www.nps.gov/articles/the-emerald-necklace-boston-s-green-connection.htm → update: emerald-necklace-boston (เพิ่มแหล่งอ้างอิง NPS)
 
 ## ดำเนินการแล้ว
 
+- 2026-12-07 · https://landezine.com/copenhagen-strategic-flood-masterplan-by-henning-larsen/ → ข้าม: เป็นแผนยุทธศาสตร์ (Cloudburst masterplan 34 ตร.กม. ออกแบบปี 2013) ไม่ใช่โครงการก่อสร้างเดี่ยว — ส่วนที่สร้างจริงอย่าง Tåsinge Plads เก็บเป็นโครงการแยก
+- 2026-12-07 · https://www.instagram.com/p/DfIFVfolS9P/ → ข้าม: ขึ้นเว็บแล้วเป็น borgloon-fruit-station และลิงก์นี้อยู่ในแหล่งอ้างอิงแล้ว
+- 2026-12-07 · https://www.instagram.com/p/DfaHGMJFbO4/ → ข้าม: สะพาน Neeroeteren ยังเป็นภาพ render ไม่ได้สร้างจริง
+- 2026-12-07 · https://www.instagram.com/p/DgnBMcKjSdn/ → ข้าม: Canary Park เป็นงานศึกษาเชิงแนวคิด
 - 2026-12-06 · https://www.instagram.com/p/DghhKDJlx15/?img_index=5&lqvp=MWxrZDQ0cDBrYXN2YQ== → ขึ้นเว็บแล้ว: ziegeleipark-horw
 - 2026-12-06 · https://www.instagram.com/p/DgfsX9mCGqD/?img_index=10&bqrl=ZDhwbnUzcWw4eGhs → อัปเดตแล้ว: baltorpparken-ballerup
 - 2026-12-06 · https://www.instagram.com/p/Dghrq05DRCy/?img_index=7&evlk=MWwyNTJhNDQzYjkxNw== → ขึ้นเว็บแล้ว: stigsborg-nature-park-aalborg

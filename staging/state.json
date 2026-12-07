@@ -321,6 +321,17 @@
    "date": "2026-12-07",
    "staged": 0,
    "note": "Run blocked: cloud environment network limited to instagram.com only (Wikipedia/Commons, OSM, Crossref, OpenAlex, Landezine, NPS, firm sites all 403 at proxy). Nothing staged. App: Neeroeteren comma bridge (render) and Canary Park LA (concept) skipped; Fruitstation Borgloon and Vardasveien left pending with source_text. Unprocessed new app links: Versailles, Hyde Park, Singapore Botanic Gardens, Tåsinge Plads, Copenhagen strategic flood masterplan (Landezine), Emerald Necklace NPS article (update for emerald-necklace-boston)."
+  },
+  {
+   "date": "2026-12-07",
+   "staged": [
+    "tasinge-plads-copenhagen",
+    "gardens-of-versailles",
+    "hyde-park-london",
+    "singapore-botanic-gardens",
+    "sydney-park-water-reuse"
+   ],
+   "note": "Re-run after network set to unrestricted. 4 user links (Tåsinge, Versailles, Hyde Park, SBG) + 1 press pick (Sydney Park, replacing Fruitstation Borgloon which was already published as borgloon-fruit-station). Emerald Necklace NPS link queued as update. Copenhagen cloudburst masterplan skipped (strategy). UNESCO and Historic England pages blocked by Cloudflare (facts via Wikipedia). Versailles area = whole 800 ha Park, boundary = formal gardens only. Vardasveien left pending."
   }
  ]
 }
