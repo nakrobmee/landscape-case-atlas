@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "date": "2026-12-07",
+  "inbox_url": "https://www.nps.gov/articles/the-emerald-necklace-boston-s-green-connection.htm",
+  "project_id": "emerald-necklace-boston",
+  "url": "https://www.nps.gov/articles/the-emerald-necklace-boston-s-green-connection.htm",
+  "add_sources": [
+   {
+    "title": "National Park Service — The Emerald Necklace: Boston's Green Connection (Teaching with Historic Places)",
+    "url": "https://www.nps.gov/articles/the-emerald-necklace-boston-s-green-connection.htm"
+   }
+  ],
+  "add_images": [],
+  "add_research": [],
+  "field_changes": {},
+  "note_th": "เพิ่มแหล่งอ้างอิงบทเรียน Teaching with Historic Places ของ NPS ซึ่งอ้างอิงแฟ้มขึ้นทะเบียน National Register 'Olmsted Park System' และคำบรรยาย 'Public Parks and the Enlargement of Towns' (1870) ของ Olmsted"
+ }
+]
