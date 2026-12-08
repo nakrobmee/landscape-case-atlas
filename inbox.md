@@ -45,9 +45,12 @@
 - https://www.instagram.com/share/BAQCVaAKxK | สวนบนสนามเทนนิสเก่าของ Ann-Maree Winter (Timothy Mitchell), ออสเตรเลีย — ยังรอดำเนินการ: เป็นสวนส่วนตัวที่ยังไม่ระบุเมือง ปี และขนาด ต้องหาแหล่งยืนยัน (ตรวจล่าสุด 2026-12-01)
 - https://www.instagram.com/p/DgalvclCGUP/ | Heerhugowaard 1865 (DELVA), เนเธอร์แลนด์ — ยังรอดำเนินการ: คำบรรยาย IG บรรยายสวนบนหลังคาส่วนกลาง แต่ยังไม่พบหน้าโครงการหรือข่าวที่ยืนยันการแล้วเสร็จ ที่ตั้ง และชุดภาพ (ตรวจล่าสุด 2026-12-02)
 - https://www.instagram.com/p/DgN2Drwo5ka/?img_index=7&gwpx=OGJxOXY5aHVxMHk1 | Parque San Francisco, Malagueño, Córdoba (IASE) — ยังรอดำเนินการ: พบข่าว Ente Metropolitano Córdoba ว่าเริ่มก่อสร้างเมื่อ 28 พ.ค. 2026 (กำหนด 90 วัน) แต่ยังไม่พบข่าวเปิดใช้และแหล่งที่ยืนยันว่า IASE เป็นผู้ออกแบบ (ตรวจล่าสุด 2026-12-03)
+- https://www.instagram.com/reel/Dgmb-a4sAL2/ | สะพานคนเดิน Seri Negara – Perdana Botanical Garden, Kuala Lumpur — ยังรอดำเนินการ: พบข่าว Malay Mail (พ.ค. 2026) ว่าสะพานยาว 600 ม. ของ Khazanah/DBKL กำหนดเสร็จปลายปี 2026 แต่ยังไม่พบแหล่งทางการที่ยืนยันการเปิดใช้ ผู้ออกแบบ และชุดภาพ (ตรวจล่าสุด 2026-12-08)
+- https://www.instagram.com/p/DgpScM6EeQB/ | Chengdu CMSK · Times Park (Jia Lian Design), Shuangliu — ยังรอดำเนินการ: บน mooool พบเพียงส่วนอื่นของ Times Park ที่ออกแบบโดย MAXI Studio/Dashu ยังไม่พบหน้าที่ยืนยันผู้ออกแบบ ขนาด และที่ตั้งแน่ชัด (ตรวจล่าสุด 2026-12-08)
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-08 · https://www.instagram.com/p/Dgp1YlhF3K_/ → staged: guangming-dadingling-mountain-forest-greenway (Guangming Dadingling Mountain Forest Greenway)
 - 2026-12-07 · https://landezine.com/tasinge-plads-by-lytt/ → staged: tasinge-plads-copenhagen (Tåsinge Plads)
 - 2026-12-07 · https://en.chateauversailles.fr/discover/estate/gardens → staged: gardens-of-versailles (Gardens of Versailles)
 - 2026-12-07 · https://www.royalparks.org.uk/visit/parks/hyde-park → staged: hyde-park-london (Hyde Park)
@@ -56,6 +59,7 @@
 
 ## ดำเนินการแล้ว
 
+- 2026-12-08 · https://www.instagram.com/p/DgmSsEphPXY/ → ข้าม: BOSCO GIARDINO ระบุว่าเป็นงานศึกษาออกแบบเชิงแนวคิด ไม่ได้สร้างจริง
 - 2026-12-07 · https://landezine.com/copenhagen-strategic-flood-masterplan-by-henning-larsen/ → ข้าม: เป็นแผนยุทธศาสตร์ (Cloudburst masterplan 34 ตร.กม. ออกแบบปี 2013) ไม่ใช่โครงการก่อสร้างเดี่ยว — ส่วนที่สร้างจริงอย่าง Tåsinge Plads เก็บเป็นโครงการแยก
 - 2026-12-07 · https://www.instagram.com/p/DfIFVfolS9P/ → ข้าม: ขึ้นเว็บแล้วเป็น borgloon-fruit-station และลิงก์นี้อยู่ในแหล่งอ้างอิงแล้ว
 - 2026-12-07 · https://www.instagram.com/p/DfaHGMJFbO4/ → ข้าม: สะพาน Neeroeteren ยังเป็นภาพ render ไม่ได้สร้างจริง
