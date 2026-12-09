@@ -343,6 +343,17 @@
     "parque-ecologico-xochimilco"
    ],
    "note": "1 user link (Dadingling, ASLA 2026 Honor) + 4 press picks researched by subagents. App: BOSCO GIARDINO Railway (concept) skipped; Perdana–Seri Negara bridge KL and Chengdu CMSK Times Park (Jia Lian) left pending. Older pending links not rechecked (quota). Caveats: Dadingling area not published, research=[]; Baku has no published plan/designer for 2010s works; Victor Civita two USP theses (10.11606/003312254, 10.11606/003091634) to add when USP repo is reachable; Zaryadye area sources disagree (102,000 m² used)."
+  },
+  {
+   "date": "2026-12-09",
+   "staged": [
+    "japanese-canadian-monument-victoria",
+    "fin-garden-kashan",
+    "gulbenkian-garden-lisbon",
+    "medellin-green-corridors",
+    "urban-river-spaces-jhenaidah"
+   ],
+   "note": "1 user link (Japanese Canadian Monument, KPMB+PFS, opened Oct 2026) + 4 press picks by subagents. App: re-read IG captions of 4 oldest pending links (Climate Courtyard, Cuscatlán, Amphia → caption says BoschSlabbers, Can Badell), all still pending (checks=3). Caveats: JC monument coords derived from Academy Close/Southgate/St Ann's OSM features, research=[]; Jhenaidah coords estimated by matching AKDN master plan to OSM (no geocodable feature); Fin Garden has no verifiable site plan (model/historic drawings as diagrams), UNESCO year 2011 vs 2012 conflict; Medellín corridor count 30 vs 36 and cooling 2°C vs 3.5°C both cited."
   }
  ]
 }

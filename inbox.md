@@ -20,10 +20,10 @@
 ## กำลังตรวจสอบ (ยังยืนยันข้อมูลไม่ได้ — งานรายวันจะตรวจซ้ำ)
 
 - https://www.instagram.com/p/DgerA-XEZ8U/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ== | Changsha Luyin Qingzhuhu (长沙麓隐青竹湖, Weimar Group) — ยังรอดำเนินการ: ยืนยันโครงการจาก mooool ได้ (ภูมิทัศน์ราว 20,000 ตร.ม., เปิด ส.ค. 2024) แต่ยังหาพิกัดที่ตั้งที่แน่นอนไม่ได้ (ตรวจล่าสุด 2026-12-04)
-- https://www.instagram.com/p/DewQdUWDgvi/?rpxt=YjIxd3hoN3dleGJi | Climate Courtyard at Statholdervej — ยังคงรอดำเนินการ: ค้นซ้ำเมื่อ 2 พ.ย. 2026 แล้วยังไม่พบหน้าโครงการหรือภาพที่ลิงก์ใช้ได้ พบเฉพาะโครงการอื่นของ MASU ในโคเปนเฮเกน
-- https://www.instagram.com/p/De-cDePkYEr/?img_index=8&obrf=MXJiYjRkMHh4MHlkdg== | Parque Cuscatlán Master Plan, San Salvador — ยังคงรอดำเนินการ: ค้นซ้ำเมื่อ 2 พ.ย. 2026 ยืนยันการปรับปรุงสวนที่เปิดปี 2019 ได้ แต่ยังไม่พบบทบาทของ UDEB และส่วนของแผนแม่บทที่สร้างจริง
-- https://www.instagram.com/p/De0-F_lEdjn/?img_index=10&cplk=aW52bWkwY3p0bnFn | Amphia Hospital, Breda — ยังคงรอดำเนินการ: ค้นซ้ำเมื่อ 4 พ.ย. 2026 พบบทความ Boomzorg ที่ระบุ Ruud Dubbeld (MTD Landschapsarchitecten) เป็นผู้ออกแบบงานปลูก แต่บทความไม่มีวันที่และยังไม่มีแหล่งที่สองยืนยัน
-- https://www.instagram.com/p/DfJ_mktkRGZ/?img_index=10&vrfl=cmlxM3hoajMwMml0 | Parc de Can Badell — ยังคงรอดำเนินการ: ค้นซ้ำเมื่อ 2 พ.ย. 2026 แล้วยังไม่พบแหล่งยืนยันสวนนี้และบทบาทของ Aquidos
+- https://www.instagram.com/p/DewQdUWDgvi/?rpxt=YjIxd3hoN3dleGJi | Climate Courtyard at Statholdervej (MASU Planning), โคเปนเฮเกน — ยังรอดำเนินการ: คำบรรยาย IG ยืนยันว่าลานเสร็จแล้ว (รับน้ำฝนรอบ 10 ปี) แต่ยังไม่พบหน้าโครงการ ภาพที่ลิงก์ได้ และพิกัด (ตรวจล่าสุด 2026-12-09)
+- https://www.instagram.com/p/De-cDePkYEr/?img_index=8&obrf=MXJiYjRkMHh4MHlkdg== | Parque Cuscatlán Master Plan, San Salvador (UDEB) — ยังรอดำเนินการ: คำบรรยาย IG เป็นวิสัยทัศน์แผนแม่บท ยังไม่ชัดว่าส่วนใดของแผน UDEB สร้างจริง (ตรวจล่าสุด 2026-12-09)
+- https://www.instagram.com/p/De0-F_lEdjn/?img_index=10&cplk=aW52bWkwY3p0bnFn | Amphia Hospital, Breda — ยังรอดำเนินการ: คำบรรยาย IG ระบุ BoschSlabbers (2013–2024, สวนพาทิโอ 7 แห่ง) ขัดกับบทความ Boomzorg ที่ระบุ MTD ยังไม่พบหน้าโครงการที่ยืนยัน (ตรวจล่าสุด 2026-12-09)
+- https://www.instagram.com/p/DfJ_mktkRGZ/?img_index=10&vrfl=cmlxM3hoajMwMml0 | Parc de Can Badell (Aquidos), Bigues i Riells del Fai, 2022 — ยังรอดำเนินการ: อ่านคำบรรยาย IG ได้แล้ว แต่ยังต้องหาแหล่งยืนยันอื่นและชุดภาพ (ตรวจล่าสุด 2026-12-09)
 - https://www.instagram.com/p/DfXxUxMKbyL/?rpxt=MWxvdGthNW1xcWo1Nw== | Memorias del Agua (น่าจะเป็น Parque Paisajes del Agua, Rionegro) — ยังคงรอดำเนินการ: 24 พ.ย. 2026 มีลิงก์ใหม่จาก @geograficasur (Memorias del Agua – Jardines del Río) ที่ชี้ว่าผู้ออกแบบอาจเป็น Geográfica Sur แต่ยังไม่พบแหล่งที่สองยืนยัน (ตรวจล่าสุด 2026-11-24)
 - https://www.instagram.com/p/DffEGyam9Ic/?utm_source=ig_web_copy_link&cplk=NTc4MTIwNjQ2YQ== | The Amp at Suffolk Downs (Stoss), Revere MA — ยังคงรอดำเนินการ: ค้นซ้ำเมื่อ 16 พ.ย. 2026 พบเพียงหน้าแผนแม่บท Suffolk Downs ของ Stoss ที่ไม่กล่าวถึง The Amp และยังไม่มีชุดภาพที่ใช้ได้ (ตรวจล่าสุด 2026-11-16)
 - https://www.instagram.com/p/DfrNtZ9IH7c/?img_index=7&vrfl=MXNyejcwOGlybGs4Mw== | SKMS Institute, Icheon (ภูมิทัศน์โดย BEOH?) — ยังคงรอดำเนินการ: เปิดโพสต์ Instagram ไม่ได้ (ต้องล็อกอิน) และค้นแล้วพบเพียงข้อมูลอาคาร SKMS Institute ที่อีชอน (SAAI, 2009) แต่ยังไม่พบแหล่งที่ยืนยันงานภูมิทัศน์ใหม่ของ BEOH จะตรวจซ้ำรอบหน้า (ตรวจล่าสุด 2026-11-15)
@@ -50,6 +50,7 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-09 · https://www.instagram.com/p/DgsNqiXEdeu/ → staged: japanese-canadian-monument-victoria (Japanese Canadian Monument)
 - 2026-12-08 · https://www.instagram.com/p/Dgp1YlhF3K_/ → staged: guangming-dadingling-mountain-forest-greenway (Guangming Dadingling Mountain Forest Greenway)
 - 2026-12-07 · https://landezine.com/tasinge-plads-by-lytt/ → staged: tasinge-plads-copenhagen (Tåsinge Plads)
 - 2026-12-07 · https://en.chateauversailles.fr/discover/estate/gardens → staged: gardens-of-versailles (Gardens of Versailles)
