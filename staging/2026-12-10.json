@@ -1,0 +1,1503 @@
+[
+ {
+  "id": "the-amp-suffolk-downs-revere",
+  "name": "The Amp @ Suffolk Downs",
+  "designer": "STOSS Landscape Urbanism (ภูมิสถาปนิกและที่ปรึกษาหลัก); วิศวกรรมโยธา Beals and Thomas; โครงสร้าง TYLin",
+  "client": "The HYM Investment Group",
+  "city": "Revere, Massachusetts",
+  "country": "United States",
+  "lat": 42.39615,
+  "lng": -70.99552,
+  "year": "2026",
+  "area": "6,760 sq. m. (4.2 ไร่) — ตามข้อมูล STOSS (ข่าวเปิดตัวระบุราว 6,070 ตร.ม.)",
+  "area_sqm": 6760,
+  "categories": [
+   "flood-suds",
+   "recreation",
+   "public-parks"
+  ],
+  "tags": [
+   "stormwater basin",
+   "amphitheater",
+   "climate resilience",
+   "smart stormwater control",
+   "former racetrack redevelopment",
+   "wetland",
+   "meadow",
+   "material reuse",
+   "coastal flooding"
+  ],
+  "awards": [],
+  "summary_th": "ลานแสดงกลางแจ้งรูปชามสามเหลี่ยมจุ 600 คน บนที่ตั้งสนามแข่งม้า Suffolk Downs เดิม ที่ออกแบบให้ก้นชามเป็นแอ่งรับน้ำฝน มีสระและพื้นที่ชุ่มน้ำตรงกลาง และน้ำท่วมได้อย่างตั้งใจราวครึ่งหนึ่งของความสูงถึงระดับถนนก่อนค่อย ๆ ปล่อยลงลำธาร Sales Creek — เปิดใช้เดือนกรกฎาคม 2026",
+  "description_th": "Suffolk Downs เป็นสนามแข่งม้าเก่าขนาด 161 เอเคอร์ (ราว 0.65 ตร.กม.) คร่อมเขต East Boston และเมือง Revere รัฐแมสซาชูเซตส์ ซึ่ง The HYM Investment Group ซื้อไว้ในปี 2017 เพื่อพัฒนาเป็นย่านเมืองใหม่แบบผสมผสานริมสถานีรถไฟสาย Blue Line พื้นที่อยู่ห่างมหาสมุทรแอตแลนติกไม่ถึงครึ่งไมล์และติดลำธารน้ำขึ้นลง Sales Creek จึงเผชิญทั้งน้ำท่วมชายฝั่ง ระดับน้ำทะเลสูงขึ้น น้ำท่วมจากฝน ความร้อนในเมือง และการสูญเสียความหลากหลายทางชีวภาพ แผนภูมิทัศน์ของ STOSS สำหรับทั้งโครงการจึงใช้ระบบพื้นที่เปิดที่เชื่อมต่อกันเพื่อรับและนำทางน้ำทั้งจากน้ำขึ้นและพายุ\n\nThe Amp เป็นหนึ่งในสวนสาธารณะถาวรแห่งแรกของย่าน Beachmont Square ที่สร้างเสร็จ (เปิดอย่างเป็นทางการเดือนกรกฎาคม 2026) แนวคิดคือพื้นที่เดียวที่ทำงานหลายหน้าที่: เป็นพื้นที่ใช้ชีวิตประจำวันของผู้อยู่อาศัย เด็ก และสุนัข เป็นเวทีแสดงดนตรีและกิจกรรมวัฒนธรรมจุ 600 คน และเป็นโครงสร้างพื้นฐานด้านภูมิอากาศที่จัดการน้ำฝน ลดความร้อน และเพิ่มความหลากหลายทางชีวภาพ ตัวชามของอัฒจันทร์ถูกออกแบบให้ท่วมได้ราวครึ่งหนึ่งของระดับถนนโดยรอบเพื่อกักน้ำฝนไว้ในพื้นที่ แล้วค่อย ๆ ปล่อยกลับสู่ลำธาร\n\nผังแบ่งชามสามเหลี่ยมเป็นสามด้านตามลักษณะของถนนที่ล้อมรอบ: ด้านตะวันออกเป็นขั้นที่นั่งหนาแน่นที่สุด สลับขั้นสนามหญ้าและหินเกล็ด (decomposed granite) ที่ค่อย ๆ กลายเป็นทุ่งหญ้า ด้านบนเป็นลานที่จะเชื่อมกับร้านค้าชั้นล่างของอาคารในอนาคต ด้านตะวันตกเฉียงใต้เป็นลาดหญ้าและขั้นที่มีร่มไม้หนาขึ้นตามลำดับ หันหน้าสู่ถนนที่จะมีอาคารพาณิชย์ ส่วนด้านเหนือเป็นลาดทุ่งหญ้าที่มีทางเดินซิกแซกขึ้นลงเชื่อมแต่ละด้าน และอยู่ติดถนนที่ขนานกับลำธารน้ำขึ้นลง ทางเข้าทั้งสามจุดออกแบบให้มีความรู้สึกของการมาถึงต่างกัน กลางชามคือสระน้ำล้อมด้วยพื้นที่ชุ่มน้ำและเวทีไม้ ระบบแอ่งรับน้ำมีเซนเซอร์ตรวจวัดแบบเรียลไทม์และวาล์วควบคุมอัตโนมัติ (smart stormwater) ที่กักน้ำ ตกตะกอนกรองมลสาร และหน่วงการปล่อยน้ำลง Sales Creek\n\nพืชพรรณเลือกชนิดที่ทนน้ำท่วมขังและสร้างเรือนยอดกับชั้นล่างที่หลากหลาย เช่น London plane, Freeman maple, Princeton elm, blackgum, hackberry และ sweetgum ทุ่งหญ้าที่สูงใช้เมล็ดดอกไม้ป่านิวอิงแลนด์ ทุ่งหญ้าที่ต่ำใช้เมล็ดพันธุ์พื้นที่ชุ่มน้ำ และขอบสระปลูกพืชน้ำพื้นถิ่น เช่น pickerelweed, arrow arum, arrowhead และ bulrush วัสดุเน้นการนำกลับมาใช้ใหม่: หินแกรนิตโค้งที่เคยเป็นกระบะปลูกในโครงการอื่นของเจ้าของถูกนำมาเรียงเป็นขอบสระและกำแพงกันดินเตี้ยของขั้นสนาม ร่วมกับม้านั่งคอนกรีตสำเร็จรูป พื้นเวทีไม้สน radiata และผิวทางหินเกล็ด คอนกรีตกรวดล้าง และ chip-and-seal\n\nตามข้อมูลผู้ออกแบบ ในพายุรอบ 100 ปี แอ่งสามารถท่วมได้เกือบครึ่งความลึกอย่างปลอดภัยและตั้งใจ (ข่าวการพิจารณาของคณะกรรมการอนุรักษ์ของเมืองระบุว่าน้ำจะขึ้นราวสองในสาม และก้นแอ่งเปียกลึกราว 6 ฟุต มีห้องเก็บน้ำใต้ดินและเครื่องเติมอากาศลดยุง) สื่อธุรกิจบอสตันรายงานว่าแอ่งนี้รับน้ำได้หลายล้านแกลลอนในช่วงพายุ เพื่อไม่ให้น้ำย้อนเข้าสู่อาคารใหม่โดยรอบ ตั้งแต่เปิดใช้ The Amp เป็นสถานที่จัดคอนเสิร์ตฟรีของ Summer Series 2026 และกิจกรรมชุมชน และภาพที่ภูมิสถาปนิก Chris Reed โพสต์หลังพายุฝนหนักแสดงให้เห็นสระและแอ่งล่างที่น้ำขึ้นสูงกว่าปกติตามที่ออกแบบไว้",
+  "design_strategies": [
+   "ซ้อนหน้าที่ในพื้นที่เดียว: อัฒจันทร์ ลานกิจกรรม และแอ่งหน่วงน้ำฝนเป็นภูมิประเทศเดียวกัน",
+   "ออกแบบให้ท่วมได้อย่างตั้งใจเป็นขั้น ๆ ตามรอบพายุ โดยขั้นที่นั่งและทางเดินบนยังใช้งานได้",
+   "ใช้ระบบควบคุมน้ำอัจฉริยะ (เซนเซอร์และวาล์วอัตโนมัติ) หน่วงและบำบัดน้ำก่อนปล่อยสู่ลำธารน้ำขึ้นลง",
+   "แบ่งขอบชามสามด้านตามบริบทถนนและอาคารที่จะเกิดขึ้น ให้แต่ละด้านมีลักษณะที่นั่ง ร่มไม้ และทุ่งหญ้าต่างกัน",
+   "ไล่ระดับพืชพรรณจากพืชน้ำ → ทุ่งหญ้าชุ่มน้ำ → ทุ่งหญ้าที่สูง → ไม้ยืนต้นทนน้ำท่วม",
+   "นำหินแกรนิตจากโครงการเก่ากลับมาใช้เป็นขอบสระและกำแพงกันดิน"
+  ],
+  "lessons_th": [
+   "สวนสาธารณะในหมู่บ้านจัดสรรหรือโครงการใหม่ในไทยสามารถใช้แก้มลิงเป็นลานกิจกรรม/อัฒจันทร์ได้ แทนการทำบ่อหน่วงน้ำที่ล้อมรั้ว",
+   "กำหนดระดับน้ำท่วมของแต่ละรอบฝนแล้ววางกิจกรรมตามระดับ: ส่วนล่างให้เปียกได้ ส่วนบนใช้ได้ตลอดปี",
+   "ระบบวาล์วและเซนเซอร์ช่วยใช้ปริมาตรแก้มลิงขนาดเล็กให้คุ้มค่าขึ้น เหมาะกับพื้นที่ต่ำใกล้คลองน้ำขึ้นลง",
+   "การนำวัสดุจากโครงการเดิมกลับมาใช้สร้างเอกลักษณ์และลดต้นทุน/คาร์บอนได้"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -70.996081,
+       42.396471
+      ],
+      [
+       -70.995673,
+       42.395647
+      ],
+      [
+       -70.995501,
+       42.395738
+      ],
+      [
+       -70.994893,
+       42.396633
+      ],
+      [
+       -70.995064,
+       42.396716
+      ],
+      [
+       -70.996081,
+       42.396471
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/1539885289"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://media.nbcboston.com/2026/07/pxl20260709203151789900xx4080-2720-0-176.jpg",
+    "type": "photo",
+    "caption": "วันเปิดตัว: ผู้คนรวมตัวบนลานเวทีกลางชาม ล้อมด้วยขั้นสนามหญ้าโค้ง ม้านั่งคอนกรีตและหินแกรนิตนำกลับมาใช้ ด้านหลังคือสระและพื้นที่ชุ่มน้ำ",
+    "credit": "Boston Business Journal",
+    "source": "https://www.nbcboston.com/boston-business-journal/suffolk-downs-new-feature-is-an-amphitheater-and-designed-to-flood/3979378/",
+    "year": "2026"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/5ae4926236099b34d8f79912/1553118786408-9I3H7OC2I90GU82KCJSL/CAFO_stormwater.png",
+    "type": "diagram",
+    "caption": "ภาพจำลองแนวคิดช่วงวางผัง Suffolk Downs (ก่อนแบบก่อสร้าง): อัฒจันทร์ที่น้ำท่วมระดับแรก รับน้ำฝน 6 นิ้ว กักเก็บราว 6,000 ลูกบาศก์ฟุต",
+    "credit": "STOSS Landscape Urbanism",
+    "source": "https://stoss.net/projects/planning-urbanism/suffolk-downs"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/5ae4926236099b34d8f79912/1553118799536-X48VQXUOCP6RBMSUBITZ/CAFO_stormwater2.png",
+    "type": "diagram",
+    "caption": "ภาพจำลองแนวคิดเดียวกันในระดับน้ำที่สองระหว่างพายุใหญ่ รับน้ำฝน 8.2 นิ้ว กักเก็บราว 8,260 ลูกบาศก์ฟุต — แสดงหลักการท่วมเป็นขั้น (รูปทรงจริงที่สร้างต่างจากภาพนี้)",
+    "credit": "STOSS Landscape Urbanism",
+    "source": "https://stoss.net/projects/planning-urbanism/suffolk-downs"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "Instagram — @chrisreedstoss: THE AMP after heavy rainstorm",
+    "url": "https://www.instagram.com/p/DffEGyam9Ic/"
+   },
+   {
+    "title": "World Landscape Architecture — The AMP | An Urban Destination @ Suffolk Downs (2026)",
+    "url": "https://worldlandscapearchitect.com/the-amp-an-urban-destination-suffolk-downs/"
+   },
+   {
+    "title": "NEREJ — HYM Investment Group and city of Revere celebrate opening of The Amp at Suffolk Downs",
+    "url": "https://nerej.com/hym-and-city-of-revere-celebrate-opening-of-the-amp-at-suffolk-downs"
+   },
+   {
+    "title": "Winthrop Transcript — Grand opening of The Amp at Suffolk Downs (16 Jul 2026)",
+    "url": "https://winthroptranscript.com/2026/07/16/winthrop-band-locust-helps-kick-off-grand-opening-of-the-amp-at-suffolk-downs/"
+   },
+   {
+    "title": "Advocate News — Updated plans for Suffolk Downs open space presented to Conservation Commission",
+    "url": "https://advocatenews.net/?p=4919"
+   },
+   {
+    "title": "Boston Business Journal via NBC Boston — Suffolk Downs' new amphitheater is designed to flood",
+    "url": "https://www.nbcboston.com/boston-business-journal/suffolk-downs-new-feature-is-an-amphitheater-and-designed-to-flood/3979378/"
+   },
+   {
+    "title": "STOSS — Suffolk Downs",
+    "url": "https://stoss.net/projects/planning-urbanism/suffolk-downs"
+   }
+  ],
+  "found_via": "user-link",
+  "added_week": "2026-W50",
+  "added_date": "2026-12-10"
+ },
+ {
+  "id": "nkumba-beach-house-garden-entebbe",
+  "name": "Nkumba Beach House Garden",
+  "designer": "The Landscape Studio (landscape architects, Nairobi/Barcelona); architect Localworks Uganda",
+  "city": "Nkumba, Entebbe (Lake Victoria shore)",
+  "country": "Uganda",
+  "lat": 0.0625,
+  "lng": 32.5036,
+  "year": "2021",
+  "categories": [
+   "private-gardens"
+  ],
+  "tags": [
+   "Lake Victoria",
+   "remnant forest",
+   "indigenous planting",
+   "on-site plant propagation",
+   "Ensete",
+   "local granite",
+   "dry-stone walls",
+   "ecological restoration",
+   "low embodied carbon",
+   "tropical garden",
+   "lakeshore",
+   "East Africa"
+  ],
+  "awards": [],
+  "summary_th": "สวนของบ้านพักริมทะเลสาบวิกตอเรียที่ Nkumba ใกล้เมืองเอนเทบเบ ยูกันดา ออกแบบโดย The Landscape Studio (สร้างเสร็จปี 2021) ไล่ระดับจากสวนเขตร้อนหนาแน่นรอบอาคารไปสู่ชายทะเลสาบและป่าดั้งเดิมที่หลงเหลือ ด้วยหินแกรนิตท้องถิ่นและพืชพื้นถิ่นที่ขยายพันธุ์จากในพื้นที่เอง",
+  "description_th": "พื้นที่โครงการตั้งอยู่ริมฝั่งทะเลสาบวิกตอเรียในย่าน Nkumba ทางตอนเหนือของเมืองเอนเทบเบ ประเทศยูกันดา เป็นที่ดินริมน้ำหายากที่ยังมีผืนป่าดั้งเดิมหลงเหลืออยู่และมีลักษณะทางนิเวศที่ชัดเจน ภายในเป็นกลุ่มบ้านพักหลังคามุงหญ้าที่ออกแบบโดย Localworks Uganda โจทย์ของภูมิสถาปนิก The Landscape Studio (สำนักงานที่ตั้งอยู่ระหว่างไนโรบีและบาร์เซโลนา) คือสร้างสวนเขตร้อนที่อุดมสมบูรณ์ตามความต้องการของเจ้าของ โดยไม่ทำลายป่าและชายฝั่งที่เป็นเอกลักษณ์ของที่ดิน\n\nแนวคิดหลักคือ \"เสริมตัวตนเดิมของพื้นที่\" ด้วยการแทรกแซงที่ยับยั้งชั่งใจและตอบสนองต่อบริบท แล้วค่อย ๆ จางหายไปในสภาพแวดล้อมรอบข้าง ภูมิทัศน์จึงถูกออกแบบเป็นลำดับความเข้มข้นที่ลดหลั่น ใกล้อาคารเป็นสวนเขตร้อนที่หนาแน่นและเป็นชั้น ใช้พืชเนื้อสัมผัสชัดเพื่อลดความแข็งของสถาปัตยกรรมและสร้างบรรยากาศของที่พักผ่อนในเขตร้อน ขณะที่เมื่อห่างออกไปทางชายทะเลสาบและเข้าสู่ป่า ชุดพืชพรรณจะเปลี่ยนเป็นพืชพื้นถิ่นที่ทนทานและขับเคลื่อนด้วยนิเวศมากขึ้นเรื่อย ๆ\n\nการเคลื่อนที่ในพื้นที่ถูกจัดเป็นลำดับของที่ว่าง จากสวนเขตร้อนที่ปิดล้อมไปสู่ความเปิดโล่งของชายทะเลสาบและขอบป่า ผังแม่บทแสดงให้เห็นว่าฝั่งทะเลสาบประกอบด้วยสนามหญ้ายาว สระว่ายน้ำ ลานจากุซซีวงกลม ลานชมพระอาทิตย์ตก และขั้นบันไดลงสู่ทะเลสาบเมื่อระดับน้ำต่ำ ส่วนด้านในเป็นทางเดินกรวดบดอัดขอบหินที่โค้งเข้าสู่กลุ่มกระท่อมในป่า พร้อมทางเดินแบบไม่เป็นทางการและบันไดหินที่วางตามหน้าผาหิน ยิ่งห่างจากบ้านการแทรกแซงยิ่งเบาบาง ในป่ามีเพียงทางเดิน ขอบหิน และลานโล่งเล็ก ๆ ที่ทำให้คนเข้าถึงได้โดยไม่ทำลายลักษณะนิเวศเดิม\n\nวัสดุหลักคือหินแกรนิตที่หาได้ในท้องถิ่น ใช้ทั้งเป็นกำแพงก่อแห้งกั้นสายตา พื้นทางเดินปูแบบอิสระ แผ่นหินทางก้าว และขั้นบันได ช่วยลดการขนส่งและคาร์บอนแฝง และสนับสนุนช่างฝีมือท้องถิ่น ผิวหินที่ผุกร่อนตามธรรมชาติทำให้งานกลมกลืนกับภูมิประเทศ ด้านพืชพรรณ กล้วยป่าพื้นถิ่น Ensete ถูกใช้เป็นองค์ประกอบร่วมที่เชื่อมสวนปลูกกับโซนป่าทั้งทางสายตาและทางนิเวศ และพืชจำนวนมากโดยเฉพาะในโซนที่ห่างจากบ้านถูกขยายพันธุ์จากในพื้นที่เอง\n\nผลลัพธ์คือสวนที่ทำหน้าที่ฟื้นฟูนิเวศและเยียวยาพื้นที่หลังการก่อสร้าง พืชพื้นถิ่นและพืชที่ขยายพันธุ์ในพื้นที่ถูกใช้ซ่อมแซมส่วนที่ถูกรบกวนและเสริมความหลากหลายทางชีวภาพ การขยายพันธุ์ในพื้นที่ช่วยรักษาความสมบูรณ์ทางพันธุกรรมของพืชท้องถิ่น ลดการพึ่งพาต้นไม้จากเรือนเพาะชำภายนอก ลดการขนส่ง และลดการดูแลช่วงตั้งตัว โครงการนี้ส่งเข้าประกวดรางวัล LILA 2026 ในหมวดสวนส่วนตัว (Private Gardens) ทั้งนี้แหล่งข้อมูลไม่ได้เปิดเผยขนาดพื้นที่ของโครงการ",
+  "design_strategies": [
+   "ไล่ระดับความเข้มข้นของการออกแบบ จากสวนเขตร้อนหนาแน่นรอบอาคารไปสู่การแทรกแซงขั้นต่ำในป่าและชายทะเลสาบ",
+   "ใช้หินแกรนิตท้องถิ่นเป็นภาษาวัสดุเดียวทั้งกำแพงก่อแห้ง ทางเดิน ทางก้าว และบันได เพื่อลดคาร์บอนแฝงและใช้ฝีมือช่างท้องถิ่น",
+   "ใช้กล้วยป่าพื้นถิ่น Ensete เป็นพืชร่วมที่เชื่อมโซนสวนปลูกกับโซนป่าธรรมชาติ",
+   "ขยายพันธุ์พืชจากในพื้นที่เองเพื่อรักษาพันธุกรรมท้องถิ่นและลดการนำเข้าต้นไม้จากเรือนเพาะชำ",
+   "จัดลำดับการเดินจากสวนปิดล้อมไปสู่ที่โล่งริมทะเลสาบและขอบป่า โดยแทรกเพียงทางเดิน ขอบหิน และลานเล็กในป่าเดิม",
+   "ใช้การปลูกพืชพื้นถิ่นเพื่อฟื้นฟูพื้นที่ที่ถูกรบกวนจากการก่อสร้าง"
+  ],
+  "lessons_th": [
+   "รีสอร์ตและบ้านพักริมน้ำในไทยที่ยังมีป่าเดิมหรือป่าชายฝั่ง ควรออกแบบสวนแบบไล่ระดับ เข้มข้นเฉพาะใกล้อาคาร แล้วปล่อยให้ระบบนิเวศเดิมทำงานเมื่อห่างออกไป",
+   "การตั้งเรือนเพาะชำชั่วคราวในพื้นที่และขยายพันธุ์จากพืชเดิมก่อนก่อสร้าง ช่วยลดต้นทุน รักษาพันธุกรรมท้องถิ่น และเพิ่มอัตรารอดของต้นไม้",
+   "เลือกพืชพื้นถิ่นที่มีเอกลักษณ์ (เทียบได้กับกล้วยป่าหรือไม้ใบพื้นเมืองของไทย) เป็นตัวเชื่อมระหว่างสวนประดิษฐ์กับป่าธรรมชาติ",
+   "ใช้หินหรือวัสดุในท้องถิ่นกับงานก่อแห้งที่ไม่ใช้ปูน ทำให้งานกลมกลืน ซ่อมง่าย และลดคาร์บอนแฝง"
+  ],
+  "images": [
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/zz220719_Nkumba-Beach-Cottages_CD-L101_Masterplan_Zoom-01_1_500.jpg",
+    "type": "plan",
+    "caption": "ผังแม่บทภูมิทัศน์ (แบบก่อสร้าง L101 มาตราส่วน 1:500): ฝั่งทะเลสาบมีลานชมพระอาทิตย์ตก สนามหญ้า สระว่ายน้ำ ลานจากุซซีวงกลม และขั้นบันไดลงทะเลสาบ ส่วนในแผ่นดินเป็นทางเดินโค้งและบันไดหินพาเข้าสู่กลุ่มกระท่อมในป่าเดิม พร้อมลานจอดรถและแปลงผักขอบหิน",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/00_Hero-image_DSC0874.jpg",
+    "type": "photo",
+    "caption": "ทางเดินหินแกรนิตปูแบบอิสระคดเคี้ยวผ่านป่าดั้งเดิมที่หลงเหลือริมทะเลสาบ แทรกตัวระหว่างลำต้นไม้ใหญ่และไม้พื้นล่างหนาแน่น",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0406.jpg",
+    "type": "photo",
+    "caption": "ลานนั่งเล่นวงกลมปูหินริมทะเลสาบวิกตอเรีย มีเก้าอี้ไม้วางใต้ร่มไม้ใหญ่ ล้อมด้วยทุ่งหญ้าที่ปล่อยให้สูงตามธรรมชาติ",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0730.jpg",
+    "type": "photo",
+    "caption": "ขอบทะเลสาบวิกตอเรียใต้ร่มไม้ใหญ่ มีขั้นบันไดหินเรียบง่ายพาลงสู่ชายน้ำ",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0714-rotated.jpg",
+    "type": "photo",
+    "caption": "ทางเดินหินแกรนิตตรงยาวมุ่งสู่ลานริมทะเลสาบ ขนาบด้วยสนามหญ้าและแนวต้นไม้",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0687.jpg",
+    "type": "photo",
+    "caption": "กระท่อมหลังคามุงหญ้าหลังกำแพงหินแกรนิตก่อแห้งเตี้ย ด้านหน้าปลูกกล้วยป่า Ensete และไม้ใบเขตร้อนเป็นชั้น ตัดกับลานดินลูกรังสีแดง",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0727.jpg",
+    "type": "photo",
+    "caption": "แปลงกล้วยป่า Ensete ใบกว้างและไม้ดอกเขตร้อนหลังกำแพงหินก่อแห้ง ข้างอาคารหลังคามุงหญ้า",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0282.jpg",
+    "type": "photo",
+    "caption": "คอร์ตกลางอาคารที่มีสระน้ำปลูกบัวและต้นไม้ยืนต้นกลางแปลงเกาะ ล้อมด้วยเสาไม้ของอาคาร",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0783-rotated.jpg",
+    "type": "photo",
+    "caption": "ทางเข้ากระท่อมปูแผ่นหินขั้นบันไดแทรกไม้คลุมดิน ขนาบด้วยไม้ใบเขตร้อนใบเรียวยาว",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0804-rotated.jpg",
+    "type": "photo",
+    "caption": "ทางเดินดินลูกรังสีแดงริมกำแพงหินเตี้ย ล้อมด้วยไม้พุ่มดอกสีม่วงและไม้ใบแน่นหนาใต้ร่มไม้ใหญ่",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0711-rotated.jpg",
+    "type": "photo",
+    "caption": "แถบไม้คลุมดินและเฟิร์นแนบผนังไม้ของอาคาร ใต้ชายคามุงหญ้า",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0248-rotated.jpg",
+    "type": "photo",
+    "caption": "แผ่นหินแกรนิตขนาดใหญ่วางเป็นทางก้าวบนสนามหญ้าและไม้คลุมดิน ด้านหลังเป็นกำแพงหินและกระท่อมหลังคามุงหญ้า",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0589.jpg",
+    "type": "photo",
+    "caption": "ขั้นบันไดหินแกรนิตก้อนใหญ่วางลัดเลาะความลาดชันในป่า ต่อกับทางเดินหินปูอิสระ",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0854-rotated.jpg",
+    "type": "photo",
+    "caption": "ขั้นบันไดหินแกรนิตก่อแห้งไต่ระดับผ่านไม้พื้นล่างในป่า",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0811-rotated.jpg",
+    "type": "photo",
+    "caption": "ลานหินเล็ก ๆ ในป่าดั้งเดิม เป็นการแทรกแซงขั้นต่ำที่ให้คนเข้าไปใช้พื้นที่โดยไม่รบกวนระบบนิเวศ",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0814.jpg",
+    "type": "photo",
+    "caption": "ม้านั่งหินก่อแห้งและลานโล่งเล็กใต้เรือนยอดไม้ใหญ่ แสงยามเช้าลอดผ่านป่า",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0640.jpg",
+    "type": "photo",
+    "caption": "ทางเดินหินปูอิสระข้างกำแพงหินเตี้ยและไม้ใบเขตร้อน ใต้ร่มไม้",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0712-rotated.jpg",
+    "type": "photo",
+    "caption": "ทางเดินหินขนาบด้วยไม้พุ่มดอกขาวและหญ้า มุ่งสู่แสงจากทะเลสาบ",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0454-rotated.jpg",
+    "type": "photo",
+    "caption": "กำแพงหินแกรนิตก่อแห้งที่ใช้เป็นผนังกั้นสายตา มีกล้วยป่าและไม้ใบปลูกชิดฐาน",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0446-1.jpg",
+    "type": "photo",
+    "caption": "รายละเอียดพื้นปูหินแกรนิตท้องถิ่นแบบอิสระ แทรกด้วยแนวไม้คลุมดินในรอยต่อ",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2026/05/DSC0868-rotated.jpg",
+    "type": "photo",
+    "caption": "ทางเดินหินโค้งผ่านป่าในช่วงพลบค่ำ ขนาบด้วยไม้ใบหนาแน่นและไฟส่องทางขนาดเล็ก",
+    "credit": "The Landscape Studio / LILA – Landezine International Landscape Award",
+    "source": "https://landezine-award.com/nkumba/"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "LILA – Landezine International Landscape Award: Nkumba (The Landscape Studio)",
+    "url": "https://landezine-award.com/nkumba/"
+   },
+   {
+    "title": "LILA – The Landscape Studio (firm profile)",
+    "url": "https://landezine-award.com/firms/the-landscape-studio/"
+   },
+   {
+    "title": "The Landscape Studio — Portfolio (Nkumba Beach House)",
+    "url": "https://www.thelandscapestudio.com/portfolio"
+   },
+   {
+    "title": "OpenStreetMap Nominatim — Nkumba, Entebbe City, Uganda",
+    "url": "https://nominatim.openstreetmap.org/reverse?format=json&lat=0.062453&lon=32.503631&zoom=14"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W50",
+  "added_date": "2026-12-10"
+ },
+ {
+  "id": "sami-abdulrahman-park-erbil",
+  "name": "Sami Abdulrahman Park",
+  "name_local": "پارکی سامی عەبدولڕەحمان (Parka Samî Ebdul Rehman)",
+  "designer": "ไม่มีการเผยแพร่ชื่อผู้ออกแบบ — ดำเนินการโดยรัฐบาลภูมิภาคเคอร์ดิสถาน (KRG) และหน่วยงานท้องถิ่นของเอร์บิล",
+  "client": "Kurdistan Regional Government (KRG)",
+  "city": "Erbil (Hawler), Kurdistan Region",
+  "country": "Iraq",
+  "lat": 36.1909,
+  "lng": 43.9832,
+  "year": "2000",
+  "area": "2 sq. km. (1,250 ไร่) — ตาม Wikipedia และ Kurdistan24 (บางแหล่งระบุขอบเขตต่างออกไป)",
+  "area_sqm": 2000000,
+  "categories": [
+   "public-parks",
+   "derelict-land",
+   "monuments",
+   "recreation"
+  ],
+  "tags": [
+   "military base conversion",
+   "post-conflict landscape",
+   "urban forest",
+   "artificial lake",
+   "memorial park",
+   "semi-arid climate",
+   "civic landscape",
+   "Middle East",
+   "Kurdistan"
+  ],
+  "awards": [],
+  "wikipedia": "Sami_Abdul_Rahman_Park",
+  "summary_th": "สวนสาธารณะที่ใหญ่ที่สุดของเมืองเอร์บิล เขตปกครองเคอร์ดิสถาน อิรัก ราว 200 เฮกตาร์ เปลี่ยนค่ายของกองทัพน้อยที่ 5 ของซัดดัม ฮุสเซน ซึ่งเคยเป็นสถานที่ทรมานชาวเคิร์ด ให้เป็นป่าในเมืองที่มีต้นไม้ราว 400,000 ต้น ทะเลสาบ 2 แห่ง สวนกุหลาบ และอนุสรณ์สถาน เปิดระยะแรกเมื่อ 14 มีนาคม 2000",
+  "description_th": "พื้นที่ทางฝั่งตะวันตกของเอร์บิลริมถนนวงแหวน 60 เมตร เคยเป็นฐานทัพของกองทัพน้อยที่ 5 (Fifth Corps) ของกองทัพอิรักในสมัยซัดดัม ฮุสเซน และตามรายงานของ Kurdistan24 เป็นสถานที่ที่ชาวเคิร์ดถูกทรมานและสังหาร หลังการเปลี่ยนผ่านทางการเมืองของภูมิภาคเคอร์ดิสถาน รัฐบาลภูมิภาค (KRG) เริ่มรื้อถอนและทำความสะอาดพื้นที่ในปี 1998 โดยเป็นที่ดินผืนใหญ่ใจกลางเมืองที่กำลังขยายตัวอย่างรวดเร็วในภูมิอากาศกึ่งแห้งแล้ง ซึ่งเผชิญความร้อน ฝนน้อย และฝุ่นตามฤดูกาล\n\nแนวคิดหลักของโครงการคือการ 'กลับความหมาย' ของที่ดิน จากพื้นที่ทหารที่ปิดกั้นและเต็มไปด้วยความทรงจำอันเจ็บปวด ให้กลายเป็นภูมิทัศน์พลเมืองที่ทุกคนเข้าถึงได้ งานวิจัยของ Barzani (REAL CORP 2026) เรียกการเปลี่ยนแปลงนี้ว่าการนิยามการใช้ที่ดินใหม่เชิงสัญลักษณ์ และมองว่าสวนแห่งนี้เป็น 'หมุดหมายพลเมืองและแบบอย่างด้านสิ่งแวดล้อม' ของเอร์บิล ระยะแรกเปิดให้บริการเมื่อ 14 มีนาคม 2000 ต่อมาสวนได้รับการตั้งชื่อตาม Sami Abdulrahman รองนายกรัฐมนตรีของ KRG ที่เสียชีวิตในเหตุระเบิดฆ่าตัวตายวันที่ 1 กุมภาพันธ์ 2004 ทำให้สวนทำหน้าที่เป็นพื้นที่รำลึกไปพร้อมกัน\n\nผังสวนผสมโซนป่าปลูกและโซนสวนจัด ตามข้อมูลของ Kurdistan24 ประกอบด้วยสวนย่อย 18 แห่ง ป่า 4 ผืน สวนกุหลาบ และทะเลสาบประดิษฐ์ 2 แห่งที่มีน้ำพุและเรือให้บริการ พร้อมอาคารสาธารณะฝังตัวอยู่ในภูมิทัศน์ ได้แก่ ห้องสมุดสาธารณะ (Zaytun Library) สโมสรสุขภาพพร้อมสระว่ายน้ำกลางแจ้ง ศูนย์กีฬา สนามกีฬา โรงละครกลางแจ้ง โรงภาพยนตร์ ร้านอาหาร และสนามเด็กเล่น ถนนภายในที่ร่มรื่นใช้ทั้งเป็นทางเดิน วิ่ง และเส้นชัยของ Erbil Marathon ประจำปี งานวิจัยด้านการเข้าถึงด้วยรถยนต์ (Land, 2025) พบว่าสวนเป็นศูนย์บริการพื้นที่สีเขียวขนาดใหญ่หลักของเมือง แม้จะยังกระจุกประโยชน์ไว้กับเขตชั้นใน\n\nภาพเด่นของสวนคือป่าในเมืองที่ปลูกเป็นแถวจนเกิดอุโมงค์ร่มเงาตามถนนเดิน โดยมีต้นไม้รวมราว 400,000 ต้น ในจำนวนนี้ราว 150,000 ต้นปลูกเพื่อให้ร่มเงาแก่พื้นที่ปิกนิก ซึ่งเป็นกิจกรรมสำคัญของครอบครัวชาวเคิร์ด ขอบทะเลสาบเป็นตลิ่งดาดพร้อมราวกั้น ลานอนุสรณ์ปูหินจัดวางแผ่นจารึกรูปหนังสือสลักรายชื่อผู้เสียชีวิต 98 คนจากเหตุระเบิดปี 2004 และศิลาจารึก 'Freedom is not free' สองภาษา นอกจากนี้ยังมีอนุสาวรีย์วีรชน (Martyrs Monument) และรูปปั้นบุคคล เช่น กวีหญิง Mastura และมหาตมะ คานธี กระจายอยู่ตามสวน ทีมงานของสวนยังคงปลูกต้นไม้เพิ่มและทำความสะอาดบ่อน้ำในส่วนสวนและส่วนป่าอย่างต่อเนื่อง\n\nKurdistan24 (2021) รายงานว่าสวนมีผู้มาเยือนราว 5,000 คนต่อวัน และเพิ่มเป็นราว 30,000 คนในวันศุกร์ ขณะที่ Erbil Marathon ซึ่งมีเส้นชัยในสวนดึงดูดนักวิ่งกว่า 20,000 คน ในเชิงสิ่งแวดล้อม งานศึกษาด้านผังเมืองชี้ว่าสวนน่าจะช่วยลดความร้อนเฉพาะที่และเพิ่มความสบายของผู้ใช้ แต่ประสิทธิผลระยะยาวขึ้นกับการบำรุงรักษา การให้น้ำ และความมุ่งมั่นของสถาบัน งานวิจัยยังชี้จุดอ่อน เช่น ทางเข้าและเส้นทางที่ไม่เอื้อต่อผู้พิการและรถเข็นเด็ก (ZJPAS, 2024) และทางเดินที่ยังขาดสัญญาณสัมผัสสำหรับเด็ก (IJAP, 2026) ปัจจุบันสวนถูกวางเป็นองค์ประกอบหลักของโครงสร้างพื้นฐานสีเขียวในผังเมืองรวมใหม่ของเอร์บิลควบคู่กับโครงการแนวเขตสีเขียวรอบเมือง",
+  "design_strategies": [
+   "เปลี่ยนที่ดินทหารขนาดใหญ่ใจกลางเมืองหลังความขัดแย้งให้เป็นพื้นที่สาธารณะ เพื่อสร้างความหมายใหม่เชิงสัญลักษณ์จากพื้นที่ปิดสู่พื้นที่เปิด",
+   "ปลูกป่าในเมืองขนาดใหญ่เป็นแถวตามถนนเดินเพื่อสร้างร่มเงาและลดความร้อนในภูมิอากาศกึ่งแห้งแล้ง โดยเน้นพื้นที่ปิกนิกใต้ต้นไม้",
+   "สร้างทะเลสาบประดิษฐ์และน้ำพุเป็นแกนกิจกรรมและจุดเย็นของสวน",
+   "ฝังอาคารบริการสาธารณะ (ห้องสมุด กีฬา โรงละคร สระว่ายน้ำ) ไว้ในภูมิทัศน์ ให้สวนเป็นศูนย์กลางชีวิตพลเมือง",
+   "ผสานอนุสรณ์สถานและรูปปั้นบุคคลเข้ากับเส้นทางเดิน ให้สวนเป็นพื้นที่รำลึกประวัติศาสตร์ร่วมของเมือง",
+   "เปิดเป็นระยะ (phased development) เริ่มจากระยะแรกปี 2000 แล้วขยายและบำรุงรักษาต่อเนื่อง"
+  ],
+  "lessons_th": [
+   "ที่ดินราชการหรือค่ายทหารขนาดใหญ่ในเมืองไทยที่เลิกใช้ สามารถพัฒนาเป็นสวนสาธารณะระดับเมืองได้แบบเดียวกับสวนเบญจกิติที่เคยเป็นโรงงานยาสูบ โดยใช้ประวัติของพื้นที่เป็นส่วนหนึ่งของเรื่องเล่า",
+   "การปลูกป่าหนาแน่นเป็นแถวตามทางเดินตั้งแต่ระยะแรก ให้ร่มเงาที่ใช้ได้จริงในภูมิอากาศร้อน และเป็นโครงสร้างที่สวนจะเติบโตต่อไปได้",
+   "ควรออกแบบทางเข้า ทางลาด และเส้นทางสำหรับผู้พิการ ผู้สูงอายุ และรถเข็นเด็กตั้งแต่แรก — งานวิจัยของสวนนี้ชี้ว่าการแก้ไขภายหลังทำได้ยาก",
+   "สวนขนาดใหญ่ควรเชื่อมเข้ากับผังเมืองรวมและระบบน้ำของเมือง เพราะความยั่งยืนของพืชพรรณขึ้นกับการให้น้ำและงบบำรุงรักษาระยะยาว"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Parki_Sami_Abdulrahman_in_Erbil%2C_capital_of_the_Kurdistan_Region_of_Iraq.jpg/1280px-Parki_Sami_Abdulrahman_in_Erbil%2C_capital_of_the_Kurdistan_Region_of_Iraq.jpg",
+    "type": "photo",
+    "caption": "ถนนเดินในส่วนป่าของสวน ทอดตรงใต้แนวต้นไม้ใหญ่ที่ปลูกเป็นแถวสองข้างจนเกิดเป็นอุโมงค์ร่มเงา ผู้คนเดินเล่นอยู่ไกล ๆ",
+    "credit": "Levi Clancy (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Parki_Sami_Abdulrahman_in_Erbil,_capital_of_the_Kurdistan_Region_of_Iraq.jpg",
+    "year": "2017"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Parki_Sami_Abdulrahman_in_Erbil%2C_capital_of_the_Kurdistan_Region_of_Iraq_02.jpg/1280px-Parki_Sami_Abdulrahman_in_Erbil%2C_capital_of_the_Kurdistan_Region_of_Iraq_02.jpg",
+    "type": "photo",
+    "caption": "ทางเดินอีกช่วงใต้เรือนยอดต้นไม้ผลัดใบที่เริ่มเปลี่ยนสีในเดือนธันวาคม แสดงขนาดของป่าในเมืองที่ปลูกขึ้นบนพื้นที่ค่ายทหารเดิม",
+    "credit": "Levi Clancy (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Parki_Sami_Abdulrahman_in_Erbil,_capital_of_the_Kurdistan_Region_of_Iraq_02.jpg",
+    "year": "2017"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/A_bout_with_Kurdistan_flag_in_Sami_Abdulrahman_Park_Lake.jpg/1280px-A_bout_with_Kurdistan_flag_in_Sami_Abdulrahman_Park_Lake.jpg",
+    "type": "photo",
+    "caption": "เรือเร็วติดธงเคอร์ดิสถานแล่นในทะเลสาบประดิษฐ์ของสวน มีน้ำพุพ่นสูงกลางทะเลสาบและแนวต้นไม้ล้อมรอบขอบน้ำ",
+    "credit": "Kushared (Mohammed Sardar) (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:A_bout_with_Kurdistan_flag_in_Sami_Abdulrahman_Park_Lake.jpg",
+    "year": "2021"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Lake_of_Sami_Abdulrahman_Park.jpg/1280px-Lake_of_Sami_Abdulrahman_Park.jpg",
+    "type": "photo",
+    "caption": "ทะเลสาบประดิษฐ์ของสวนในฤดูร้อน ขอบตลิ่งดาดคอนกรีตพร้อมราวกั้น มีเรือเล็กและแนวต้นไม้หนาแน่นเป็นฉากหลัง",
+    "credit": "Sarchia Khursheed (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_of_Sami_Abdulrahman_Park.jpg",
+    "year": "2011"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sami_Abdulrahman_Park_Lake.jpg/1280px-Sami_Abdulrahman_Park_Lake.jpg",
+    "type": "photo",
+    "caption": "ทะเลสาบอีกมุมหนึ่ง ผิวน้ำกว้างสีฟ้าสะท้อนท้องฟ้า มีทางเดินริมน้ำและแนวไม้ยืนต้นโอบรอบ",
+    "credit": "Sarchia Khursheed (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Sami_Abdulrahman_Park_Lake.jpg",
+    "year": "2011"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/View_of_Justice_Tower_over_Parki_Sami_Abdulrahman%2C_in_Erbil_the_capital_of_the_Kurdistan_Region_of_Iraq_11.jpg/1280px-View_of_Justice_Tower_over_Parki_Sami_Abdulrahman%2C_in_Erbil_the_capital_of_the_Kurdistan_Region_of_Iraq_11.jpg",
+    "type": "photo",
+    "caption": "ตึก Justice Tower สูงตระหง่านเหนือเรือนยอดต้นหลิวและไม้ใหญ่ในสวน สะท้อนความสัมพันธ์ระหว่างสวนกับย่านเมืองใหม่ที่ล้อมรอบ",
+    "credit": "Levi Clancy (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Justice_Tower_over_Parki_Sami_Abdulrahman,_in_Erbil_the_capital_of_the_Kurdistan_Region_of_Iraq_11.jpg",
+    "year": "2017"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Sami_Abdulrahman_Park_Gate.jpg/1280px-Sami_Abdulrahman_Park_Gate.jpg",
+    "type": "photo",
+    "caption": "ประตูทางเข้าหนึ่งของสวนซึ่งอยู่ใกล้ห้องสมุดสาธารณะเอร์บิล ป้ายชื่อสวนสามภาษา (เคิร์ด อาหรับ อังกฤษ) และไม้ยืนต้นแนวรั้ว",
+    "credit": "Kushared (Mohammed Sardar) (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Sami_Abdulrahman_Park_Gate.jpg",
+    "year": "2021"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Samiabdulrahmen18b.jpg/1280px-Samiabdulrahmen18b.jpg",
+    "type": "photo",
+    "caption": "อนุสาวรีย์รูปปั้นครึ่งตัวเรียงแถวบนฐานกำแพงหินกลางสนามหญ้า ล้อมด้วยแปลงกุหลาบและแนวต้นไม้ร่มรื่น",
+    "credit": "Kurdistantolive (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Samiabdulrahmen18b.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Samiabdulrehmanpark18a.jpg/1280px-Samiabdulrehmanpark18a.jpg",
+    "type": "photo",
+    "caption": "อนุสาวรีย์ชุดเดียวกันในมุมเฉียง เห็นแปลงกุหลาบ ทางเดิน และพุ่มไม้ที่จัดรอบลานอนุสาวรีย์",
+    "credit": "Kurdistantolive (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Samiabdulrehmanpark18a.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/1_Feb_Memorial%2C_Erbil.jpg/1280px-1_Feb_Memorial%2C_Erbil.jpg",
+    "type": "photo",
+    "caption": "อนุสรณ์ 1 กุมภาพันธ์ 2004 รูปหนังสือเปิดสลักรายชื่อผู้เสียชีวิตจากเหตุระเบิดฆ่าตัวตายคู่ในเอร์บิล ซึ่งรวมถึง Sami Abdulrahman ผู้เป็นชื่อสวน",
+    "credit": "Kushared (Mohammed Sardar) (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:1_Feb_Memorial,_Erbil.jpg",
+    "year": "2021"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Feb_2004_Memorial.jpg/1280px-Feb_2004_Memorial.jpg",
+    "type": "photo",
+    "caption": "ลานอนุสรณ์ 1 กุมภาพันธ์ 2004 ในมุมกว้าง แผ่นจารึกรูปหนังสือตั้งบนฐานหินดำ กลางลานปูหินที่มีไม้ยืนต้นล้อมรอบ",
+    "credit": "Kushared (Mohammed Sardar) (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Feb_2004_Memorial.jpg",
+    "year": "2021"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Memorial_2004%2C_Erbil_in_English.jpg/1280px-Memorial_2004%2C_Erbil_in_English.jpg",
+    "type": "photo",
+    "caption": "ศิลาจารึกข้อความภาษาอังกฤษ 'Freedom is not free' รำลึกผู้เสียชีวิต 98 คนจากเหตุระเบิดวันที่ 1 กุมภาพันธ์ 2004 ตั้งบนลานปูหินในสวน",
+    "credit": "Kushared (Mohammed Sardar) (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Memorial_2004,_Erbil_in_English.jpg",
+    "year": "2021"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Memorial_2004%2C_Erbil_in_Kurdish.jpg/1280px-Memorial_2004%2C_Erbil_in_Kurdish.jpg",
+    "type": "photo",
+    "caption": "ศิลาจารึกคู่กันที่เขียนเป็นภาษาเคิร์ด ตั้งบนลานเดียวกันโดยมีแนวต้นไม้ของสวนเป็นฉากหลัง",
+    "credit": "Kushared (Mohammed Sardar) (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Memorial_2004,_Erbil_in_Kurdish.jpg",
+    "year": "2021"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Gandhi_Statue%2C_Erbil_Iraqi_Kurdistan.jpg/1280px-Gandhi_Statue%2C_Erbil_Iraqi_Kurdistan.jpg",
+    "type": "photo",
+    "caption": "รูปปั้นครึ่งตัวมหาตมะ คานธี พร้อมข้อความ 'My life is my message' หนึ่งในรูปปั้นบุคคลที่กระจายอยู่ในสวน",
+    "credit": "Kushared (Mohammed Sardar) (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gandhi_Statue,_Erbil_Iraqi_Kurdistan.jpg",
+    "year": "2020"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Zaytun_Library%2C_Erbil.jpg/1280px-Zaytun_Library%2C_Erbil.jpg",
+    "type": "photo",
+    "caption": "ห้องสมุดสาธารณะเอร์บิล (Zaytun Library) อาคารกระจกทรงกลมภายในสวน หนึ่งในอาคารบริการสาธารณะที่ฝังอยู่ในภูมิทัศน์",
+    "credit": "Kushared (Mohammed Sardar) (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Zaytun_Library,_Erbil.jpg",
+    "year": "2021"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Erbil_Public_Library_%28Zaytun%29.jpg/1280px-Erbil_Public_Library_%28Zaytun%29.jpg",
+    "type": "photo",
+    "caption": "ทางเข้าห้องสมุด Zaytun ในระยะใกล้ ลานหน้าอาคารปูหินและมีไม้ประดับปลูกรอบอาคาร",
+    "credit": "Kushared (Mohammed Sardar) (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Erbil_Public_Library_(Zaytun).jpg",
+    "year": "2021"
+   }
+  ],
+  "research": [
+   {
+    "title": "Accessibility to Urban Parks by disablers: A Case Study on a Main Park in Erbil",
+    "authors": "Kardo N. Kareem",
+    "year": "2024",
+    "journal": "Zanco Journal of Pure and Applied Sciences 36(4): 47–54",
+    "url": "https://doi.org/10.21271/zjpas.36.4.5",
+    "note_th": "ศึกษาการเข้าถึงสวน Sami Abdulrahman ของผู้พิการด้วยภาพร่าง ภาพถ่าย และการสัมภาษณ์ พบว่าขาดทางเดินและประตูที่เหมาะสมสำหรับผู้พิการและรถเข็นเด็ก และเสนอแนวทางปรับปรุงการออกแบบ"
+   },
+   {
+    "title": "Innovations in Child-Friendly Walkway Design: A Comparative Study of Urban Parks in Erbil, Sulaymaniyah, and Duhok",
+    "authors": "Ashna Abdulqader Hussein; Ameer Sulaiman Mohammed",
+    "year": "2026",
+    "journal": "Iraqi Journal of Architecture and Planning 25(2): 203–222",
+    "url": "https://doi.org/10.36041/2617-9555.1373",
+    "note_th": "เปรียบเทียบทางเดินในสวน Sami Abdulrahman กับ Azadi Park สองแห่ง ด้วยการสังเกต การทำแผนที่องค์ประกอบ และการสัมภาษณ์ พบว่าสวนในเอร์บิลออกแบบแบบอเนกประโยชน์แต่ขาดสัญญาณสัมผัสสำหรับเด็ก"
+   },
+   {
+    "title": "Assessing Travel-Time Accessibility to Urban Green Spaces in Car-Dependent Cities: Evidence from Erbil and Sulaimaniyah, Kurdistan Region of Iraq",
+    "authors": "Yaseen Nasradeen Hassan; Hawzheen A. Mohammed; Mahmoud Abuhayya; Sándor Jombach",
+    "year": "2025",
+    "journal": "Land 14(9): 1886",
+    "url": "https://doi.org/10.3390/land14091886",
+    "note_th": "วิเคราะห์การเข้าถึงพื้นที่สีเขียวขนาดใหญ่ด้วยรถยนต์ (isochrone 5/10/15 นาที และ NDVI) พบว่า Sami Abdulrahman Park เป็นศูนย์บริการหลักของเอร์บิล แต่การเข้าถึงลดลงจากเขตชั้นในสู่ชั้นนอก"
+   },
+   {
+    "title": "Perceived Safety in Community Parks: The Case of Erbil",
+    "authors": "Siham Musheer Kareem; Hardi K. Abdullah; Sidra Salah Abubakir",
+    "year": "2024",
+    "journal": "Journal of Linguistics and Social Sciences 2(2)",
+    "url": "https://doi.org/10.24042/jlss.v2i2.24018",
+    "note_th": "สำรวจด้วยการสังเกต สัมภาษณ์ และแบบสอบถามในสวน 10 แห่งของเอร์บิลรวม Sami Abdulrahman พบว่าผู้ใช้ส่วนใหญ่ (82%) เป็นคนในย่าน และมีเพียง 8% ที่เห็นว่าสนามเด็กเล่นและอุปกรณ์ออกกำลังกายเพียงพอ"
+   },
+   {
+    "title": "Erbil's Urban Transformation: Green Infrastructure and Innovation in a Medium-Sized City Facing Global Challenges",
+    "authors": "Warvan Barzani",
+    "year": "2026",
+    "journal": "REAL CORP 2026 Proceedings",
+    "url": "https://doi.org/10.48494/realcorp2026.0138",
+    "note_th": "วิเคราะห์บทบาทของ Sami Abdulrahman Park ในฐานะหมุดหมายพลเมืองและแบบอย่างด้านสิ่งแวดล้อมที่เปลี่ยนจากค่ายทหาร และวางตำแหน่งสวนร่วมกับแนวเขตสีเขียวรอบเมืองในผังเมืองรวมใหม่ของเอร์บิล"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia — Sami Abdul Rahman Park",
+    "url": "https://en.wikipedia.org/wiki/Sami_Abdul_Rahman_Park"
+   },
+   {
+    "title": "Kurdistan24 — Once a notorious military base, now Erbil's landmark park (2021)",
+    "url": "https://www.kurdistan24.net/en/story/385215/Once-a-notorious-military-base,-now-Erbil%E2%80%99s-landmark-park"
+   },
+   {
+    "title": "Erbil Governorate — park maintenance news (2022)",
+    "url": "https://www.hawlergov.org/app/en/node/4229"
+   },
+   {
+    "title": "Barzani, REAL CORP 2026 — Erbil's Urban Transformation (PDF)",
+    "url": "http://repository.corp.at/1407/1/CORP2026_138.pdf"
+   },
+   {
+    "title": "OpenStreetMap — Sami Abdulrahman Park (node)",
+    "url": "https://www.openstreetmap.org/node/2400418953"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W50",
+  "added_date": "2026-12-10"
+ },
+ {
+  "id": "partisan-memorial-cemetery-mostar",
+  "name": "Partisan Memorial Cemetery in Mostar",
+  "name_local": "Partizansko spomen-groblje (Partizansko groblje)",
+  "designer": "Bogdan Bogdanović (สถาปนิก); วิศวกรควบคุมงาน Ahmet Ribica",
+  "client": "Municipality of Mostar (ริเริ่มโดย Džemal Bijedić ร่วมกับสมาคมทหารผ่านศึก SUBNOR)",
+  "city": "Mostar (Bijeli Brijeg)",
+  "country": "Bosnia and Herzegovina",
+  "lat": 43.3414,
+  "lng": 17.7964,
+  "year": "1965",
+  "area": "5,000 sq. m. (3.13 ไร่) — พื้นที่ลานขั้นบันไดตาม Spomenik Database; ขอบเขตสวนอนุสรณ์ทั้งหมดในแผนที่ OSM ราว 14,800 ตร.ม.",
+  "area_sqm": 5000,
+  "categories": [
+   "monuments",
+   "historic",
+   "land-art"
+  ],
+  "tags": [
+   "war memorial",
+   "Yugoslav modernism",
+   "terraced landscape",
+   "stone craftsmanship",
+   "Neretva river pebbles",
+   "cosmological symbolism",
+   "national monument",
+   "heritage at risk",
+   "Europa Nostra 7 Most Endangered 2023",
+   "volunteer construction",
+   "reforestation",
+   "contested memory"
+  ],
+  "awards": [],
+  "wikipedia": "Partisan_Memorial_Cemetery_in_Mostar",
+  "summary_th": "สุสานอนุสรณ์นักรบพาร์ติซานที่ Bogdan Bogdanović ออกแบบบนเนิน Bijeli Brijeg เมืองโมสตาร์ เปิดเมื่อ 25 กันยายน 1965 เป็นภูมิทัศน์ขั้นบันไดหินที่ขุดเข้าไปในภูเขา มีทางเดินคดเคี้ยวราว 300 เมตร ลานหกระดับและแผ่นหินจารึกชื่อราว 700 แผ่น ใช้สัญลักษณ์จักรวาลแทนสัญลักษณ์ศาสนาหรือชาตินิยม ปัจจุบันเป็นอนุสรณ์สถานแห่งชาติที่ถูกทำลายซ้ำหลายครั้งและอยู่ในรายชื่อมรดกเสี่ยงภัยที่สุดของยุโรป",
+  "description_th": "หลังสงครามโลกครั้งที่ 2 เมืองโมสตาร์ต้องการที่ฝังศพนักรบพาร์ติซานซึ่งเสียชีวิตในการต่อสู้กับฟาสซิสต์ราว 810 คน ฝ่ายทหารผ่านศึกไม่ต้องการฝังนักรบในสุสานทางศาสนาของแต่ละชุมชน ในปี 1959 Džemal Bijedić นักการเมืองท้องถิ่นจึงเชิญ Bogdan Bogdanović สถาปนิกจากเบลเกรดมาออกแบบ บนเนิน Bijeli Brijeg ที่ลาดเขา Hum ฝั่งขวาของแม่น้ำเนเรตวา สภาเทศบาลอนุมัติโครงการในปี 1960 เริ่มงานวันที่ 1 ธันวาคม 1960 หยุดชั่วคราวราวปี 1963/64 เพราะต้องส่งปูนซีเมนต์ไปช่วยเมืองสโกเปียหลังแผ่นดินไหว และเปิดในวันที่ 25 กันยายน 1965 ซึ่งตรงกับวันครบรอบ 20 ปีการปลดปล่อยเมือง\n\nBogdanović เรียกงานนี้ว่า 'อะโครเนโครโปลิส' และตั้งใจให้เป็นภาพจำลองขนาดย่อของเมืองโมสตาร์เอง ทั้งตรอกปูหินกรวด กำแพงหิน และหุบแม่น้ำเนเรตวา เขาเลี่ยงสัญลักษณ์ศาสนา ชาตินิยม หรือภาพสงครามตรงๆ แต่ใช้ดวงอาทิตย์ ดวงจันทร์ และดาวเคราะห์เป็น 'สัญลักษณ์สากล' ให้คนทุกกลุ่มรู้สึกใกล้ชิด งานนี้เป็นส่วนหนึ่งของชุดอนุสรณ์ที่ใช้ธาตุต่างๆ เป็นแกนความคิด โดยโมสตาร์แทนธาตุ 'หิน' บทความของ Stadler (2017) ชี้ว่าสุสานถูกวางเป็นสวนอนุสรณ์ขนาดใหญ่ที่ฝังตัวอยู่ในโครงสร้างเมือง และแกนหลักของสวนหันไปยังจุดสำคัญของเมือง เช่น เมืองเก่า\n\nการจัดลำดับพื้นที่เริ่มจากซุ้มประตูด้านล่างและสระน้ำกลมขนาดใหญ่ แล้วไต่ขึ้นเนินด้วยทางเดินคดเคี้ยวปูหินยาวราว 300 เมตร ความต่างระดับกว่า 20 เมตร ทางเดินแยกเป็นสองสายอ้อมองค์ประกอบน้ำตรงกลาง ก่อนบรรจบที่ลานขั้นบันไดหกระดับรูปหลังคาซึ่งเลียนแบบลาดเขาของหุบเนเรตวา บนลานเรียงแผ่นหินจารึกชื่อนักรบรูปทรงนามธรรม (ตีความได้ทั้งนก ตอไม้ หรือดอกไม้) ลานบนสุดมีน้ำพุทรงฟันเฟืองซ้อนสี่ชั้นหน้ากำแพงที่ฝังภาพนูน 'นาฬิกาแดดจักรวาล' เดิมน้ำไหลลงตามร่องแคบผ่านลานต่างๆ ไปรวมที่สระด้านล่าง และมี 'ออร์แกนน้ำ' ตามเส้นทาง ส่วนแผนระยะที่ 2 (พิพิธภัณฑ์การปฏิวัติ) ทางตะวันออกเฉียงใต้ไม่เคยสร้าง\n\nวัสดุคือหินและแรงงานท้องถิ่น การก่อสร้างระเบิดหินบนเนินและขนย้ายหินและดินกว่า 11,000 ลูกบาศก์เมตร นำเศษหินจากบ้านที่ถูกทำลายในสงคราม รวมถึงบ้านของนักรบที่ฝังอยู่ มาใช้ใหม่ ช่างหินจากเกาะ Korčula และ Dubrovnik ร่วมกับช่างจาก Posušje และโมสตาร์แกะชิ้นหินปูนกว่า 12,000 ชิ้น มีแผ่นหินปูพื้นราว 1,193 ตร.ม. และหินกรวดจากก้นแม่น้ำเนเรตวากว่า 87,000 ก้อนปูพื้นราว 871 ตร.ม. เยาวชนอาสาสมัครช่วยก่อสร้างและปลูกป่ารอบพื้นที่ ส่วนพืชพรรณในลานใช้ไม้พุ่มกลิ่นหอมแบบเมดิเตอร์เรเนียน ได้แก่ โรสแมรี ลาเวนเดอร์ เสจ และซานโตลินา ท่ามกลางแนวสนและไซเปรส\n\nสุสานถูกระเบิดและเสียหายหนักในสงครามปี 1992 และถูกละเลยต่อเนื่องหลังสงคราม มีการบูรณะบางส่วนและเปิดใหม่ในวันที่ 9 พฤษภาคม 2005 ได้รับประกาศเป็นอนุสรณ์สถานแห่งชาติของบอสเนียและเฮอร์เซโกวีนาในปี 2006 และได้ทุนบูรณะราว 20,000 ยูโรจากเนเธอร์แลนด์และนอร์เวย์ในช่วงปี 2008–2010 แต่ในคืนวันที่ 14 มิถุนายน 2022 แผ่นหินจารึกชื่อกว่า 700 แผ่นถูกทุบทำลาย Europa Nostra จึงจัดให้อยู่ในรายชื่อ 7 มรดกเสี่ยงภัยที่สุดของยุโรปปี 2023 และในเดือนพฤษภาคม 2026 ได้เสนอรายงานต่อรัฐสภาบอสเนียฯ เรียกร้องระบบรักษาความปลอดภัย ความร่วมมือทุกระดับรัฐ การศึกษาเรื่องมรดกของ Bogdanović และการใช้พื้นที่อย่างหลากหลายทั้งการท่องเที่ยวและความยืดหยุ่นต่อภูมิอากาศ งานวิจัยด้านมานุษยวิทยา (Ilić & Škrbić Alempijević 2017) ยังศึกษาว่าพื้นที่แห่งความทรงจำนี้กลายเป็น 'ภูมิทัศน์แห่งการลืม' ในเมืองที่แบ่งแยกได้อย่างไร",
+  "design_strategies": [
+   "ขุดและปั้นภูมิประเทศเป็นลานขั้นบันไดตามลาดเขา ให้สถาปัตยกรรมกลายเป็นภูมิทัศน์ (land art) แทนการตั้งอาคารอนุสรณ์บนเนิน",
+   "ออกแบบลำดับการเข้าถึงเป็นการเดินขึ้นเขาด้วยทางคดเคี้ยวยาวราว 300 เมตร จากสระน้ำด้านล่างสู่น้ำพุและนาฬิกาแดดบนสุด สร้างประสบการณ์แบบพิธีกรรม",
+   "ใช้สัญลักษณ์จักรวาลและธาตุธรรมชาติ (หิน น้ำ ดวงอาทิตย์ ดวงจันทร์) แทนสัญลักษณ์ศาสนาหรือชาติ เพื่อให้ทุกกลุ่มในเมืองที่หลากหลายเข้าถึงได้",
+   "ใช้วัสดุและฝีมือช่างท้องถิ่น — หินกรวดแม่น้ำเนเรตวา เศษหินจากบ้านที่ถูกทำลาย และงานแกะหินกว่า 12,000 ชิ้น — ผูกอนุสรณ์เข้ากับความทรงจำของเมือง",
+   "วางแกนของสวนให้หันสู่เมืองเก่าและหุบเนเรตวา และปลูกป่ารอบเนินจนอนุสรณ์ฝังตัวในผืนป่าของเมือง",
+   "ใช้น้ำเป็นองค์ประกอบเชื่อมทั้งระบบ ตั้งแต่ร่องน้ำไหลผ่านลาน ออร์แกนน้ำ ไปจนถึงสระรวมน้ำด้านล่าง"
+  ],
+  "lessons_th": [
+   "อนุสรณ์สถานหรือพื้นที่รำลึกในไทยสามารถใช้การปั้นภูมิประเทศและเส้นทางเดินเป็นตัวเล่าเรื่องได้ทรงพลังกว่าการตั้งรูปปั้นหรืออาคารเดี่ยว",
+   "การเลือกภาษาสัญลักษณ์ที่เป็นกลาง (ธรรมชาติ จักรวาล) ช่วยให้พื้นที่สาธารณะเป็นของทุกกลุ่ม แต่ต้องมาพร้อมการจัดการและการสื่อสารต่อเนื่อง มิฉะนั้นจะกลายเป็นเป้าความขัดแย้ง",
+   "งานหินฝีมือช่างและการมีส่วนร่วมของอาสาสมัครสร้างความผูกพันของชุมชนได้ แต่ต้องวางแผนงบบำรุงรักษา ระบบน้ำ และความปลอดภัยระยะยาวตั้งแต่ต้น",
+   "การใช้พืชทนแล้งกลิ่นหอมและการฟื้นป่ารอบพื้นที่ทำให้อนุสรณ์กลายเป็นส่วนหนึ่งของโครงข่ายสีเขียวเมือง ซึ่งปรับใช้กับพื้นที่เนินหรือเขาในเมืองไทยได้"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       17.795801,
+       43.341473
+      ],
+      [
+       17.796049,
+       43.340934
+      ],
+      [
+       17.796399,
+       43.340828
+      ],
+      [
+       17.796544,
+       43.340859
+      ],
+      [
+       17.796619,
+       43.340966
+      ],
+      [
+       17.796541,
+       43.341266
+      ],
+      [
+       17.79678,
+       43.341355
+      ],
+      [
+       17.796991,
+       43.341174
+      ],
+      [
+       17.797453,
+       43.341132
+      ],
+      [
+       17.797427,
+       43.341512
+      ],
+      [
+       17.797244,
+       43.341863
+      ],
+      [
+       17.797282,
+       43.342031
+      ],
+      [
+       17.797904,
+       43.342421
+      ],
+      [
+       17.798124,
+       43.342757
+      ],
+      [
+       17.797829,
+       43.34287
+      ],
+      [
+       17.797262,
+       43.342611
+      ],
+      [
+       17.79717,
+       43.342433
+      ],
+      [
+       17.797258,
+       43.342354
+      ],
+      [
+       17.796799,
+       43.341946
+      ],
+      [
+       17.795882,
+       43.341629
+      ],
+      [
+       17.795801,
+       43.341473
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/442753858"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Mostar_%E2%80%93_Partizansko_groblje_%282022%29_01.jpg/1280px-Mostar_%E2%80%93_Partizansko_groblje_%282022%29_01.jpg",
+    "type": "photo",
+    "caption": "ลานขั้นบันไดหกระดับที่ไต่ขึ้นตามเนินเขา แต่ละขั้นเรียงแผ่นหินจารึกชื่อนักรบ ปิดท้ายด้วยกำแพงหินโค้งพลิ้วเป็นคลื่นด้านบน ทางเดินปูหินกรวดแม่น้ำโค้งตามแนวเส้นชั้นความสูง",
+    "credit": "Julian Nyča (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Mostar_%E2%80%93_Partizansko_groblje_(2022)_01.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://partizansko.info/wp-content/uploads/2023/04/partizansko-groblje2.jpg",
+    "type": "photo",
+    "caption": "ภาพโดรนมุมสูงของส่วนบนของสุสาน เห็นลานขั้นบันไดซ้อนกันเป็นรูปทรงคล้ายหุบเขาแม่น้ำเนเรตวา ล้อมด้วยกำแพงหินหยักและแนวสนไซเปรส",
+    "credit": "partizansko.info",
+    "source": "https://partizansko.info/en/spomenik"
+   },
+   {
+    "url": "https://partizansko.info/wp-content/uploads/2023/05/slika-muhameda-hurica.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงของทางเดินคดเคี้ยว (serpentine) ปูหินกรวดที่ไต่ขึ้นเนินจากสระกลมด้านล่าง ผ่านกำแพงหินโค้งที่แยกทางเดินรอบองค์ประกอบน้ำ",
+    "credit": "partizansko.info",
+    "source": "https://partizansko.info/en/spomenik"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Mostar_%E2%80%93_Partizansko_groblje_%282022%29_03.jpg/1280px-Mostar_%E2%80%93_Partizansko_groblje_%282022%29_03.jpg",
+    "type": "photo",
+    "caption": "น้ำพุทรงฟันเฟืองซ้อนชั้นบนลานบนสุด มีฉากหลังเป็นหุบเขาเนเรตวาและเมืองโมสตาร์ สะท้อนเจตนาให้แกนของสุสานมองไปยังเมือง",
+    "credit": "Julian Nyča (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Mostar_%E2%80%93_Partizansko_groblje_(2022)_03.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Partisan_Cemetery_in_Mostar_1.jpg/1280px-Partisan_Cemetery_in_Mostar_1.jpg",
+    "type": "photo",
+    "caption": "กำแพงด้านบนที่ฝังภาพนูน 'นาฬิกาแดดจักรวาล' (cosmological sundial) ลวดลายดวงอาทิตย์ ดวงจันทร์และดาวเคราะห์ ข้างน้ำพุทรงฟันเฟือง",
+    "credit": "Limoncelo (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Partisan_Cemetery_in_Mostar_1.jpg",
+    "year": "2025"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Partisan_Cemetery_in_Mostar_5.jpg/1280px-Partisan_Cemetery_in_Mostar_5.jpg",
+    "type": "photo",
+    "caption": "ขั้นบันไดหินปูนแต่ละระดับที่ประกอบด้วยแผ่นหินแกะสลักตั้งเรียงเป็นแนว มีกำแพงหินโค้งยอดแหลมด้านหลัง และหญ้าขึ้นบนลานที่ขาดการดูแล",
+    "credit": "Limoncelo (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Partisan_Cemetery_in_Mostar_5.jpg",
+    "year": "2025"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Partisan_Memorial_Cemetery_Mostar_06.jpg/1280px-Partisan_Memorial_Cemetery_Mostar_06.jpg",
+    "type": "photo",
+    "caption": "ภาพรวมลานขั้นบันไดและกำแพงหินหยักในปี 2013 ก่อนเหตุทุบทำลายแผ่นหินจารึกชื่อในปี 2022 โอบด้วยแนวสนและไซเปรสที่ปลูกฟื้นป่ารอบเนิน",
+    "credit": "Fanny Schertzer (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Partisan_Memorial_Cemetery_Mostar_06.jpg",
+    "year": "2013"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Panorama_of_the_Partisan_cemetery_in_Mostar.jpg/1280px-Panorama_of_the_Partisan_cemetery_in_Mostar.jpg",
+    "type": "photo",
+    "caption": "ภาพพาโนรามาของลานบนและกำแพงอนุสรณ์ท่ามกลางแนวสนไซเปรสยามเย็น พร้อมขอบสระด้านล่าง",
+    "credit": "Tinss (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_the_Partisan_cemetery_in_Mostar.jpg",
+    "year": "2017"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Panoramic_elevated_view_of_the_Partisan_Memorial_Cemetery_in_Mostar_-_Bosnia_and_Herzegovina_%282026%29-bs.jpg/1280px-Panoramic_elevated_view_of_the_Partisan_Memorial_Cemetery_in_Mostar_-_Bosnia_and_Herzegovina_%282026%29-bs.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงจากระยะไกล เห็นสุสานซ่อนตัวอยู่ในผืนป่าบนเนิน Bijeli Brijeg ทำให้อนุสรณ์กลายเป็นส่วนหนึ่งของภูมิทัศน์ป่าในเมือง",
+    "credit": "Minja Klarić (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Panoramic_elevated_view_of_the_Partisan_Memorial_Cemetery_in_Mostar_-_Bosnia_and_Herzegovina_(2026)-bs.jpg",
+    "year": "2026"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Partisan_Memorial_Cemetery_Mostar_07.jpg/1280px-Partisan_Memorial_Cemetery_Mostar_07.jpg",
+    "type": "photo",
+    "caption": "ซุ้มประตูหินโค้งยอดแหลมบนกำแพงหินโมเสก กรอบสายตาไปยังเมืองโมสตาร์และภูเขาด้านหลัง",
+    "credit": "Fanny Schertzer (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Partisan_Memorial_Cemetery_Mostar_07.jpg",
+    "year": "2013"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Partisan_Memorial_Cemetery_in_Mostar%2C_2022.jpg/1280px-Partisan_Memorial_Cemetery_in_Mostar%2C_2022.jpg",
+    "type": "photo",
+    "caption": "ทางเดินดินตามแนวกำแพงหินโมเสกด้านบน มีภาพนูนวงกลมบนผนังและปลายกำแพงม้วนเป็นเกลียวคล้ายคลื่น",
+    "credit": "Kondephy (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Partisan_Memorial_Cemetery_in_Mostar,_2022.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Partisan_Memorial_Cemetery_Mostar_05.jpg/1280px-Partisan_Memorial_Cemetery_Mostar_05.jpg",
+    "type": "photo",
+    "caption": "ทางเดินแคบระหว่างกำแพงหินที่พืชพรรณขึ้นรก แสดงสภาพการขาดการบำรุงรักษาหลังสงคราม",
+    "credit": "Fanny Schertzer (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Partisan_Memorial_Cemetery_Mostar_05.jpg",
+    "year": "2013"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Partisan_Memorial_Cemetery_Mostar_03.jpg/1280px-Partisan_Memorial_Cemetery_Mostar_03.jpg",
+    "type": "photo",
+    "caption": "กำแพงหินโค้งพร้อมแผ่นหินจารึกรูปทรงดอกไม้กระจัดกระจายบนลานหญ้า",
+    "credit": "Fanny Schertzer (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Partisan_Memorial_Cemetery_Mostar_03.jpg",
+    "year": "2013"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Damaged_Partisan_Memorial_Cemetery_in_Mostar%2C_July_2022.jpg/1280px-Damaged_Partisan_Memorial_Cemetery_in_Mostar%2C_July_2022.jpg",
+    "type": "photo",
+    "caption": "สภาพหลังเหตุทุบทำลายเดือนมิถุนายน 2022 เศษแผ่นหินจารึกชื่อกระจายอยู่ทั่วลานขั้นบันได",
+    "credit": "Kondephy (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Damaged_Partisan_Memorial_Cemetery_in_Mostar,_July_2022.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Mostar_%E2%80%93_Partizansko_groblje_%282022%29_05.jpg/1280px-Mostar_%E2%80%93_Partizansko_groblje_%282022%29_05.jpg",
+    "type": "photo",
+    "caption": "แผ่นหินจารึกชื่อนักรบรูปทรงนามธรรมคล้ายดอกไม้หรือฟันเฟือง ที่ถูกทุบแตกและวางอยู่บนพื้นหญ้า",
+    "credit": "Julian Nyča (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Mostar_%E2%80%93_Partizansko_groblje_(2022)_05.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://partizansko.info/wp-content/uploads/2023/04/entrance.jpg",
+    "type": "photo",
+    "caption": "ทางเข้าด้านล่างระหว่างกำแพงหินแห้ง มองผ่านไปยังลานและกำแพงหยักด้านบน ประติมากรรมหินโค้งคล้ายเขาสัตว์อยู่สองข้าง",
+    "credit": "partizansko.info",
+    "source": "https://partizansko.info/en/spomenik"
+   },
+   {
+    "url": "https://partizansko.info/wp-content/uploads/2023/05/partizansko1-small.jpg",
+    "type": "photo",
+    "caption": "กำแพงกันดินหินโมเสกและลานขั้นบันไดที่มีแผ่นหินตั้งเรียงเป็นแนว ปิดท้ายด้วยกำแพงยอดแหลมที่มีภาพนูนวงกลม",
+    "credit": "partizansko.info",
+    "source": "https://partizansko.info/en/spomenik"
+   },
+   {
+    "url": "https://partizansko.info/wp-content/uploads/2023/05/serpentine.jpg",
+    "type": "photo",
+    "caption": "บันไดแคบระหว่างกำแพงหินสูงที่ประดับด้วยหินแกะสลักรูปทรงคล้ายนก",
+    "credit": "partizansko.info",
+    "source": "https://partizansko.info/en/spomenik"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Tito_u_obilasku_Partizanskog_groblja_u_Mostaru.jpg",
+    "type": "photo",
+    "caption": "ยอซีป บรอซ ตีโต เยี่ยมชมสุสานเมื่อ 8 เมษายน 1969 เห็นลานขั้นบันไดและกำแพงหินขาวในช่วงแรกหลังสร้างเสร็จ",
+    "credit": "Unknown author (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Tito_u_obilasku_Partizanskog_groblja_u_Mostaru.jpg",
+    "year": "1969"
+   },
+   {
+    "url": "https://partizansko.info/wp-content/uploads/2023/05/mo-1965-partizansko.jpg",
+    "type": "photo",
+    "caption": "ภาพถ่ายทางอากาศขาวดำยุคแรก แสดงทางเดินคดเคี้ยวสีขาวไต่จากสระกลมด้านล่างขึ้นสู่ลานบน ท่ามกลางพื้นที่ที่เพิ่งปลูกป่า และเมืองโมสตาร์ด้านหลัง",
+    "credit": "partizansko.info",
+    "source": "https://partizansko.info/en/spomenik"
+   },
+   {
+    "url": "https://partizansko.info/wp-content/uploads/2023/10/partizansko-bogdan-crtez-3.jpg",
+    "type": "diagram",
+    "caption": "ภาพสเก็ตช์มุมสูง (axonometric) ของ Bogdan Bogdanović แสดงลานขั้นบันได กำแพงโอบล้อม และน้ำพุ (ภาพนิ่งจากสารคดีโทรทัศน์ มีคำบรรยายภาษาเซอร์เบีย)",
+    "credit": "Bogdan Bogdanović / ภาพนิ่งจากสารคดี เผยแพร่โดย partizansko.info",
+    "source": "https://partizansko.info/en/spomenik"
+   },
+   {
+    "url": "https://partizansko.info/wp-content/uploads/2023/10/partizansko-bogdan-crtez-2.jpg",
+    "type": "section",
+    "caption": "ภาพสเก็ตช์รูปด้านของ Bogdanović แสดงลานขั้นบันไดที่ขุดเข้าไปในเนินเขาและแนวสนไซเปรสโอบล้อม (ภาพนิ่งจากสารคดี)",
+    "credit": "Bogdan Bogdanović / ภาพนิ่งจากสารคดี เผยแพร่โดย partizansko.info",
+    "source": "https://partizansko.info/en/spomenik"
+   },
+   {
+    "url": "https://partizansko.info/wp-content/uploads/2023/10/partizansko-bogdan-crtez.jpg",
+    "type": "section",
+    "caption": "ภาพสเก็ตช์แนวคิดของ Bogdanović แสดงมวลขั้นบันไดของ 'อะโครเนโครโปลิส' บนสันเนิน (ภาพนิ่งจากสารคดี)",
+    "credit": "Bogdan Bogdanović / ภาพนิ่งจากสารคดี เผยแพร่โดย partizansko.info",
+    "source": "https://partizansko.info/en/spomenik"
+   }
+  ],
+  "research": [
+   {
+    "title": "Die Partisanennekropole in Mostar",
+    "authors": "Janes-Laslo Stadler",
+    "year": 2017,
+    "journal": "RIHA Journal 0172",
+    "url": "https://doi.org/10.11588/riha.2017.1.70308",
+    "note_th": "ศึกษาประวัติการสร้าง แนวคิดการวางผังเป็นสวนอนุสรณ์ที่ฝังในโครงสร้างเมืองโดยแกนหันสู่เมืองเก่า และคุณค่าทางผังเมือง ประวัติศาสตร์และศิลปะที่ทำให้เป็นเป้าความขัดแย้งทางการเมือง (ภาษาเยอรมัน)"
+   },
+   {
+    "title": "Cultures of memory, landscapes of forgetting: The case study of the Partisan memorial cemetery in Mostar",
+    "authors": "Kristina Ilić; Nevena Škrbić Alempijević",
+    "year": 2017,
+    "journal": "Studia ethnologica Croatica 29: 73–100",
+    "url": "https://doi.org/10.17234/sec.29.3",
+    "note_th": "งานมานุษยวิทยาที่ศึกษาการเปลี่ยนแปลงของพื้นที่แห่งความทรงจำยุคสังคมนิยมหลังสงคราม ทั้งการวางผังและการใช้งานในชีวิตประจำวัน รวมถึงมุมมองของคนรุ่นใหม่ต่อการใช้พื้นที่สุสาน"
+   },
+   {
+    "title": "Unruly Monument: Subverting the Topography of the Partisan Memorial Cemetery in Mostar",
+    "authors": "Aida Murtić; Marko Barišić",
+    "year": 2019,
+    "journal": "Paragrana 28(1): 80–100",
+    "url": "https://doi.org/10.1515/para-2019-0005",
+    "note_th": "บทความในวารสาร Paragrana ที่ศึกษาภูมิประเทศของสุสานโดยตรง ว่าความหมายและการใช้พื้นที่ถูกพลิกหรือท้าทายอย่างไรในเมืองหลังสงคราม (ตรวจได้เฉพาะชื่อเรื่องและข้อมูลบรรณานุกรม)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia — Partisan Memorial Cemetery in Mostar",
+    "url": "https://en.wikipedia.org/wiki/Partisan_Memorial_Cemetery_in_Mostar"
+   },
+   {
+    "title": "Spomenik Database — Mostar Partisan Memorial Cemetery",
+    "url": "https://www.spomenikdatabase.org/mostar"
+   },
+   {
+    "title": "partizansko.info — The Monument",
+    "url": "https://partizansko.info/en/spomenik"
+   },
+   {
+    "title": "Europa Nostra — European experts call for urgent action to revitalise the endangered Partisan Memorial Cemetery in Mostar (2026)",
+    "url": "https://www.europanostra.org/european-experts-call-for-urgent-action-to-revitalise-the-endangered-partisan-memorial-cemetery-in-mostar-bosnia-and-herzegovina/"
+   },
+   {
+    "title": "Docomomo — Heritage in Danger: The Partisan Memorial Cemetery in Mostar",
+    "url": "https://docomomo.com/?p=16328"
+   },
+   {
+    "title": "Hrčak — Ilić & Škrbić Alempijević (2017), Studia ethnologica Croatica",
+    "url": "https://hrcak.srce.hr/191666"
+   },
+   {
+    "title": "OpenStreetMap — Partizansko groblje (way 442753858)",
+    "url": "https://www.openstreetmap.org/way/442753858"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W50",
+  "added_date": "2026-12-10"
+ },
+ {
+  "id": "te-auaunga-oakley-creek-auckland",
+  "name": "Te Auaunga Oakley Creek Restoration (Walmsley and Underwood Reserves)",
+  "name_local": "Te Auaunga Awa",
+  "designer": "Boffa Miskell (design lead, landscape architect, ecologists and streamworks designer) with AECOM NZ (planning, consenting and design); artist Filipe Tohi; ngā taonga tākaro by Harko Brown; McCoy + Heine Architects",
+  "client": "Auckland Council Healthy Waters",
+  "city": "Auckland (Mount Roskill / Wesley, between Sandringham Road and Richardson Road)",
+  "country": "New Zealand",
+  "lat": -36.8979,
+  "lng": 174.7258,
+  "year": "2019",
+  "area": "80,000 sq. m. (50 ไร่) — พื้นที่โล่งที่ได้รับการฟื้นฟูตามข้อมูลของ NZILA และ Boffa Miskell ครอบคลุมลำน้ำยาวราว 1.5–2 กม.",
+  "area_sqm": 80000,
+  "categories": [
+   "flood-suds",
+   "public-parks",
+   "greenways"
+  ],
+  "tags": [
+   "stream daylighting",
+   "stream naturalisation",
+   "blue-green infrastructure",
+   "flood mitigation",
+   "ecological restoration",
+   "mana whenua co-design",
+   "ngā taonga tākaro",
+   "natural play",
+   "social procurement",
+   "urban intensification",
+   "basalt",
+   "native planting",
+   "Green Flag Award"
+  ],
+  "awards": [
+   "NZILA Resene Pride of Place Landscape Architecture Awards 2019 — Category Winner, Sustainability",
+   "NZILA Resene Pride of Place Landscape Architecture Awards 2019 — Award of Excellence, Parks",
+   "NZILA Resene Pride of Place Landscape Architecture Awards 2019 — Award of Excellence, Te Karanga o te Tui",
+   "NZILA Resene Pride of Place Landscape Architecture Awards — Award of Excellence, Playgrounds (Te Māra Hūpara Playground)",
+   "IPWEA New Zealand 2020 — Award for Excellence in Environment and Sustainability",
+   "IPWEA Australasia Excellence Awards 2022 — Excellence in Environment and Sustainability",
+   "Green Flag Award 2023 (Walmsley and Underwood Reserves)",
+   "DINZ Best Awards — Silver Pin, Public Good",
+   "Engineering New Zealand ENVI Awards — Engineering Impact Award",
+   "Recreation Aotearoa Awards — Award of Merit, Outstanding Project",
+   "NZIA Auckland Architecture Awards — Small Project"
+  ],
+  "summary_th": "โครงการของ Auckland Council Healthy Waters ที่รื้อรางคอนกรีตของลำน้ำ Te Auaunga (Oakley Creek) ในย่าน Mount Roskill เมืองโอ๊คแลนด์ แล้วฟื้นฟูให้เป็นลำน้ำคดเคี้ยวตามธรรมชาติยาวราว 1.5–2 กม. เปิดลำน้ำสาขาที่เคยอยู่ในท่อ 7 สาย และฟื้นฟูพื้นที่โล่ง 8 เฮกตาร์ของ Walmsley และ Underwood Reserves ให้เป็นสวนริมน้ำ ลดความเสี่ยงน้ำท่วมให้บ้านเกือบ 200 หลังและเปิดทางให้พัฒนาที่อยู่อาศัยหนาแน่นขึ้น ออกแบบโดย Boffa Miskell ร่วมกับ AECOM แล้วเสร็จปี 2019",
+  "description_th": "Te Auaunga ซึ่งแปลว่า 'สายน้ำที่หมุนวน' หรือ Oakley Creek เป็นลำน้ำในเมืองที่ยาวที่สุดของคอคอดโอ๊คแลนด์ ไหลราว 15 กม. จากสันเขาเหนือ Waikōwhai ลงสู่อ่าว Waitematā เมื่อสองร้อยปีก่อนลำน้ำนี้อยู่ในพื้นที่ชุ่มน้ำ Te Wai-inu-roa o Rakataura ที่หล่อเลี้ยงชุมชนชาวเมารีและช่วยรับน้ำหลาก แต่ตั้งแต่ทศวรรษ 1840 พื้นที่ชุ่มน้ำถูกระบายน้ำทิ้งเพื่อทำฟาร์มและสร้างบ้าน ลำน้ำถูกขุดตรงในทศวรรษ 1930 และถูกขังในท่อและรางคอนกรีตภายในกลางทศวรรษ 1950 ช่วงที่ไหลผ่าน Walmsley และ Underwood Parks ระหว่างถนน Sandringham กับ Richardson Road กลายเป็นรางระบายน้ำไหลเร็วที่ยังป้องกันบ้านที่สร้างบนที่ราบน้ำท่วมไม่ได้ ขณะที่พื้นที่สวนก็แทบไม่มีคนใช้ และเมืองต้องการเพิ่มความหนาแน่นของที่อยู่อาศัยในย่านนี้\n\nโครงการซึ่งเติบโตมาจากโครงการทางด่วน Waterview Connection มีเป้าหมายหลักคือเพิ่มความจุการไหลของลำน้ำเพื่อลดน้ำท่วม แต่ Auckland Council Healthy Waters เลือกบริหารโครงการเองและใช้แนวทาง 'blue-green' แบบบูรณาการ ให้โครงสร้างพื้นฐานระบายน้ำกลายเป็นสวนสาธารณะ แหล่งที่อยู่อาศัยของสิ่งมีชีวิต และพื้นที่ทางวัฒนธรรมไปพร้อมกัน Boffa Miskell เป็นผู้นำการออกแบบร่วมกับ AECOM NZ และทำหน้าที่ภูมิสถาปนิก นักนิเวศวิทยา และผู้ออกแบบงานลำน้ำ การออกแบบ (2014–2016) ทำร่วมกับกลุ่มชนเผ่าเจ้าของพื้นที่ (mana whenua) หกกลุ่ม คณะกรรมการท้องถิ่นสามเขต กลุ่มที่ปรึกษาชุมชน โรงเรียน และศิลปิน ผ่านเวิร์กช็อป วันเปิดบ้าน และการประชุมกำกับดูแล คณะกรรมการ NZILA ยกย่องว่าผู้ออกแบบปล่อยให้แนวหินลาวาและซากไม้ที่ขุดพบระหว่างก่อสร้าง 'เผยภูมิทัศน์ธรรมชาติ' และกำหนดผังสุดท้ายของสวน\n\nงานก่อสร้าง (2016–2019) รื้อรางคอนกรีตแล้วขุดหินบะซอลต์ ปรับแนวลำน้ำให้คดเคี้ยวและกว้างขึ้นเพื่อรับน้ำได้มากขึ้น เปลี่ยนท่อลอดถนนเป็นสะพาน และเปิดลำน้ำสาขาที่เคยอยู่ในท่อ 7 สายให้กลายเป็นต้นน้ำใหม่ พร้อมระบบบำบัดคุณภาพน้ำจากลุ่มน้ำย่อย พื้นที่โล่ง 8 เฮกตาร์ถูกจัดเป็นสวนริมน้ำต่อเนื่อง มีทางเดินร่วมคนเดิน-จักรยานและสะพานคนเดินหลายแห่ง สวนผลไม้ชุมชน ห้องเรียนกลางแจ้ง ศาลาชุมชน (fale) และลาน ātea สำหรับพิธีและการรวมตัว รวมถึงสนามเด็กเล่นธรรมชาติ Te Māra Hūpara ที่ใช้ของเล่นแบบดั้งเดิมของชาวเมารี (ngā taonga tākaro) เล่าเรื่องสิ่งแวดล้อมและวัฒนธรรมของพื้นที่\n\nการฟื้นฟูใช้วัสดุธรรมชาติและเทคนิควิศวกรรมชีวภาพ (bio-engineering) ปลูกพืชพื้นเมืองนับพันต้นที่เพาะจากแหล่งพันธุ์ท้องถิ่น ช่วยกรองน้ำและให้ดินดูดซับน้ำได้มากขึ้น หินบะซอลต์ ตอไม้ และท่อนซุงที่ขุดพบถูกนำกลับมาใช้เป็นขอบตลิ่ง ที่นั่ง และเครื่องเล่น สนามเด็กเล่น Te Māra Hūpara ออกแบบร่วมกับ Harko Brown (KaiMatariki Trust) ด้วยวัสดุรีไซเคิลและวัสดุธรรมชาติภายใต้งบประมาณจำกัด องค์ประกอบสร้างเช่นสะพานราวสีแดง ทางเดินไม้ลายก้างปลา และม้านั่งไม้ทรงกิ่งไม้ ถูกวางใต้ต้นไม้ใหญ่เดิมที่เก็บรักษาไว้ โครงการยังมีมาตรการจัดซื้อจัดจ้างเพื่อสังคม (social procurement) ที่จ้างและฝึกอบรมเยาวชนท้องถิ่นราว 30 คน และตั้งเรือนเพาะชำพืชพื้นเมืองแบบวิสาหกิจเพื่อสังคมที่โรงเรียน Wesley Intermediate\n\nผลลัพธ์: โครงการลดความเสี่ยงน้ำท่วมให้บ้านเกือบ 200 หลังในสามเขตการปกครองท้องถิ่น (รายงานปี 2016 ของสภาระบุไว้ราว 100 หลังในระยะออกแบบ) และเปิดทางให้พัฒนาที่อยู่อาศัยราคาเข้าถึงได้ที่หนาแน่นขึ้นบนที่ดินเดิม รายงานประเมินผลของ Auckland Council (2020) ซึ่งสำรวจผู้ใช้สวนก่อน (2016) และหลัง (2019) พบจำนวนเด็กที่มาใช้สวนเพิ่มขึ้นชัดเจน การเดินวันธรรมดาและการปั่นจักรยานวันหยุดเพิ่มขึ้น ความพึงพอใจต่อสวนเพิ่มขึ้น 8% ความภาคภูมิใจเพิ่มขึ้น 25% การรับรู้ว่าลำน้ำมีสุขภาพดีเพิ่มขึ้น 30% เกือบ 90% ของผู้ที่เคยใช้สวนก่อนปรับปรุงเห็นว่าดีขึ้นมาก และ 69% ใช้สวนบ่อยขึ้น โครงการได้รางวัลจำนวนมาก ทั้ง NZILA 2019 (ชนะเลิศหมวดความยั่งยืนและ Award of Excellence หมวดสวนสาธารณะและ Te Karanga o te Tui) IPWEA ระดับนิวซีแลนด์ (2020) และระดับออสตราเลเซีย (2022) และ Green Flag Award 2023",
+  "design_strategies": [
+   "เปลี่ยนรางคอนกรีตระบายน้ำให้เป็นลำน้ำคดเคี้ยวที่กว้างขึ้น ให้ทางน้ำธรรมชาติและที่ราบริมน้ำทำหน้าที่ระบายน้ำหลากแทนโครงสร้างสีเทา",
+   "เปิดลำน้ำสาขาที่อยู่ในท่อ 7 สายให้เป็นต้นน้ำใหม่ และเปลี่ยนท่อลอดถนนเป็นสะพานเพื่อคืนความต่อเนื่องของลำน้ำ",
+   "ให้สิ่งที่ขุดพบระหว่างก่อสร้าง ทั้งแนวหินลาวาบะซอลต์และซากไม้ กำหนดผังและกลายเป็นวัสดุของสวน ที่นั่ง และเครื่องเล่น",
+   "ออกแบบร่วมกับ mana whenua ชุมชน และโรงเรียน แล้วสะท้อนเรื่องเล่าทางวัฒนธรรมผ่านศาลาชุมชน ลาน ātea และสนามเด็กเล่น ngā taonga tākaro",
+   "ซ้อนประโยชน์หลายชั้นบนโครงสร้างพื้นฐานน้ำ: ทางเดินร่วมและสะพาน สวนผลไม้ชุมชน ห้องเรียนกลางแจ้ง และแหล่งที่อยู่อาศัยของพืชพื้นเมือง",
+   "ใช้การจัดซื้อจัดจ้างเพื่อสังคม จ้างเยาวชนท้องถิ่นและตั้งเรือนเพาะชำพืชพื้นเมืองในโรงเรียน ให้ชุมชนเป็นเจ้าของและดูแลต่อ"
+  ],
+  "lessons_th": [
+   "คลองระบายน้ำคอนกรีตในเมืองไทยที่ผ่านสวนหรือที่ว่างของรัฐ สามารถขยายหน้าตัดและปรับเป็นลำน้ำธรรมชาติพร้อมที่ราบรับน้ำ เพื่อเพิ่มความจุรับน้ำและได้สวนสาธารณะไปพร้อมกัน",
+   "ใช้ผลการลดความเสี่ยงน้ำท่วมเป็นเงื่อนไขเปิดทางให้เพิ่มความหนาแน่นของที่อยู่อาศัยรอบสวน ทำให้การลงทุนโครงสร้างพื้นฐานสีเขียวคุ้มค่าทางผังเมือง",
+   "เก็บและนำหิน ตอไม้ และต้นไม้ใหญ่เดิมกลับมาใช้ ช่วยลดงบประมาณและสร้างอัตลักษณ์เฉพาะที่ได้มากกว่าเครื่องเล่นสำเร็จรูป",
+   "วัดผลก่อน-หลังด้วยการนับผู้ใช้และสำรวจความเห็น เพื่อพิสูจน์ประโยชน์ทางสังคมของโครงการระบายน้ำและใช้ขยายผลในโครงการถัดไป"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        174.718804,
+        -36.898123
+       ],
+       [
+        174.718953,
+        -36.898311
+       ],
+       [
+        174.719431,
+        -36.898128
+       ],
+       [
+        174.719675,
+        -36.898434
+       ],
+       [
+        174.720719,
+        -36.898042
+       ],
+       [
+        174.720904,
+        -36.898424
+       ],
+       [
+        174.720747,
+        -36.898032
+       ],
+       [
+        174.72126,
+        -36.897888
+       ],
+       [
+        174.721372,
+        -36.897415
+       ],
+       [
+        174.721566,
+        -36.897323
+       ],
+       [
+        174.723362,
+        -36.897139
+       ],
+       [
+        174.723437,
+        -36.897398
+       ],
+       [
+        174.724171,
+        -36.897296
+       ],
+       [
+        174.724265,
+        -36.897674
+       ],
+       [
+        174.724203,
+        -36.897292
+       ],
+       [
+        174.724921,
+        -36.897182
+       ],
+       [
+        174.724911,
+        -36.89693
+       ],
+       [
+        174.725311,
+        -36.896782
+       ],
+       [
+        174.725898,
+        -36.896786
+       ],
+       [
+        174.727166,
+        -36.897358
+       ],
+       [
+        174.727391,
+        -36.897073
+       ],
+       [
+        174.726076,
+        -36.896361
+       ],
+       [
+        174.726042,
+        -36.896141
+       ],
+       [
+        174.725605,
+        -36.896213
+       ],
+       [
+        174.725627,
+        -36.89628
+       ],
+       [
+        174.725457,
+        -36.896314
+       ],
+       [
+        174.725503,
+        -36.896471
+       ],
+       [
+        174.719461,
+        -36.897605
+       ],
+       [
+        174.718804,
+        -36.898123
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        174.727334,
+        -36.897433
+       ],
+       [
+        174.729108,
+        -36.8983
+       ],
+       [
+        174.728861,
+        -36.898627
+       ],
+       [
+        174.729139,
+        -36.898315
+       ],
+       [
+        174.729455,
+        -36.89847
+       ],
+       [
+        174.730028,
+        -36.899027
+       ],
+       [
+        174.730672,
+        -36.899912
+       ],
+       [
+        174.73105,
+        -36.900259
+       ],
+       [
+        174.731384,
+        -36.899586
+       ],
+       [
+        174.730981,
+        -36.899252
+       ],
+       [
+        174.731361,
+        -36.89877
+       ],
+       [
+        174.730357,
+        -36.898252
+       ],
+       [
+        174.730606,
+        -36.897895
+       ],
+       [
+        174.730539,
+        -36.897865
+       ],
+       [
+        174.730277,
+        -36.898203
+       ],
+       [
+        174.729517,
+        -36.897819
+       ],
+       [
+        174.729276,
+        -36.897246
+       ],
+       [
+        174.72934,
+        -36.896887
+       ],
+       [
+        174.729199,
+        -36.897286
+       ],
+       [
+        174.728682,
+        -36.89722
+       ],
+       [
+        174.728219,
+        -36.897011
+       ],
+       [
+        174.727963,
+        -36.897346
+       ],
+       [
+        174.727556,
+        -36.89714
+       ],
+       [
+        174.727334,
+        -36.897433
+       ]
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/24617697",
+    "https://www.openstreetmap.org/way/24636170"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://www.boffamiskell.co.nz/storage/uploads/66db58fa-9351-497b-a50b-0005c8661e89/hero-jay.jpg",
+    "type": "photo",
+    "caption": "ภาพโดรนมองตรงลงมา สะพานคนเดินโค้งเป็นรูปตัว S ข้ามลำน้ำ Te Auaunga ที่ถูกปลูกพืชพื้นเมืองอย่างหนาแน่น เช่น ต้นกะหล่ำนิวซีแลนด์ (tī kōuka) เชื่อมทางเดินร่วมบนสนามหญ้าสองฝั่ง",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://www.boffamiskell.co.nz/projects/te-auaunga-walmsley-and-underwood-reserves"
+   },
+   {
+    "url": "https://www.boffamiskell.co.nz/storage/uploads/40ab5310-bff4-4fed-a9e5-a8705673ea90/te-auaunga-1755-x-1172-px-landscape-3.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณโครงการบนภาพถ่ายทางอากาศ: แนวสวนริมน้ำสีเขียวต่อเนื่องผ่าน Walmsley และ Underwood Reserves ลัดเลาะกลางย่านบ้านพักอาศัยของ Mount Roskill พร้อมทางเดินร่วมตลอดแนวลำน้ำ",
+    "credit": "Boffa Miskell",
+    "source": "https://www.boffamiskell.co.nz/projects/te-auaunga-walmsley-and-underwood-reserves"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/68/5e/685e5ec47e47c4558fe1769bcefc74bb.jpg",
+    "type": "plan",
+    "caption": "ผังออกแบบสนามเด็กเล่น Te Māra Hūpara: เนินหิน (rock mound) แนวทางเดินทรงตัว ตำแหน่งองค์ประกอบเล่นจากวัสดุธรรมชาติ และขอบเขตแปลงปลูกพืชที่เสนอ",
+    "credit": "Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/mara-hupara-playground"
+   },
+   {
+    "url": "https://www.boffamiskell.co.nz/storage/uploads/e0ccb241-6205-4e60-b614-c8cd105a3750/four-jay.jpg",
+    "type": "photo",
+    "caption": "สะพานคนเดินข้ามลำน้ำยามเย็น ด้านหน้าคือตลิ่งลาดที่ปลูกหญ้าพื้นเมืองเป็นกอและป่านลินินนิวซีแลนด์ (harakeke) ริมสายน้ำที่ไหลคดเคี้ยวอย่างเป็นธรรมชาติ",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://www.boffamiskell.co.nz/projects/te-auaunga-walmsley-and-underwood-reserves"
+   },
+   {
+    "url": "https://www.boffamiskell.co.nz/storage/uploads/7fd39cda-f8f2-435c-82aa-f50f604e487a/te-auaunga-1755-x-1172-px-landscape-1.jpg",
+    "type": "photo",
+    "caption": "ศาลาชุมชน (fale) โครงเสาเหล็กหลังคาแบนพร้อมแผงระแนงไม้หลากสีใต้หลังคา ตั้งบนฐานหินบะซอลต์กลางสนามหญ้า ในแสงยามเย็น",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://www.boffamiskell.co.nz/projects/te-auaunga-walmsley-and-underwood-reserves"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/78/84/78843fc2a757fda0a7bae348557c1bbf.jpg",
+    "type": "photo",
+    "caption": "ใต้ร่มต้นหลิวใหญ่เดิมริมลำน้ำ มีที่นั่งไม้ของห้องเรียนกลางแจ้งและก้อนหินบะซอลต์ ด้านหลังคือสะพานราวกันตกสีแดงข้ามลำน้ำ",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/te-auaunga-oakley-creek"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/8e/25/8e251cf6ed94ede86abce22a0ed33135.jpg",
+    "type": "photo",
+    "caption": "ลำน้ำที่ถูกเปิดและฟื้นฟูไหลผ่านแนวหินบะซอลต์ภูเขาไฟที่ขุดพบระหว่างก่อสร้าง ตลิ่งปลูกหญ้าพื้นเมือง มีต้นหลิวใหญ่เดิมเป็นฉากหลัง",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/te-auaunga-oakley-creek"
+   },
+   {
+    "url": "https://www.boffamiskell.co.nz/storage/uploads/49b2cb54-cd20-4462-ac3f-1d77cf0ac10c/1.jpg",
+    "type": "photo",
+    "caption": "สะพานคนเดินราวเหล็กโค้งข้ามลำน้ำที่ไหลคดเคี้ยวผ่านแนวพืชพื้นเมือง มองเห็นย่านบ้านพักอาศัยของ Mount Roskill ที่อยู่ติดสวนริมน้ำ",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://www.boffamiskell.co.nz/news-insights/a-green-flag-award-for-te-auaunga-an-exemplar-of-blue-green-infrastructure"
+   },
+   {
+    "url": "https://www.boffamiskell.co.nz/storage/uploads/9e2cbed0-b73b-400b-adaa-10527c68bc09/three-jay.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงของทางเดินร่วมที่ไต่ขึ้นสะพานข้ามลำน้ำ ผู้คนเดินและปั่นจักรยานผ่านแนวพืชพื้นเมืองหนาแน่น",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://www.boffamiskell.co.nz/projects/te-auaunga-walmsley-and-underwood-reserves"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/24/1e/241ec5e7ec7c1c4848f5e3178e322499.jpg",
+    "type": "photo",
+    "caption": "สะพานพื้นไม้กว้างพร้อมราวกันตกซี่ตั้งสีแดง เชื่อมทางเดินข้ามลำน้ำไปสู่ย่านพักอาศัย",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/te-auaunga-oakley-creek"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/f3/2d/f32dd2d1dd37cd8316cca9274e861eda.jpg",
+    "type": "photo",
+    "caption": "ทางเดินไม้ปูลายก้างปลาเลียบแนวลำน้ำและพื้นที่ปลูกพืชพื้นเมืองใหม่ มีก้อนหินและตอไม้วางประกอบ",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/te-auaunga-oakley-creek"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/9d/82/9d820f0034ade87bb65aff9c35b1bdd7.jpg",
+    "type": "photo",
+    "caption": "ทางเดินไม้ (boardwalk) ทอดยาวขนานกับร่องน้ำที่ปลูกพืชริมตลิ่ง ใต้ท้องฟ้าโปร่ง",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/te-auaunga-oakley-creek"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/0b/69/0b693800ef006dc4493c7d2e2e4bbecf.jpg",
+    "type": "photo",
+    "caption": "ม้านั่งไม้ทรงแตกกิ่งคล้ายลำต้นและกิ่งไม้ วางใต้ต้นไม้ใหญ่เดิมบนลานทราย ส่วนหนึ่งของพื้นที่นั่งพักและห้องเรียนกลางแจ้ง",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/te-auaunga-oakley-creek"
+   },
+   {
+    "url": "https://www.boffamiskell.co.nz/storage/uploads/a2c035de-4acf-4f68-9eb3-176f7306e942/te-auaunga-555-x-719-px-portrait-1.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงของท่อนไม้เก่าที่นำกลับมาใช้ วางสลับกับกอหญ้าพื้นเมืองบนพื้นคลุมเปลือกไม้",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://www.boffamiskell.co.nz/projects/te-auaunga-walmsley-and-underwood-reserves"
+   },
+   {
+    "url": "https://www.boffamiskell.co.nz/storage/uploads/ce19904d-14b5-44d3-8f57-0a2b89af3e49/te-auaunga-555-x-719-px-portrait-2.jpg",
+    "type": "photo",
+    "caption": "กองท่อนไม้และตอไม้ที่ขุดพบระหว่างก่อสร้าง ถูกจัดวางเป็นองค์ประกอบเล่นตามธรรมชาติใต้ร่มไม้",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://www.boffamiskell.co.nz/projects/te-auaunga-walmsley-and-underwood-reserves"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/0f/7b/0f7bd01e20aeffe32632561246e58ddd.jpg",
+    "type": "photo",
+    "caption": "สนามเด็กเล่น Te Māra Hūpara: ท่อนซุงพาดบนตอรากไม้ขนาดใหญ่ใต้ร่มไม้ ใช้ปีนป่ายทรงตัวตามแนวคิดการเล่นแบบดั้งเดิมของชาวเมารี",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/mara-hupara-playground"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/82/cc/82cc9d5d12359b664b464d6742468e0d.jpg",
+    "type": "photo",
+    "caption": "เสาไม้สั้นปักเป็นกลุ่มสำหรับก้าวกระโดด บางต้นทาสีลวดลาย แทรกอยู่ในแปลงพืชพื้นเมืองของสนามเด็กเล่น Te Māra Hūpara",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/mara-hupara-playground"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/86/95/86951f52972d212f48185a02335c6851.jpg",
+    "type": "photo",
+    "caption": "เด็กเดินทรงตัวบนเสาไม้ที่ปักเป็นทางเดินผ่านกอหญ้าพื้นเมือง ในสนามเด็กเล่นธรรมชาติ Te Māra Hūpara",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/mara-hupara-playground"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/18/e9/18e9c579cce96412dfaf8cac9a26d1a9.jpg",
+    "type": "photo",
+    "caption": "ตอรากไม้ขนาดใหญ่และท่อนซุงที่นำมาจัดเป็นเครื่องเล่นปีนป่ายใต้ร่มไม้ใหญ่ บนพื้นคลุมด้วยเศษใบไม้และเปลือกไม้",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/mara-hupara-playground"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/3d/3d/3d3da87121b05112fd656956eb7a00e5.jpg",
+    "type": "photo",
+    "caption": "ภาพพาโนรามาช่วงแล้วเสร็จใหม่: ทางคอนกรีตลอนคลื่นโค้งล้อมพื้นที่ใต้ต้นไม้ใหญ่เดิม พร้อมแปลงปลูกที่เพิ่งคลุมดิน ติดกับแนวบ้านพักอาศัย",
+    "credit": "NZILA / Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/te-auaunga-oakley-creek"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/b1/a3/b1a39710133144ad3683e2a0bd286d64.jpg",
+    "type": "photo",
+    "caption": "ภาพโดรนระหว่างก่อสร้าง เห็นร่องลำน้ำใหม่ที่ขุดปรับให้คดเคี้ยวพร้อมหินบะซอลต์ริมตลิ่ง ขนาบด้วยพื้นที่ที่ปูวัสดุคลุมดินรอปลูกพืชและบ้านพักอาศัยโดยรอบ",
+    "credit": "Jay Farnworth / Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/te-auaunga-oakley-creek"
+   },
+   {
+    "url": "https://nzila.co.nz/media/cache/6d/98/6d983e7d7f18d1036f345ddc179d1acf.jpg",
+    "type": "photo",
+    "caption": "ช่วงก่อสร้าง: ร่องลำน้ำใหม่เรียงหินบะซอลต์ มีตอไม้โบราณที่ขุดพบตั้งเป็นจุดเด่นริมน้ำ ก่อนการปลูกพืชคลุมตลิ่ง",
+    "credit": "NZILA / Boffa Miskell",
+    "source": "https://nzila.co.nz/showcase/te-auaunga-oakley-creek"
+   }
+  ],
+  "research": [
+   {
+    "title": "Te Auaunga Awa (Oakley Creek) park and stream restoration project: an impact evaluation (Technical Report TR2020/007)",
+    "authors": "Jacob Otter",
+    "year": 2020,
+    "journal": "Auckland Council Research and Evaluation Unit (RIMU), technical report",
+    "url": "https://knowledgeauckland.org.nz/media/1857/tr2020-007-te-auaunga-awa-oakley-creek-impact-evaluation.pdf",
+    "note_th": "รายงานประเมินผลที่ผ่านการพิชญพิจารณ์ เปรียบเทียบการนับผู้ใช้และแบบสำรวจผู้ใช้ Walmsley Park ปี 2016 กับ 2019 พบเด็ก การเดิน และการปั่นจักรยานเพิ่มขึ้น ความพึงพอใจเพิ่ม 8% ความภาคภูมิใจเพิ่ม 25% และการรับรู้สุขภาพลำน้ำเพิ่ม 30%"
+   },
+   {
+    "title": "Te Auaunga Awa (Oakley Creek) social evaluation: Report 1 – engagement (Technical Report TR2016/041)",
+    "authors": "Jesse A. Allpress",
+    "year": 2016,
+    "journal": "Auckland Council Research and Evaluation Unit (RIMU), technical report",
+    "url": "https://knowledgeauckland.org.nz/media/1300/tr2016-041-te-auaunga-awa-oakley-creek-social-evaluation-engagement.pdf",
+    "note_th": "ประเมินกระบวนการมีส่วนร่วมกับ mana whenua คณะกรรมการท้องถิ่น และกลุ่มที่ปรึกษาชุมชนของโครงการ ซึ่งเป็นการทดลองแนวทางการมีส่วนร่วมแบบใหม่ของ Auckland Council พร้อมบทเรียนการทำงานร่วมกับชนเผ่าเจ้าของพื้นที่"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Boffa Miskell — Te Auaunga: Walmsley and Underwood Reserves",
+    "url": "https://www.boffamiskell.co.nz/projects/te-auaunga-walmsley-and-underwood-reserves"
+   },
+   {
+    "title": "NZILA — Te Auaunga Oakley Creek (awards showcase and judges' citations)",
+    "url": "https://nzila.co.nz/showcase/te-auaunga-oakley-creek"
+   },
+   {
+    "title": "NZILA — Mara Hupara Playground",
+    "url": "https://nzila.co.nz/showcase/mara-hupara-playground"
+   },
+   {
+    "title": "Landscape Architecture Aotearoa — A Healthy Waters project in Auckland wins Sustainability Award (2019)",
+    "url": "https://www.landscapearchitecture.nz/landscape-architecture-aotearoa/2019/11/9/sustainability-award-wednesday"
+   },
+   {
+    "title": "Boffa Miskell — A Green Flag Award for Te Auaunga (2023)",
+    "url": "https://www.boffamiskell.co.nz/news-insights/a-green-flag-award-for-te-auaunga-an-exemplar-of-blue-green-infrastructure"
+   },
+   {
+    "title": "Boffa Miskell — Te Auaunga wins Institute of Public Works Engineering Australasia Award (2022)",
+    "url": "https://www.boffamiskell.co.nz/news-insights/te-auaunga-wins-institute-of-public-works-engineering-australasia-award"
+   },
+   {
+    "title": "Science Learning Hub — Restoring Te Auaunga – Oakley Creek",
+    "url": "https://www.sciencelearn.org.nz/resources/3330-restoring-te-auaunga-oakley-creek"
+   },
+   {
+    "title": "Auckland Council — Te Auaunga Awa impact evaluation TR2020/007",
+    "url": "https://knowledgeauckland.org.nz/media/1857/tr2020-007-te-auaunga-awa-oakley-creek-impact-evaluation.pdf"
+   },
+   {
+    "title": "Auckland Council — Te Auaunga Awa social evaluation TR2016/041",
+    "url": "https://knowledgeauckland.org.nz/media/1300/tr2016-041-te-auaunga-awa-oakley-creek-social-evaluation-engagement.pdf"
+   },
+   {
+    "title": "OpenStreetMap — Walmsley Park",
+    "url": "https://www.openstreetmap.org/way/24617697"
+   },
+   {
+    "title": "OpenStreetMap — Underwood Park",
+    "url": "https://www.openstreetmap.org/way/24636170"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W50",
+  "added_date": "2026-12-10"
+ }
+]

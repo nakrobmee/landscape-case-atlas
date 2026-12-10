@@ -354,6 +354,17 @@
     "urban-river-spaces-jhenaidah"
    ],
    "note": "1 user link (Japanese Canadian Monument, KPMB+PFS, opened Oct 2026) + 4 press picks by subagents. App: re-read IG captions of 4 oldest pending links (Climate Courtyard, Cuscatlán, Amphia → caption says BoschSlabbers, Can Badell), all still pending (checks=3). Caveats: JC monument coords derived from Academy Close/Southgate/St Ann's OSM features, research=[]; Jhenaidah coords estimated by matching AKDN master plan to OSM (no geocodable feature); Fin Garden has no verifiable site plan (model/historic drawings as diagrams), UNESCO year 2011 vs 2012 conflict; Medellín corridor count 30 vs 36 and cooling 2°C vs 3.5°C both cited."
+  },
+  {
+   "date": "2026-12-10",
+   "staged": [
+    "the-amp-suffolk-downs-revere",
+    "nkumba-beach-house-garden-entebbe",
+    "sami-abdulrahman-park-erbil",
+    "partisan-memorial-cemetery-mostar",
+    "te-auaunga-oakley-creek-auckland"
+   ],
+   "note": "No new inbox links. Re-checked 4 oldest pending app links: The Amp (STOSS) now verified (opened Jul 2026) and staged; SKMS (BEOH), Blossom Gully (no coords), Elyson Adventure Point still pending (checks=2). 4 press picks by subagents. Caveats: The Amp has only 1 hotlinkable photo (WLA images block hotlinking) + 2 STOSS concept renders, research=[]; Nkumba no area/boundary, single primary source (LILA); Erbil no designer/plan, opening year 2000 vs Wikipedia 1998/2006; Mostar no true site plan (sketches from TV documentary); Oakley Creek designer is Boffa Miskell (not Isthmus), stream length 1.3–2 km varies."
   }
  ]
 }
