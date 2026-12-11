@@ -365,6 +365,17 @@
     "te-auaunga-oakley-creek-auckland"
    ],
    "note": "No new inbox links. Re-checked 4 oldest pending app links: The Amp (STOSS) now verified (opened Jul 2026) and staged; SKMS (BEOH), Blossom Gully (no coords), Elyson Adventure Point still pending (checks=2). 4 press picks by subagents. Caveats: The Amp has only 1 hotlinkable photo (WLA images block hotlinking) + 2 STOSS concept renders, research=[]; Nkumba no area/boundary, single primary source (LILA); Erbil no designer/plan, opening year 2000 vs Wikipedia 1998/2006; Mostar no true site plan (sketches from TV documentary); Oakley Creek designer is Boffa Miskell (not Isthmus), stream length 1.3–2 km varies."
+  },
+  {
+   "date": "2026-12-11",
+   "staged": [
+    "keskuspuisto-helsinki-central-park",
+    "lekki-conservation-centre-lagos",
+    "parque-de-la-estacion-buenos-aires",
+    "metu-reforestation-ankara",
+    "farming-kindergarten-bien-hoa"
+   ],
+   "note": "No new inbox links. Re-checked 4 oldest pending app links (Orientkaj/SLETH, Taru Villas Maia, Luxe Lakes/10 Design, SH Yongsan) — all still unverifiable (checks=2). 5 press picks by subagents. Caveats: Helsinki area 11 vs ~7 sq km (fi-wiki), master plan slot is Jung 1911 proposal; Lekki and METU have no drawings (no hotlinkable plans; Archnet 429), Lekki has no named designer, OSM 64 ha vs 78 ha; METU area 45 sq km (AKDN) vs 41.9 / OSM 35; Parque de la Estación area 14,117 (city) vs 8,366 (ArchDaily), designer = city architecture directorate; Farming Kindergarten coords located by satellite match to OSM school polygon (no source names the school)."
   }
  ]
 }

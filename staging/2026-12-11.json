@@ -1,0 +1,4201 @@
+[
+ {
+  "id": "keskuspuisto-helsinki-central-park",
+  "name": "Helsinki Central Park",
+  "name_local": "Helsingin keskuspuisto (Centralparken)",
+  "designer": "Bertel Jung (สถาปนิกผังเมืองคนแรกของเฮลซิงกิ — ข้อเสนอผังปี 1911); เมืองเฮลซิงกิ (ผังแม่บทระดับย่อย/osayleiskaava ปี 1978 และการจัดการป่าตามแผนตั้งแต่ปี 1952)",
+  "client": "City of Helsinki (Helsingin kaupunki)",
+  "city": "Helsinki",
+  "country": "Finland",
+  "lat": 60.2231,
+  "lng": 24.9192,
+  "year": "1914",
+  "area": "11 sq. km. (6,875 ไร่) — ตาม Korpilo et al. 2018 (1,100 เฮกตาร์); วิกิพีเดียภาษาฟินแลนด์ระบุราว 7 ตร.กม. หากไม่รวมทุ่ง Haltiala",
+  "area_sqm": 11000000,
+  "categories": [
+   "green-belt",
+   "forestry",
+   "recreation",
+   "greenways"
+  ],
+  "tags": [
+   "green wedge",
+   "green fingers",
+   "urban forest",
+   "Bertel Jung",
+   "nature reserves",
+   "outdoor recreation",
+   "cross-country skiing",
+   "mountain biking",
+   "visitor monitoring / PPGIS",
+   "planning conflict",
+   "grade-separated crossings",
+   "Vantaanjoki river"
+  ],
+  "awards": [],
+  "wikipedia": "Central Park (Helsinki)",
+  "summary_th": "ลิ่มป่าสีเขียว (green wedge) ยาวราว 10 กม. ที่ผ่ากลางเฮลซิงกิจากอ่าว Töölönlahti ใจกลางเมืองไปจนถึงแม่น้ำ Vantaanjoki ที่พรมแดนเหนือ ก่อตั้งปี 1914 ตามข้อเสนอของ Bertel Jung และเป็นพื้นที่นันทนาการยอดนิยมที่สุดของเมือง ด้วยการเข้าใช้กว่า 2 ล้านครั้งต่อปี",
+  "description_th": "ต้นศตวรรษที่ 20 เฮลซิงกิกำลังขยายตัวอย่างรวดเร็วไปทางเหนือ สถาปนิกผังเมืองคนแรกของเมือง Bertel Jung จึงเสนอแนวคิด \"Centralpark\" ในเดือนธันวาคม 1911 เพื่อสงวนแถบป่าและสวนต่อเนื่องจากใจกลางเมืองออกสู่ชนบท ก่อนที่การก่อสร้างจะกลืนพื้นที่ สภาเมืองมีมติจัดตั้ง Keskuspuisto ในปี 1914 และในปี 1934 เมืองซื้อที่ดิน Tomtebacka หรือ Haltiala ทำให้สวนขยายถึงแม่น้ำ Vantaanjoki ที่พรมแดนเหนือของเมือง ช่วงสงครามปี 1941–1945 ป่าถูกตัดเป็นฟืนจำนวนมาก แต่ตั้งแต่ปี 1952 เมืองได้จัดการป่าตามแผนเพื่อการพักผ่อนของชาวเมืองควบคู่กับคุณค่าทางธรรมชาติ\n\nแนวคิดหลักคือ \"ลิ่มสีเขียว\" ที่นำป่ามาสู่ใจกลางเมือง แทนที่จะเป็นสวนจัดแต่ง Keskuspuisto ส่วนใหญ่เป็นป่าที่ดูแลแบบเบามือ มีทางกรวดตัดผ่าน งานวิจัยของ Hautamäki (2021) ชี้ว่าวาทกรรมการวางผังของสวนตลอดกว่า 100 ปียึดหลักการของลิ่มสีเขียว 4 ข้อ ได้แก่ ความสัมพันธ์ระหว่างสวนกับเมือง ความต่อเนื่องจากใจกลางสู่ชานเมือง นันทนาการและสุขภาพ และธรรมชาติในฐานะความงามและความหลากหลายทางชีวภาพ ผังระดับย่อย (osayleiskaava) ปี 1978 เป็นผังตามกฎหมายฉบับแรกที่ขีดขอบเขตสวน และผังรวมเมืองปี 1992 และ 2002 ได้กำหนดการใช้ประโยชน์ละเอียดขึ้น เมื่อผังรวมเมืองฉบับใหม่ช่วงปี 2016 เสนอเปลี่ยนทางด่วนข้างสวนเป็นถนนบูเลอวาร์ดพร้อมอาคาร ภาคประชาชนรวมตัวคัดค้าน และศาลปกครองกับศาลปกครองสูงสุดได้มีคำวินิจฉัยในปี 2018 ซึ่งผลคือรักษาขอบเขตสวนไว้\n\nสวนยาวราว 10 กม. แบ่งเป็นลำดับพื้นที่จากใต้ขึ้นเหนือ: ปลายใต้ใกล้ Töölönlahti และ Eläintarha มีลักษณะเป็นสวนเมือง ถัดขึ้นไปคือป่าย่าน Laakso, Ruskeasuo, Pirkkola และ Maunula ซึ่งมีศูนย์กีฬา Pirkkola สนามขี่ม้า Laakso และกระท่อมกลางแจ้ง ส่วนเหนือสุดคือพื้นที่ธรรมชาติ Paloheinä และ Haltiala ที่มีทุ่งนา ฟาร์ม และแม่น้ำ Vantaanjoki ทางสัญจรหลักแนวเหนือ-ใต้ร้อยทุกส่วนเข้าด้วยกัน มีเส้นทางรวมราว 100 กม. ซึ่งบางส่วนกลายเป็นลู่สกีในฤดูหนาว และมีเส้นทางจักรยานเสือภูเขา 16 กม. ที่ออกแบบเพื่อดึงผู้ใช้ออกจากจุดธรรมชาติที่อ่อนไหว ถนนสายหลักที่ตัดผ่าน (Hakamäentie, Metsäläntie, Pirkkolantie, วงแหวน Kehä I) และทางรถไฟชายฝั่ง ล้วนแยกระดับกับเส้นทางเดิน สะพาน Auroransilta ข้าม Nordenskiöldinkatu เชื่อม Eläintarha เข้ากับป่า ส่วนรถเมล์สายหลัก 560 ลอดใต้สวนในอุโมงค์ Paloheinä ป้ายแผนที่ตามทางแยกและกระท่อมพาผู้ใช้ได้ตลอดจาก Töölönlahti ถึง Haltiala\n\nป่าใน Keskuspuisto เป็นป่าแบบตอนใต้ของฟินแลนด์ที่อุดมสมบูรณ์ ทั้งป่าสนบนดินชุ่มชื้นกึ่งป่าผลัดใบ (lehtomainen kangas) ป่าสนบนดินสด และป่าผลัดใบอุดม (lehto) ไม้เด่นเป็นป่าผสมที่มีสปรูซเป็นหลัก อายุ 60–100 ปี ส่วนป่าสปรูซและเบิร์ชที่เก่าที่สุดอายุ 100–120 ปีเริ่มเสื่อมโทรมและมีแมลงทำลายเป็นหย่อม ๆ เมืองจึงติดตามสภาพและจัดการอย่างเป็นแผน ทางตอนเหนือมีพื้นที่อนุรักษ์ธรรมชาติ 5 แห่ง ได้แก่ ป่าริมลาด Pitkäkoski ป่าดึกดำบรรพ์ Haltiala สวนพฤกษศาสตร์ไม้ยืนต้น Niskala ป่าริมฝั่ง Ruutinkoski และตลิ่ง Vantaanjoentörmä รวมทั้งดงเฮเซลที่ Maunula ซึ่งเป็นถิ่นที่อยู่ที่ได้รับการคุ้มครอง สัตว์ป่าที่พบมีทั้งแบดเจอร์ จิ้งจอก กระต่ายป่า และกวางโรซึ่งพบตั้งแต่ทศวรรษ 2010 ส่วนโครงสร้างในสวนเรียบง่าย ได้แก่ ทางกรวด ทางไม้กระดาน บันได ไฟส่องทางที่ปิดช่วง 23.00–06.00 น. และกระท่อมไม้อย่าง Maunulan maja ที่มีคาเฟ่และซาวน่า\n\nKeskuspuisto มีผู้เข้าใช้กว่า 2 ล้านครั้งต่อปี และหลายคนใช้เป็นเส้นทางเดินทางไปทำงานด้วย การวิจัยของมหาวิทยาลัยเฮลซิงกิร่วมกับเมือง ซึ่งใช้ GPS จากสมาร์ตโฟนและแบบสำรวจ PPGIS (กลุ่มตัวอย่าง 233 คน) พบว่านักวิ่งและนักปั่นใช้ทางหลักเป็นส่วนใหญ่ นักปั่นเสือภูเขาออกนอกทางแต่กระจุกอยู่ไม่กี่เส้น ส่วนคนเดินและคนพาสุนัขเดินกระจายออกนอกทางทั่วไป โดยมีแรงจูงใจจากทิวทัศน์และการสำรวจธรรมชาติ งานอีกชิ้นพบว่าพื้นที่ที่ถูกใช้มากที่สุดแทบไม่ทับซ้อนกับพื้นที่ที่ผู้คนให้คุณค่าทางภูมิทัศน์สูงสุด และความเข้มข้นของการใช้งานอาจคุกคามพื้นที่ที่มีคุณค่าทางนิเวศสูง ข้อมูลเหล่านี้นำมาใช้วางแนวเส้นทางและการจัดการ ผู้วิจัยสรุปว่าลิ่มสีเขียวอายุกว่า 100 ปีนี้มีความยืดหยุ่น รับความต้องการใหม่ได้โดยยังคงแก่นของแนวคิดเดิมไว้",
+  "design_strategies": [
+   "สงวนลิ่มป่าต่อเนื่องจากใจกลางเมืองถึงชนบทก่อนการขยายเมือง แล้วตรึงขอบเขตด้วยผังตามกฎหมาย (osayleiskaava 1978)",
+   "ดูแลป่าแบบเบามือให้คงความเป็นป่าธรรมชาติ แทนการจัดแต่งเป็นสวน โดยจัดการป่าตามแผนเพื่อทั้งนันทนาการและความหลากหลายทางชีวภาพ",
+   "ร้อยพื้นที่ด้วยทางหลักแนวเหนือ-ใต้และโครงข่ายเส้นทาง 100 กม. ที่แยกระดับกับถนนและทางรถไฟทุกสาย",
+   "ไล่ระดับความเข้มข้นจากสวนเมืองทางใต้ → ป่านันทนาการและศูนย์กีฬาช่วงกลาง → ทุ่งนาและพื้นที่อนุรักษ์ริมแม่น้ำทางเหนือ",
+   "กำหนดเส้นทางเฉพาะ (เช่น จักรยานเสือภูเขา 16 กม. และทางไม้กระดาน) เพื่อดึงการใช้งานออกจากจุดธรรมชาติที่อ่อนไหว",
+   "ใช้ข้อมูลผู้ใช้จริง (GPS/PPGIS) ซ้อนกับข้อมูลนิเวศในการตัดสินใจจัดการ"
+  ],
+  "lessons_th": [
+   "เมืองไทยที่กำลังขยายตัวควรกันแนวลิ่มสีเขียวต่อเนื่อง เช่น ตามแนวคลองหรือพื้นที่รับน้ำ ไว้ในผังเมืองรวมตั้งแต่เนิ่น ๆ และกำหนดขอบเขตให้ชัดเพื่อไม่ให้ถูกมองเป็นที่ดินสำรองสำหรับก่อสร้าง",
+   "ป่าในเมืองไม่จำเป็นต้องจัดแต่งให้เป็นสวนประดับ การดูแลแบบเบามือร่วมกับทางเดินที่ดีให้ประโยชน์ทั้งด้านนันทนาการและนิเวศ ในต้นทุนต่ำกว่า",
+   "จุดตัดกับถนนใหญ่ควรทำทางแยกระดับหรือสะพานคนเดินเพื่อไม่ให้แนวเขียวขาดตอน ซึ่งเป็นหัวใจของความต่อเนื่องสำหรับทั้งคนและสัตว์",
+   "การเก็บข้อมูลการใช้งานผ่านแอปออกกำลังกายหรือแบบสำรวจแผนที่ออนไลน์ เป็นเครื่องมือราคาถูกในการวางแนวเส้นทางและหาจุดที่ถูกเหยียบย่ำในสวนป่าขนาดใหญ่"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -58.414325,
+       -34.608118
+      ],
+      [
+       -58.41431,
+       -34.608316
+      ],
+      [
+       -58.411957,
+       -34.608213
+      ],
+      [
+       -58.411911,
+       -34.607942
+      ],
+      [
+       -58.413757,
+       -34.607471
+      ],
+      [
+       -58.413875,
+       -34.607513
+      ],
+      [
+       -58.414013,
+       -34.607972
+      ],
+      [
+       -58.414325,
+       -34.608118
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/208985860"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Helsingin_keskuspuisto_in_L%C3%A4nsi-Pasila_2022-09-19_03.jpg/1280px-Helsingin_keskuspuisto_in_L%C3%A4nsi-Pasila_2022-09-19_03.jpg",
+    "type": "photo",
+    "caption": "ทางเดินลาดยางหลักตัดผ่านป่าสปรูซผสมไม้ผลัดใบในช่วง Länsi-Pasila — ป่าที่ดูแลแบบเบามือให้คงความเป็นป่าธรรมชาติกลางเมือง",
+    "credit": "Leonhard Lenz (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Helsingin_keskuspuisto_in_L%C3%A4nsi-Pasila_2022-09-19_03.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Auroransilta_Helsinki_2022-09-19_01.jpg/1280px-Auroransilta_Helsinki_2022-09-19_01.jpg",
+    "type": "photo",
+    "caption": "สะพานคนเดิน-จักรยาน Auroransilta โครงโค้งสีขาว ข้ามถนน Nordenskiöldinkatu เชื่อม Eläintarha ทางใต้เข้ากับป่า Keskuspuisto ต่อเนื่องโดยไม่ตัดขาด",
+    "credit": "Leonhard Lenz (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Auroransilta_Helsinki_2022-09-19_01.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2018_Helsinki%2C_Finland_%2830616228174%29.jpg/1280px-2018_Helsinki%2C_Finland_%2830616228174%29.jpg",
+    "type": "photo",
+    "caption": "ฤดูหนาว: ทางเดินกรวดคลุมหิมะบางระหว่างแนวต้นเบิร์ชและสปรูซ มีคนวิ่งออกกำลังกายในแสงบ่ายสีทอง",
+    "credit": "Ninara from Helsinki, Finland (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Helsinki,_Finland_(30616228174).jpg",
+    "year": "2016"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Helsingin_keskuspuisto_in_Laakso_2022-09-19_02.jpg/1280px-Helsingin_keskuspuisto_in_Laakso_2022-09-19_02.jpg",
+    "type": "photo",
+    "caption": "ทางกรวดในย่าน Laakso ผ่านทุ่งหญ้าและลานหินแกรนิตโผล่ ล้อมด้วยป่าผสมที่เริ่มเปลี่ยนสีในเดือนกันยายน",
+    "credit": "Leonhard Lenz (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Helsingin_keskuspuisto_in_Laakso_2022-09-19_02.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Helsingin_keskuspuisto_in_Laakso_2022-09-19_04.jpg/1280px-Helsingin_keskuspuisto_in_Laakso_2022-09-19_04.jpg",
+    "type": "photo",
+    "caption": "ลานหินแกรนิตเรียบจากยุคน้ำแข็งปกคลุมด้วยมอส ไลเคน และต้นสนอ่อน ที่ Laakso — ภูมิประเทศหินที่เป็นเอกลักษณ์ของเฮลซิงกิ",
+    "credit": "Leonhard Lenz (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Helsingin_keskuspuisto_in_Laakso_2022-09-19_04.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2018_IMG_1479_%28558323813%29.jpg/1280px-2018_IMG_1479_%28558323813%29.jpg",
+    "type": "photo",
+    "caption": "ป่าเบิร์ชลำต้นสีขาวในฤดูร้อน พืชชั้นล่างหนาแน่น — ลักษณะป่าผสมทางตอนใต้ของฟินแลนด์ในสวน",
+    "credit": "Ninara from Helsinki, Finland (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_IMG_1479_(558323813).jpg",
+    "year": "2007"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20190530_Lehtokorpi_05.jpg/1280px-20190530_Lehtokorpi_05.jpg",
+    "type": "photo",
+    "caption": "ทางเดินไม้กระดานยกระดับผ่านป่าชุ่มน้ำ (lehtokorpi) ช่วยให้เดินชมได้โดยไม่เหยียบย่ำพื้นป่าที่อ่อนไหว",
+    "credit": "Kahvilokki (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:20190530_Lehtokorpi_05.jpg",
+    "year": "2019"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Bike_path_near_Ilmala_in_Helsinki_Central_Park.jpg/1280px-Bike_path_near_Ilmala_in_Helsinki_Central_Park.jpg",
+    "type": "photo",
+    "caption": "ทางจักรยานลาดยางพร้อมเสาไฟใกล้ Ilmala ลอดใต้แนวต้นสนสูง มุ่งสู่สะพานข้ามโครงข่ายคมนาคม — เส้นทางเดินทางประจำวันของชาวเมือง",
+    "credit": "Taavi Väänänen (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Bike_path_near_Ilmala_in_Helsinki_Central_Park.jpg",
+    "year": "2023"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Helsingin_keskuspuisto_in_L%C3%A4nsi-Pasila_2022-09-19_09.jpg/1280px-Helsingin_keskuspuisto_in_L%C3%A4nsi-Pasila_2022-09-19_09.jpg",
+    "type": "photo",
+    "caption": "ป่าสปรูซอายุมากที่มีพืชชั้นล่างและเฟิร์นหนาแน่นในช่วง Länsi-Pasila แสงแดดลอดผ่านเรือนยอด",
+    "credit": "Leonhard Lenz (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Helsingin_keskuspuisto_in_L%C3%A4nsi-Pasila_2022-09-19_09.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/In_the_forest_at_Laakso_%28Helsinki%29.jpg/1280px-In_the_forest_at_Laakso_%28Helsinki%29.jpg",
+    "type": "photo",
+    "caption": "ป่าเบิร์ชและสนในฤดูหนาวที่ Laakso พื้นป่าปกคลุมด้วยหิมะ มีป้ายบอกทางบนลำต้น",
+    "credit": "Stephan van Helden (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:In_the_forest_at_Laakso_(Helsinki).jpg",
+    "year": "2024"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Keskuspuisto_forest.JPG/1280px-Keskuspuisto_forest.JPG",
+    "type": "photo",
+    "caption": "ป่าสนสก็อตบนเนินหินและทางกรวดกว้างในต้นฤดูใบไม้ผลิ ก่อนพืชชั้นล่างจะแตกใบ",
+    "credit": "JuusoR (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Keskuspuisto_forest.JPG",
+    "year": "2014"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tower_in_Helsingin_keskuspuisto_in_Laakso_2022-09-19_01.jpg/1280px-Tower_in_Helsingin_keskuspuisto_in_Laakso_2022-09-19_01.jpg",
+    "type": "photo",
+    "caption": "ทางเดินในป่า Laakso ที่มองเห็นหอส่งสัญญาณย่าน Pasila — สะท้อนความใกล้ชิดระหว่างป่ากับย่านเมืองหนาแน่น",
+    "credit": "Leonhard Lenz (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_in_Helsingin_keskuspuisto_in_Laakso_2022-09-19_01.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Helsingin_keskuspuisto_in_Laakso_2022-09-19_11.jpg/1280px-Helsingin_keskuspuisto_in_Laakso_2022-09-19_11.jpg",
+    "type": "photo",
+    "caption": "บันไดพร้อมราวจับลงเนินในป่า Laakso — การปรับปรุงทางเดินในจุดลาดชันเพื่อลดการกัดเซาะ",
+    "credit": "Leonhard Lenz (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Helsingin_keskuspuisto_in_Laakso_2022-09-19_11.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2018_IMG_1484_%28558323947%29.jpg/1280px-2018_IMG_1484_%28558323947%29.jpg",
+    "type": "photo",
+    "caption": "ทุ่งดอกลูพินสีม่วงบานเต็มที่ตัดกับขอบป่าสน ในพื้นที่เปิดโล่งของสวน (ลูพินเป็นพืชต่างถิ่นที่ต้องควบคุม)",
+    "credit": "Ninara from Helsinki, Finland (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_IMG_1484_(558323947).jpg",
+    "year": "2007"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maunula_outdoor_hut_in_Helsinki.jpg/1280px-Maunula_outdoor_hut_in_Helsinki.jpg",
+    "type": "photo",
+    "caption": "Maunulan maja กระท่อมไม้สีแดงกลางสวนช่วงกลาง ที่มีคาเฟ่และซาวน่า เป็นจุดพัก จุดเริ่มเส้นทาง และมีแผนที่นำทาง",
+    "credit": "Ninaras (CC BY 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Maunula_outdoor_hut_in_Helsinki.jpg",
+    "year": "2016"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Keppijumppaa_Maunulan_majalla_2022_%28202247%3B%2BG71108%29.jpg/1280px-Keppijumppaa_Maunulan_majalla_2022_%28202247%3B%2BG71108%29.jpg",
+    "type": "photo",
+    "caption": "กลุ่มผู้สูงอายุออกกำลังกายด้วยไม้ (keppijumppa) ที่ลานหน้ากระท่อม Maunulan maja ข้างป้ายแผนที่เส้นทาง",
+    "credit": "Tuula Sipilä (CC BY 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Keppijumppaa_Maunulan_majalla_2022_(202247;%2BG71108).jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Haltiala_%2851229887022%29.jpg/1280px-Haltiala_%2851229887022%29.jpg",
+    "type": "photo",
+    "caption": "ทุ่งนากว้างของ Haltiala ทางตอนเหนือของสวน — ภูมิทัศน์เกษตรเปิดโล่งที่เมืองซื้อไว้ในปี 1934",
+    "credit": "Safa Hovinen from Helsinki, Finland (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Haltiala_(51229887022).jpg",
+    "year": "2021"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Haltiala_1_Karjaa_laitumella_%282019%29.jpg/1280px-Haltiala_1_Karjaa_laitumella_%282019%29.jpg",
+    "type": "photo",
+    "caption": "วัวพันธุ์ไฮแลนด์เล็มหญ้าในทุ่งของฟาร์ม Haltiala ทางตอนเหนือของสวน — การเลี้ยงสัตว์ช่วยคงภูมิทัศน์ทุ่งเปิด",
+    "credit": "Abc10 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Haltiala_1_Karjaa_laitumella_(2019).jpg",
+    "year": "2019"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/View_over_Pitk%C3%A4koski_of_Vantaanjoki%2C_Haltiala%2C_Helsinki%2C_2021_September.jpg/1280px-View_over_Pitk%C3%A4koski_of_Vantaanjoki%2C_Haltiala%2C_Helsinki%2C_2021_September.jpg",
+    "type": "photo",
+    "caption": "แก่ง Pitkäkoski ของแม่น้ำ Vantaanjoki ปลายเหนือสุดของสวน ขนาบด้วยป่าริมลาดที่เป็นพื้นที่อนุรักษ์",
+    "credit": "Ximonic (Simo Räsänen) (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:View_over_Pitk%C3%A4koski_of_Vantaanjoki,_Haltiala,_Helsinki,_2021_September.jpg",
+    "year": "2021"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Nature_path_at_Pitk%C3%A4koski%2C_Haltiala%2C_Helsinki%2C_2021_September.jpg/1280px-Nature_path_at_Pitk%C3%A4koski%2C_Haltiala%2C_Helsinki%2C_2021_September.jpg",
+    "type": "photo",
+    "caption": "ทางเดินธรรมชาติพร้อมรั้วไม้ในป่าริมลาด Pitkäkoski (พื้นที่อนุรักษ์ธรรมชาติ) ควบคุมการเดินให้อยู่บนทาง",
+    "credit": "Ximonic (Simo Räsänen) (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Nature_path_at_Pitk%C3%A4koski,_Haltiala,_Helsinki,_2021_September.jpg",
+    "year": "2021"
+   },
+   {
+    "url": "https://helsinginkeskuspuisto.fi/wp-content/uploads/2024/04/Bertel-Jung-Centralpark-1911-uusiversio-scaled.webp",
+    "type": "plan",
+    "caption": "ข้อเสนอผัง \"Centralpark\" ของ Bertel Jung (ธันวาคม 1911) แสดงแนวป่าและสวน (Skogs- och parkgördel) เป็นลิ่มสีเขียวยาวจากอ่าว Töölönlahti ขึ้นเหนือ แทรกระหว่างย่านที่อยู่อาศัย วิลล่า และอุตสาหกรรม — จุดกำเนิดของ Keskuspuisto",
+    "credit": "Bertel Jung, 1911 (via helsinginkeskuspuisto.fi / M-Cult)",
+    "source": "https://helsinginkeskuspuisto.fi/historia/keskuspuiston-historiaa/",
+    "year": "1911"
+   },
+   {
+    "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0203611.g001",
+    "type": "diagram",
+    "caption": "แผนที่ (A) ตำแหน่งและขอบเขต Keskuspuisto ในเฮลซิงกิ และ (B) ประเภทสิ่งปกคลุมดิน/ไบโอโทป — ป่าเป็นหลัก ทุ่งเกษตรทางเหนือ และพื้นที่อนุรักษ์ริมแม่น้ำ Vantaanjoki",
+    "credit": "Korpilo et al. 2018, PLoS ONE (CC BY 4.0)",
+    "source": "https://doi.org/10.1371/journal.pone.0203611",
+    "year": "2018"
+   },
+   {
+    "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0203611.g002",
+    "type": "diagram",
+    "caption": "แผนที่การกระจายคุณค่าทางสังคม (คุณค่าภูมิทัศน์ ความหนาแน่นการใช้งานจาก GPS) และคุณค่าทางนิเวศ (คุณภาพถิ่นที่อยู่ในป่า ความหลากหลายทางชีวภาพ) แยกตามแปลงป่าทั่วทั้งสวน",
+    "credit": "Korpilo et al. 2018, PLoS ONE (CC BY 4.0)",
+    "source": "https://doi.org/10.1371/journal.pone.0203611",
+    "year": "2018"
+   }
+  ],
+  "research": [
+   {
+    "title": "Constructing the green wedge in the planning discourse - a case study of Central Park in Helsinki, Finland",
+    "authors": "Ranja Hautamäki",
+    "year": "2021",
+    "journal": "Landscape Research 46(6): 878–893",
+    "url": "https://doi.org/10.1080/01426397.2021.1918653",
+    "note_th": "วิเคราะห์วาทกรรมการวางผัง Keskuspuisto 3 ช่วง (การก่อตั้งต้นศตวรรษที่ 20, ผังตามกฎหมายทศวรรษ 1970, ปัจจุบัน) ผ่านหลักการลิ่มสีเขียว 4 ข้อ และชี้ถึงความยืดหยุ่นของลิ่มสีเขียวอายุกว่า 100 ปี"
+   },
+   {
+    "title": "Where are the hotspots and coldspots of landscape values, visitor use and biodiversity in an urban forest?",
+    "authors": "Silviya Korpilo, Joel Jalkanen, Tarmo Virtanen, Susanna Lehvävirta",
+    "year": "2018",
+    "journal": "PLoS ONE 13(9): e0203611",
+    "url": "https://doi.org/10.1371/journal.pone.0203611",
+    "note_th": "ซ้อนข้อมูล PPGIS ความเห็นผู้เชี่ยวชาญ และข้อมูลสำรวจป่าใน Keskuspuisto พบว่าพื้นที่ที่ถูกใช้มากแทบไม่ทับซ้อนกับพื้นที่ที่มีคุณค่าภูมิทัศน์สูง และการใช้งานหนาแน่นอาจคุกคามพื้นที่ที่มีคุณค่าทางนิเวศ"
+   },
+   {
+    "title": "More than A to B: Understanding and managing visitor spatial behaviour in urban forests using public participation GIS",
+    "authors": "Silviya Korpilo, Tarmo Virtanen, Tiina Saukkonen, Susanna Lehvävirta",
+    "year": "2018",
+    "journal": "Journal of Environmental Management 207: 124–133",
+    "url": "https://doi.org/10.1016/j.jenvman.2017.11.020",
+    "note_th": "ใช้ GPS สมาร์ตโฟน การวาดเส้นทาง และแบบสอบถาม (n=233) ใน Keskuspuisto จำแนกรูปแบบการใช้ทางหลักและการเดินออกนอกทางตามกลุ่มกิจกรรม เพื่อสนับสนุนการจัดการแบบมีส่วนร่วม"
+   },
+   {
+    "title": "Smartphone GPS tracking—Inexpensive and efficient data collection on recreational movement",
+    "authors": "Silviya Korpilo, Tarmo Virtanen, Susanna Lehvävirta",
+    "year": "2017",
+    "journal": "Landscape and Urban Planning 157: 608–617",
+    "url": "https://doi.org/10.1016/j.landurbplan.2016.08.005",
+    "note_th": "บันทึกวิจัยระยะนำร่องใน Keskuspuisto ใช้ข้อมูล GPS จากแอปออกกำลังกายหา hotspot การปั่นเสือภูเขานอกทาง แล้วยืนยันด้วยการสำรวจภาคสนามว่าตรงกับจุดที่ทางขยายกว้างและพืชคลุมดินเสียหาย"
+   },
+   {
+    "title": "Helsingin Keskuspuiston pelastaminen",
+    "authors": "Olavi Syrjänen",
+    "year": "2020",
+    "journal": "Yhdyskuntasuunnittelu",
+    "url": "https://doi.org/10.33357/ys.95389",
+    "note_th": "บทความภาษาฟินแลนด์เล่าการต่อสู้เพื่อรักษา Keskuspuisto จากข้อเสนอผังรวมเมืองใหม่ที่จะสร้างอาคารริมทางด่วน ซึ่งจบลงด้วยคำวินิจฉัยของศาลปกครองและศาลปกครองสูงสุดในปี 2018"
+   }
+  ],
+  "sources": [
+   {
+    "title": "City of Helsinki — Keskuspuisto",
+    "url": "https://www.hel.fi/fi/kulttuuri-ja-vapaa-aika/ulkoilu-puistot-ja-luontokohteet/ulkoilualueet/keskuspuisto"
+   },
+   {
+    "title": "Wikipedia (fi) — Helsingin keskuspuisto",
+    "url": "https://fi.wikipedia.org/wiki/Helsingin_keskuspuisto"
+   },
+   {
+    "title": "Wikipedia (en) — Central Park (Helsinki)",
+    "url": "https://en.wikipedia.org/wiki/Central_Park_(Helsinki)"
+   },
+   {
+    "title": "helsinginkeskuspuisto.fi (M-Cult) — Keskuspuiston ensimmäinen vuosikymmen",
+    "url": "https://helsinginkeskuspuisto.fi/historia/keskuspuiston-historiaa/"
+   },
+   {
+    "title": "helsinginkeskuspuisto.fi — Historia",
+    "url": "https://helsinginkeskuspuisto.fi/historia/"
+   },
+   {
+    "title": "helsinginkeskuspuisto.fi — 1970-luku (osayleiskaava 1978)",
+    "url": "https://helsinginkeskuspuisto.fi/historia/1970-luku/"
+   },
+   {
+    "title": "Korpilo et al. 2018, PLoS ONE — Study area",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0203611"
+   },
+   {
+    "title": "OpenStreetMap — Helsingin keskuspuisto",
+    "url": "https://www.openstreetmap.org/way/208985860"
+   },
+   {
+    "title": "Wikimedia Commons — Category:Central Park, Helsinki",
+    "url": "https://commons.wikimedia.org/wiki/Category:Central_Park,_Helsinki"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W50",
+  "added_date": "2026-12-11"
+ },
+ {
+  "id": "lekki-conservation-centre-lagos",
+  "name": "Lekki Conservation Centre (LCC) and Canopy Walkway",
+  "designer": "Nigerian Conservation Foundation (NCF) ผู้ก่อตั้งและบริหาร; ทางเดินยอดไม้และสวนครอบครัวก่อสร้างร่วมกับรัฐบาลรัฐลากอส (กระทรวงวัฒนธรรมและการท่องเที่ยว)",
+  "client": "Nigerian Conservation Foundation (NCF); สนับสนุนการก่อสร้างและงบดำเนินงานโดย Chevron Nigeria",
+  "city": "Lekki, Lagos",
+  "country": "Nigeria",
+  "lat": 6.4364,
+  "lng": 3.5356,
+  "year": "1990",
+  "area": "780,000 sq. m. (487.5 ไร่) — 78 เฮกตาร์ ตามข้อมูลที่เผยแพร่ (ขอบเขตใน OSM ราว 64 เฮกตาร์)",
+  "area_sqm": 780000,
+  "categories": [
+   "recreation",
+   "forestry"
+  ],
+  "tags": [
+   "canopy walkway",
+   "boardwalk",
+   "urban nature reserve",
+   "wetland",
+   "swamp forest",
+   "mangrove",
+   "ecotourism",
+   "environmental education",
+   "biodiversity conservation",
+   "coastal barrier",
+   "urban expansion pressure"
+  ],
+  "awards": [],
+  "wikipedia": "Lekki_Conservation_Centre",
+  "summary_th": "เขตอนุรักษ์ธรรมชาติในเมืองขนาด 78 เฮกตาร์บนคาบสมุทรเลกกี ลากอส ที่มูลนิธิอนุรักษ์ไนจีเรีย (NCF) ก่อตั้งในปี 1990 เพื่อปกป้องป่าพรุ ป่าชายเลน และทุ่งหญ้าสะวันนาที่เหลืออยู่ โดยใช้ทางเดินไม้ยกระดับ หอดูนก และทางเดินยอดไม้ยาว 401 เมตร (เปิดปี 2015 ยาวที่สุดในแอฟริกา) เปลี่ยนพื้นที่อนุรักษ์ให้เป็นแหล่งนันทนาการและการเรียนรู้ของคนเมือง",
+  "description_th": "คาบสมุทรเลกกีเป็นสันทรายชายฝั่งระหว่างลากูนลากอสกับมหาสมุทรแอตแลนติก ซึ่งเดิมปกคลุมด้วยป่าพรุ ป่าชายเลน และทุ่งหญ้าสะวันนา แต่กำลังถูกเปลี่ยนเป็นหมู่บ้านจัดสรรและพื้นที่ถมทะเลอย่างรวดเร็วตามการขยายตัวของมหานครลากอส ในปี 1987 ทีมเทคนิคของมูลนิธิอนุรักษ์ไนจีเรีย (Nigerian Conservation Foundation – NCF) ร่วมกับกระทรวงเกษตรของรัฐลากอสสำรวจพื้นที่ทางเลือกสามแห่งและเลือกเลกกี NCF จึงจัดตั้งศูนย์อนุรักษ์เลกกี (LCC) ขึ้นราวปี 1989–1990 ห่างจากใจกลางลากอสราว 30 กิโลเมตร โดยมีบริษัท Chevron เป็นผู้สร้างสิ่งอำนวยความสะดวกและให้งบประมาณดำเนินงานรายปีเป็นสัดส่วนสำคัญ เพื่อเก็บรักษาผืนพื้นที่ชุ่มน้ำและป่า 78 เฮกตาร์ไว้เป็นแหล่งอนุรักษ์และศูนย์การเรียนรู้สิ่งแวดล้อม\n\nแนวคิดหลักคือการเปิดให้คนเมืองเข้าถึงระบบนิเวศดั้งเดิมโดยไม่ทำลายมัน: แทนที่จะปรับพื้นที่เป็นสวนสาธารณะ ศูนย์ฯ คงสภาพป่าและพรุไว้ และใช้โครงสร้างเบายกระดับเป็นตัวกลางระหว่างผู้มาเยือนกับธรรมชาติ ทางเดินไม้ (boardwalk) ชุดแรกสร้างในปี 1992 เพื่อพาผู้ชมเข้าไปในป่าชายเลนและป่าพรุ ต่อมาในปี 2015 NCF และรัฐบาลรัฐลากอส (ผ่านกระทรวงวัฒนธรรมและการท่องเที่ยว) ร่วมกันสร้างทางเดินยอดไม้ (canopy walkway) ยาว 401 เมตร กว้าง 0.6 เมตร สูงราว 22.5 เมตรเหนือพื้นป่า พร้อม 'สวนครอบครัว' (Family Park) เพื่อดึงนักท่องเที่ยวภายในประเทศ ผู้ว่าการรัฐลากอสในขณะนั้นระบุว่าเป็นทางเดินยอดไม้ที่ยาวที่สุดในแอฟริกาและยาวเป็นอันดับสองของโลก\n\nผังพื้นที่แบ่งตามระดับการรบกวน: ส่วนหน้าใกล้ถนนเป็นทางเข้า อาคารต้อนรับทรงกรวย ห้องสมุด ศูนย์อนุรักษ์และหอประชุม ถัดไปเป็นสวนครอบครัวซึ่งกันพื้นที่ไว้ราว 30 เฮกตาร์ มีบ่อปลาคาร์ปและปลานิล ศาลา ลานบาร์บีคิว ลานเกม และเครื่องเล่นเด็ก ส่วนลึกเข้าไปเป็นเขตป่าที่เข้าถึงได้เฉพาะทางเดินธรรมชาติราว 1.8 กิโลเมตร ทางเดินไม้ยกระดับ หอดูนก จุดชมพรุ และบ้านต้นไม้สูงราว 21–25 เมตร ทางเดินยอดไม้ถูกออกแบบเป็นสะพานแขวนตาข่ายเชือกต่อกันเป็นช่วง ๆ ระหว่างหอเหล็ก ทำให้ผู้มาเยือนสัมผัสชั้นของป่าได้ครบทั้งพื้นป่า ชั้นไม้พุ่ม เรือนยอด และไม้โผล่เรือนยอด\n\nระบบนิเวศที่อนุรักษ์ประกอบด้วยป่าพรุ ป่าทุติยภูมิ ป่าชายเลน และทุ่งหญ้าสะวันนา เป็นที่อยู่ของลิงโมนา (Mona monkey) จระเข้ ตะกวด งู กวางบุชบัค ดุยเกอร์ เต่า และนกอย่างน้อย 49 ชนิดตามการสำรวจของชมรมดูนกเลกกี งานสำรวจพรรณไม้พบไม้ยืนต้น 26 ชนิดจาก 18 วงศ์ในแปลงตัวอย่าง วัสดุของโครงสร้างผู้ชมเน้นไม้และเหล็กน้ำหนักเบาที่ยกพ้นพื้นชุ่มน้ำ ส่วนอาคารบริการใช้หลังคาทรงกรวยและศาลาหลังคาจากที่กลมกลืนกับภูมิทัศน์\n\nงานวิจัยหลายชิ้นใช้ LCC เป็นกรณีศึกษาด้านนิเวศท่องเที่ยว: การสำรวจผู้มาเยือน 200 คนพบว่าทางเดินยอดไม้และกิจกรรมเกมเป็นแรงดึงดูดหลัก และผู้มาเยือนส่วนใหญ่พึงพอใจและตั้งใจกลับมาอีก ป้ายสื่อความหมายมีผลต่อการปฏิบัติตามกฎของผู้ชมอย่างมีนัยสำคัญ ขณะเดียวกันการลาดตระเวนปี 2020 พบว่าจำนวนกระรอกและกวางบุชบัคลดลงเมื่อเทียบกับบันทึกปี 2010 และสื่อในปี 2026 รายงานว่าการถมทรายของโครงการที่อยู่อาศัยรอบข้างเปลี่ยนทิศทางการไหลของน้ำ ทำให้น้ำท่วมขังภายในศูนย์ฯ สร้างความเสียหายแก่สิ่งอำนวยความสะดวกและต้นไม้ สะท้อนว่าพื้นที่อนุรักษ์ในเมืองต้องได้รับการคุ้มครองระดับลุ่มน้ำ ไม่ใช่เพียงในขอบเขตรั้ว",
+  "design_strategies": [
+   "คงสภาพป่าพรุและพื้นที่ชุ่มน้ำเดิมไว้ แล้วใช้โครงสร้างยกระดับน้ำหนักเบา (ทางเดินไม้ ทางเดินยอดไม้ หอดูนก) เป็นตัวกลางให้คนเข้าถึง",
+   "แบ่งเขตตามระดับการรบกวน: อาคารบริการและสวนครอบครัวอยู่ด้านหน้า เขตป่าลึกเข้าถึงได้เฉพาะทางเดินธรรมชาติ",
+   "ทางเดินยอดไม้แบบสะพานแขวนระหว่างหอเหล็ก พาผู้ชมผ่านชั้นป่าครบตั้งแต่พื้นป่าถึงเรือนยอด เป็นจุดดึงดูดหลักที่สร้างรายได้ให้การอนุรักษ์",
+   "ใช้สวนครอบครัว (สระปลา ศาลา ลานเกม เครื่องเล่น) เป็นพื้นที่นันทนาการกันชนที่รองรับผู้มาเยือนจำนวนมากโดยไม่ต้องเข้าเขตป่า",
+   "ผสานการศึกษาสิ่งแวดล้อม (ห้องสมุด ศูนย์อนุรักษ์ ป้ายสื่อความหมาย) เข้ากับเส้นทางเดิน",
+   "ความร่วมมือรัฐ–เอกชน–มูลนิธิ: ภาคเอกชนให้งบดำเนินงาน รัฐลงทุนสิ่งอำนวยความสะดวกท่องเที่ยว มูลนิธิบริหารการอนุรักษ์"
+  ],
+  "lessons_th": [
+   "ผืนป่าพรุหรือป่าชายเลนที่เหลืออยู่ในเขตเมืองของไทย (เช่น ชายฝั่งบางขุนเทียน สมุทรปราการ) สามารถเปิดเป็นแหล่งเรียนรู้ได้ด้วยทางเดินยกระดับ โดยไม่ต้องถมหรือปรับเป็นสวนสนาม",
+   "ทางเดินยอดไม้หรือหอชมเป็น 'จุดขาย' ที่ช่วยสร้างรายได้และความสนใจ แต่ควรวางไว้ในส่วนที่ระบบนิเวศรับแรงกดดันได้ และควบคุมจำนวนคนต่อช่วง",
+   "แบ่งโซนนันทนาการเข้มข้นไว้ด้านหน้าเป็นกันชน ช่วยลดแรงกดดันต่อแกนกลางที่อนุรักษ์",
+   "พื้นที่อนุรักษ์ในเมืองต้องคุ้มครองระบบน้ำโดยรอบด้วย การถมที่ของโครงการข้างเคียงอาจทำให้น้ำท่วมขังและทำลายป่าที่อนุรักษ์ไว้ — ควรผูกกับผังเมืองและการควบคุมการถมดิน"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3.533469,
+       6.441766
+      ],
+      [
+       3.533756,
+       6.439716
+      ],
+      [
+       3.533727,
+       6.438345
+      ],
+      [
+       3.533648,
+       6.438117
+      ],
+      [
+       3.533542,
+       6.431451
+      ],
+      [
+       3.533602,
+       6.429334
+      ],
+      [
+       3.537075,
+       6.429045
+      ],
+      [
+       3.537437,
+       6.434299
+      ],
+      [
+       3.537855,
+       6.443421
+      ],
+      [
+       3.533469,
+       6.441766
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/312105197"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Lekki_Conservation_Center_-_2024.jpg/1280px-Lekki_Conservation_Center_-_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ภาพมุมสูงทางเดินยอดไม้ (canopy walkway) ยาว 401 เมตร ที่ลัดเลาะเหนือเรือนยอดป่า โดยมีหอเหล็กเป็นจุดพักและรับแรงเป็นระยะ",
+    "credit": "Isaacayodele32 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lekki_Conservation_Center_-_2024.jpg",
+    "year": "2024"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lekki_Conservation_Center%2C_Canopy_walk.jpg/1280px-Lekki_Conservation_Center%2C_Canopy_walk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ทางเดินแขวนตาข่ายเชือกบนยอดไม้ ช่วงที่ทอดไปยังหอเหล็กถัดไป ยกสูงเหนือพื้นป่าราว 22 เมตร",
+    "credit": "Turizimpressions (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lekki_Conservation_Center,_Canopy_walk.jpg",
+    "year": "2017"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/LEKKI_CONSERVATION_CENTRE_%28LCC%29_10.jpg/1280px-LEKKI_CONSERVATION_CENTRE_%28LCC%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "มุมมองจากหอพักบนทางเดินยอดไม้ มองเห็นสะพานแขวนทอดยาวเหนือเรือนยอดปาล์มและป่าพรุ",
+    "credit": "Ashinze (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:LEKKI_CONSERVATION_CENTRE_(LCC)_10.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lekki_conservation_center.jpg/1280px-Lekki_conservation_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "พื้นทางเดินแคบที่ขนาบด้วยตาข่ายนิรภัยทั้งสองข้าง ทอดผ่านเรือนยอดไม้ของป่าพรุ",
+    "credit": "Teemah 24 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lekki_conservation_center.jpg",
+    "year": "2017"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/LEKKI_CONSERVATION_CENTRE_%28LCC%29_09.jpg/1280px-LEKKI_CONSERVATION_CENTRE_%28LCC%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ช่วงต้นของทางเดินยอดไม้ที่ยึดกับโครงเหล็กสามขา ก่อนไต่ระดับขึ้นสู่เรือนยอดป่า",
+    "credit": "Ashinze (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:LEKKI_CONSERVATION_CENTRE_(LCC)_09.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/LEKKI_CONSERVATION_CENTRE_%28LCC%29_07.jpg/1280px-LEKKI_CONSERVATION_CENTRE_%28LCC%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ทางเดินแขวนช่วงระดับต่ำที่เริ่มจากพื้นป่า ผู้มาเยือนค่อย ๆ ไต่ระดับจากชั้นไม้พุ่มขึ้นสู่เรือนยอด",
+    "credit": "Ashinze (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:LEKKI_CONSERVATION_CENTRE_(LCC)_07.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Forest_Canopy_walkway.jpg/1280px-Forest_Canopy_walkway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ภาพมุมสูงผืนป่าและพื้นที่ชุ่มน้ำของศูนย์ฯ ที่เหลือเป็นหย่อมสีเขียวท่ามกลางการขยายตัวของเมืองบนคาบสมุทรเลกกี",
+    "credit": "Juganutt (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Forest_Canopy_walkway.jpg",
+    "year": "2024"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Lekki_Conservation_Center_11-20-2024.jpg/1280px-Lekki_Conservation_Center_11-20-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ภาพมุมสูงส่วนลานพักผ่อนครอบครัว (Family Park) ที่มีทางเดินกรวด ศาลาหลังคาจาก สนามหญ้า และสระน้ำแทรกอยู่ในแนวไม้",
+    "credit": "Isaacayodele32 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lekki_Conservation_Center_11-20-2024.jpg",
+    "year": "2024"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Play_area_of_Lekki_Conservation_Center.jpg/1280px-Play_area_of_Lekki_Conservation_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "มุมสูงของสวนครอบครัวและลานเล่น ทางเดินโค้งเชื่อมศาลาและสระปลา ล้อมด้วยป่าทุติยภูมิ",
+    "credit": "Juganutt (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Play_area_of_Lekki_Conservation_Center.jpg",
+    "year": "2024"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/LEKKI_CONSERVATION_CENTRE_%28LCC%29_04.jpg/1280px-LEKKI_CONSERVATION_CENTRE_%28LCC%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ทางเดินไม้ยกระดับ (boardwalk) ลัดเลาะผ่านป่าพรุที่มีต้นไม้สูงโปร่ง เปิดให้เดินชมระบบนิเวศโดยไม่รบกวนพื้นดินชุ่มน้ำ",
+    "credit": "Ashinze (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:LEKKI_CONSERVATION_CENTRE_(LCC)_04.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Swamp%2C_Lekki_conservation_center.jpg/1280px-Swamp%2C_Lekki_conservation_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ป่าพรุน้ำจืดภายในศูนย์ฯ ปาล์มและไม้ชั้นล่างหนาแน่น เป็นแหล่งที่อยู่ของสัตว์ป่าที่เหลืออยู่ในลากอส",
+    "credit": "Turizimpressions (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Swamp,_Lekki_conservation_center.jpg",
+    "year": "2017"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Lekki_Conservation_Centre_Access_Canaopy_Walkway.jpg/1280px-Lekki_Conservation_Centre_Access_Canaopy_Walkway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ทางเดินไม้ยกระดับนำไปสู่จุดขึ้นทางเดินยอดไม้ พร้อมป้ายบอกทางในป่า",
+    "credit": "Liesel81 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lekki_Conservation_Centre_Access_Canaopy_Walkway.jpg",
+    "year": "2019"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/LEKKI_CONSERVATION_CENTRE_%28LCC%29_02.jpg/1280px-LEKKI_CONSERVATION_CENTRE_%28LCC%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "อาคารต้อนรับทรงกรวยหลังคาไม้ บริเวณทางเข้าศูนย์ฯ ล้อมด้วยไม้ประดับและทางเดินปูบล็อก",
+    "credit": "Ashinze (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:LEKKI_CONSERVATION_CENTRE_(LCC)_02.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/LEKKI_CONSERVATION_CENTRE_LAGOS%2C_NIGERIA_%28LCC%29_20.jpg/1280px-LEKKI_CONSERVATION_CENTRE_LAGOS%2C_NIGERIA_%28LCC%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "อาคารศูนย์อนุรักษ์และสำนักงานยกพื้นริมสนามหญ้า เชื่อมด้วยทางลาดและทางเดินปูแผ่นหิน",
+    "credit": "Ashinze (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:LEKKI_CONSERVATION_CENTRE_LAGOS,_NIGERIA_(LCC)_20.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/LEKKI_CONSERVATION_CENTRE_LAGOS%2C_NIGERIA_%28LCC%29_11.jpg/1280px-LEKKI_CONSERVATION_CENTRE_LAGOS%2C_NIGERIA_%28LCC%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ลานหมากรุกยักษ์ในสวนครอบครัว ใต้ร่มไม้และศาลาหลังคาจาก เป็นพื้นที่กิจกรรมสำหรับครอบครัวและกลุ่มนักเรียน",
+    "credit": "Ashinze (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:LEKKI_CONSERVATION_CENTRE_LAGOS,_NIGERIA_(LCC)_11.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/LEKKI_CONSERVATION_CENTRE_LAGOS%2C_NIGERIA_%28LCC%29_12.jpg/1280px-LEKKI_CONSERVATION_CENTRE_LAGOS%2C_NIGERIA_%28LCC%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "สระน้ำในสวนครอบครัว ผู้มาเยือนยืนชมริมขอบสระ มีศาลาพักผ่อนเรียงรายรอบสระ",
+    "credit": "Ashinze (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:LEKKI_CONSERVATION_CENTRE_LAGOS,_NIGERIA_(LCC)_12.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Koi_Pond_at_LEKKI_CONSERVATION_CENTRE_LAGOS%2C_NIGERIA_%28LCC%29_15.jpg/1280px-Koi_Pond_at_LEKKI_CONSERVATION_CENTRE_LAGOS%2C_NIGERIA_%28LCC%29_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "สระปลาคาร์ปที่มีขอบโค้งและแปลงไม้ประดับ ล้อมด้วยแนวไม้เขียวครึ้มและศาลาหลังคาจาก",
+    "credit": "Ashinze (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Koi_Pond_at_LEKKI_CONSERVATION_CENTRE_LAGOS,_NIGERIA_(LCC)_15.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/LEKKI_CONSERVATION_CENTRE_LAGOS%2C_NIGERIA_%28LCC%29_04.jpg/1280px-LEKKI_CONSERVATION_CENTRE_LAGOS%2C_NIGERIA_%28LCC%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ลานหญ้ากว้างกึ่งสะวันนาพร้อมศาลาพักผ่อนและจุดปิกนิก ส่วนพื้นที่เปิดโล่งที่ตัดกับป่าทึบรอบนอก",
+    "credit": "Ashinze (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:LEKKI_CONSERVATION_CENTRE_LAGOS,_NIGERIA_(LCC)_04.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Lekki_Conservation_Center.jpg/1280px-Lekki_Conservation_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ศาลาหลังคาจากพร้อมม้านั่งกลางทุ่งหญ้า จุดพักร่มเงาในส่วนพื้นที่โล่งของศูนย์ฯ",
+    "credit": "Turizimpressions (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lekki_Conservation_Center.jpg",
+    "year": "2017"
+   }
+  ],
+  "research": [
+   {
+    "title": "Examining Motivation and Perception of Visitors at Lekki Conservation Centre (LCC) in Nigeria",
+    "authors": "Folusade C. Arowosafe, Olalekan A. Tunde-Ajayi, Bola D. Ojo",
+    "year": 2020,
+    "journal": "European Scientific Journal, ESJ",
+    "url": "https://doi.org/10.19044/esj.2020.v16n29p192",
+    "note_th": "สำรวจผู้มาเยือน 200 คน พบว่าทางเดินยอดไม้และเกมเป็นแรงดึงดูด (pull) ส่วนการผจญภัย ชมทิวทัศน์ และการพักผ่อนเป็นแรงจูงใจ (push) ผู้มาเยือนพึงพอใจและตั้งใจกลับมาอีก"
+   },
+   {
+    "title": "Effectiveness of Interpretative Signs on Visitors’ Behaviour and Satisfaction at Lekki Conservation Center, Lagos State, Nigeria",
+    "authors": "Folusade Arowosafe, Festus Oni, Olalekan Tunde-Ajayi",
+    "year": 2023,
+    "journal": "Czech Journal of Tourism",
+    "url": "https://doi.org/10.2478/cjot-2023-0004",
+    "note_th": "ศึกษาป้ายสื่อความหมายในศูนย์ฯ พบความสัมพันธ์อย่างมีนัยสำคัญระหว่างการรับรู้ป้ายกับการปฏิบัติตามกฎ ความพึงพอใจ และความตั้งใจกลับมาเยือน"
+   },
+   {
+    "title": "Tourists' perception of ecotourism development in Lagos Nigeria: The case of Lekki Conservation Centre",
+    "authors": "Edwin Chigozie Nwokorie, Enekole Esther Adeniyi",
+    "year": 2021,
+    "journal": "Turizam",
+    "url": "https://doi.org/10.5937/turizam25-27414",
+    "note_th": "สำรวจนักท่องเที่ยว 300 คน พบว่าสิ่งอำนวยความสะดวกมีคุณภาพ แต่ประสบการณ์ที่รับรู้ยังต่ำกว่าศักยภาพ เสนอให้ปรับการจัดการและการตลาดของแหล่งท่องเที่ยว"
+   },
+   {
+    "title": "Assessment of Ecotourism Management of Lekki Conservation Centre, Lagos State Nigeria",
+    "authors": "J. O. Onihunwa, O. A. Akande, H. L. Mohammed, D. A. Joshua",
+    "year": 2023,
+    "journal": "Journal of Applied Sciences and Environmental Management",
+    "url": "https://doi.org/10.4314/jasem.v27i7.1",
+    "note_th": "ประเมินการจัดการนิเวศท่องเที่ยว พบผู้มาเยือนส่วนใหญ่มาครั้งแรก (68%) มากับครอบครัวและเพื่อน และระบุแหล่งดึงดูดด้านนิเวศท่องเที่ยว 8 ประเภทในศูนย์ฯ"
+   },
+   {
+    "title": "Wildlife status and ecotourism potentials of Lekki Conservation Centre, Lagos, Nigeria",
+    "authors": "Ojonugwa Ekpah",
+    "year": 2021,
+    "journal": "Journal of Sustainable Tourism and Entrepreneurship",
+    "url": "https://doi.org/10.35912/joste.v2i4.748",
+    "note_th": "ลาดตระเวนสำรวจสัตว์ป่าตลอดปี 2020 เทียบกับบันทึกปี 2010 พบความหลากหลายลดลง โดยเฉพาะกระรอกและกวางบุชบัค"
+   },
+   {
+    "title": "Tree species of Lekki Conservation Center, Lagos State, Nigeria",
+    "authors": "Erhenhi Aghariagbonse Harrison",
+    "year": 2019,
+    "journal": "International Journal of Biosciences (IJB)",
+    "url": "https://doi.org/10.12692/ijb/15.5.308-314",
+    "note_th": "สำรวจพรรณไม้ยืนต้นในศูนย์ฯ พบ 57 ต้น 26 ชนิด 18 วงศ์ พร้อมข้อมูลการใช้ประโยชน์ทางพฤกษศาสตร์พื้นบ้าน"
+   },
+   {
+    "title": "Management Effectiveness and Tourist Satisfaction in Private Protected Area; Lekki Conservation Centre (LCC) and Lekki Urban Forest and Animal Sanctuary Initiative (Lufasi), Lagos State",
+    "authors": "Haminat Abisola Adedoyin, Funmilola Ajani",
+    "year": 2021,
+    "journal": "International Journal of Hospitality and Tourism Studies",
+    "url": "https://doi.org/10.31559/ijhts2021.2.2.3",
+    "note_th": "ใช้วิธี RAPPAM ประเมินประสิทธิภาพการจัดการพื้นที่คุ้มครองเอกชนในเมือง เทียบ LCC กับ LUFASI พร้อมสำรวจความพึงพอใจนักท่องเที่ยว 113 คนที่ LCC"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia — Lekki Conservation Centre",
+    "url": "https://en.wikipedia.org/wiki/Lekki_Conservation_Centre"
+   },
+   {
+    "title": "Attractions Management — Nigerian government builds Africa's longest canopy walkway (2015)",
+    "url": "https://www.attractionsmanagement.com/attractions-news/Nigerian-government-builds-Africas-longest-canopy-walkway-in-effort-to-boost-tourism/315869"
+   },
+   {
+    "title": "ThisDay — With Lagos canopy walkway, you can do it (2017)",
+    "url": "https://www.thisdaylive.com/2017/01/07/with-lagos-canopy-walkway-you-can-do-it/"
+   },
+   {
+    "title": "Mongabay — Can public-private partnerships preserve the dwindling biodiversity of Lagos? (2016)",
+    "url": "https://news.mongabay.com/2016/07/can-public-private-partnerships-preserve-the-dwindling-biodiversity-of-lagos/"
+   },
+   {
+    "title": "Africanews — Lagos' Lekki Conservation Centre under threat from urban expansion (2026)",
+    "url": "https://www.africanews.com/2026/11/10/lagos-lekki-conservation-centre-under-threat-from-urban-expansion/"
+   },
+   {
+    "title": "OpenStreetMap — Lekki Conservation Center (way 312105197)",
+    "url": "https://www.openstreetmap.org/way/312105197"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W50",
+  "added_date": "2026-12-11"
+ },
+ {
+  "id": "parque-de-la-estacion-buenos-aires",
+  "name": "Parque de la Estación",
+  "name_local": "Parque de la Estación",
+  "designer": "Dirección General de Arquitectura, Subsecretaría de Proyectos, Ministerio de Desarrollo Urbano y Transporte – Gobierno de la Ciudad Autónoma de Buenos Aires (หัวหน้าโครงการ: Jerónimo S. Bedel, Mariano Clusellas, Pablo A. Ledo Koliesnik, Federico E. Marino และคณะ); กระบวนการออกแบบร่วมโดย Dirección General de Antropología Urbana",
+  "client": "Gobierno de la Ciudad Autónoma de Buenos Aires",
+  "city": "Buenos Aires (Balvanera)",
+  "country": "Argentina",
+  "lat": -34.60784,
+  "lng": -58.41311,
+  "year": "2019",
+  "area": "14,117 sq. m. (8.8 ไร่) — พื้นที่สาธารณะรวมสวนและโรงเก็บตามรัฐบาลเมือง (ArchDaily ระบุพื้นที่โครงการ 8,366 ตร.ม.)",
+  "area_sqm": 14117,
+  "categories": [
+   "derelict-land",
+   "public-parks",
+   "historic"
+  ],
+  "tags": [
+   "railway land reuse",
+   "adaptive reuse",
+   "participatory design",
+   "community activism",
+   "native planting",
+   "railway heritage",
+   "library",
+   "no fences",
+   "biodiversity",
+   "green space deficit"
+  ],
+  "awards": [],
+  "wikipedia": "es:Parque de la Estación",
+  "summary_th": "สวนสาธารณะบนที่ดินรกร้างของลานรถไฟสถานี Once (สาย Sarmiento) ในย่าน Balvanera บัวโนสไอเรส ที่เกิดจากการเรียกร้องของชาวบ้านต่อเนื่องราว 16–18 ปี ผสานสวนพืชพื้นถิ่นไร้รั้วกับการแปลงโรงเก็บสินค้ารถไฟอิฐยาว 205 เมตรเป็นห้องสมุด โรงยิม และศูนย์ชุมชน",
+  "description_th": "เขต Comuna 3 (Balvanera, San Cristóbal) และ Comuna 5 (Almagro, Boedo) ของบัวโนสไอเรสมีพื้นที่สีเขียวเพียงราว 0.4 และ 0.2 ตร.ม./คน ต่ำที่สุดแห่งหนึ่งของเมือง (ค่าเฉลี่ยเมืองราว 6 ตร.ม./คน) ขณะที่ข้างสถานีปลายทาง Once de Septiembre ของรถไฟสาย Sarmiento มีที่ดินปฏิบัติการรถไฟถูกทิ้งร้าง ล้อมด้วยกำแพงกันดินสูงถึง 3 ม. ตั้งแต่ปี 2000 กลุ่มชาวบ้าน (Asociación Vecinal Almagro-Once-Abasto และ Vecinos X el Parque) เรียกร้องให้เปลี่ยนที่ดินนี้เป็นสวน ปี 2004 พวกเขายึดแปลงข้างเคียงมาทำเป็น \"Plaza del Mientras Tanto\" (ปัจจุบันคือ Plaza Julio César Fumarola) ปี 2005 ผลักดันการเปลี่ยนผังสีเป็นเขตสวน (UP) และในปี 2016 สภาเมืองผ่านกฎหมายเลข 5734 สร้าง Parque de la Estación ด้วยเสียงเอกฉันท์\n\nแนวคิดหลักคือการออกแบบและบริหารแบบมีส่วนร่วม ใช้พืชพื้นถิ่นริโอเดลาปลาตา และยอมรับโรงเก็บรถไฟศตวรรษที่ 19 เป็นมรดกวัฒนธรรม ในปี 2016 สำนักมานุษยวิทยาเมือง (Dirección General de Antropología Urbana) ทำแบบสอบถาม 151 ชุด พบว่า 92% เห็นว่าการมีพื้นที่สีเขียวใกล้บ้านสำคัญ และ 77% ต้องการให้ปรับปรุงสวนในย่าน จากนั้นจัดเวทีวินิจฉัยร่วมและเวทีร่วมคิดแบบ (co-ideación) กับชาวบ้าน ข้อเรียกร้องหลักที่ถูกนำไปออกแบบ ได้แก่ เพิ่มพื้นที่สีเขียวให้มากที่สุด ขจัดกำแพงและที่ว่างร้าง ไม่ล้อมรั้วสวน เก็บโรงเก็บและซุ้มประตูเดิม และมีกิจกรรมทั้งกีฬาและวัฒนธรรม\n\nผังแบ่งเป็นสองระยะ ระยะแรก (เปิดปี 2018) เป็นสวนสาธารณะ 4,275 ตร.ม. ประกอบด้วยลานกีฬา ลานเด็กเล่น อัฒจันทร์หญ้า และพื้นที่พักผ่อนปลูกพืชพื้นถิ่นทั้งหมด โดยรื้อกำแพงกันดินตามถนน Perón และ Anchorena แล้วปรับดินเป็นภูมิประเทศลาดแบบตลิ่ง (barranca) เพื่อเปิดมุมมองและทางเข้าจากทุกด้าน เชื่อมต่อกับ Plaza Fumarola ฝั่งตรงข้าม ระยะที่สอง (เปิด 16 มิ.ย. 2019) แปลงโรงเก็บสินค้ายาว 205 ม. กว้าง 17 ม. (3,480 ตร.ม. ในร่ม + 1,832 ตร.ม. กึ่งกลางแจ้ง) พร้อมพื้นที่สีเขียวข้างเคียงอีก 3,523 ตร.ม. ภายในเปิดลานโล่งสองแห่งแบ่งอาคารเป็นสามส่วน ได้แก่ ห้องสมุด 700 ตร.ม. พร้อมสำนักงานผู้ตรวจการสิทธิเด็ก โรงยิม 915 ตร.ม. สำหรับโรงเรียนรัฐ และโถงอเนกประสงค์ราว 700 ตร.ม. ส่วนผนังจั่วสองด้านของโรงเก็บอีกหลังที่รื้อไปแล้วและซุ้มประตูทางเข้าเดิม (เปลี่ยนป้ายจาก \"ห้ามผ่าน\" เป็น \"Parque de la Estación\") ถูกเก็บไว้เป็นองค์ประกอบของสวน\n\nงานภูมิทัศน์ใช้พืช 55 ชนิด ซึ่ง 95% เป็นพืชพื้นถิ่นจากสามนิเวศภูมิภาค (Pampeana, Paranaense และ Espinal) ปลูกต้นไม้ใหม่ 53 ต้น แปลงไม้พุ่ม ไม้ล้มลุก หญ้า และไม้เลื้อยผสม 43 ชนิด ออกแบบเพื่อดึงดูดผีเสื้อและนก ใช้ระบบรดน้ำอัตโนมัติเฉพาะสนามหญ้า ส่วนแปลงพืชพื้นถิ่นใช้วาล์วต่อสายยางรดน้ำเฉพาะช่วงปลูกและหน้าร้อน มีเรือนเพาะชำ 85 ตร.ม. สำหรับการศึกษาสิ่งแวดล้อมด้านพืชพื้นถิ่น เฟอร์นิเจอร์ออกแบบเฉพาะจากไม้หมอนรถไฟ quebracho และเหล็กเพื่อสื่อถึงอดีตของพื้นที่ ไฟ LED ติดตั้งสองระดับความสูง (5 และ 7 ม.) เพื่อส่งเสริมการใช้งานกลางคืนแทนการล้อมรั้ว ส่วนอาคารคงอิฐเปลือย โครงถักเหล็ก และกระเบื้องฝรั่งเศสเดิม เพิ่มผนังกระจกและกล่องกิจกรรมเบาที่แยกจากเปลือกอาคาร\n\nโครงการรวมเพิ่มพื้นที่สาธารณะและสีเขียว 14,117 ตร.ม. (พื้นที่สีเขียวราว 8,085 ตร.ม. ตามแบบ) ในย่านที่ขาดแคลนที่สุดของเมือง กฎหมาย 5734 กำหนดให้มี \"โต๊ะทำงานและฉันทามติ\" (Mesa de Trabajo y Consenso) เป็นเวทีเปิดร่วมจัดทำแผนบริหารสวนกับชาวบ้านและคอมมูนา งานวิจัยของ FADU-UBA (2021) บันทึกว่าไม่กี่วันหลังเปิดก็พบผีเสื้อท้องถิ่น และชาวบ้านจัดกิจกรรมปลูกต้นไม้ เก็บเมล็ด และเวิร์กช็อปวัฒนธรรมอย่างต่อเนื่อง แต่ก็ชี้ปัญหาการดูแลรักษาของรัฐ (การรดน้ำไม่เพียงพอ อุปกรณ์เครื่องเล่นชำรุดและถูกรื้อ) ซึ่งชาวบ้านต้องจัดวันอาสาดูแลพืชเอง โครงการยังได้รับการยกย่องด้านนวัตกรรมกระบวนการออกแบบร่วมจากสำนักงานความร่วมมือระหว่างประเทศของชิลี (AGCI)",
+  "design_strategies": [
+   "เปลี่ยนที่ดินปฏิบัติการรถไฟรกร้างเป็นสวน โดยรื้อกำแพงกันดินสูง 3 ม. และปรับดินเป็นตลิ่งลาดเพื่อเปิดทางเข้าและมุมมองจากทุกด้าน",
+   "ออกแบบร่วมกับชาวบ้าน: สำรวจทางมานุษยวิทยา (151 แบบสอบถาม) → เวทีวินิจฉัย → เวทีร่วมคิดแบบ แล้วกรองข้อเสนอตามความเป็นไปได้ทางเทคนิคและงบประมาณ",
+   "สวนไร้รั้ว ใช้แสงไฟสองระดับและกิจกรรมกลางคืนสร้างการเฝ้าดูทางสังคมแทนการล้อมรั้ว",
+   "ใช้พืชพื้นถิ่น 95% จากสามนิเวศภูมิภาค แปลงผสมเพื่อดึงดูดผีเสื้อและนก และแยกระบบรดน้ำตามชนิดพืช",
+   "นำมรดกรถไฟกลับมาใช้: แปลงโรงเก็บเป็นห้องสมุด–โรงยิม–ศูนย์ชุมชน เก็บผนังจั่ว ซุ้มประตู และใช้ไม้หมอนรถไฟทำเฟอร์นิเจอร์",
+   "บรรจุกลไกบริหารร่วม (Mesa de Trabajo y Consenso) ไว้ในกฎหมายจัดตั้งสวน"
+  ],
+  "lessons_th": [
+   "ที่ดินการรถไฟแห่งประเทศไทยที่ถูกทิ้งร้างข้างสถานีในเมือง (เช่น ย่านมักกะสันหรือสถานีภูมิภาค) สามารถเริ่มจากสวนขนาดเล็กระยะแรกแล้วค่อยแปลงโกดังเดิมเป็นห้องสมุด/ศูนย์ชุมชนในระยะถัดไป",
+   "กระบวนการมีส่วนร่วมที่มีขั้นตอนชัด (สำรวจ–วินิจฉัย–ร่วมคิดแบบ) และกลไกบริหารร่วมที่มีผลทางกฎหมาย ช่วยให้ชุมชนเป็นเจ้าของสวนในระยะยาว",
+   "การเลือกพืชพื้นถิ่นลดภาระดูแล แต่ต้องวางงบรดน้ำและบำรุงรักษาช่วงตั้งตัวให้ชัด ไม่เช่นนั้นภาระจะตกอยู่กับอาสาสมัครชุมชน",
+   "สวนไร้รั้วที่ใช้แสงสว่างและกิจกรรมหลากหลายช่วงเวลา เป็นทางเลือกด้านความปลอดภัยที่เปิดกว้างกว่าการล้อมรั้วปิดสวนสาธารณะตอนกลางคืน"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -58.414325,
+       -34.608118
+      ],
+      [
+       -58.41431,
+       -34.608316
+      ],
+      [
+       -58.411957,
+       -34.608213
+      ],
+      [
+       -58.411911,
+       -34.607942
+      ],
+      [
+       -58.413757,
+       -34.607471
+      ],
+      [
+       -58.413875,
+       -34.607513
+      ],
+      [
+       -58.414013,
+       -34.607972
+      ],
+      [
+       -58.414325,
+       -34.608118
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/596235607"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/0f7d/284d/d1f9/1300/0033/large_jpg/08_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568083810",
+    "type": "photo",
+    "caption": "ทางเดินคอนกรีตและสนามหญ้าเลียบโรงเก็บสินค้ารถไฟอิฐยาว 205 ม. ซ้ายมือคือโครงเหล็กของผนังจั่วโรงเก็บที่รื้อแล้ว ซึ่งเก็บไว้เป็นซุ้มทางเข้า",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/0faf/284d/d149/dd00/007e/large_jpg/09_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568083853",
+    "type": "photo",
+    "caption": "ลานหญ้าและที่นั่งบนแนวชานชาลาขนถ่ายสินค้าเดิมหน้าโรงเก็บ ผู้คนนั่งพักใต้เสาไฟสูง",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/0f2a/284d/d149/dd00/007a/large_jpg/06_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568083727",
+    "type": "photo",
+    "caption": "ขอบสวนด้านถนน: แปลงพืชพื้นถิ่นริโอเดลาปลาตาและต้นไม้ใหญ่เดิม ไม่มีรั้วกั้นตามที่ชาวบ้านเรียกร้อง",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/0e7b/284d/d1f9/1300/002e/large_jpg/01_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568083559",
+    "type": "photo",
+    "caption": "ภาพมุมสูง: สวนรูปสามเหลี่ยมระหว่างแนวถนนกับรางรถไฟสาย Sarmiento โรงเก็บสินค้ายาวขนานกับราง และร่องรอยผังโรงเก็บที่รื้อแล้วกลายเป็นสนามหญ้า",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/0e9e/284d/d149/dd00/0076/large_jpg/02_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568083596",
+    "type": "photo",
+    "caption": "ภาพมุมสูงในบริบทเมือง: โรงเก็บและสวนแทรกตัวอยู่ระหว่างย่านอาคารหนาแน่นของ Balvanera–Almagro กับลานรางสถานี Once",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/0f48/284d/d1f9/1300/0032/large_jpg/07_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568083760",
+    "type": "photo",
+    "caption": "มองจากถนน: ซุ้มประตูอิฐเดิมของลานรถไฟ แปลงพืชพื้นถิ่น และผนังจั่วโรงเก็บอิฐศตวรรษที่ 19",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/0ed8/284d/d149/dd00/0078/large_jpg/04_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568083643",
+    "type": "photo",
+    "caption": "ผนังจั่วโรงเก็บด้านถนน Gallo กับทางจักรยานและทางเท้าที่ปรับปรุงใหม่ ต่อเนื่องกับสนามหญ้าลาดเอียง",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Parque_de_la_Estacion_%28inauguraci%C3%B3n%29_%2814%29.jpg/1280px-Parque_de_la_Estacion_%28inauguraci%C3%B3n%29_%2814%29.jpg",
+    "type": "photo",
+    "caption": "ลานเด็กเล่นช่วงเปิดระยะแรก (ก.ย. 2018): เนินยางสีส้ม แทรมโพลีนฝังพื้น เครื่องเล่นเหล็กเขียว และโต๊ะไม้หมอนรถไฟ ฉากหลังคือผนังจั่วอิฐที่เก็บไว้",
+    "credit": "Ministerio de Desarrollo Urbano y Transporte, Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Parque_de_la_Estacion_(inauguraci%C3%B3n)_(14).jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Parque_de_la_Estacion_%28inauguraci%C3%B3n%29_%2816%29.jpg/1280px-Parque_de_la_Estacion_%28inauguraci%C3%B3n%29_%2816%29.jpg",
+    "type": "photo",
+    "caption": "เนินดินหุ้มพื้นยางพร้อมสไลเดอร์และแทรมโพลีน ออกแบบให้เด็กปีนเล่นอย่างปลอดภัยแทนบันไดสูง",
+    "credit": "Ministerio de Desarrollo Urbano y Transporte, Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Parque_de_la_Estacion_(inauguraci%C3%B3n)_(16).jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Parque_de_la_Estacion_%28inauguraci%C3%B3n%29_%2812%29.jpg/1280px-Parque_de_la_Estacion_%28inauguraci%C3%B3n%29_%2812%29.jpg",
+    "type": "photo",
+    "caption": "ชุดโต๊ะและเก้าอี้จากไม้หมอนรถไฟ (quebracho) วางบนบล็อกหญ้า ล้อมด้วยเนินหญ้าแบบภูมิประเทศ",
+    "credit": "Ministerio de Desarrollo Urbano y Transporte, Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Parque_de_la_Estacion_(inauguraci%C3%B3n)_(12).jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Parque_de_la_Estacion_%28inauguraci%C3%B3n%29_%2821%29.jpg/1280px-Parque_de_la_Estacion_%28inauguraci%C3%B3n%29_%2821%29.jpg",
+    "type": "photo",
+    "caption": "สนามหญ้าตัดแนวด้วยขั้นบันไดไม้หมอนรถไฟ หน้าผนังจั่วอิฐสองหลังของโรงเก็บที่รื้อแล้ว ซึ่งอนุรักษ์ไว้เป็นฉากของสวน",
+    "credit": "Ministerio de Desarrollo Urbano y Transporte, Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Parque_de_la_Estacion_(inauguraci%C3%B3n)_(21).jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Parque_de_la_Estacion_%28inauguraci%C3%B3n%29_%2806%29.jpg/1280px-Parque_de_la_Estacion_%28inauguraci%C3%B3n%29_%2806%29.jpg",
+    "type": "photo",
+    "caption": "ลานกีฬาอเนกประสงค์: โต๊ะปิงปองคอนกรีต ห่วงบาสหลายระดับความสูง และผนังปีนป่าย ใต้โครงเหล็กเดิมของโรงเก็บ",
+    "credit": "Ministerio de Desarrollo Urbano y Transporte, Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Parque_de_la_Estacion_(inauguraci%C3%B3n)_(06).jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Parque_de_la_Estacion_%28inauguraci%C3%B3n%29_%2820%29.jpg/1280px-Parque_de_la_Estacion_%28inauguraci%C3%B3n%29_%2820%29.jpg",
+    "type": "photo",
+    "caption": "ทางเดินเลียบกำแพงอิฐเดิมของลานรถไฟ แนวเสาไฟสูง 5–7 ม. เพื่อให้ใช้สวนได้ในเวลากลางคืน",
+    "credit": "Ministerio de Desarrollo Urbano y Transporte, Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Parque_de_la_Estacion_(inauguraci%C3%B3n)_(20).jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/0fd0/284d/d1f9/1300/0034/large_jpg/10_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568083894",
+    "type": "photo",
+    "caption": "ลานโล่งภายในโรงเก็บ (patio) หนึ่งในสองแห่งที่เปิดหลังคาออก ปลูกพืชพื้นถิ่นและใช้ผนังกระจกแบ่งอาคารเป็นสามส่วน",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/0ff2/284d/d149/dd00/007f/large_jpg/11_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568083925",
+    "type": "photo",
+    "caption": "ผนังกระจกใหม่รอบลานโล่งภายในโรงเก็บ ให้แสงธรรมชาติเข้าสู่พื้นที่ใช้งานโดยไม่แตะต้องผนังอิฐเดิม",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/11f7/284d/d1f9/1300/003c/large_jpg/31_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568084444",
+    "type": "photo",
+    "caption": "ระเบียงกึ่งกลางแจ้งใต้ชายคาโรงเก็บด้านราง: ประตูไม้บานเลื่อนเดิมและพื้นชานชาลาขนถ่ายสินค้า",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/10b4/284d/d1f9/1300/0037/large_jpg/22_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568084106",
+    "type": "photo",
+    "caption": "ห้องสมุดในโรงเก็บ: โครงถักเหล็กและหลังคาไม้เดิมที่บูรณะ ชั้นหนังสือและโต๊ะทำงานร่วม",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/1027/284d/d149/dd00/0080/large_jpg/14_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568083972",
+    "type": "photo",
+    "caption": "มุมเด็กในห้องสมุด: ของเล่นและประติมากรรมสีสันใต้โครงหลังคาเหล็กเดิม",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/118b/284d/d1f9/1300/003a/large_jpg/28_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568084336",
+    "type": "photo",
+    "caption": "โถงอเนกประสงค์ในโรงเก็บ ชาวบ้านและเด็ก ๆ ใช้ทำกิจกรรม มองต่อไปยังลานโล่งกระจกและสวนด้านนอก",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/11cc/284d/d1f9/1300/003b/large_jpg/30_javier_agustin_rojas_parque_de_la_estacion_alta.jpg?1568084404",
+    "type": "photo",
+    "caption": "รายละเอียดวัสดุ: ประตูไม้และเหล็กเดิมในผนังอิฐโรงเก็บ เก็บร่องรอยการใช้งานของลานรถไฟไว้",
+    "credit": "Javier Agustín Rojas / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/0c76/284d/d1f9/1300/0024/large_jpg/04_00_PFO_PB.jpg?1568083056",
+    "type": "plan",
+    "caption": "ผังบริเวณชั้นล่าง: สวนรูปสามเหลี่ยม สนามหญ้า เนินดิน ลานกีฬา–เด็กเล่น และโรงเก็บยาวที่แบ่งด้วยลานโล่งสองแห่ง",
+    "credit": "Gobierno de la Ciudad Autónoma de Buenos Aires / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/0c6b/284d/d149/dd00/006a/large_jpg/03_PFO_EP_IMP.jpg?1568083041",
+    "type": "plan",
+    "caption": "ผังที่ตั้ง (implantación): ตำแหน่งสวนและโรงเก็บระหว่างโครงข่ายถนนกับลานรางสถานี Once",
+    "credit": "Gobierno de la Ciudad Autónoma de Buenos Aires / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/0d34/284d/d149/dd00/0070/large_jpg/11_PFO_AXONOMETR%C3%8DA.jpg?1568083245",
+    "type": "diagram",
+    "caption": "ภาพไอโซเมตริกแยกชั้น: หลังคากระเบื้องเดิม โครงถักเหล็ก กล่องกิจกรรมเบาที่แยกจากเปลือกอาคาร และลานโล่งปลูกต้นไม้",
+    "credit": "Gobierno de la Ciudad Autónoma de Buenos Aires / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d77/0d1c/284d/d1f9/1300/0029/large_jpg/09_PFO_CORTESLONG.jpg?1568083217",
+    "type": "section",
+    "caption": "รูปตัดตามยาวผ่านโรงเก็บและสวน แสดงแนวต้นไม้และระดับพื้นดินที่ปรับใหม่",
+    "credit": "Gobierno de la Ciudad Autónoma de Buenos Aires / ArchDaily",
+    "source": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   }
+  ],
+  "research": [
+   {
+    "title": "Políticas públicas, Construcción Colectiva y Capital Social. El caso del Parque de la Estación en Buenos Aires en clave feminista",
+    "authors": "Pablo Ledo, Anabella Roitman, Andrea Paladín, Jesica Aguirre, Paola Branzini, Hernán Lugea",
+    "year": "2021",
+    "journal": "ACTAS – Jornadas de Investigación, FADU-UBA (pp. 136–156)",
+    "url": "https://publicacionescientificas.fadu.uba.ar/index.php/actas/article/view/1859",
+    "note_th": "วิเคราะห์กระบวนการสร้างสวนแบบรวมหมู่ 18 ปี ขั้นตอนการออกแบบร่วม ผังโครงการ พืชพื้นถิ่น แสงสว่าง และปัญหาการบำรุงรักษาหลังเปิด ผ่านมุมมองผังเมืองแนวสตรีนิยม (ผู้เขียนหลักเป็นหนึ่งในหัวหน้าทีมออกแบบ)"
+   },
+   {
+    "title": "Una práctica de ciudadanía con responsabilidad social y ecológica: \"El Proyecto del Parque de la Estación y el Corredor Verde del Oeste\"",
+    "authors": "Margarita Robertazzi, Liliana Pérez Ferretti, Hebe Bancalari, Romina Jennifer Alves",
+    "year": "2012",
+    "journal": "IV Congreso Internacional de Investigación y Práctica Profesional en Psicología (UBA)",
+    "url": "http://www.aacademica.org/000-072/651.pdf",
+    "note_th": "กรณีศึกษาเชิงคุณภาพของขบวนการชาวบ้านที่ต่อสู้เพื่อ Parque de la Estación ในฐานะการต่อสู้เชิงพื้นที่และสิ่งแวดล้อม ก่อนการก่อสร้าง"
+   },
+   {
+    "title": "Políticas públicas y luchas territoriales",
+    "authors": "Margarita Robertazzi, Liliana Pérez Ferretti, Alfredo Claudio José Siedl",
+    "year": "2014",
+    "journal": "VI Congreso Internacional de Investigación y Práctica Profesional en Psicología (UBA)",
+    "url": "http://www.aacademica.org/000-035/524.pdf",
+    "note_th": "เปรียบเทียบกรณี Parque de la Estación กับลานรถไฟ Caballito ในแง่การต่อต้านของกลุ่มชาวบ้านและนโยบายสาธารณะต่อที่ดินรถไฟ"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ArchDaily — Station Park / City of Buenos Aires (2019)",
+    "url": "https://www.archdaily.com/924818/station-park-city-of-buenos-aires"
+   },
+   {
+    "title": "ArchDaily en Español — Parque de la Estación / Gobierno de la Ciudad Autónoma de Buenos Aires",
+    "url": "https://www.archdaily.com/es/924558/parque-de-la-estacion-gobierno-de-la-ciudad-autonoma-de-buenos-aires"
+   },
+   {
+    "title": "Buenos Aires Ciudad — El Parque de la Estación por dentro (9 ago 2019)",
+    "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/el-parque-de-la-estacion-por-dentro"
+   },
+   {
+    "title": "La Nación — Once: inauguraron el Parque de la Estación, con una biblioteca y un polideportivo",
+    "url": "https://www.lanacion.com.ar/sociedad/once-inauguraron-parque-estacion-biblioteca-polideportivo-nid2257996"
+   },
+   {
+    "title": "La Nación — Avanzan las obras del Parque de la Estación",
+    "url": "https://www.lanacion.com.ar/sociedad/proyecto-parque-de-la-estacion-recorrida-obras-nid2124890"
+   },
+   {
+    "title": "Letra P — La Legislatura aprobó la creación del Parque de la Estación (2016)",
+    "url": "https://www.letrap.com.ar/nota/2016-12-7-la-legislatura-aprobo-la-creacion-del-parque-de-la-estacion"
+   },
+   {
+    "title": "Wikipedia (es) — Parque de la Estación",
+    "url": "https://es.wikipedia.org/wiki/Parque_de_la_Estaci%C3%B3n"
+   },
+   {
+    "title": "Wikimedia Commons — Category:Parque de la Estación",
+    "url": "https://commons.wikimedia.org/wiki/Category:Parque_de_la_Estaci%C3%B3n"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W50",
+  "added_date": "2026-12-11"
+ },
+ {
+  "id": "metu-reforestation-ankara",
+  "name": "Re-Forestation Programme of METU (METU Forest)",
+  "name_local": "ODTÜ Ormanı — Orta Doğu Teknik Üniversitesi Ağaçlandırma Programı",
+  "designer": "METU Re-Forestation Directorate (Alattin Egemen) ร่วมกับกรมป่าไม้ตุรกี (Orman Genel Müdürlüğü) และสมาคมนักป่าไม้ตุรกี (Türkiye Ormancılar Derneği)",
+  "client": "Middle East Technical University (METU / ODTÜ)",
+  "city": "Ankara",
+  "country": "Turkey",
+  "lat": 39.8541,
+  "lng": 32.8001,
+  "year": "1961",
+  "area": "45 sq. km. (28,125 ไร่) — ที่ดินของมหาวิทยาลัยตาม AKDN; แผนจัดการป่า 1995–2014 ระบุพื้นที่รวม 41.9 ตร.กม. ซึ่งเป็นป่าราว 30.5 ตร.กม. (ราว 19,055 ไร่)",
+  "area_sqm": 45000000,
+  "categories": [
+   "forestry",
+   "school-grounds",
+   "green-belt"
+  ],
+  "tags": [
+   "afforestation",
+   "urban forest",
+   "university campus",
+   "steppe restoration",
+   "native species",
+   "erosion control",
+   "air pollution",
+   "volunteer planting",
+   "biodiversity",
+   "lake Eymir",
+   "Aga Khan Award"
+  ],
+  "awards": [
+   "Aga Khan Award for Architecture 1995",
+   "TEMA Foundation recognition 2003"
+  ],
+  "summary_th": "โครงการปลูกป่าบนเนินเขาทุ่งหญ้าสเตปป์ที่แห้งแล้งของวิทยาเขตมหาวิทยาลัยเทคนิคตะวันออกกลาง (ODTÜ) ชานกรุงอังการา เริ่มปี 1961 จนกลายเป็นป่าในเมืองที่มนุษย์สร้างขึ้นที่ใหญ่ที่สุดแห่งหนึ่งของตุรกี ปลูกไม้ไปแล้วราว 33 ล้านต้น และได้รับรางวัล Aga Khan Award for Architecture ปี 1995 ทั้งที่ไม่ใช่อาคาร",
+  "description_th": "เมื่อรัฐบาลตุรกีมอบที่ดินราว 4,500 เฮกตาร์ทางตะวันตกเฉียงใต้ของกรุงอังการาให้มหาวิทยาลัยเทคนิคตะวันออกกลาง (METU/ODTÜ) ที่ตั้งขึ้นในปี 1956 พื้นที่ส่วนใหญ่เป็นเนินเขาทุ่งหญ้าสเตปป์ที่โล่งเตียนจากการเลี้ยงสัตว์และการกัดเซาะมาหลายพันปี ขณะที่อังการาเองประสบปัญหามลพิษทางอากาศรุนแรง แผนที่จำแนกพื้นที่ปี 1995 ระบุว่าราว 75% ของที่ดินมหาวิทยาลัยต้องได้รับการปลูกพืชคลุมเพื่อป้องกันการกัดเซาะ การวางแผนปลูกป่าจึงเริ่มตั้งแต่ปี 1958 โดยอาศัยกฎหมายตุรกีที่ห้ามเวนคืนที่ดินป่าไม้ เป็นเครื่องมือกันไม่ให้เมืองขยายตัวรุกเข้ามา\n\nแนวคิดหลักคือใช้ 'ป่า' เป็นยุทธศาสตร์การวางผังเมืองแทนอาคาร: มหาวิทยาลัยลงนามความร่วมมือกับสมาคมนักป่าไม้ตุรกีในเดือนพฤษภาคม 1957 ทดลองปลูกในแปลง 180 เดคาร์ (18 เฮกตาร์) ในปี 1958 เมื่อได้ผลจึงร่วมกับกรมป่าไม้เปิด 'การระดมปลูกป่า' ในวันที่ 15 พฤศจิกายน 1960 และเริ่มปลูกจริงในปี 1961 อาจารย์ นักศึกษา ศิษย์เก่า และเจ้าหน้าที่ร่วมกันปลูกราวปีละหนึ่งล้านต้น จนการปลูกต้นไม้กลายเป็นส่วนหนึ่งของอัตลักษณ์และพิธีกรรมของมหาวิทยาลัย (เทศกาลปลูกต้นไม้ที่ทะเลสาบ Eymir เริ่มในปี 1963) คณะกรรมการรางวัล Aga Khan ปี 1995 ยกย่องว่าผลต่อชีวิตของคนในเมืองหลวงยิ่งใหญ่กว่าอาคารใด ๆ\n\nในเชิงผัง ป่าห่อหุ้มแกนวิทยาเขต (ผลจากการประกวดแบบสถาปัตยกรรมช่วงทศวรรษ 1960) ไว้ตรงกลาง แล้วแผ่ออกเป็นแนวกันชนสีเขียวขนาดใหญ่ระหว่างตัวเมืองอังการากับพื้นที่ชานเมือง ใกล้อาคารจะเป็นภูมิทัศน์ที่ออกแบบเป็นแนวถนนร่มไม้ ลาน และสวน ส่วนรอบนอกเป็นป่าปลูกขนาดใหญ่บนเนินเขา พื้นที่ทุ่งหญ้าสเตปป์บางส่วนถูกเก็บไว้ ทำให้เกิดภาพโมเสกของป่า ทุ่งหญ้า สวนผลไม้ และแหล่งน้ำ โดยมีทะเลสาบ Eymir ทางใต้เป็นส่วนสำคัญของระบบนิเวศ แผนจัดการป่าฉบับแรก (1995–2014) ระบุพื้นที่รวม 4,190.3 เฮกตาร์ เป็นป่า 3,048.8 เฮกตาร์ และพื้นที่โล่ง น้ำ อาคาร และเกษตร 1,141.5 เฮกตาร์\n\nสนดำ (karaçam, Pinus nigra) เป็นชนิดหลักครอบคลุมราว 1,650 เฮกตาร์ เพราะทนทุ่งหญ้าสเตปป์ของอนาโตเลียกลางได้ดีที่สุด ร่วมกับสนสก็อต ซีดาร์เทารัส โอ๊ก ป็อปลาร์ และอัลมอนด์ ที่แหวกแนวสำหรับยุคนั้นคือการไม่ปลูกสนชนิดเดียวแบบ 'ทะเลทรายสีเขียว' แต่ใช้ไม้พุ่มและไม้ต้นพื้นถิ่นของทุ่งหญ้าสเตปป์ร่วมด้วย เช่น เกเวนคลุมดิน มะลิป่า กุหลาบป่า (kuşburnu) ลูกแพร์ป่า (ahlat) ฮอว์ธอร์น (alıç) อัลมอนด์ มะห์เลบ และโอ๊กพื้นถิ่นหลายชนิด อธิการบดี Kemal Kurdaş ยังขนกล้าเพลนทรี (çınar) จากลำธาร Bartın มาปลูกริมลำห้วยและรอบอาคาร ซึ่งปัจจุบันสูง 15–20 เมตร และมีสวนผลไม้เชอร์รี ลูกแพร์ และแอปเปิลราว 4,500 ต้น ริมทะเลสาบ Eymir ปลูกกกเพื่อสร้างถิ่นอาศัย\n\nตั้งแต่ปี 1961 มีการปลูกไม้สนราว 10 ล้านต้นและไม้ใบกว้างราว 23 ล้านต้น ป่า ODTÜ กลายเป็นพื้นที่สีเขียวที่ใหญ่ที่สุดของอังการา บันทึกนกได้มากกว่า 140 ชนิด พืชในวิทยาเขตราว 700 ชนิดและผีเสื้อกว่า 100 ชนิด มีหมาป่า จิ้งจอก กระต่าย งู และเต่าบก ป่าได้รับประกาศเป็นเขตอนุรักษ์ธรรมชาติและโบราณคดีในปี 1995 และมีงานวิจัยที่ใช้วิธีราคาเฮโดนิกประเมินมูลค่าทางเศรษฐกิจของวิวป่า ODTÜ ในฐานะป่าในเมือง อย่างไรก็ตาม ป่ายังถูกคุกคามต่อเนื่อง ทั้งการตัดถนนในปี 2013 (ตัดต้นไม้ราว 3,000 ต้น) และ 2017 (สูญเสียป่า 48 เฮกตาร์) โครงการหอพักในปี 2019 และไฟป่าในปี 2025 ซึ่งทำให้การจัดการเชื้อเพลิง การฟื้นฟูหลังไฟไหม้ และการปลูกไม้ผสมหลายชนิดเป็นประเด็นสำคัญในปัจจุบัน",
+  "design_strategies": [
+   "ใช้ป่าเป็นเครื่องมือวางผังเมือง: อาศัยสถานะ 'ที่ดินป่าไม้' ที่เวนคืนไม่ได้ สร้างแนวกันชนสีเขียวหยุดการขยายตัวของเมือง",
+   "ทดลองก่อนขยายผล: ปลูกแปลงทดลอง 18 เฮกตาร์ (1958) ทดสอบชนิดพันธุ์ก่อนระดมปลูกทั้งพื้นที่",
+   "ผสมชนิดพันธุ์พื้นถิ่นของทุ่งหญ้าสเตปป์ (ไม้พุ่ม ไม้ผลป่า โอ๊ก) กับสนดำ แทนการปลูกสนเชิงเดี่ยว เพื่อความหลากหลายทางชีวภาพและอาหารสัตว์ป่า",
+   "เก็บผืนทุ่งหญ้าสเตปป์เดิมและแหล่งน้ำ (ทะเลสาบ Eymir) ไว้เป็นโมเสกถิ่นอาศัย ไม่ปลูกป่าทับทุกตารางเมตร",
+   "ไล่ระดับภูมิทัศน์จากสวนและถนนร่มไม้ใกล้อาคาร ไปสู่ป่าปลูกขนาดใหญ่รอบนอก",
+   "ให้ชุมชนมหาวิทยาลัยเป็นผู้ปลูกและดูแล (ปีละราวหนึ่งล้านต้น) จนป่าเป็นอัตลักษณ์และสร้างพลังปกป้องป่าในระยะยาว"
+  ],
+  "lessons_th": [
+   "มหาวิทยาลัยไทยที่มีที่ดินกว้าง (เช่น วิทยาเขตภูมิภาค) สามารถวางแผนปลูกป่าระยะยาวเป็นแนวกันชนสีเขียวของเมืองและห้องเรียนนิเวศได้ ไม่จำกัดแค่สวนหย่อมรอบอาคาร",
+   "ควรเลือกพรรณไม้พื้นถิ่นหลายชนิดตามระบบนิเวศเดิมของพื้นที่ (เช่น ป่าเต็งรังหรือป่าเบญจพรรณในภาคอีสาน) แทนการปลูกยูคาลิปตัสหรือสนเชิงเดี่ยว",
+   "การให้นักศึกษาและศิษย์เก่ามีส่วนร่วมปลูกทุกปีสร้างความผูกพันและแรงสนับสนุนทางสังคมเมื่อป่าถูกคุกคามจากโครงการพัฒนา",
+   "ป่าปลูกขนาดใหญ่ต้องมีแผนจัดการไฟป่า (ทางกันไฟ การลดเชื้อเพลิง การปลูกไม้ผสม) ตั้งแต่ต้น โดยเฉพาะในพื้นที่ที่มีฤดูแล้งยาว"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        32.764902,
+        39.90594
+       ],
+       [
+        32.765292,
+        39.904847
+       ],
+       [
+        32.765405,
+        39.903982
+       ],
+       [
+        32.765811,
+        39.902285
+       ],
+       [
+        32.766811,
+        39.899964
+       ],
+       [
+        32.766906,
+        39.899266
+       ],
+       [
+        32.766848,
+        39.898929
+       ],
+       [
+        32.766857,
+        39.893437
+       ],
+       [
+        32.76714,
+        39.893106
+       ],
+       [
+        32.767056,
+        39.891024
+       ],
+       [
+        32.766623,
+        39.889206
+       ],
+       [
+        32.766646,
+        39.888531
+       ],
+       [
+        32.766432,
+        39.888148
+       ],
+       [
+        32.765293,
+        39.886871
+       ],
+       [
+        32.765011,
+        39.886137
+       ],
+       [
+        32.765336,
+        39.885028
+       ],
+       [
+        32.765365,
+        39.884306
+       ],
+       [
+        32.765029,
+        39.883805
+       ],
+       [
+        32.765087,
+        39.881764
+       ],
+       [
+        32.765355,
+        39.879598
+       ],
+       [
+        32.766556,
+        39.875324
+       ],
+       [
+        32.766498,
+        39.873548
+       ],
+       [
+        32.766546,
+        39.871727
+       ],
+       [
+        32.766408,
+        39.871324
+       ],
+       [
+        32.766661,
+        39.869479
+       ],
+       [
+        32.766837,
+        39.869319
+       ],
+       [
+        32.767096,
+        39.867358
+       ],
+       [
+        32.76748,
+        39.866754
+       ],
+       [
+        32.769475,
+        39.866905
+       ],
+       [
+        32.769407,
+        39.865722
+       ],
+       [
+        32.769554,
+        39.86493
+       ],
+       [
+        32.770253,
+        39.86264
+       ],
+       [
+        32.770236,
+        39.862157
+       ],
+       [
+        32.769769,
+        39.860996
+       ],
+       [
+        32.768561,
+        39.858801
+       ],
+       [
+        32.767955,
+        39.856905
+       ],
+       [
+        32.767781,
+        39.855812
+       ],
+       [
+        32.767179,
+        39.8545
+       ],
+       [
+        32.766534,
+        39.852578
+       ],
+       [
+        32.766919,
+        39.850503
+       ],
+       [
+        32.766982,
+        39.849629
+       ],
+       [
+        32.766895,
+        39.84892
+       ],
+       [
+        32.766425,
+        39.847714
+       ],
+       [
+        32.76735,
+        39.84779
+       ],
+       [
+        32.768886,
+        39.846885
+       ],
+       [
+        32.769957,
+        39.84661
+       ],
+       [
+        32.774435,
+        39.846007
+       ],
+       [
+        32.774397,
+        39.845785
+       ],
+       [
+        32.776138,
+        39.844704
+       ],
+       [
+        32.778244,
+        39.845141
+       ],
+       [
+        32.780207,
+        39.845338
+       ],
+       [
+        32.781359,
+        39.845092
+       ],
+       [
+        32.777913,
+        39.848213
+       ],
+       [
+        32.779291,
+        39.8491
+       ],
+       [
+        32.779409,
+        39.84939
+       ],
+       [
+        32.780305,
+        39.84976
+       ],
+       [
+        32.784115,
+        39.852265
+       ],
+       [
+        32.786741,
+        39.849959
+       ],
+       [
+        32.787844,
+        39.851379
+       ],
+       [
+        32.789617,
+        39.850709
+       ],
+       [
+        32.790059,
+        39.849929
+       ],
+       [
+        32.790302,
+        39.84861
+       ],
+       [
+        32.790772,
+        39.846997
+       ],
+       [
+        32.792261,
+        39.845551
+       ],
+       [
+        32.793036,
+        39.845022
+       ],
+       [
+        32.794646,
+        39.844459
+       ],
+       [
+        32.801671,
+        39.842866
+       ],
+       [
+        32.802377,
+        39.842956
+       ],
+       [
+        32.803641,
+        39.843329
+       ],
+       [
+        32.805677,
+        39.844248
+       ],
+       [
+        32.807555,
+        39.844403
+       ],
+       [
+        32.8083,
+        39.844885
+       ],
+       [
+        32.809491,
+        39.846038
+       ],
+       [
+        32.809961,
+        39.846712
+       ],
+       [
+        32.810355,
+        39.847653
+       ],
+       [
+        32.810536,
+        39.848729
+       ],
+       [
+        32.810468,
+        39.848738
+       ],
+       [
+        32.810489,
+        39.849009
+       ],
+       [
+        32.810563,
+        39.84902
+       ],
+       [
+        32.810408,
+        39.850321
+       ],
+       [
+        32.809023,
+        39.853694
+       ],
+       [
+        32.808867,
+        39.854234
+       ],
+       [
+        32.808674,
+        39.855284
+       ],
+       [
+        32.808637,
+        39.856647
+       ],
+       [
+        32.809013,
+        39.858404
+       ],
+       [
+        32.809731,
+        39.86044
+       ],
+       [
+        32.809903,
+        39.861259
+       ],
+       [
+        32.809994,
+        39.862107
+       ],
+       [
+        32.809942,
+        39.863852
+       ],
+       [
+        32.809592,
+        39.864277
+       ],
+       [
+        32.809585,
+        39.864406
+       ],
+       [
+        32.809699,
+        39.8645
+       ],
+       [
+        32.809765,
+        39.864756
+       ],
+       [
+        32.809956,
+        39.866604
+       ],
+       [
+        32.810227,
+        39.867974
+       ],
+       [
+        32.811502,
+        39.88036
+       ],
+       [
+        32.811452,
+        39.88042
+       ],
+       [
+        32.811255,
+        39.880394
+       ],
+       [
+        32.811274,
+        39.880689
+       ],
+       [
+        32.811575,
+        39.88095
+       ],
+       [
+        32.811793,
+        39.883415
+       ],
+       [
+        32.811205,
+        39.883349
+       ],
+       [
+        32.810885,
+        39.883096
+       ],
+       [
+        32.809703,
+        39.882891
+       ],
+       [
+        32.809168,
+        39.881761
+       ],
+       [
+        32.808328,
+        39.875237
+       ],
+       [
+        32.80756,
+        39.873612
+       ],
+       [
+        32.805663,
+        39.873657
+       ],
+       [
+        32.804456,
+        39.87567
+       ],
+       [
+        32.803524,
+        39.877782
+       ],
+       [
+        32.803454,
+        39.878642
+       ],
+       [
+        32.799403,
+        39.878167
+       ],
+       [
+        32.795417,
+        39.878442
+       ],
+       [
+        32.794696,
+        39.881847
+       ],
+       [
+        32.795239,
+        39.885603
+       ],
+       [
+        32.795184,
+        39.887288
+       ],
+       [
+        32.794617,
+        39.887136
+       ],
+       [
+        32.793657,
+        39.889331
+       ],
+       [
+        32.793238,
+        39.891053
+       ],
+       [
+        32.794193,
+        39.890789
+       ],
+       [
+        32.794281,
+        39.890986
+       ],
+       [
+        32.794106,
+        39.89107
+       ],
+       [
+        32.794182,
+        39.891233
+       ],
+       [
+        32.793451,
+        39.891795
+       ],
+       [
+        32.79265,
+        39.892794
+       ],
+       [
+        32.790697,
+        39.896669
+       ],
+       [
+        32.789787,
+        39.898096
+       ],
+       [
+        32.788399,
+        39.901788
+       ],
+       [
+        32.78735,
+        39.903861
+       ],
+       [
+        32.786509,
+        39.905166
+       ],
+       [
+        32.786177,
+        39.905867
+       ],
+       [
+        32.78555,
+        39.907746
+       ],
+       [
+        32.785301,
+        39.907903
+       ],
+       [
+        32.78468,
+        39.908033
+       ],
+       [
+        32.78453,
+        39.908008
+       ],
+       [
+        32.784416,
+        39.907844
+       ],
+       [
+        32.783927,
+        39.907868
+       ],
+       [
+        32.783952,
+        39.908062
+       ],
+       [
+        32.783756,
+        39.908199
+       ],
+       [
+        32.783227,
+        39.90827
+       ],
+       [
+        32.780025,
+        39.908243
+       ],
+       [
+        32.767516,
+        39.907703
+       ],
+       [
+        32.76666,
+        39.907562
+       ],
+       [
+        32.765431,
+        39.906945
+       ],
+       [
+        32.765103,
+        39.906617
+       ],
+       [
+        32.764902,
+        39.90594
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        32.796256,
+        39.82694
+       ],
+       [
+        32.796642,
+        39.823924
+       ],
+       [
+        32.796896,
+        39.822622
+       ],
+       [
+        32.796946,
+        39.822509
+       ],
+       [
+        32.797016,
+        39.822516
+       ],
+       [
+        32.797327,
+        39.820894
+       ],
+       [
+        32.797447,
+        39.8191
+       ],
+       [
+        32.797836,
+        39.817727
+       ],
+       [
+        32.79911,
+        39.816026
+       ],
+       [
+        32.799137,
+        39.815823
+       ],
+       [
+        32.799423,
+        39.815416
+       ],
+       [
+        32.799222,
+        39.815241
+       ],
+       [
+        32.799427,
+        39.814955
+       ],
+       [
+        32.800123,
+        39.815171
+       ],
+       [
+        32.800753,
+        39.815216
+       ],
+       [
+        32.801471,
+        39.815058
+       ],
+       [
+        32.801881,
+        39.814751
+       ],
+       [
+        32.802022,
+        39.814479
+       ],
+       [
+        32.80202,
+        39.814195
+       ],
+       [
+        32.801881,
+        39.813898
+       ],
+       [
+        32.801385,
+        39.813293
+       ],
+       [
+        32.801256,
+        39.812789
+       ],
+       [
+        32.801403,
+        39.812343
+       ],
+       [
+        32.802184,
+        39.811078
+       ],
+       [
+        32.805311,
+        39.812186
+       ],
+       [
+        32.808615,
+        39.813528
+       ],
+       [
+        32.810084,
+        39.813957
+       ],
+       [
+        32.811467,
+        39.81422
+       ],
+       [
+        32.812768,
+        39.814346
+       ],
+       [
+        32.814424,
+        39.814347
+       ],
+       [
+        32.815605,
+        39.81424
+       ],
+       [
+        32.815756,
+        39.814471
+       ],
+       [
+        32.815756,
+        39.814786
+       ],
+       [
+        32.81596,
+        39.815248
+       ],
+       [
+        32.816477,
+        39.815838
+       ],
+       [
+        32.81628,
+        39.816204
+       ],
+       [
+        32.816379,
+        39.816493
+       ],
+       [
+        32.816723,
+        39.816858
+       ],
+       [
+        32.816782,
+        39.817047
+       ],
+       [
+        32.816679,
+        39.817448
+       ],
+       [
+        32.816454,
+        39.817798
+       ],
+       [
+        32.816288,
+        39.818561
+       ],
+       [
+        32.816551,
+        39.819678
+       ],
+       [
+        32.816527,
+        39.82009
+       ],
+       [
+        32.816347,
+        39.82036
+       ],
+       [
+        32.816295,
+        39.820627
+       ],
+       [
+        32.815768,
+        39.820915
+       ],
+       [
+        32.815655,
+        39.821082
+       ],
+       [
+        32.815686,
+        39.82131
+       ],
+       [
+        32.81582,
+        39.821444
+       ],
+       [
+        32.815746,
+        39.821542
+       ],
+       [
+        32.815888,
+        39.821723
+       ],
+       [
+        32.815835,
+        39.822078
+       ],
+       [
+        32.815895,
+        39.822329
+       ],
+       [
+        32.815827,
+        39.822428
+       ],
+       [
+        32.81609,
+        39.822713
+       ],
+       [
+        32.816925,
+        39.822841
+       ],
+       [
+        32.818303,
+        39.823864
+       ],
+       [
+        32.819404,
+        39.824237
+       ],
+       [
+        32.819959,
+        39.824269
+       ],
+       [
+        32.82057,
+        39.824515
+       ],
+       [
+        32.820955,
+        39.824518
+       ],
+       [
+        32.821602,
+        39.824861
+       ],
+       [
+        32.821911,
+        39.824932
+       ],
+       [
+        32.822901,
+        39.825608
+       ],
+       [
+        32.82402,
+        39.82565
+       ],
+       [
+        32.824509,
+        39.825832
+       ],
+       [
+        32.824867,
+        39.825813
+       ],
+       [
+        32.825746,
+        39.82599
+       ],
+       [
+        32.827646,
+        39.825658
+       ],
+       [
+        32.828795,
+        39.825221
+       ],
+       [
+        32.829541,
+        39.825054
+       ],
+       [
+        32.830183,
+        39.825032
+       ],
+       [
+        32.830641,
+        39.825156
+       ],
+       [
+        32.830862,
+        39.825504
+       ],
+       [
+        32.830928,
+        39.825826
+       ],
+       [
+        32.830563,
+        39.826526
+       ],
+       [
+        32.828252,
+        39.827455
+       ],
+       [
+        32.826884,
+        39.828398
+       ],
+       [
+        32.826535,
+        39.828798
+       ],
+       [
+        32.826557,
+        39.829168
+       ],
+       [
+        32.826454,
+        39.829675
+       ],
+       [
+        32.826638,
+        39.829823
+       ],
+       [
+        32.82667,
+        39.829977
+       ],
+       [
+        32.827329,
+        39.830147
+       ],
+       [
+        32.827506,
+        39.830374
+       ],
+       [
+        32.827605,
+        39.830366
+       ],
+       [
+        32.828364,
+        39.830841
+       ],
+       [
+        32.828531,
+        39.831003
+       ],
+       [
+        32.828719,
+        39.831399
+       ],
+       [
+        32.829737,
+        39.832407
+       ],
+       [
+        32.830848,
+        39.831912
+       ],
+       [
+        32.831438,
+        39.831836
+       ],
+       [
+        32.831847,
+        39.831882
+       ],
+       [
+        32.832713,
+        39.832223
+       ],
+       [
+        32.832846,
+        39.832086
+       ],
+       [
+        32.832874,
+        39.831851
+       ],
+       [
+        32.833531,
+        39.83128
+       ],
+       [
+        32.834225,
+        39.830974
+       ],
+       [
+        32.835072,
+        39.830776
+       ],
+       [
+        32.835948,
+        39.830281
+       ],
+       [
+        32.837691,
+        39.830489
+       ],
+       [
+        32.839011,
+        39.830272
+       ],
+       [
+        32.83973,
+        39.830424
+       ],
+       [
+        32.840045,
+        39.830662
+       ],
+       [
+        32.840975,
+        39.83109
+       ],
+       [
+        32.841766,
+        39.831239
+       ],
+       [
+        32.842808,
+        39.831017
+       ],
+       [
+        32.843805,
+        39.830364
+       ],
+       [
+        32.844103,
+        39.830303
+       ],
+       [
+        32.844262,
+        39.830071
+       ],
+       [
+        32.843732,
+        39.829889
+       ],
+       [
+        32.842222,
+        39.828936
+       ],
+       [
+        32.841947,
+        39.82886
+       ],
+       [
+        32.841559,
+        39.828963
+       ],
+       [
+        32.840427,
+        39.829033
+       ],
+       [
+        32.839969,
+        39.829011
+       ],
+       [
+        32.839005,
+        39.828798
+       ],
+       [
+        32.838222,
+        39.828857
+       ],
+       [
+        32.837434,
+        39.828589
+       ],
+       [
+        32.8369,
+        39.828193
+       ],
+       [
+        32.83639,
+        39.828048
+       ],
+       [
+        32.835146,
+        39.828001
+       ],
+       [
+        32.834479,
+        39.82811
+       ],
+       [
+        32.833402,
+        39.828721
+       ],
+       [
+        32.831776,
+        39.830042
+       ],
+       [
+        32.831304,
+        39.830097
+       ],
+       [
+        32.830233,
+        39.829821
+       ],
+       [
+        32.82978,
+        39.829797
+       ],
+       [
+        32.829428,
+        39.829867
+       ],
+       [
+        32.828831,
+        39.830205
+       ],
+       [
+        32.828697,
+        39.830168
+       ],
+       [
+        32.828666,
+        39.830081
+       ],
+       [
+        32.829234,
+        39.829528
+       ],
+       [
+        32.829839,
+        39.829192
+       ],
+       [
+        32.83066,
+        39.828978
+       ],
+       [
+        32.831847,
+        39.828435
+       ],
+       [
+        32.833903,
+        39.827037
+       ],
+       [
+        32.834504,
+        39.82673
+       ],
+       [
+        32.834779,
+        39.82667
+       ],
+       [
+        32.834912,
+        39.8263
+       ],
+       [
+        32.834883,
+        39.82543
+       ],
+       [
+        32.834824,
+        39.825039
+       ],
+       [
+        32.834698,
+        39.824834
+       ],
+       [
+        32.834585,
+        39.823846
+       ],
+       [
+        32.834175,
+        39.823007
+       ],
+       [
+        32.832394,
+        39.821565
+       ],
+       [
+        32.831699,
+        39.82145
+       ],
+       [
+        32.831259,
+        39.821409
+       ],
+       [
+        32.829912,
+        39.821679
+       ],
+       [
+        32.829427,
+        39.82186
+       ],
+       [
+        32.829311,
+        39.822061
+       ],
+       [
+        32.829003,
+        39.822159
+       ],
+       [
+        32.828486,
+        39.822481
+       ],
+       [
+        32.828265,
+        39.82279
+       ],
+       [
+        32.828077,
+        39.822888
+       ],
+       [
+        32.82803,
+        39.823032
+       ],
+       [
+        32.827597,
+        39.823128
+       ],
+       [
+        32.827526,
+        39.823246
+       ],
+       [
+        32.82717,
+        39.823148
+       ],
+       [
+        32.826417,
+        39.823262
+       ],
+       [
+        32.824182,
+        39.8228
+       ],
+       [
+        32.821913,
+        39.822878
+       ],
+       [
+        32.821607,
+        39.822807
+       ],
+       [
+        32.821174,
+        39.822485
+       ],
+       [
+        32.820365,
+        39.821382
+       ],
+       [
+        32.820206,
+        39.820733
+       ],
+       [
+        32.820446,
+        39.820462
+       ],
+       [
+        32.820532,
+        39.819971
+       ],
+       [
+        32.820761,
+        39.819667
+       ],
+       [
+        32.820861,
+        39.819337
+       ],
+       [
+        32.820701,
+        39.818845
+       ],
+       [
+        32.820743,
+        39.818712
+       ],
+       [
+        32.821113,
+        39.818171
+       ],
+       [
+        32.821134,
+        39.817825
+       ],
+       [
+        32.82101,
+        39.817165
+       ],
+       [
+        32.821181,
+        39.816015
+       ],
+       [
+        32.821056,
+        39.815508
+       ],
+       [
+        32.821378,
+        39.814879
+       ],
+       [
+        32.82136,
+        39.8136
+       ],
+       [
+        32.822027,
+        39.813398
+       ],
+       [
+        32.822093,
+        39.813252
+       ],
+       [
+        32.822058,
+        39.812968
+       ],
+       [
+        32.825384,
+        39.812708
+       ],
+       [
+        32.828162,
+        39.812727
+       ],
+       [
+        32.829376,
+        39.812858
+       ],
+       [
+        32.831282,
+        39.813118
+       ],
+       [
+        32.835647,
+        39.813934
+       ],
+       [
+        32.840208,
+        39.8152
+       ],
+       [
+        32.847332,
+        39.816096
+       ],
+       [
+        32.850103,
+        39.81612
+       ],
+       [
+        32.851486,
+        39.815953
+       ],
+       [
+        32.853171,
+        39.815593
+       ],
+       [
+        32.85326,
+        39.815804
+       ],
+       [
+        32.853245,
+        39.816071
+       ],
+       [
+        32.853126,
+        39.816265
+       ],
+       [
+        32.85218,
+        39.817319
+       ],
+       [
+        32.850958,
+        39.817896
+       ],
+       [
+        32.850675,
+        39.818124
+       ],
+       [
+        32.850358,
+        39.818848
+       ],
+       [
+        32.849883,
+        39.819536
+       ],
+       [
+        32.849745,
+        39.820112
+       ],
+       [
+        32.849725,
+        39.820739
+       ],
+       [
+        32.849302,
+        39.821615
+       ],
+       [
+        32.849011,
+        39.823298
+       ],
+       [
+        32.84938,
+        39.825821
+       ],
+       [
+        32.84955,
+        39.826427
+       ],
+       [
+        32.849711,
+        39.826529
+       ],
+       [
+        32.849727,
+        39.826739
+       ],
+       [
+        32.849632,
+        39.826705
+       ],
+       [
+        32.848963,
+        39.826946
+       ],
+       [
+        32.848763,
+        39.827111
+       ],
+       [
+        32.847037,
+        39.827835
+       ],
+       [
+        32.847044,
+        39.827921
+       ],
+       [
+        32.846346,
+        39.828296
+       ],
+       [
+        32.846085,
+        39.828686
+       ],
+       [
+        32.845979,
+        39.829391
+       ],
+       [
+        32.845501,
+        39.830051
+       ],
+       [
+        32.845456,
+        39.831356
+       ],
+       [
+        32.845306,
+        39.831925
+       ],
+       [
+        32.84507,
+        39.832223
+       ],
+       [
+        32.844457,
+        39.832611
+       ],
+       [
+        32.844347,
+        39.833028
+       ],
+       [
+        32.844053,
+        39.833531
+       ],
+       [
+        32.843718,
+        39.833733
+       ],
+       [
+        32.842445,
+        39.834128
+       ],
+       [
+        32.841981,
+        39.834553
+       ],
+       [
+        32.840767,
+        39.835394
+       ],
+       [
+        32.840138,
+        39.835721
+       ],
+       [
+        32.839274,
+        39.836674
+       ],
+       [
+        32.838766,
+        39.837773
+       ],
+       [
+        32.838715,
+        39.838113
+       ],
+       [
+        32.83886,
+        39.838591
+       ],
+       [
+        32.838955,
+        39.839688
+       ],
+       [
+        32.838725,
+        39.840637
+       ],
+       [
+        32.838115,
+        39.841849
+       ],
+       [
+        32.838052,
+        39.842526
+       ],
+       [
+        32.838341,
+        39.843449
+       ],
+       [
+        32.838765,
+        39.844422
+       ],
+       [
+        32.839289,
+        39.845473
+       ],
+       [
+        32.839989,
+        39.846364
+       ],
+       [
+        32.840454,
+        39.847306
+       ],
+       [
+        32.840433,
+        39.847417
+       ],
+       [
+        32.839894,
+        39.847187
+       ],
+       [
+        32.840017,
+        39.84713
+       ],
+       [
+        32.839866,
+        39.847086
+       ],
+       [
+        32.839782,
+        39.847151
+       ],
+       [
+        32.839508,
+        39.847006
+       ],
+       [
+        32.839548,
+        39.846924
+       ],
+       [
+        32.839401,
+        39.846949
+       ],
+       [
+        32.839057,
+        39.846787
+       ],
+       [
+        32.839085,
+        39.846717
+       ],
+       [
+        32.838968,
+        39.846735
+       ],
+       [
+        32.838594,
+        39.846568
+       ],
+       [
+        32.838663,
+        39.846533
+       ],
+       [
+        32.838537,
+        39.846426
+       ],
+       [
+        32.838573,
+        39.846371
+       ],
+       [
+        32.83813,
+        39.84636
+       ],
+       [
+        32.838271,
+        39.846278
+       ],
+       [
+        32.83801,
+        39.846148
+       ],
+       [
+        32.837924,
+        39.846147
+       ],
+       [
+        32.837961,
+        39.846209
+       ],
+       [
+        32.837899,
+        39.846228
+       ],
+       [
+        32.837629,
+        39.84617
+       ],
+       [
+        32.836459,
+        39.845811
+       ],
+       [
+        32.833014,
+        39.844971
+       ],
+       [
+        32.832095,
+        39.844873
+       ],
+       [
+        32.829051,
+        39.84477
+       ],
+       [
+        32.825989,
+        39.844494
+       ],
+       [
+        32.82559,
+        39.844442
+       ],
+       [
+        32.825703,
+        39.844342
+       ],
+       [
+        32.825656,
+        39.84426
+       ],
+       [
+        32.825528,
+        39.844416
+       ],
+       [
+        32.825329,
+        39.844409
+       ],
+       [
+        32.822784,
+        39.843701
+       ],
+       [
+        32.822805,
+        39.843594
+       ],
+       [
+        32.822672,
+        39.843674
+       ],
+       [
+        32.820177,
+        39.843254
+       ],
+       [
+        32.820198,
+        39.843137
+       ],
+       [
+        32.820022,
+        39.843157
+       ],
+       [
+        32.82005,
+        39.843239
+       ],
+       [
+        32.814121,
+        39.842403
+       ],
+       [
+        32.811788,
+        39.841975
+       ],
+       [
+        32.811103,
+        39.841951
+       ],
+       [
+        32.810887,
+        39.841917
+       ],
+       [
+        32.810878,
+        39.841774
+       ],
+       [
+        32.809589,
+        39.841642
+       ],
+       [
+        32.809561,
+        39.84173
+       ],
+       [
+        32.808741,
+        39.841674
+       ],
+       [
+        32.808754,
+        39.841607
+       ],
+       [
+        32.8084,
+        39.841582
+       ],
+       [
+        32.808401,
+        39.841665
+       ],
+       [
+        32.807125,
+        39.841827
+       ],
+       [
+        32.806321,
+        39.841579
+       ],
+       [
+        32.805315,
+        39.841677
+       ],
+       [
+        32.804986,
+        39.841586
+       ],
+       [
+        32.803433,
+        39.840638
+       ],
+       [
+        32.798878,
+        39.837201
+       ],
+       [
+        32.798233,
+        39.836681
+       ],
+       [
+        32.797629,
+        39.836001
+       ],
+       [
+        32.797293,
+        39.835276
+       ],
+       [
+        32.797156,
+        39.83455
+       ],
+       [
+        32.797224,
+        39.833854
+       ],
+       [
+        32.797637,
+        39.832387
+       ],
+       [
+        32.79764,
+        39.831171
+       ],
+       [
+        32.7974,
+        39.830354
+       ],
+       [
+        32.796377,
+        39.82832
+       ],
+       [
+        32.796974,
+        39.829168
+       ],
+       [
+        32.797018,
+        39.829097
+       ],
+       [
+        32.796609,
+        39.828301
+       ],
+       [
+        32.796307,
+        39.827411
+       ],
+       [
+        32.796256,
+        39.82694
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        32.772792,
+        39.836236
+       ],
+       [
+        32.77292,
+        39.836048
+       ],
+       [
+        32.773112,
+        39.835947
+       ],
+       [
+        32.773274,
+        39.835923
+       ],
+       [
+        32.77339,
+        39.836022
+       ],
+       [
+        32.773596,
+        39.835732
+       ],
+       [
+        32.773966,
+        39.835422
+       ],
+       [
+        32.774032,
+        39.835485
+       ],
+       [
+        32.77395,
+        39.835768
+       ],
+       [
+        32.774163,
+        39.835945
+       ],
+       [
+        32.774172,
+        39.836075
+       ],
+       [
+        32.774451,
+        39.836137
+       ],
+       [
+        32.775014,
+        39.836076
+       ],
+       [
+        32.775036,
+        39.835971
+       ],
+       [
+        32.77471,
+        39.835712
+       ],
+       [
+        32.774443,
+        39.835654
+       ],
+       [
+        32.77415,
+        39.835469
+       ],
+       [
+        32.774259,
+        39.835363
+       ],
+       [
+        32.774526,
+        39.835467
+       ],
+       [
+        32.774603,
+        39.835407
+       ],
+       [
+        32.775017,
+        39.835478
+       ],
+       [
+        32.775759,
+        39.835722
+       ],
+       [
+        32.776112,
+        39.835625
+       ],
+       [
+        32.77611,
+        39.835453
+       ],
+       [
+        32.775668,
+        39.83519
+       ],
+       [
+        32.774968,
+        39.83507
+       ],
+       [
+        32.774849,
+        39.834978
+       ],
+       [
+        32.775131,
+        39.834781
+       ],
+       [
+        32.77641,
+        39.834258
+       ],
+       [
+        32.777515,
+        39.834184
+       ],
+       [
+        32.777821,
+        39.834109
+       ],
+       [
+        32.778047,
+        39.833944
+       ],
+       [
+        32.778019,
+        39.833808
+       ],
+       [
+        32.777818,
+        39.833671
+       ],
+       [
+        32.776891,
+        39.833431
+       ],
+       [
+        32.776338,
+        39.833202
+       ],
+       [
+        32.775542,
+        39.83271
+       ],
+       [
+        32.774975,
+        39.832481
+       ],
+       [
+        32.775178,
+        39.832021
+       ],
+       [
+        32.776857,
+        39.831638
+       ],
+       [
+        32.777062,
+        39.831534
+       ],
+       [
+        32.777267,
+        39.831273
+       ],
+       [
+        32.777508,
+        39.830071
+       ],
+       [
+        32.776675,
+        39.829143
+       ],
+       [
+        32.776852,
+        39.829079
+       ],
+       [
+        32.776709,
+        39.828763
+       ],
+       [
+        32.776776,
+        39.828479
+       ],
+       [
+        32.777463,
+        39.827843
+       ],
+       [
+        32.77782,
+        39.827891
+       ],
+       [
+        32.778336,
+        39.828152
+       ],
+       [
+        32.779247,
+        39.828905
+       ],
+       [
+        32.779534,
+        39.829013
+       ],
+       [
+        32.780076,
+        39.829068
+       ],
+       [
+        32.780434,
+        39.829033
+       ],
+       [
+        32.780812,
+        39.828857
+       ],
+       [
+        32.781798,
+        39.827991
+       ],
+       [
+        32.781985,
+        39.82794
+       ],
+       [
+        32.782321,
+        39.827989
+       ],
+       [
+        32.782753,
+        39.828421
+       ],
+       [
+        32.783079,
+        39.829064
+       ],
+       [
+        32.783402,
+        39.830106
+       ],
+       [
+        32.784326,
+        39.830564
+       ],
+       [
+        32.784621,
+        39.830588
+       ],
+       [
+        32.78501,
+        39.830141
+       ],
+       [
+        32.785097,
+        39.829675
+       ],
+       [
+        32.785758,
+        39.829667
+       ],
+       [
+        32.787293,
+        39.828909
+       ],
+       [
+        32.787487,
+        39.828741
+       ],
+       [
+        32.787653,
+        39.828394
+       ],
+       [
+        32.788334,
+        39.827939
+       ],
+       [
+        32.788319,
+        39.827585
+       ],
+       [
+        32.788663,
+        39.827416
+       ],
+       [
+        32.788668,
+        39.827232
+       ],
+       [
+        32.788489,
+        39.826983
+       ],
+       [
+        32.787984,
+        39.82691
+       ],
+       [
+        32.787663,
+        39.826595
+       ],
+       [
+        32.787694,
+        39.826467
+       ],
+       [
+        32.787943,
+        39.82629
+       ],
+       [
+        32.78846,
+        39.826103
+       ],
+       [
+        32.788584,
+        39.825769
+       ],
+       [
+        32.789079,
+        39.825593
+       ],
+       [
+        32.789117,
+        39.825434
+       ],
+       [
+        32.788967,
+        39.825177
+       ],
+       [
+        32.789144,
+        39.824894
+       ],
+       [
+        32.789376,
+        39.824863
+       ],
+       [
+        32.789702,
+        39.82499
+       ],
+       [
+        32.790217,
+        39.824733
+       ],
+       [
+        32.790367,
+        39.824576
+       ],
+       [
+        32.790346,
+        39.82438
+       ],
+       [
+        32.790138,
+        39.82403
+       ],
+       [
+        32.789564,
+        39.82379
+       ],
+       [
+        32.789029,
+        39.823351
+       ],
+       [
+        32.78895,
+        39.823262
+       ],
+       [
+        32.788932,
+        39.823015
+       ],
+       [
+        32.789528,
+        39.823205
+       ],
+       [
+        32.789678,
+        39.823452
+       ],
+       [
+        32.789855,
+        39.823547
+       ],
+       [
+        32.790177,
+        39.823563
+       ],
+       [
+        32.790933,
+        39.823275
+       ],
+       [
+        32.79206,
+        39.82248
+       ],
+       [
+        32.792317,
+        39.822484
+       ],
+       [
+        32.792296,
+        39.822632
+       ],
+       [
+        32.791271,
+        39.823526
+       ],
+       [
+        32.791201,
+        39.823687
+       ],
+       [
+        32.791228,
+        39.823889
+       ],
+       [
+        32.791523,
+        39.82412
+       ],
+       [
+        32.792097,
+        39.82414
+       ],
+       [
+        32.792864,
+        39.823699
+       ],
+       [
+        32.793256,
+        39.823324
+       ],
+       [
+        32.793739,
+        39.822636
+       ],
+       [
+        32.794125,
+        39.822356
+       ],
+       [
+        32.794468,
+        39.821825
+       ],
+       [
+        32.79479,
+        39.821005
+       ],
+       [
+        32.795048,
+        39.820832
+       ],
+       [
+        32.795772,
+        39.820568
+       ],
+       [
+        32.796255,
+        39.819901
+       ],
+       [
+        32.796437,
+        39.819785
+       ],
+       [
+        32.795675,
+        39.827164
+       ],
+       [
+        32.795922,
+        39.82833
+       ],
+       [
+        32.79689,
+        39.83021
+       ],
+       [
+        32.797202,
+        39.83124
+       ],
+       [
+        32.797218,
+        39.832175
+       ],
+       [
+        32.796724,
+        39.834085
+       ],
+       [
+        32.796767,
+        39.835183
+       ],
+       [
+        32.797033,
+        39.835864
+       ],
+       [
+        32.797366,
+        39.836369
+       ],
+       [
+        32.797914,
+        39.83697
+       ],
+       [
+        32.800163,
+        39.838651
+       ],
+       [
+        32.800688,
+        39.839168
+       ],
+       [
+        32.803624,
+        39.841579
+       ],
+       [
+        32.803842,
+        39.841866
+       ],
+       [
+        32.803862,
+        39.842116
+       ],
+       [
+        32.803684,
+        39.842413
+       ],
+       [
+        32.803365,
+        39.842584
+       ],
+       [
+        32.802238,
+        39.842528
+       ],
+       [
+        32.801582,
+        39.84258
+       ],
+       [
+        32.799122,
+        39.843136
+       ],
+       [
+        32.799036,
+        39.842842
+       ],
+       [
+        32.798135,
+        39.842288
+       ],
+       [
+        32.797196,
+        39.842076
+       ],
+       [
+        32.796432,
+        39.84215
+       ],
+       [
+        32.794108,
+        39.843137
+       ],
+       [
+        32.793465,
+        39.842585
+       ],
+       [
+        32.792985,
+        39.842502
+       ],
+       [
+        32.792441,
+        39.842039
+       ],
+       [
+        32.79161,
+        39.841619
+       ],
+       [
+        32.790909,
+        39.841611
+       ],
+       [
+        32.790437,
+        39.84145
+       ],
+       [
+        32.789242,
+        39.841486
+       ],
+       [
+        32.789101,
+        39.841853
+       ],
+       [
+        32.78894,
+        39.841918
+       ],
+       [
+        32.788331,
+        39.841651
+       ],
+       [
+        32.788057,
+        39.841608
+       ],
+       [
+        32.787999,
+        39.841372
+       ],
+       [
+        32.787795,
+        39.841398
+       ],
+       [
+        32.787843,
+        39.841275
+       ],
+       [
+        32.788122,
+        39.841153
+       ],
+       [
+        32.788098,
+        39.840972
+       ],
+       [
+        32.786793,
+        39.840904
+       ],
+       [
+        32.786247,
+        39.840739
+       ],
+       [
+        32.783521,
+        39.843182
+       ],
+       [
+        32.783289,
+        39.843048
+       ],
+       [
+        32.782439,
+        39.843878
+       ],
+       [
+        32.780901,
+        39.84343
+       ],
+       [
+        32.779266,
+        39.842447
+       ],
+       [
+        32.77489,
+        39.839233
+       ],
+       [
+        32.775348,
+        39.838978
+       ],
+       [
+        32.776087,
+        39.838011
+       ],
+       [
+        32.776041,
+        39.83793
+       ],
+       [
+        32.774627,
+        39.837073
+       ],
+       [
+        32.774586,
+        39.836964
+       ],
+       [
+        32.774186,
+        39.836814
+       ],
+       [
+        32.773895,
+        39.836433
+       ],
+       [
+        32.773934,
+        39.83632
+       ],
+       [
+        32.773559,
+        39.836305
+       ],
+       [
+        32.7733,
+        39.836531
+       ],
+       [
+        32.774404,
+        39.837588
+       ],
+       [
+        32.774265,
+        39.837623
+       ],
+       [
+        32.772792,
+        39.836236
+       ]
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/relation/6899696",
+    "https://www.openstreetmap.org/relation/9269066",
+    "https://www.openstreetmap.org/relation/18371523"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://static.the.akdn/53832/1644512832-10246_9.jpg",
+    "type": "photo",
+    "caption": "มุมสูงเหนือแกนกลางวิทยาเขต ODTÜ: แนวสนและไม้ผลัดใบหนาแน่นขนาบถนนและอาคารคณะ ข้างสนามกีฬา โดยมีเนินเขาที่ปลูกป่าแล้วเป็นฉากหลัง",
+    "credit": "Aga Khan Trust for Culture (AKTC) / Aga Khan Award for Architecture",
+    "source": "https://the.akdn/en/architecture/project/re-forestation-programme-metu"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1644512877-s093933_p01364.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงเนินเขาที่เพิ่งปลูกป่า: แถวกล้าสนตามแนวระดับบนเนินดินแห้งแบบทุ่งหญ้าสเตปป์ ตัดกับชุมชนเมืองอังการาที่รุกเข้ามาด้านหลัง",
+    "credit": "Aga Khan Trust for Culture (AKTC) / Aga Khan Award for Architecture",
+    "source": "https://the.akdn/en/architecture/project/re-forestation-programme-metu"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1644512856-10246_6.jpg",
+    "type": "photo",
+    "caption": "มุมสูงทางหลวงที่ตัดผ่านผืนป่าปลูก: แปลงสนสองฝั่งถนนทำหน้าที่เป็นแนวกันชนสีเขียวระหว่างวิทยาเขตกับอาคารชุดของเมือง",
+    "credit": "Aga Khan Trust for Culture (AKTC) / Aga Khan Award for Architecture",
+    "source": "https://the.akdn/en/architecture/project/re-forestation-programme-metu"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1644512846-10246_10.jpg",
+    "type": "photo",
+    "caption": "ทะเลสาบ Eymir: แนวต้นหลิวและไม้ชายน้ำริมฝั่ง พร้อมเนินเขาด้านหลังที่ปลูกกล้าไม้เป็นแถว — ทะเลสาบเป็นส่วนหนึ่งของระบบนิเวศป่า ODTÜ",
+    "credit": "Aga Khan Trust for Culture (AKTC) / Aga Khan Award for Architecture",
+    "source": "https://the.akdn/en/architecture/project/re-forestation-programme-metu"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1644512862-10246_7.jpg",
+    "type": "photo",
+    "caption": "ภายในป่าไม้ผลัดใบที่โตเต็มที่: ลำต้นโอ๊กและไม้ใบกว้างเรียงตัวบนพื้นป่าที่ปกคลุมด้วยใบไม้แห้ง",
+    "credit": "Aga Khan Trust for Culture (AKTC) / Aga Khan Award for Architecture",
+    "source": "https://the.akdn/en/architecture/project/re-forestation-programme-metu"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Odt%C3%BC_orman%C4%B1_2022_2.jpg/1280px-Odt%C3%BC_orman%C4%B1_2022_2.jpg",
+    "type": "photo",
+    "caption": "ป่าสนดำ (karaçam) อายุหลายสิบปี ลำต้นสูงโปร่ง พื้นล่างมีกล้าสนเกิดใหม่และทางเดินดิน — สนดำเป็นชนิดหลักของการปลูกป่า ODTÜ",
+    "credit": "Özgür Esen (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Odt%C3%BC_orman%C4%B1_2022_2.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Odt%C3%BC_orman%C4%B1_2022_3.jpg/1280px-Odt%C3%BC_orman%C4%B1_2022_3.jpg",
+    "type": "photo",
+    "caption": "ทางเดินเลียบแนวป่าสนดำ ริมทางมีราวกั้นและหญ้าพื้นล่าง แสดงความสัมพันธ์ระหว่างป่าปลูกกับเส้นทางสัญจรในวิทยาเขต",
+    "credit": "Özgür Esen (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Odt%C3%BC_orman%C4%B1_2022_3.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Odt%C3%BC_orman%C4%B1_2022_19.jpg/1280px-Odt%C3%BC_orman%C4%B1_2022_19.jpg",
+    "type": "photo",
+    "caption": "ป่าผสมสนกับไม้พุ่มและไม้ผลัดใบชั้นล่าง แสดงโครงสร้างป่าหลายชั้นที่พัฒนาขึ้นตามเวลา",
+    "credit": "Özgür Esen (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Odt%C3%BC_orman%C4%B1_2022_19.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Odt%C3%BC_orman%C4%B1_2022_5.jpg/1280px-Odt%C3%BC_orman%C4%B1_2022_5.jpg",
+    "type": "photo",
+    "caption": "แถวต้นป็อปลาร์ (kavak) ทรงสูงชะลูดริมทางในวิทยาเขต — หนึ่งในชนิดไม้ใบกว้างที่ใช้ปลูก",
+    "credit": "Özgür Esen (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Odt%C3%BC_orman%C4%B1_2022_5.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Odt%C3%BC_orman%C4%B1_2022_13.jpg/1280px-Odt%C3%BC_orman%C4%B1_2022_13.jpg",
+    "type": "photo",
+    "caption": "ทุ่งดอกป๊อปปี้สีแดงในพื้นที่เปิดโล่งระหว่างอาคาร มีแนวป็อปลาร์และไม้พุ่มใบแดงเป็นฉากหลัง",
+    "credit": "Özgür Esen (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Odt%C3%BC_orman%C4%B1_2022_13.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Odt%C3%BC_orman%C4%B1_2022_14.jpg/1280px-Odt%C3%BC_orman%C4%B1_2022_14.jpg",
+    "type": "photo",
+    "caption": "ทุ่งหญ้าและดอกป๊อปปี้ใต้แนวป็อปลาร์ข้างถนนภายใน แสดงการปล่อยพื้นที่หญ้าธรรมชาติแทนสนามหญ้าตัด",
+    "credit": "Özgür Esen (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Odt%C3%BC_orman%C4%B1_2022_14.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Odt%C3%BC_orman%C4%B1_2022_15.jpg/1280px-Odt%C3%BC_orman%C4%B1_2022_15.jpg",
+    "type": "photo",
+    "caption": "ถนนสายหลักในวิทยาเขตขนาบด้วยไม้ใหญ่ร่มรื่น มองเห็นเนินป่าที่ไกลออกไป",
+    "credit": "Özgür Esen (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Odt%C3%BC_orman%C4%B1_2022_15.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Odt%C3%BC_orman%C4%B1_2022_4.jpg/1280px-Odt%C3%BC_orman%C4%B1_2022_4.jpg",
+    "type": "photo",
+    "caption": "บันไดหินบนเนินหญ้าในวิทยาเขต แทรกด้วยไม้พุ่มและต้นไม้ปลูก เชื่อมทางเดินปูกับพื้นที่สีเขียวด้านบน",
+    "credit": "Özgür Esen (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Odt%C3%BC_orman%C4%B1_2022_4.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Odt%C3%BC_orman%C4%B1_2022_20.jpg/1280px-Odt%C3%BC_orman%C4%B1_2022_20.jpg",
+    "type": "photo",
+    "caption": "ชายป่าไม้ผลัดใบในฤดูใบไม้ผลิ มีดอกไม้ป่าสีชมพูขึ้นใต้ร่มไม้",
+    "credit": "Özgür Esen (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Odt%C3%BC_orman%C4%B1_2022_20.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Odt%C3%BC_orman%C4%B1_2022_8.jpg/1280px-Odt%C3%BC_orman%C4%B1_2022_8.jpg",
+    "type": "photo",
+    "caption": "เต่าบกบนพื้นป่าสนที่ปกคลุมด้วยใบสนแห้ง — ป่า ODTÜ เป็นถิ่นอาศัยของเต่าบก จิ้งจอก หมาป่า และนกกว่า 140 ชนิด",
+    "credit": "Özgür Esen (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Odt%C3%BC_orman%C4%B1_2022_8.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Odt%C3%BC_orman%C4%B1_2022_33.jpg/1280px-Odt%C3%BC_orman%C4%B1_2022_33.jpg",
+    "type": "photo",
+    "caption": "ต้น alıç (ฮอว์ธอร์น) ติดผลสีแดง — ไม้พุ่มพื้นถิ่นที่ ODTÜ เลือกปลูกร่วมกับสนเพื่อเป็นอาหารสัตว์ป่า",
+    "credit": "Özgür Esen (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Odt%C3%BC_orman%C4%B1_2022_33.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Odt%C3%BC_orman%C4%B1_2022_25.jpg/1280px-Odt%C3%BC_orman%C4%B1_2022_25.jpg",
+    "type": "photo",
+    "caption": "ดอกกุหลาบป่า (kuşburnu) ในป่า ODTÜ — ไม้พุ่มพื้นถิ่นของทุ่งหญ้าสเตปป์ที่ใช้ร่วมในการปลูกป่า",
+    "credit": "Özgür Esen (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Odt%C3%BC_orman%C4%B1_2022_25.jpg",
+    "year": "2022"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/MiddleEastTechnicalUniversityCampus800x470.jpg",
+    "type": "photo",
+    "caption": "มุมสูงจากอาคารคณะวิศวกรรมศาสตร์ (MM): อาคารคณะต่าง ๆ แทรกตัวในร่มไม้หนาแน่น ทั้งสนและไม้ผลัดใบ จนแทบมองไม่เห็นพื้นดิน",
+    "credit": "Atilim Gunes Baydin (Public domain)",
+    "source": "https://commons.wikimedia.org/wiki/File:MiddleEastTechnicalUniversityCampus800x470.jpg",
+    "year": "2003"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/ODT%C3%9C_A1e_giden_yol.jpg/1280px-ODT%C3%9C_A1e_giden_yol.jpg",
+    "type": "photo",
+    "caption": "ทางเดินเท้าไปยังประตู A1 ในฤดูใบไม้ร่วง ขนาบด้วยไม้ผลัดใบสีส้มทองและสนเขียว",
+    "credit": "Veritas-tr (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:ODT%C3%9C_A1e_giden_yol.jpg",
+    "year": "2009"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Yalincaka_cikarken_odt%C3%BCye_bakis_-_panoramio.jpg/1280px-Yalincaka_cikarken_odt%C3%BCye_bakis_-_panoramio.jpg",
+    "type": "photo",
+    "caption": "ภาพพาโนรามาจากทางขึ้นหมู่บ้าน Yalıncak มองลงไปยังผืนป่าปลูกของ ODTÜ ที่คลุมเนินเขากว้างไกล",
+    "credit": "Alpaslan Türköz (CC BY 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Yalincaka_cikarken_odt%C3%BCye_bakis_-_panoramio.jpg"
+   }
+  ],
+  "research": [
+   {
+    "title": "Kent ormanı anlayışıyla ODTÜ Ormanı manzarası için ekonomik değerin tahmin edilmesi",
+    "authors": "Güven Kaya; Ercan Özyürek",
+    "year": 2016,
+    "journal": "Ormancılık Araştırma Dergisi",
+    "url": "https://doi.org/10.17568/oad.69943",
+    "note_th": "ประเมินมูลค่าทางเศรษฐกิจของวิวป่า ODTÜ ในฐานะป่าในเมือง ด้วยวิธีราคาเฮโดนิกจากราคาที่อยู่อาศัยรอบป่า"
+   },
+   {
+    "title": "Gated landscapes: METU forest and the formation of a topological ground",
+    "authors": "Sara Rraja",
+    "year": 2022,
+    "journal": "วิทยานิพนธ์ปริญญาโท, Middle East Technical University",
+    "url": "https://avesis.metu.edu.tr/advisingTheses/details/06130d5e-41d5-48f1-be56-ddd35781a80e/oai",
+    "note_th": "วิเคราะห์ภูมิทัศน์ป่า ODTÜ ในเชิงทอพอโลยี ความสัมพันธ์ระหว่างป่าที่มนุษย์สร้างกับสถาปัตยกรรมวิทยาเขต ตั้งแต่ต้นไม้ต้นแรกที่ปลูกในเดือนธันวาคม 1961"
+   },
+   {
+    "title": "Utilising GIS for documentation, conservation, and sustainable management of Middle East Technical University Campus in Ankara as a modern period living heritage place",
+    "authors": "Ayşe Güliz Bilgin Altınöz; Tuğçe Halıcı; M. A. Türkfiliz; E. C. Kara; F. Kuş; Meltem Çetiner; E. M. Kısaer Koca; Özgün Özçakır",
+    "year": 2023,
+    "journal": "The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences, XLVIII-M-2-2023",
+    "url": "https://doi.org/10.5194/isprs-archives-xlviii-m-2-2023-211-2023",
+    "note_th": "ระบบ GIS เพื่อบันทึกและจัดการวิทยาเขต ODTÜ (รวมภูมิทัศน์และป่า) ในฐานะมรดกสมัยใหม่ที่ยังมีชีวิต ท่ามกลางแรงกดดันจากการพัฒนาเมือง"
+   },
+   {
+    "title": "Evaluation of Forest Fires with GIS: Case Study at METU Campus",
+    "authors": "Nazan Kuter; Firdes Yenilmez; Semih Kuter",
+    "year": 2009,
+    "journal": "Ecology and Forests for Public Health (การประชุมวิชาการ)",
+    "url": "https://avesis.akdeniz.edu.tr/publication/details/9d0de94d-2120-456e-a5a3-995e27ab82d1/oai",
+    "note_th": "ใช้ GIS ประเมินความเสี่ยงไฟป่าในป่าปลูกของวิทยาเขต ODTÜ"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Aga Khan Development Network — Re-Forestation Programme of METU (1993–1995 Award Cycle)",
+    "url": "https://the.akdn/en/architecture/project/re-forestation-programme-metu"
+   },
+   {
+    "title": "Times Higher Education — Acorn of an idea grows into prize-winning forest (24 Nov 1995)",
+    "url": "https://www.timeshighereducation.com/node/6206"
+   },
+   {
+    "title": "bianet — A brief history of METU forest: from a steppe to an oasis in Central Anatolia (2019)",
+    "url": "https://bianet.org/haber/a-brief-history-of-metu-forest-from-a-steppe-to-an-oasis-in-central-anatolia-210422"
+   },
+   {
+    "title": "ODTÜ — ODTÜ Ormanı (เอกสารเผยแพร่ของมหาวิทยาลัย, 2013)",
+    "url": "https://www.metu.edu.tr/system/files/odtu_ormani.pdf"
+   },
+   {
+    "title": "Türkiye Ormancılar Derneği — ODTÜ Atatürk Ormanı (เอกสารนำเสนอ, 2026)",
+    "url": "https://odtumd.org.tr/wp-content/uploads/2026/06/ODTU-ATATURK-ORMANI.pdf"
+   },
+   {
+    "title": "Wikimedia Commons — Category:METU Forest",
+    "url": "https://commons.wikimedia.org/wiki/Category:METU_Forest"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W50",
+  "added_date": "2026-12-11"
+ },
+ {
+  "id": "farming-kindergarten-bien-hoa",
+  "name": "Farming Kindergarten",
+  "designer": "VTN Architects (Vo Trong Nghia Architects) — สถาปนิกหลัก Vo Trong Nghia, Takashi Niwa, Masaaki Iwamoto; ทีม Tran Thi Hang, Kuniko Onishi; ที่ปรึกษาอาคารเขียว Melissa Merryweather; วิเคราะห์ CFD Environment Simulation Inc.",
+  "client": "Pou Chen Vietnam",
+  "city": "Biên Hòa, Đồng Nai",
+  "country": "Vietnam",
+  "lat": 10.9368,
+  "lng": 106.8105,
+  "year": "2013",
+  "area": "10,650 sq. m. (6.7 ไร่) — พื้นที่ที่ดินโครงการ; พื้นที่อาคาร 3,800 ตร.ม.",
+  "area_sqm": 10650,
+  "categories": [
+   "school-grounds",
+   "living-roofs"
+  ],
+  "tags": [
+   "kindergarten",
+   "green roof",
+   "rooftop vegetable garden",
+   "urban agriculture education",
+   "factory workers' children",
+   "passive cooling",
+   "cross ventilation",
+   "green facade",
+   "water recycling",
+   "tropical climate",
+   "LOTUS green building"
+  ],
+  "awards": [
+   "ArchDaily Building of the Year 2015 — Educational Architecture (ผู้ชนะ)",
+   "LOTUS (Vietnam Green Building Council) — Silver Provisional Certificate (โครงการนำร่อง)",
+   "RIBA International Prize 2016 — หนึ่งใน 30 อาคารที่ได้รับการเสนอชื่อ (ตามรายงานของ VietNamNet)"
+  ],
+  "summary_th": "โรงเรียนอนุบาลสำหรับลูกของคนงานโรงงานรองเท้า Pou Chen ในเมืองเบียนหัว ที่ออกแบบหลังคาทั้งหมดเป็นหลังคาเขียวรูปปมเชือกสามห่วงต่อเนื่อง ลาดลงถึงพื้นดินให้เด็กขึ้นไปเล่นและเรียนรู้การปลูกผักบนหลังคาได้ ล้อมลานสนามหญ้าสามลาน และทำงานโดยไม่ใช้เครื่องปรับอากาศในห้องเรียน",
+  "description_th": "เวียดนามซึ่งเคยเป็นประเทศเกษตรกรรมกำลังเปลี่ยนผ่านสู่เศรษฐกิจอุตสาหกรรม ผู้ออกแบบชี้ว่าภัยแล้ง น้ำท่วม และความเค็มที่เพิ่มขึ้นคุกคามความมั่นคงทางอาหาร ขณะที่การจราจรของรถจักรยานยนต์ก่อมลพิษทางอากาศ และการขยายตัวของเมืองอย่างรวดเร็วทำให้เด็กเวียดนามขาดพื้นที่สีเขียวและสนามเด็กเล่น จนห่างเหินจากธรรมชาติ โครงการนี้ตั้งอยู่ติดโรงงานรองเท้าของบริษัท Pou Chen ในแขวงหัวอาน (Hóa An) เมืองเบียนหัว จังหวัดด่งนาย ใกล้นครโฮจิมินห์ สร้างขึ้นสำหรับลูกของคนงานโรงงานซึ่งเป็นครอบครัวรายได้น้อย งบประมาณจึงจำกัด\n\nแนวคิดหลักคือการทำให้ตัวอาคารทั้งหลังเป็น \"หลังคาเขียวต่อเนื่อง\" ที่เป็นทั้งสนามเด็กเล่นและห้องเรียนเกษตรกลางแจ้ง ผู้ออกแบบวางให้โครงการเป็นต้นแบบของพื้นที่การศึกษาที่ยั่งยืนในเขตร้อน โดยให้เด็กได้สัมผัสการปลูกอาหาร พลังงาน และน้ำ ผ่านองค์ประกอบของอาคารที่มองเห็นและใช้งานได้จริง\n\nอาคารสองชั้นมีผังรูปปมเชือก (knot) สามห่วงต่อเนื่องบนที่ดินรูปสามเหลี่ยมราว 10,650 ตร.ม. พื้นที่อาคาร 3,800 ตร.ม. หลังคาลาดลงแตะพื้นดินที่ปลายสองด้านเพื่อให้เด็กเดินขึ้นได้ง่าย แล้วยกตัวขึ้นคลุมห้องเรียนสองระดับ ห่วงทั้งสามโอบล้อมลานสนามหญ้าสามลานที่ปิดล้อมและปลอดภัยสำหรับเด็กเล่น และเก็บต้นไม้เดิมไว้ในลาน ตัวอาคารแคบและมีหน้าต่างเปิดได้สองด้าน จึงได้ทั้งแสงธรรมชาติและการระบายอากาศแบบข้ามห้องทั่วอาคาร บันไดกลางขั้นกว้างเป็นทั้งทางสัญจรและที่นั่ง\n\nผิวหลังคาปลูกหญ้าและไม้พุ่มเป็นแปลง พร้อมแปลงผักทดลองขนาด 200 ตร.ม. ปลูกผักห้าชนิดเพื่อการเรียนรู้ด้านเกษตร ทางเดินคอนกรีตโค้งพร้อมราวกันตกโปร่งวนบนหลังคา ผนังด้านนอกใช้ระแนงคอนกรีตให้ไม้เลื้อยเกาะเป็นผนังเขียวบังแดด วัสดุหลักคือคอนกรีต อิฐ และกระเบื้องที่หาได้ในท้องถิ่นและราคาประหยัด ผสานกับเทคนิคก่อสร้างแบบ low-tech ระบบอื่น ๆ ได้แก่ เครื่องทำน้ำร้อนพลังแสงอาทิตย์ และการนำน้ำเสียที่ผ่านการบำบัดจากโรงงานข้างเคียงมาใช้รดน้ำต้นไม้และกดชักโครก\n\nตามข้อมูลผู้ออกแบบ บันทึกหลังการใช้งาน 10 เดือนหลังแล้วเสร็จรายงานว่าประหยัดพลังงานได้ 25% และประหยัดน้ำประปา 40% เมื่อเทียบกับค่าฐาน ห้องเรียนไม่ต้องใช้เครื่องปรับอากาศแม้อยู่ในภูมิอากาศร้อนชื้น โดยหลังคาเขียวทำหน้าที่เป็นฉนวน โรงเรียนรองรับเด็กได้ราว 500 คนตามข้อมูลผู้ออกแบบ (สื่อเวียดนามระบุ 700 คน อายุ 2–5 ปี 18 ห้องเรียน) และหลังคาเขียวรูปสามห่วงครอบคลุมราว 70% ของที่ดิน โครงการได้รับใบรับรองเบื้องต้นระดับ Silver ของระบบ LOTUS ในฐานะโครงการนำร่องของสภาอาคารเขียวเวียดนาม และชนะรางวัล ArchDaily Building of the Year 2015 ประเภทอาคารการศึกษา",
+  "design_strategies": [
+   "ทำหลังคาทั้งหลังเป็นภูมิทัศน์ต่อเนื่องที่ลาดลงถึงพื้นดิน ให้หลังคาเป็นสนามเด็กเล่นและพื้นที่เรียนรู้ที่เข้าถึงได้",
+   "ใช้ผังรูปปมเชือกสามห่วงสร้างลานกลางปิดล้อมสามลานที่ปลอดภัย และเก็บต้นไม้เดิมไว้กลางลาน",
+   "แปลงผักทดลองบนหลังคา 200 ตร.ม. เป็นห้องเรียนเกษตรและอาหารสำหรับเด็ก",
+   "อาคารแคบ หน้าต่างเปิดได้สองด้าน ชายคาลึก และผนังเขียวบนระแนง เพื่อทำความเย็นแบบพาสซีฟโดยไม่ใช้เครื่องปรับอากาศ",
+   "เชื่อมระบบน้ำกับโรงงานข้างเคียง: นำน้ำที่บำบัดแล้วมารดต้นไม้และกดชักโครก ร่วมกับน้ำร้อนพลังแสงอาทิตย์",
+   "ใช้วัสดุท้องถิ่นราคาประหยัด (คอนกรีต อิฐ กระเบื้อง) และเทคนิคก่อสร้าง low-tech ให้เหมาะกับงบประมาณจำกัด"
+  ],
+  "lessons_th": [
+   "ศูนย์เด็กเล็กหรือโรงเรียนอนุบาลในนิคมอุตสาหกรรมของไทยสามารถใช้หลังคาเขียวที่เดินขึ้นได้เป็นสนามเด็กเล่นเพิ่ม เมื่อที่ดินมีจำกัด",
+   "แปลงผักบนหลังคาหรือในลานโรงเรียนเป็นเครื่องมือสอนเรื่องอาหารและธรรมชาติที่ต้นทุนต่ำ เหมาะกับเด็กในเมืองที่ห่างไกลพื้นที่เกษตร",
+   "ในภูมิอากาศร้อนชื้นแบบไทย อาคารแคบ ระบายอากาศข้ามห้อง ชายคาลึก และผนังเขียวช่วยลดการพึ่งพาเครื่องปรับอากาศได้จริง",
+   "การจับคู่ระบบน้ำ/พลังงานกับโรงงานข้างเคียง (น้ำรีไซเคิล) เป็นแนวทางที่ใช้ได้กับสวัสดิการในโรงงานหรือชุมชนแรงงาน"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       106.810018,
+       10.937279
+      ],
+      [
+       106.81014,
+       10.936168
+      ],
+      [
+       106.810152,
+       10.936135
+      ],
+      [
+       106.810172,
+       10.936124
+      ],
+      [
+       106.81107,
+       10.936227
+      ],
+      [
+       106.811316,
+       10.936217
+      ],
+      [
+       106.811058,
+       10.936571
+      ],
+      [
+       106.810633,
+       10.937149
+      ],
+      [
+       106.810516,
+       10.937309
+      ],
+      [
+       106.810018,
+       10.937279
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/1046480413"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/5462/4905/e58e/ce4d/9900/0040/large_jpg/01_aerial_view_from_SW.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงจากทิศตะวันตกเฉียงใต้: หลังคาเขียวรูปห่วงสามวงต่อเนื่องที่ลาดลงถึงพื้นดิน ล้อมลานสนามหญ้ากลางวง ข้างโรงงานรองเท้าและชุมชนเมืองเบียนหัว",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/54624905e58ece4d99000040-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/4ad2/e58e/ceed/ac00/003e/large_jpg/Site_Plan.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณ (Site Plan): อาคารรูปปมเชือกสามห่วงบนที่ดินรูปสามเหลี่ยม ติดกับกลุ่มอาคารโรงงานและถนนที่มีแนวไม้ใหญ่",
+    "credit": "VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/54624ad2e58eceedac00003e-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/4ac6/e58e/ce4d/9900/0048/large_jpg/Ground_Floor_Plan.jpg",
+    "type": "plan",
+    "caption": "ผังพื้นชั้นล่าง: ห้องเรียนและห้องกิจกรรมเรียงตามแนวโค้ง ล้อมลานกลางสามลานและต้นไม้เดิม",
+    "credit": "VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/54624ac6e58ece4d99000048-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/4abb/e58e/ceed/ac00/003c/large_jpg/Enviromental_Strategies.jpg",
+    "type": "diagram",
+    "caption": "แผนภาพกลยุทธ์ด้านสิ่งแวดล้อม: หลังคาเขียว ต้นไม้เดิม หน้าต่างเปิดได้ ชายคาลึก ผนังเขียวบนระแนง เครื่องทำน้ำร้อนพลังแสงอาทิตย์ และการนำน้ำจากโรงงานกลับมาใช้",
+    "credit": "VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/54624abbe58eceedac00003c-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/4ab9/e58e/ce4d/9900/0047/large_jpg/Continuous_Section.jpg",
+    "type": "section",
+    "caption": "รูปตัดต่อเนื่องตามแนวหลังคา แสดงการลาดขึ้นลงของหลังคาเขียวกับห้องต่าง ๆ ใต้หลังคา (ศิลปะ สำนักงาน ดนตรี ยิม ครัว)",
+    "credit": "VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/54624ab9e58ece4d99000047-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/4905/e58e/cee2/b400/003c/large_jpg/02_aerial_view_from_SW.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงเห็นผังรูปปมเชือกบนที่ดินรูปสามเหลี่ยม หลังคาหญ้าแบ่งเป็นแปลง มีทางเดินบนหลังคาวนรอบลานกลางสามลาน ติดกับหลังคาโค้งของโรงงานด้านข้าง",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/54624905e58ecee2b400003c-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/4917/e58e/cee2/b400/003d/large_jpg/03_aerial_view_from_NE_with_the_shoe_factory_behind_the_building.jpg",
+    "type": "photo",
+    "caption": "มุมสูงจากทิศตะวันออกเฉียงเหนือ เห็นโรงงานรองเท้าของ Pou Chen อยู่ด้านหลัง แสดงความสัมพันธ์ระหว่างโรงเรียนอนุบาลกับที่ทำงานของพ่อแม่",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/54624917e58ecee2b400003d-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/4989/e58e/ceed/ac00/003b/large_jpg/18_experimental_vegetable_garden.jpg",
+    "type": "photo",
+    "caption": "แปลงผักทดลองบนหลังคา เด็ก ๆ ลงมือปลูกและดูแลผักร่วมกับครู — หลังคาทำหน้าที่เป็นห้องเรียนเกษตรกลางแจ้ง",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/54624989e58eceedac00003b-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/494d/e58e/ce4d/9900/0043/large_jpg/10_green_roof.jpg",
+    "type": "photo",
+    "caption": "เด็ก ๆ วิ่งเล่นบนหลังคาหญ้าที่ลาดลง โดยมีราวกันตกโปร่งตามขอบและทางเดินคอนกรีตโค้งบนหลังคา",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/5462494de58ece4d99000043-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/493f/e58e/cee2/b400/003f/large_jpg/09_green_roof.jpg",
+    "type": "photo",
+    "caption": "ทางเดินปูบล็อกหญ้าลอดใต้ช่วงหลังคาที่ยกขึ้น เชื่อมลานภายนอกสู่ลานกลาง เด็ก ๆ เดินแถวผ่านใต้หลังคาเขียว",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/5462493fe58ecee2b400003f-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/4950/e58e/cee2/b400/0040/large_jpg/11_green_roof.jpg",
+    "type": "photo",
+    "caption": "มุมมองข้ามลานกลาง เห็นหลังคาเขียวสองระดับซ้อนกัน แปลงไม้พุ่มบนหลังคา และระแนงคอนกรีตที่มีไม้เลื้อยบังแดดผนังด้านนอก",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/54624950e58ecee2b4000040-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/495d/e58e/cee2/b400/0041/large_jpg/12_green_roof.jpg",
+    "type": "photo",
+    "caption": "ทางเดินคอนกรีตโค้งบนหลังคาที่ค่อย ๆ ลาดลง ขนาบด้วยหญ้าและไม้พุ่ม ราวกระจกโปร่งตามขอบ",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/5462495de58ecee2b4000041-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/4912/e58e/ceed/ac00/0038/large_jpg/04_western_courtyard.jpg",
+    "type": "photo",
+    "caption": "ลานกลางด้านตะวันตก: สนามหญ้ารูปวงรีมีไม้ยืนต้นปลูกกลางลาน เด็กวิ่งเล่นใต้ชายคาลึกของอาคารเรียนที่โค้งล้อมรอบ",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/54624912e58eceedac000038-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/4914/e58e/ce4d/9900/0041/large_jpg/05_western_courtyard.jpg",
+    "type": "photo",
+    "caption": "ลานด้านตะวันตกอีกมุมหนึ่ง: ไม้ยืนต้นในวงขอบคอนกรีตกลางสนามหญ้า เด็ก ๆ เล่นในพื้นที่ปิดล้อมที่ปลอดภัย",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/54624914e58ece4d99000041-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/4920/e58e/ceed/ac00/0039/large_jpg/06_northern_courtyard.jpg",
+    "type": "photo",
+    "caption": "ลานด้านเหนือ: สนามหญ้ากว้างล้อมด้วยอาคารเรียนชั้นเดียวถึงสองชั้น และต้นไม้เดิมที่เก็บรักษาไว้",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/54624920e58eceedac000039-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/492d/e58e/cee2/b400/003e/large_jpg/07_northern_courtyard.jpg",
+    "type": "photo",
+    "caption": "ลานด้านเหนือใต้ร่มไม้ใหญ่ อาคารเรียนต่ำโค้งล้อมรอบ หลังคาเขียวลาดลงมาเกือบถึงระดับสนาม",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/5462492de58ecee2b400003e-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/493b/e58e/ce4d/9900/0042/large_jpg/08_eastern_courtyard.jpg",
+    "type": "photo",
+    "caption": "ลานด้านตะวันออก: ไม้ยืนต้นกลางลานพร้อมม้านั่งวงกลม เด็ก ๆ เล่นใต้แนวชายคาโค้งของอาคาร",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/5462493be58ece4d99000042-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/495e/e58e/ce4d/9900/0044/large_jpg/13_green_facade.jpg",
+    "type": "photo",
+    "caption": "ผนังด้านนอกที่มีระแนงคอนกรีตแนวตั้งให้ไม้เลื้อยเกาะบังแดด พร้อมไม้ยืนต้นในสวนรอบอาคาร",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/5462495ee58ece4d99000044-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/496c/e58e/ce4d/9900/0045/large_jpg/14_central_staircase.jpg",
+    "type": "photo",
+    "caption": "บันไดกลางแบบขั้นกว้างที่เป็นทั้งทางสัญจรและที่นั่งของเด็ก ใต้โครงสร้างหลังคาที่เปิดโล่งให้ลมผ่าน",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/5462496ce58ece4d99000045-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/496d/e58e/ceed/ac00/003a/large_jpg/15_classroom.jpg",
+    "type": "photo",
+    "caption": "ห้องเรียนที่ใช้แสงธรรมชาติและการระบายอากาศแบบข้ามห้องจากหน้าต่างสองด้าน โดยไม่ใช้เครื่องปรับอากาศ",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/5462496de58eceedac00003a-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/497d/e58e/cee2/b400/0042/large_jpg/17_night_from_SW.jpg",
+    "type": "photo",
+    "caption": "ภาพยามค่ำจากทิศตะวันตกเฉียงใต้: แสงไฟจากห้องเรียนเรียงตามแนวหลังคาเขียวรูปห่วง",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/5462497de58ecee2b4000042-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5462/497e/e58e/ce4d/9900/0046/large_jpg/16_night_western_courtyard.jpg",
+    "type": "photo",
+    "caption": "ลานด้านตะวันตกยามค่ำ: ไม้ยืนต้นกลางสนามหญ้าและแนวทางเดินใต้ชายคาที่ส่องสว่าง",
+    "credit": "Gremsy / VTN Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects/5462497ee58ece4d99000046-jardin-infantil-farming-vo-trong-nghia-architects-imagen"
+   }
+  ],
+  "research": [
+   {
+    "title": "Biophilic Design Patterns for Primary Schools",
+    "authors": "Rokhshid Ghaziani, Mark Lemon, Paramita Atmodiwirjo",
+    "year": "2021",
+    "journal": "Sustainability 13(21): 12207",
+    "url": "https://doi.org/10.3390/su132112207",
+    "note_th": "ใช้ Farming Kindergarten เป็นหนึ่งในเจ็ดกรณีศึกษาโรงเรียนจากหลายประเทศ วิเคราะห์การใช้รูปแบบการออกแบบเชิงชีวภาพ (biophilic design patterns) 10 แบบ เช่น หลังคาเขียวและแปลงผักบนหลังคา"
+   },
+   {
+    "title": "Implementation of Children's Architectural Design Principles in Child-Friendly School Buildings (Case Study: Fuji Kindergarten, Japan & Farming Kindergarten, Vietnam)",
+    "authors": "Jessica Victoryana, Indri Astrina Wirakusumah, Iwan Sudradjat",
+    "year": "2024",
+    "journal": "Jurnal Indonesia Sosial Teknologi 5(7)",
+    "url": "https://doi.org/10.59141/jist.v5i7.1205",
+    "note_th": "เปรียบเทียบ Farming Kindergarten กับ Fuji Kindergarten ตามทฤษฎีสถาปัตยกรรมสำหรับเด็กของ Sarah Scott เพื่อสรุปหลักการออกแบบพื้นที่อนุบาลที่เป็นมิตรกับเด็ก"
+   },
+   {
+    "title": "Farming Kindergarten. Dongnai, Vietnam. Vo Trong Nghia Architects",
+    "authors": "Laura Elisabetta Malighetti",
+    "year": "2017",
+    "journal": "IRIS Politecnico di Milano (คลังผลงานวิชาการ)",
+    "url": "https://re.public.polimi.it/handle/11311/1039089",
+    "note_th": "บทความวิเคราะห์โครงการโดยนักวิชาการ Politecnico di Milano (บันทึกในคลังผลงานของมหาวิทยาลัย)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ArchDaily — Farming Kindergarten / VTN Architects (2014)",
+    "url": "https://www.archdaily.com/566580/farming-kindergarten-vo-trong-nghia-architects"
+   },
+   {
+    "title": "ArchDaily — In Progress: Farming Kindergarten / Vo Trong Nghia Architects (2013)",
+    "url": "https://www.archdaily.com/393022/in-progress-farming-kindergarten-vo-trong-nghia-architects"
+   },
+   {
+    "title": "Dezeen — Vo Trong Nghia's Farming Kindergarten has a vegetable garden on its looping roof (2014)",
+    "url": "https://www.dezeen.com/2014/11/11/farming-kindergarten-vo-trong-nghia-architects-vietnam-vegetable-garden/"
+   },
+   {
+    "title": "e-flux — Farming Kindergarten (2017)",
+    "url": "https://www.e-flux.com/announcements/126422/farming-kindergarten"
+   },
+   {
+    "title": "VietNamNet — Vietnam's Farming Kindergarten listed in the world's 30 best new buildings (2016)",
+    "url": "https://vietnamnet.vn/en/vietnams-farming-kindergarten-listed-in-the-worlds-30-best-new-buildings-E164256.html"
+   },
+   {
+    "title": "Saigoneer — Vietnamese School Wins Top Award At International Architecture Competition (2015)",
+    "url": "https://saigoneer.com/saigon-development/3843-vietnamese-school-wins-top-award-at-international-architecture-competition"
+   },
+   {
+    "title": "ArchDaily — Winners of the 2015 Building of the Year Awards",
+    "url": "https://www.archdaily.com/595490/winners-of-the-2015-building-of-the-year-awards"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W50",
+  "added_date": "2026-12-11"
+ }
+]
