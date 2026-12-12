@@ -376,6 +376,17 @@
     "farming-kindergarten-bien-hoa"
    ],
    "note": "No new inbox links. Re-checked 4 oldest pending app links (Orientkaj/SLETH, Taru Villas Maia, Luxe Lakes/10 Design, SH Yongsan) — all still unverifiable (checks=2). 5 press picks by subagents. Caveats: Helsinki area 11 vs ~7 sq km (fi-wiki), master plan slot is Jung 1911 proposal; Lekki and METU have no drawings (no hotlinkable plans; Archnet 429), Lekki has no named designer, OSM 64 ha vs 78 ha; METU area 45 sq km (AKDN) vs 41.9 / OSM 35; Parque de la Estación area 14,117 (city) vs 8,366 (ArchDaily), designer = city architecture directorate; Farming Kindergarten coords located by satellite match to OSM school polygon (no source names the school)."
+  },
+  {
+   "date": "2026-12-12",
+   "staged": [
+    "sanwu-road-streetscape-ningbo",
+    "space-of-synagogues-lviv",
+    "plaza-huerto-san-agustin-quito",
+    "salam-centre-cardiac-surgery-khartoum",
+    "birzeit-historic-centre-revitalisation"
+   ],
+   "note": "1 new app link (IG @landscape.first → Sanwu Road, MYP) staged from mooool. Re-checked Memorias del Agua/Parque Paisajes del Agua pair: EDESO confirms zone 1 opened 5 Nov 2025 (71,771 m2), designer still unconfirmed (checks=2). Fixed staging/2026-12-11 Helsinki boundary (had Buenos Aires polygon). 4 press picks by subagents. Caveats: Sanwu research=[], area 6 ha from designer; Lviv area stage 1 only (800 m2); Quito area 3,227 vs 2,800 m2, no boundary; Salam area 40,000 (architect) vs 14,000 (AKDN), no landscape designer named; Birzeit 1 drawing only, cost 1.45M vs 2.2M USD, Commons photos not officially tied to project."
   }
  ]
 }
