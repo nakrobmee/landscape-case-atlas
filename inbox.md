@@ -49,6 +49,11 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-13 · https://www.instagram.com/share/_qtzj0vOU → staged: klimagarten-schwerte (Klimagarten Schwerte)
+- 2026-12-13 · https://www.instagram.com/share/BBjA6AmfDJ → staged: falck-pocket-park-katrinebjerg-aarhus (Pocket Park by the former Falck building)
+- 2026-12-13 · https://www.instagram.com/share/_8m-kvrgR → staged: beitang-street-grand-canal-waterfront-wuxi (Beitang Street Grand Canal Waterfront)
+- 2026-12-13 · https://www.instagram.com/share/_2XoiWEfX → staged: campusstroget-katrinebjerg-aarhus (Campusstrøget)
+- 2026-12-13 · https://www.instagram.com/share/BCToNOaE0o → staged: irb-terrace-garden-rio (IRB Roof Garden)
 - 2026-12-12 · https://www.instagram.com/share/BASRDxc_P5 → staged: sanwu-road-streetscape-ningbo (Sanwu Road Streetscape Renovation)
 - 2026-12-10 · https://www.instagram.com/p/DffEGyam9Ic/?utm_source=ig_web_copy_link&cplk=NTc4MTIwNjQ2YQ== → staged: the-amp-suffolk-downs-revere (The Amp @ Suffolk Downs)
 - 2026-12-09 · https://www.instagram.com/p/DgsNqiXEdeu/ → staged: japanese-canadian-monument-victoria (Japanese Canadian Monument)
@@ -61,6 +66,7 @@
 
 ## ดำเนินการแล้ว
 
+- 2026-12-13 · https://www.instagram.com/share/BAbMo9Z3m5 → ข้าม: Mosede Climate Park (Third Nature) เป็นข้อเสนอแบบร่าง ยังไม่ได้สร้างเสร็จ
 - 2026-12-08 · https://www.instagram.com/p/DgmSsEphPXY/ → ข้าม: BOSCO GIARDINO ระบุว่าเป็นงานศึกษาออกแบบเชิงแนวคิด ไม่ได้สร้างจริง
 - 2026-12-07 · https://landezine.com/copenhagen-strategic-flood-masterplan-by-henning-larsen/ → ข้าม: เป็นแผนยุทธศาสตร์ (Cloudburst masterplan 34 ตร.กม. ออกแบบปี 2013) ไม่ใช่โครงการก่อสร้างเดี่ยว — ส่วนที่สร้างจริงอย่าง Tåsinge Plads เก็บเป็นโครงการแยก
 - 2026-12-07 · https://www.instagram.com/p/DfIFVfolS9P/ → ข้าม: ขึ้นเว็บแล้วเป็น borgloon-fruit-station และลิงก์นี้อยู่ในแหล่งอ้างอิงแล้ว
