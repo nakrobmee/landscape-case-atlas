@@ -49,23 +49,23 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
-- 2026-12-13 · https://www.instagram.com/share/_qtzj0vOU → staged: klimagarten-schwerte (Klimagarten Schwerte)
-- 2026-12-13 · https://www.instagram.com/share/BBjA6AmfDJ → staged: falck-pocket-park-katrinebjerg-aarhus (Pocket Park by the former Falck building)
-- 2026-12-13 · https://www.instagram.com/share/_8m-kvrgR → staged: beitang-street-grand-canal-waterfront-wuxi (Beitang Street Grand Canal Waterfront)
-- 2026-12-13 · https://www.instagram.com/share/_2XoiWEfX → staged: campusstroget-katrinebjerg-aarhus (Campusstrøget)
-- 2026-12-13 · https://www.instagram.com/share/BCToNOaE0o → staged: irb-terrace-garden-rio (IRB Roof Garden)
-- 2026-12-12 · https://www.instagram.com/share/BASRDxc_P5 → staged: sanwu-road-streetscape-ningbo (Sanwu Road Streetscape Renovation)
-- 2026-12-10 · https://www.instagram.com/p/DffEGyam9Ic/?utm_source=ig_web_copy_link&cplk=NTc4MTIwNjQ2YQ== → staged: the-amp-suffolk-downs-revere (The Amp @ Suffolk Downs)
-- 2026-12-09 · https://www.instagram.com/p/DgsNqiXEdeu/ → staged: japanese-canadian-monument-victoria (Japanese Canadian Monument)
-- 2026-12-08 · https://www.instagram.com/p/Dgp1YlhF3K_/ → staged: guangming-dadingling-mountain-forest-greenway (Guangming Dadingling Mountain Forest Greenway)
-- 2026-12-07 · https://landezine.com/tasinge-plads-by-lytt/ → staged: tasinge-plads-copenhagen (Tåsinge Plads)
-- 2026-12-07 · https://en.chateauversailles.fr/discover/estate/gardens → staged: gardens-of-versailles (Gardens of Versailles)
-- 2026-12-07 · https://www.royalparks.org.uk/visit/parks/hyde-park → staged: hyde-park-london (Hyde Park)
-- 2026-12-07 · https://www.nparks.gov.sg/sbg → staged: singapore-botanic-gardens (Singapore Botanic Gardens)
-- 2026-12-07 · https://www.nps.gov/articles/the-emerald-necklace-boston-s-green-connection.htm → update: emerald-necklace-boston (เพิ่มแหล่งอ้างอิง NPS)
 
 ## ดำเนินการแล้ว
 
+- 2026-12-13 · https://www.instagram.com/share/_qtzj0vOU → ขึ้นเว็บแล้ว: klimagarten-schwerte
+- 2026-12-13 · https://www.instagram.com/share/BBjA6AmfDJ → ขึ้นเว็บแล้ว: falck-pocket-park-katrinebjerg-aarhus
+- 2026-12-13 · https://www.instagram.com/share/_8m-kvrgR → ขึ้นเว็บแล้ว: beitang-street-grand-canal-waterfront-wuxi
+- 2026-12-13 · https://www.instagram.com/share/_2XoiWEfX → ขึ้นเว็บแล้ว: campusstroget-katrinebjerg-aarhus
+- 2026-12-13 · https://www.instagram.com/share/BCToNOaE0o → ขึ้นเว็บแล้ว: irb-terrace-garden-rio
+- 2026-12-13 · https://www.instagram.com/share/BASRDxc_P5 → ขึ้นเว็บแล้ว: sanwu-road-streetscape-ningbo
+- 2026-12-13 · https://www.instagram.com/p/DffEGyam9Ic/?utm_source=ig_web_copy_link&cplk=NTc4MTIwNjQ2YQ== → ขึ้นเว็บแล้ว: the-amp-suffolk-downs-revere
+- 2026-12-13 · https://www.instagram.com/p/DgsNqiXEdeu/ → ขึ้นเว็บแล้ว: japanese-canadian-monument-victoria
+- 2026-12-13 · https://www.instagram.com/p/Dgp1YlhF3K_/ → ขึ้นเว็บแล้ว: guangming-dadingling-mountain-forest-greenway
+- 2026-12-13 · https://landezine.com/tasinge-plads-by-lytt/ → ขึ้นเว็บแล้ว: tasinge-plads-copenhagen
+- 2026-12-13 · https://en.chateauversailles.fr/discover/estate/gardens → ขึ้นเว็บแล้ว: gardens-of-versailles
+- 2026-12-13 · https://www.royalparks.org.uk/visit/parks/hyde-park → ขึ้นเว็บแล้ว: hyde-park-london
+- 2026-12-13 · https://www.nparks.gov.sg/sbg → ขึ้นเว็บแล้ว: singapore-botanic-gardens
+- 2026-12-13 · https://www.nps.gov/articles/the-emerald-necklace-boston-s-green-connection.htm → อัปเดตแล้ว: emerald-necklace-boston
 - 2026-12-13 · https://www.instagram.com/share/BAbMo9Z3m5 → ข้าม: Mosede Climate Park (Third Nature) เป็นข้อเสนอแบบร่าง ยังไม่ได้สร้างเสร็จ
 - 2026-12-08 · https://www.instagram.com/p/DgmSsEphPXY/ → ข้าม: BOSCO GIARDINO ระบุว่าเป็นงานศึกษาออกแบบเชิงแนวคิด ไม่ได้สร้างจริง
 - 2026-12-07 · https://landezine.com/copenhagen-strategic-flood-masterplan-by-henning-larsen/ → ข้าม: เป็นแผนยุทธศาสตร์ (Cloudburst masterplan 34 ตร.กม. ออกแบบปี 2013) ไม่ใช่โครงการก่อสร้างเดี่ยว — ส่วนที่สร้างจริงอย่าง Tåsinge Plads เก็บเป็นโครงการแยก
