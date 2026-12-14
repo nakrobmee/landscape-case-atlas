@@ -961,5 +961,407 @@
   "found_via": "press",
   "added_week": "2026-W51",
   "added_date": "2026-12-14"
+ },
+ {
+  "id": "limbe-botanic-garden",
+  "name": "Limbe Botanic Garden",
+  "name_local": "Jardin botanique de Limbé",
+  "designer": "ก่อตั้งปี 1892 โดยทีมนักพืชสวนชาวเยอรมันนำโดย Paul Rudolph Preuss (Victoria Botanic Garden); ฟื้นฟูปี 1988–2002 ภายใต้ Mount Cameroon Project (Cameroon–UK/DFID) ร่วมกับ Royal Botanic Gardens, Kew",
+  "client": "รัฐบาลอาณานิคมเยอรมันแห่ง Kamerun (1892); ปัจจุบันบริหารโดย Ministry of Forestry and Wildlife (MINFOF) ของแคเมอรูน",
+  "city": "Limbe",
+  "country": "Cameroon",
+  "lat": 4.013,
+  "lng": 9.2,
+  "year": "1892 (ก่อตั้ง; ฟื้นฟู 1988–2002)",
+  "area": "480,000 sq. m. (300 ไร่) — เหลือ 48 เฮกตาร์จากเดิมราว 200 เฮกตาร์เพราะการขยายตัวของเมือง",
+  "area_sqm": 480000,
+  "categories": [
+   "historic",
+   "forestry",
+   "recreation"
+  ],
+  "tags": [
+   "สวนพฤกษศาสตร์เขตร้อน",
+   "สวนยุคอาณานิคม",
+   "ป่าในเมือง",
+   "อนุรักษ์นอกถิ่นกำเนิด (ex-situ)",
+   "ริมแม่น้ำและชายฝั่ง",
+   "ถนนปาล์ม",
+   "การศึกษาสิ่งแวดล้อม"
+  ],
+  "awards": [],
+  "wikipedia": "Limbe_Botanic_Garden",
+  "summary_th": "สวนพฤกษศาสตร์ยุคอาณานิคมเยอรมันอายุกว่า 130 ปี ระหว่างอ่าว Ambas Bay กับเชิงภูเขาแคเมอรูน มีแม่น้ำ Limbe ไหลผ่าน จากสวนทดลองพืชเศรษฐกิจกลายเป็นป่าในเมือง 48 เฮกตาร์ (300 ไร่) ที่ผสานคอลเลกชันพันธุ์ไม้ ถนนปาล์ม ป่าธรรมชาติ และพื้นที่พักผ่อนของเมือง Limbe",
+  "description_th": "Limbe Botanic Garden ตั้งอยู่ริมชายฝั่ง Ambas Bay ของเมือง Limbe (ชื่อเดิม Victoria) ในภาคตะวันตกเฉียงใต้ของแคเมอรูน ระหว่างมหาสมุทรแอตแลนติกกับเชิงภูเขาแคเมอรูน ยอดเขาสูงที่สุดของแอฟริกาตะวันตก และมีแม่น้ำ Limbe ไหลผ่านกลางสวน สวนก่อตั้งในปี 1892 โดยทีมนักพืชสวนชาวเยอรมันนำโดย Paul Rudolph Preuss ในชื่อ Victoria Botanic Garden เพื่อทดลองและปรับตัวพืชเศรษฐกิจเขตร้อน เช่น ยางพารา กาแฟ โกโก้ ปาล์มน้ำมัน กล้วย สัก และอ้อย สำหรับอาณานิคม เมื่อการปกครองของเยอรมันสิ้นสุดในปี 1916 สวนครอบคลุมราว 200 เฮกตาร์ ประกอบด้วยสถานีวิจัยและแปลงทดลองจำนวนมาก และเคยถูกนับเป็นหนึ่งในสวนพฤกษศาสตร์เขตร้อนที่สำคัญที่สุดของโลก\n\nหลังจากนั้นสวนผ่านการเปลี่ยนผู้ดูแลหลายครั้ง อังกฤษรับช่วงในปี 1920 โดยร่วมมือกับ Royal Botanic Gardens, Kew และปรับปรุงใหญ่ในปี 1924 ก่อนส่งต่อให้รัฐบาลแคเมอรูนหลังได้รับเอกราช (1961) ช่วงปี 1988–2002 สวนได้รับการฟื้นฟูและพัฒนาอีกครั้งภายใต้ Mount Cameroon Project ซึ่งเป็นความร่วมมือทวิภาคีระหว่างรัฐบาลแคเมอรูนกับสหราชอาณาจักร (DFID) ร่วมกับ Kew, Missouri Botanical Garden และ Atlanta Botanical Garden แนวคิดหลักของการฟื้นฟูคือเปลี่ยนบทบาทจากสวนเกษตรทดลองไปเป็นศูนย์อนุรักษ์ความหลากหลายทางชีวภาพ การศึกษา วิทยาศาสตร์ การท่องเที่ยว และการพักผ่อน ขณะเดียวกันการขยายตัวของเมืองทำให้พื้นที่สวนลดเหลือ 48 เฮกตาร์ แต่พื้นที่แกนกลาง (core zone) ยังคงเดิม\n\nผังสวนปัจจุบันแบ่งเป็นสองลักษณะหลัก ส่วนกลางเป็นภูมิทัศน์พืชสวนที่ปลูกเป็นคอลเลกชันตามหัวข้อ (thematic planting) บนสนามหญ้ากว้าง มีไม้ให้ร่มและปาล์มประดับ เช่น ถนนปาล์มตาล Borassus aethiopum และ Latania อีกส่วนเป็นพืชพรรณเขตร้อนตามธรรมชาติ ได้แก่ ป่าธรรมชาติบนเนิน Bota Hill ที่มีทางเดินศึกษาธรรมชาติยาวเกือบ 5 กิโลเมตร และแปลงสวนรุกขชาติของสัก (Tectona grandis) กับ Cedrela odorata การสัญจรภายในใช้เส้นทางภูมิทัศน์หลายสาย ทั้งเส้นทางชายฝั่งที่มองเห็นฝั่งตะวันตกของสวน เส้นทางความหลากหลายทางชีวภาพ เส้นทาง Bota ที่ผ่านไม้ใหญ่ และเส้นทางเลียบแม่น้ำที่มีต้นไม้อายุกว่าร้อยปี จุดหมายสำคัญในสวนคือ Jungle Village ลานอัฒจันทร์หญ้าสำหรับกิจกรรมวัฒนธรรม สุสานทหารเครือจักรภพ (ทหารสงครามโลกครั้งที่ 1 สี่นาย และครั้งที่ 2 สิบหกนาย) ศูนย์การศึกษาการอนุรักษ์ และร้านอาหาร Hot Spot ที่หันหน้าสู่ทะเล\n\nพืชพรรณในสวนมีราว 1,500 taxa (ไม้ล้มลุกราว 1,000 และไม้ยืนต้นราว 500) ทั้งไม้พื้นเมืองและไม้ต่างถิ่น ไม้เศรษฐกิจ ไม้ประดับ และพืชสมุนไพร รวมพืชหายากหรือถูกคุกคาม เช่น ไม้เฉพาะถิ่นของภูเขาแคเมอรูน Prunus africana, Gnetum และหวาย Calamus มีการปลูกเพื่อการอนุรักษ์ชนิด เช่น Irvingia gabonensis, Garcinia kola, Afrostyrax kamerunensis และ Cola spp. สวนยังมีหอพรรณไม้ (SCA) ที่เก็บตัวอย่างราว 30,000 ชิ้น และเรือนเพาะชำกล้าไม้ วัสดุภูมิทัศน์เน้นความเรียบง่ายแบบสวนพฤกษศาสตร์เขตร้อน ทางเดินดิน สนามหญ้า ขั้นบันไดหินภูเขาไฟ และกำแพงหินสีดำที่ทางเข้า\n\nในเชิงผลลัพธ์ สวนกลายเป็นพื้นที่สีเขียวหลักและ 'ปอด' ของเมือง Limbe งานวิจัยเรื่องป่าในเมือง Limbe (Arboricultural Journal, 2024) พบว่า LBG ซึ่งพัฒนาในยุคอาณานิคมเป็นองค์ประกอบป่าในเมืองที่โดดเด่นที่สุดของเมือง และเสนอให้ใช้ป่าในเมืองเป็นแนวทางธรรมชาติ (nature-based solution) รับมือดินถล่มและน้ำท่วม การสำรวจแปลงตัวอย่าง 20 แปลง (แปลงละ 100 ตร.ม.) ในป่าของสวนพบพืช 349 ชนิด และพบว่า Cedrela odorata ซึ่งเป็นไม้ต่างถิ่นที่รุกราน มีการกักเก็บคาร์บอนสูงสุดราว 93.7 tC/ha สะท้อนทั้งคุณค่าและความท้าทายด้านการจัดการพันธุ์ต่างถิ่น สวนยังเป็นจุดหมายท่องเที่ยวยอดนิยม ทั้งสำหรับครอบครัว นักท่องเที่ยว และคู่บ่าวสาวที่มาถ่ายภาพ ตามรายงานของ Cameroon Tribune",
+  "design_strategies": [
+   "ปรับบทบาทสวนประวัติศาสตร์จากแปลงทดลองพืชเศรษฐกิจไปเป็นศูนย์อนุรักษ์ การศึกษา และการพักผ่อน โดยคงโครงสร้างต้นไม้ใหญ่และถนนปาล์มเดิมไว้",
+   "แบ่งพื้นที่เป็นสวนจัดแสดงพันธุ์ไม้ตามหัวข้อบนสนามหญ้าเปิดโล่ง คู่กับป่าธรรมชาติบน Bota Hill ที่สงวนไว้เป็นแกนกลาง",
+   "ใช้เส้นทางเดินเชิงตีความหลายสาย (ชายฝั่ง ริมแม่น้ำ ความหลากหลายทางชีวภาพ ป่า Bota) เชื่อมประสบการณ์ทะเล–แม่น้ำ–ภูเขา",
+   "แทรกพื้นที่กิจกรรมชุมชนอย่างอัฒจันทร์หญ้า Jungle Village และร้านอาหารริมทะเล เพื่อสร้างรายได้และผู้ใช้ประจำ",
+   "ผูกสวนเข้ากับงานวิจัยและการอนุรักษ์นอกถิ่นกำเนิด ผ่านหอพรรณไม้ เรือนเพาะชำ และความร่วมมือกับสวนพฤกษศาสตร์นานาชาติ"
+  ],
+  "lessons_th": [
+   "สวนพฤกษศาสตร์หรือสวนเก่าในเมืองไทยที่ถูกเมืองรุกล้ำ ควรกำหนด 'พื้นที่แกนกลาง' ที่ห้ามแตะต้องให้ชัด แม้ขอบเขตรอบนอกจะหดลง",
+   "การวางสวนจัดแสดงพันธุ์ไม้บนสนามหญ้าคู่กับป่าธรรมชาติ ทำให้สวนเดียวรองรับทั้งการพักผ่อนและการอนุรักษ์ เหมาะกับสวนในเมืองชายฝั่งหรือเชิงเขาของไทย",
+   "ไม้ต่างถิ่นที่ปลูกในอดีตอาจกลายเป็นพันธุ์รุกรานแต่ยังให้ประโยชน์ด้านคาร์บอน การจัดการสวนเก่าจึงควรมีข้อมูลสำรวจพืชประกอบการตัดสินใจ",
+   "ความร่วมมือระยะยาวกับสถาบันวิชาการและสวนพฤกษศาสตร์ต่างประเทศช่วยฟื้นสวนที่ทรุดโทรมได้ทั้งด้านองค์ความรู้และงบประมาณ"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       9.194481,
+       4.013063
+      ],
+      [
+       9.194808,
+       4.012756
+      ],
+      [
+       9.194966,
+       4.012321
+      ],
+      [
+       9.199646,
+       4.011621
+      ],
+      [
+       9.200246,
+       4.012865
+      ],
+      [
+       9.201021,
+       4.013174
+      ],
+      [
+       9.201398,
+       4.013128
+      ],
+      [
+       9.201199,
+       4.01216
+      ],
+      [
+       9.201713,
+       4.011377
+      ],
+      [
+       9.202866,
+       4.010857
+      ],
+      [
+       9.203766,
+       4.010658
+      ],
+      [
+       9.204573,
+       4.009332
+      ],
+      [
+       9.205227,
+       4.009404
+      ],
+      [
+       9.205395,
+       4.009519
+      ],
+      [
+       9.206176,
+       4.010883
+      ],
+      [
+       9.203641,
+       4.013858
+      ],
+      [
+       9.201161,
+       4.01417
+      ],
+      [
+       9.200892,
+       4.01431
+      ],
+      [
+       9.198972,
+       4.015926
+      ],
+      [
+       9.198653,
+       4.01606
+      ],
+      [
+       9.198064,
+       4.016143
+      ],
+      [
+       9.197702,
+       4.016075
+      ],
+      [
+       9.197389,
+       4.015969
+      ],
+      [
+       9.196978,
+       4.015682
+      ],
+      [
+       9.195355,
+       4.014293
+      ],
+      [
+       9.194481,
+       4.013063
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/146269835"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Latania_Lontaroides_-_Avenu.jpg/1280px-Latania_Lontaroides_-_Avenu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ถนนปาล์ม Latania lontaroides ตัดผ่านสนามหญ้ากว้างใต้ร่มไม้ใหญ่ในพื้นที่สวนจัดแสดงพันธุ์ไม้ส่วนกลาง",
+    "credit": "Hiobson (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Latania_Lontaroides_-_Avenu.jpg",
+    "year": "2017"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Jardin_Botanique_Limb%C3%A9.jpg/1280px-Jardin_Botanique_Limb%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "plan",
+    "caption": "ป้ายแผนผังสวนในพื้นที่ (Conservation Collection – The Living Gene Bank) แสดงแม่น้ำ Limbe โซนคอลเลกชัน และทางเดินภายในสวน",
+    "credit": "Hiobson (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Jardin_Botanique_Limb%C3%A9.jpg",
+    "year": "2017"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Borassus_Aethiopum_-_All%C3%A9e.jpg/1280px-Borassus_Aethiopum_-_All%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ถนนเดินดินใต้แถวปาล์มตาล Borassus aethiopum (allée) ที่ปลูกเป็นแนวสองข้างทาง",
+    "credit": "Hiobson (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Borassus_Aethiopum_-_All%C3%A9e.jpg",
+    "year": "2017"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Limbe_Botanic_Garden.jpg/1280px-Limbe_Botanic_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "สนามหญ้าโล่งกับกลุ่มไม้ยืนต้นทรงพุ่มใหญ่ ภูมิทัศน์แบบสวนพฤกษศาสตร์เขตร้อนในส่วนกลางของสวน",
+    "credit": "Awah Nadege (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Limbe_Botanic_Garden.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/African_palms_trees_-_Limbe_Botanic_Garden.jpg/1280px-African_palms_trees_-_Limbe_Botanic_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "กลุ่มปาล์มลำต้นสูงยืนเดี่ยวบนสนามหญ้า ในโซนจัดแสดงปาล์มแอฟริกัน",
+    "credit": "BabyBen98 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:African_palms_trees_-_Limbe_Botanic_Garden.jpg",
+    "year": "2023"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Aligned_Palm_Trees_leading_to_Jungle_village-_Limbe_Botanic_Garden.jpg/1280px-Aligned_Palm_Trees_leading_to_Jungle_village-_Limbe_Botanic_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "แถวปาล์มที่ปลูกเรียงนำทางไปสู่ลาน Jungle Village",
+    "credit": "BabyBen98 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Aligned_Palm_Trees_leading_to_Jungle_village-_Limbe_Botanic_Garden.jpg",
+    "year": "2023"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/A_River_through_the_limbe_Botanical_Garden_01.jpg/1280px-A_River_through_the_limbe_Botanical_Garden_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "แม่น้ำ Limbe ไหลผ่านแก่งหินภูเขาไฟกลางสวน ริมตลิ่งเป็นสนามหญ้าและป่าทึบ",
+    "credit": "Nobossé (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:A_River_through_the_limbe_Botanical_Garden_01.jpg",
+    "year": "2026"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Footpath_inside_the_Botanic_Garden_Limbe.jpg/1280px-Footpath_inside_the_Botanic_Garden_Limbe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ทางเดินดินแคบระหว่างแนวปาล์มและไม้พื้นเมืองบนสนามหญ้า",
+    "credit": "BabyBen98 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Footpath_inside_the_Botanic_Garden_Limbe.jpg",
+    "year": "2023"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Jungle_Theatre.jpg",
+    "type": "photo",
+    "caption": "Jungle Theatre: อัฒจันทร์ขั้นบันไดหญ้าโค้งตามเนิน ล้อมด้วยป่าทึบ ใช้จัดกิจกรรมวัฒนธรรม",
+    "credit": "Mopao2017 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Jungle_Theatre.jpg",
+    "year": "2011"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jungle_Village_at_the_limbe_botanical_Garden.jpg/1280px-Jungle_Village_at_the_limbe_botanical_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ทางเดินและขั้นบันไดหินมีมอสใต้ไทรใหญ่ บริเวณ Jungle Village",
+    "credit": "Nobossé (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Jungle_Village_at_the_limbe_botanical_Garden.jpg",
+    "year": "2026"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ficus_benghalensis_In_Limbe_Botanical_garden.jpg/1280px-Ficus_benghalensis_In_Limbe_Botanical_garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ไทรย้อย Ficus benghalensis ขนาดใหญ่ที่แผ่รากอากาศเป็นซุ้มเหนือไม้พุ่มชั้นล่าง",
+    "credit": "Fomukom Joel (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Ficus_benghalensis_In_Limbe_Botanical_garden.jpg",
+    "year": "2026"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Botanic_garden_limbe40.jpg/1280px-Botanic_garden_limbe40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "สนามหญ้ากว้างกับไม้ยืนต้นและพุ่มไม้ที่ปลูกเป็นกลุ่มเดี่ยว ๆ แบบสวนภูมิทัศน์",
+    "credit": "Sergelowe (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Botanic_garden_limbe40.jpg",
+    "year": "2017"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Botanic_garden_limbe70.jpg/1280px-Botanic_garden_limbe70.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "สนามหญ้าเปิดโล่งสลับกลุ่มไม้ยืนต้นหลากชนิดในพื้นที่คอลเลกชันพันธุ์ไม้",
+    "credit": "Sergelowe (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Botanic_garden_limbe70.jpg",
+    "year": "2017"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Botanic_garden_limbe120.jpg/1280px-Botanic_garden_limbe120.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "สุสานทหารเครือจักรภพ (Commonwealth war graves) แถวป้ายหลุมศพบนลานกรวดกลางสนามหญ้า",
+    "credit": "Sergelowe (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Botanic_garden_limbe120.jpg",
+    "year": "2017"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Limbe_Botanical_Garden_Nursery_01.jpg/1280px-Limbe_Botanical_Garden_Nursery_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "เรือนเพาะชำใต้ตาข่ายพรางแสง ใช้ขยายพันธุ์กล้าไม้เพื่อการอนุรักษ์และปลูกป่า",
+    "credit": "Adesolive (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Limbe_Botanical_Garden_Nursery_01.jpg",
+    "year": "2026"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Main_Entrance_-_Limbe_Botanic_Garden.jpg/1280px-Main_Entrance_-_Limbe_Botanic_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ประตูทางเข้าหลักของสวน กำแพงหินภูเขาไฟสีดำกับถนนดินที่ขนาบด้วยปาล์ม",
+    "credit": "BabyBen98 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Main_Entrance_-_Limbe_Botanic_Garden.jpg",
+    "year": "2023"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Limbe_botanical_gardens.jpg",
+    "type": "photo",
+    "caption": "ทางเดินจากทางเข้าหลักผ่านแนวปาล์มหมากและไม้ใบ ผู้มาเยือนเดินเข้าสู่สวน",
+    "credit": "Yeluma Ntali (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Limbe_botanical_gardens.jpg",
+    "year": "2018"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Dusk_off_the_coast_of_the_Atlantic_Ocean_beside_the_Limbe_Botanical_Garden.jpg/1280px-Dusk_off_the_coast_of_the_Atlantic_Ocean_beside_the_Limbe_Botanical_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "type": "photo",
+    "caption": "ยามพลบค่ำริมชายฝั่งแอตแลนติกข้างสวน มองเห็นเกาะกลางอ่าว Ambas Bay ผ่านทิวมะพร้าว",
+    "credit": "Black Lyn (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Dusk_off_the_coast_of_the_Atlantic_Ocean_beside_the_Limbe_Botanical_Garden.jpg",
+    "year": "2026"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Bundesarchiv_Bild_163-300%2C_Kamerun%2C_Victoria%2C_Botanischer_Garten.jpg",
+    "type": "photo",
+    "caption": "ภาพสามมิติ (stereo) ปี 1904 ยุคอาณานิคมเยอรมัน: ทางเข้าสวนพฤกษศาสตร์ Victoria (Eingang zum Botanischen Garten) กับไม้ใหญ่บนเนิน",
+    "credit": "Carl Hohl / Bundesarchiv, Bild 163-300 (CC BY-SA 3.0 de)",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_163-300,_Kamerun,_Victoria,_Botanischer_Garten.jpg",
+    "year": "1904"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Bundesarchiv_Bild_163-303%2C_Kamerun%2C_Viktoria%2C_Botanischer_Garten.jpg",
+    "type": "photo",
+    "caption": "ภาพสามมิติปี 1904: สวนพฤกษศาสตร์ Victoria ที่ปกคลุมด้วยไม้ป่า มีเขา Kleiner Kamerunberg (ภูเขาแคเมอรูนลูกเล็ก) เป็นฉากหลัง",
+    "credit": "Carl Hohl / Bundesarchiv, Bild 163-303 (CC BY-SA 3.0 de)",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_163-303,_Kamerun,_Viktoria,_Botanischer_Garten.jpg",
+    "year": "1904"
+   }
+  ],
+  "research": [
+   {
+    "title": "Conservation through cultivation: the work of the Limbe Botanic Garden, Cameroon",
+    "authors": "Sunderland, T.C.H., Ndam, N., Blackmore, P., Nkefor, J.P.",
+    "year": "2003",
+    "journal": "Plant Conservation in the Tropics: Perspectives and Practice (Royal Botanic Gardens, Kew), pp. 396–419",
+    "url": "https://www.gov.uk/research-for-development-outputs/conservation-through-cultivation-the-work-of-the-limbe-botanic-garden-cameroon",
+    "note_th": "กรณีศึกษางานอนุรักษ์ด้วยการเพาะปลูกของ LBG ช่วงการฟื้นฟูภายใต้ Mount Cameroon Project"
+   },
+   {
+    "title": "The evolution of Limbe Botanic Gardens: from traditional botanic garden to a centre for biodiversity conservation",
+    "authors": "Blackmore, P., Fominyam, C.",
+    "year": "2002",
+    "journal": "Cameroon Mountains Biodiversity and Livelihood Series, no. 5 (MCBCC)",
+    "url": "https://agris.fao.org/search/en/records/6473966368b4c299a3fb497d",
+    "note_th": "ประวัติการเปลี่ยนบทบาทของสวนจากสวนพฤกษศาสตร์แบบดั้งเดิมสู่ศูนย์อนุรักษ์ความหลากหลายทางชีวภาพ และการมีส่วนร่วมของชุมชน"
+   },
+   {
+    "title": "Urban forest and sustainability: the historical perspective of Limbe in the Southwest Region of Cameroon",
+    "authors": "Lekah, A.U.-R., Chirwa, P.W., Mala, W.A.",
+    "year": "2024",
+    "journal": "Arboricultural Journal",
+    "url": "https://doi.org/10.1080/03071375.2024.2426407",
+    "note_th": "ศึกษาพัฒนาการป่าในเมือง Limbe พบว่า LBG เป็นองค์ประกอบป่าในเมืองที่โดดเด่นที่สุด และชี้ปัญหาการขาดงบ นโยบาย และบัญชีต้นไม้"
+   },
+   {
+    "title": "Potential of biological invasion for carbon sequestration in a protected area: the case of the Limbe Botanic Garden (LBG) forest, Cameroon",
+    "authors": "Tchinmegni Felenou, I., Djeukam Pougoum, S.V.",
+    "year": "2023",
+    "journal": "MOJ Ecology & Environmental Sciences 8",
+    "url": "https://doi.org/10.15406/mojes.2023.08.00271",
+    "note_th": "สำรวจพืช 349 ชนิดในป่าของสวน และเปรียบเทียบการกักเก็บคาร์บอนของไม้ต่างถิ่น Cedrela odorata (93.7 tC/ha) กับไม้พื้นเมือง"
+   },
+   {
+    "title": "The meteorological role on the survival of birds in Limbe Botanic Garden, Southwest Region, Cameroon",
+    "authors": "Maurice, M.E., Scholastica, N.C., Ayamba, A.J., Fominka, N.T. et al.",
+    "year": "2023",
+    "journal": "International Journal of Ecosystems and Ecology Science (IJEES)",
+    "url": "https://doi.org/10.31407/ijees13.401",
+    "note_th": "ศึกษาผลของสภาพอากาศต่อพฤติกรรมนกในสวน แสดงบทบาทสวนเป็นถิ่นอาศัยสัตว์ป่าในเมือง"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Cameroon Tribune — Limbe Botanic Garden: Any Tourist’s Dream Destination (2016)",
+    "url": "https://www.cameroon-tribune.cm/article.html/2941/en.html/details_2"
+   },
+   {
+    "title": "BGCI GardenSearch — Limbe Botanic Garden",
+    "url": "https://www.bgci.org/garden.php?id=319"
+   },
+   {
+    "title": "Wikipedia — Limbe Botanic Garden",
+    "url": "https://en.wikipedia.org/wiki/Limbe_Botanic_Garden"
+   },
+   {
+    "title": "Research Square — Potential of biological invasion for carbon sequestration… Limbe Botanic Garden (preprint)",
+    "url": "https://www.researchsquare.com/article/rs-2704718/v1"
+   },
+   {
+    "title": "FAO AGRIS — The evolution of Limbe Botanic Gardens",
+    "url": "https://agris.fao.org/search/en/records/6473966368b4c299a3fb497d"
+   },
+   {
+    "title": "GOV.UK Research for Development — Conservation through cultivation: the work of the Limbe Botanic Garden",
+    "url": "https://www.gov.uk/research-for-development-outputs/conservation-through-cultivation-the-work-of-the-limbe-botanic-garden-cameroon"
+   },
+   {
+    "title": "Wikimedia Commons — Category:Limbe Botanical Gardens",
+    "url": "https://commons.wikimedia.org/wiki/Category:Limbe_Botanical_Gardens"
+   },
+   {
+    "title": "OpenStreetMap — Limbe Botanical Gardens (way 146269835)",
+    "url": "https://www.openstreetmap.org/way/146269835"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W51",
+  "added_date": "2026-12-14"
  }
 ]

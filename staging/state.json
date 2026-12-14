@@ -398,6 +398,17 @@
     "irb-terrace-garden-rio"
    ],
    "note": "6 new app links (all IG share links). 5 staged via subagents; Mosede Climate Park skipped (sketch proposal). No re-checks of pending links (quota filled by new links). Caveats: Falck pocket park thin (2 photos, no drawings, year 2026 inferred from Arkitekturuge tour page, coords = address point, no area); Campusstrøget year from Landezine only, no area, photo credit Jonas Borglum vs IG Konrad Wójcik; Wuxi IG says EGDA but press credits Da Landscape (Shanghai Daguan) + Zebai, no area (3.6 km); IRB year 1942 (building 1939–42 vs press 1941), restoration 2016/opened Jan 2017, no area; Schwerte awards year 2026 per Förder, no boundary (OSM polygon too small). Two Aarhus projects in one day (inbox exempt)."
+  },
+  {
+   "date": "2026-12-14",
+   "staged": [
+    "bulevar-sucre-el-hatillo",
+    "deakin-university-reflection-garden",
+    "serendipity-school-playground-belmont",
+    "slobodiste-memorial-park-krusevac",
+    "limbe-botanic-garden"
+   ],
+   "note": "1 new app link (IG @landscape.first → Serendipity School Playground, RHAA) staged. Re-checked 4 oldest pending app links: Deakin Reflection Garden (SBLA) staged; Garden of the Land, Yeosu K-Garden festival garden, Fukuoka City Museum garden still pending (checks=2). 3 press picks by subagents. Caveats: Serendipity year 2021 from IG only (campus 2022), no drawings, no area, photos from Studio W; Deakin year 2021 (SFA) vs 2018 (SBLA), no area; Bulevar Sucre team/client credits differ between ArchDaily/MCHAP, no boundary; Slobodiste area 13.5 ha (Kontic) vs 10 ha/OSM 11.3 ha, opening date 19 vs 28 June 1965; Limbe historic botanic garden (no designer), plan = photo of site map board, lng from OSM polygon not Wikipedia."
   }
  ]
 }
