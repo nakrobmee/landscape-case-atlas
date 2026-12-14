@@ -34,9 +34,9 @@
 - https://www.instagram.com/p/Df_q0CIFC80/?utm_source=ig_web_copy_link&lqvp=NTc4MTIwNjQ2YQ== | SH Yongsan PR Center exterior space, Seoul (CA Landscape) — ยังรอดำเนินการ: ค้นภาษาเกาหลีพบเพียงสวน 'มีรีแนจิบ' ของ SH ในงาน Seoul International Garden Show 2025 ยังไม่พบแหล่งยืนยันพื้นที่ภายนอกศาลา SH ยงซาน (ตรวจล่าสุด 2026-12-11)
 - https://www.instagram.com/p/DfZxXjxlmse/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ== | Praça Saldanha Marinho revitalization, Santa Maria RS (Escritório Burle Marx) — ยังรอดำเนินการ: ค้นซ้ำแล้วพบเพียงข่าวติดไฟ LED ในจัตุรัสและร่างกฎหมายเขตประวัติศาสตร์ ยังไม่พบแหล่งที่ยืนยันงานปรับปรุงโดย Escritório Burle Marx หรือวันเปิด (ตรวจล่าสุด 2026-11-29)
 - https://www.instagram.com/p/DfpMnGtm1rv/?img_index=3&evlk=MW5uZ3o0ZWpuaHNhag== | Memorias del Agua – Jardines del Río, Rionegro (Geográfica Sur?) — โครงการเดียวกับ Parque Paisajes del Agua — ยังรอดำเนินการ: ยืนยันการเปิดใช้โซน 1 (พ.ย. 2025) ได้แล้ว แต่ยังไม่พบแหล่งที่สองยืนยันว่า Geográfica Sur เป็นผู้ออกแบบ (ตรวจล่าสุด 2026-12-12)
-- https://www.instagram.com/p/DfUU8GCkzmi/?img_index=7&fqnt=MTFyYzRmcnlnc3V5ZA== | สวนศิลปิน 'อากิ คาโอรี Nursery' งาน 2026 Namdo K-Garden Festival, ถนนวัฒนธรรมยอมุน เมืองยอซู (최다빈) — ยังรอดำเนินการ: เป็นสวนของศิลปินในงานเทศกาลสวน ยังต้องยืนยันว่าเป็นสวนถาวรหรือไม่ และหาแหล่งข้อมูลนอกเหนือ IG (24 พ.ย. ครบโควตา) (ตรวจล่าสุด 2026-11-24)
-- https://www.instagram.com/p/DgDFKq-EztY/?img_index=14&cnvx=MXZ6ODc4ZWN0MHpvcA== | สวนใหม่ของ Fukuoka City Museum (福岡市博物館) — ยังรอดำเนินการ: 25 พ.ย. 2026 พบข่าวเมืองฟุกุโอกะว่า 'สวนพิพิธภัณฑ์' หน้าพิพิธภัณฑ์เมืองฟุกุโอกะเปิดวันที่ 18 ต.ค. 2026 (มี Garden Terrace, Sankaku Hiroba, สนามหญ้าและแปลงดอกไม้) แต่ยังไม่พบชื่อผู้ออกแบบและชุดภาพที่ลิงก์ได้ (ตรวจล่าสุด 2026-11-25)
-- https://www.instagram.com/p/Df3RJrlDPQD/?img_index=6&knvt=dndjbHptbHhveHJt | 땅의 정원 (Garden of the Land) — ออกแบบโดย 김종보 (นิตยสาร 환경과조경 ฉบับ พ.ย. 2026) — ยังรอดำเนินการ: คำบรรยาย IG ไม่ระบุที่ตั้ง ขนาด และปี ต้องหาบทความในนิตยสาร Landscape Architecture Korea เพื่อยืนยัน (24 พ.ย. ครบโควตา 5 โครงการ) (ตรวจล่าสุด 2026-11-24)
+- https://www.instagram.com/p/DfUU8GCkzmi/?img_index=7&fqnt=MTFyYzRmcnlnc3V5ZA== | สวนศิลปิน 'อากิ คาโอรี Nursery' งาน 2026 Namdo K-Garden Festival, ถนนวัฒนธรรมยอมุน เมืองยอซู (최다빈) — ยังรอดำเนินการ: เทศกาลจัด 11 ก.ย.–31 ต.ค. 2026 ยังไม่พบหลักฐานว่าสวนนี้ถาวร หากยืนยันไม่ได้ควรข้ามเพราะเป็นสวนแสดงชั่วคราว (ตรวจล่าสุด 2026-12-14)
+- https://www.instagram.com/p/DgDFKq-EztY/?img_index=14&cnvx=MXZ6ODc4ZWN0MHpvcA== | สวนใหม่ของ Fukuoka City Museum (福岡市博物館) — ยังรอดำเนินการ: เอกสารเมืองยืนยันว่าเปิด 18 ต.ค. 2026 แต่ยังไม่พบชื่อผู้ออกแบบ พื้นที่ และภาพถ่ายเพียงพอจากแหล่งที่ไม่ใช่โซเชียล (ตรวจล่าสุด 2026-12-14)
+- https://www.instagram.com/p/Df3RJrlDPQD/?img_index=6&knvt=dndjbHptbHhveHJt | 땅의 정원 (Garden of the Land) — ออกแบบโดย 김종보 (นิตยสาร 환경과조경 ฉบับ พ.ย. 2026) — ยังรอดำเนินการ: ยืนยันได้เพียงว่าลงในนิตยสาร 환경과조경 ฉบับ พ.ย. 2026 แต่ยังไม่พบที่ตั้ง ปี ขนาด และภาพจากแหล่งที่ไม่ใช่โซเชียล (เว็บ lak.co.kr ถูกบล็อก) (ตรวจล่าสุด 2026-12-14)
 
 - https://www.instagram.com/share/BAYgWFqMzt | Shenyang CR Land Zhonghuan Yuefu Exhibition Hall (Change Studio) — ยังรอดำเนินการ: ยืนยันโครงการจาก mooool/archiposition/LILA ได้ (9,000 ตร.ม., ปี 2024) แต่ยังหาตำแหน่งที่ตั้งแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-11-30)
 - https://www.instagram.com/share/_qjgf8H03 | La Possonnière Town Hall Square (Résonance Urbanisme & Paysage), ฝรั่งเศส — ยังรอดำเนินการ: คำบรรยาย IG ระบุโครงการปี 2021–2026 แต่ยังไม่พบหน้าโครงการของ Résonance หรือข่าวเทศบาลที่ยืนยันการแล้วเสร็จและชุดภาพ (ตรวจล่าสุด 2026-12-01)
@@ -49,6 +49,8 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-14 · https://www.instagram.com/share/HkWZKle3K → staged: serendipity-school-playground-belmont (Serendipity School Playground)
+- 2026-12-14 · https://www.instagram.com/share/BAYWx0ip7a → staged: deakin-university-reflection-garden (Deakin University Reflection Garden)
 
 ## ดำเนินการแล้ว
 
