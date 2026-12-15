@@ -49,6 +49,7 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-15 · https://www.instagram.com/share/BAT79nBVmU → staged: lange-erlen-wolf-enclosure (Lange Erlen Wolf Enclosure)
 - 2026-12-14 · https://www.instagram.com/share/HkWZKle3K → staged: serendipity-school-playground-belmont (Serendipity School Playground)
 - 2026-12-14 · https://www.instagram.com/share/BAYWx0ip7a → staged: deakin-university-reflection-garden (Deakin University Reflection Garden)
 
