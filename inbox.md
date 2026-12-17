@@ -19,7 +19,7 @@
 
 ## กำลังตรวจสอบ (ยังยืนยันข้อมูลไม่ได้ — งานรายวันจะตรวจซ้ำ)
 
-- https://www.instagram.com/p/DgerA-XEZ8U/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ== | Changsha Luyin Qingzhuhu (长沙麓隐青竹湖, Weimar Group) — ยังรอดำเนินการ: ยืนยันโครงการจาก mooool ได้ (ภูมิทัศน์ราว 20,000 ตร.ม., เปิด ส.ค. 2024) แต่ยังหาพิกัดที่ตั้งที่แน่นอนไม่ได้ (ตรวจล่าสุด 2026-12-04)
+- https://www.instagram.com/p/DgerA-XEZ8U/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ== | Changsha Luyin Qingzhuhu (长沙麓隐青竹湖, Weimar Group) — ยังรอดำเนินการ: ยืนยันโครงการจาก mooool ได้ (ภูมิทัศน์ราว 20,000 ตร.ม., เปิด ส.ค. 2024) แต่ยังหาพิกัดที่ตั้งที่แน่นอนไม่ได้ (ตรวจล่าสุด 2026-12-17)
 - https://www.instagram.com/p/DewQdUWDgvi/?rpxt=YjIxd3hoN3dleGJi | Climate Courtyard at Statholdervej (MASU Planning), โคเปนเฮเกน — ยังรอดำเนินการ: คำบรรยาย IG ยืนยันว่าลานเสร็จแล้ว (รับน้ำฝนรอบ 10 ปี) แต่ยังไม่พบหน้าโครงการ ภาพที่ลิงก์ได้ และพิกัด (ตรวจล่าสุด 2026-12-09)
 - https://www.instagram.com/p/De-cDePkYEr/?img_index=8&obrf=MXJiYjRkMHh4MHlkdg== | Parque Cuscatlán Master Plan, San Salvador (UDEB) — ยังรอดำเนินการ: คำบรรยาย IG เป็นวิสัยทัศน์แผนแม่บท ยังไม่ชัดว่าส่วนใดของแผน UDEB สร้างจริง (ตรวจล่าสุด 2026-12-09)
 - https://www.instagram.com/p/De0-F_lEdjn/?img_index=10&cplk=aW52bWkwY3p0bnFn | Amphia Hospital, Breda — ยังรอดำเนินการ: คำบรรยาย IG ระบุ BoschSlabbers (2013–2024, สวนพาทิโอ 7 แห่ง) ขัดกับบทความ Boomzorg ที่ระบุ MTD ยังไม่พบหน้าโครงการที่ยืนยัน (ตรวจล่าสุด 2026-12-09)
@@ -38,7 +38,7 @@
 - https://www.instagram.com/p/DgDFKq-EztY/?img_index=14&cnvx=MXZ6ODc4ZWN0MHpvcA== | สวนใหม่ของ Fukuoka City Museum (福岡市博物館) — ยังรอดำเนินการ: เอกสารเมืองยืนยันว่าเปิด 18 ต.ค. 2026 แต่ยังไม่พบชื่อผู้ออกแบบ พื้นที่ และภาพถ่ายเพียงพอจากแหล่งที่ไม่ใช่โซเชียล (ตรวจล่าสุด 2026-12-14)
 - https://www.instagram.com/p/Df3RJrlDPQD/?img_index=6&knvt=dndjbHptbHhveHJt | 땅의 정원 (Garden of the Land) — ออกแบบโดย 김종보 (นิตยสาร 환경과조경 ฉบับ พ.ย. 2026) — ยังรอดำเนินการ: ยืนยันได้เพียงว่าลงในนิตยสาร 환경과조경 ฉบับ พ.ย. 2026 แต่ยังไม่พบที่ตั้ง ปี ขนาด และภาพจากแหล่งที่ไม่ใช่โซเชียล (เว็บ lak.co.kr ถูกบล็อก) (ตรวจล่าสุด 2026-12-14)
 
-- https://www.instagram.com/share/BAYgWFqMzt | Shenyang CR Land Zhonghuan Yuefu Exhibition Hall (Change Studio) — ยังรอดำเนินการ: ยืนยันโครงการจาก mooool/archiposition/LILA ได้ (9,000 ตร.ม., ปี 2024) แต่ยังหาตำแหน่งที่ตั้งแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-11-30)
+- https://www.instagram.com/share/BAYgWFqMzt | Shenyang CR Land Zhonghuan Yuefu Exhibition Hall (Change Studio) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว archiposition ยืนยันโครงการ (0.9 เฮกตาร์, ปี 2024) แต่ไม่ระบุถนนหรือที่ตั้ง จึงยังหาพิกัดแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-12-17)
 - https://www.instagram.com/share/_qjgf8H03 | La Possonnière Town Hall Square (Résonance Urbanisme & Paysage), ฝรั่งเศส — ยังรอดำเนินการ: ยังไม่พบหน้าโครงการของ Résonance หรือข่าวเทศบาลที่ยืนยันการแล้วเสร็จ (เว็บไซต์ทั้งสองเชื่อมต่อจาก cloud ไม่ได้) (ตรวจล่าสุด 2026-12-16)
 - https://www.instagram.com/share/BAG7zMAAae | Hefei Vanke Langshi Senyu (A&N Shangyuan Landscape), เหอเฝย — ยังรอดำเนินการ: ยังไม่พบหน้าโครงการที่ยืนยันขนาด ที่ตั้ง และชุดภาพ (1 ธ.ค. ครบโควตา) (ตรวจล่าสุด 2026-12-01)
 - https://www.instagram.com/share/BAQCVaAKxK | สวนบนสนามเทนนิสเก่าของ Ann-Maree Winter (Timothy Mitchell), ออสเตรเลีย — ยังรอดำเนินการ: เป็นสวนส่วนตัวที่ยังไม่ระบุเมือง ปี และขนาด ต้องหาแหล่งยืนยัน (ตรวจล่าสุด 2026-12-01)
@@ -49,6 +49,7 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-17 · https://www.instagram.com/share/GI8DrTjEe → staged: brauiplatz-hochdorf (Brauiplatz)
 - 2026-12-15 · https://www.instagram.com/share/BAT79nBVmU → staged: lange-erlen-wolf-enclosure (Lange Erlen Wolf Enclosure)
 - 2026-12-14 · https://www.instagram.com/share/HkWZKle3K → staged: serendipity-school-playground-belmont (Serendipity School Playground)
 - 2026-12-14 · https://www.instagram.com/share/BAYWx0ip7a → staged: deakin-university-reflection-garden (Deakin University Reflection Garden)

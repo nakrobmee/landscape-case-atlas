@@ -431,6 +431,17 @@
     "sherbourne-common-toronto"
    ],
    "note": "No new app links. Re-checked 6 oldest pending links (Saldanha Marinho checks=3, Malagueño, La Possonnière, Heerhugowaard 1865, Vardasveien, KL Seri Negara bridge — bridge confirmed opened 6 Dec 2026 but designer unknown, kept pending). 5 press picks by subagents. Caveats: Mustardseed coords from photo GPS + satellite check, no area/boundary, no research, year 2021 vs Landezine 2019; La Cuadrita 1 drawing, area 800 m² from press; BUW roof garden no drawings, area conflicts (17,000 vs >1 ha); Marsa Plaza no boundary, year 2018 vs ArchDaily 2019, research covers Al Mouj district; Sherbourne no Commons photos (rate-limited)."
+  },
+  {
+   "date": "2026-12-17",
+   "staged": [
+    "brauiplatz-hochdorf",
+    "lycee-schorge-secondary-school-koudougou",
+    "tabacon-thermal-resort-pool-arenal",
+    "wakalat-street-amman",
+    "baana-helsinki"
+   ],
+   "note": "1 new app link: IG @landschaftsarchitekturfotograf → Brauiplatz Hochdorf (BNP, confirmed on BNP website + Gemeinde/Nau.ch/Seetaler Bote) staged. Re-checked Shenyang CR Land & Changsha Luyin (still no exact location, checks=2). 4 press picks by subagents. Caveats: Brauiplatz only 4 photos + 1 plan, no area/boundary (OSM square polygon only 529 m²); Lycée Schorge area = built area 1,660 m², coords = school-campus polygon centre (shared with BIT); Tabacón facts only from designer write-up on Landezine, includes before/construction photos (not first), no area; Wakalat 0 drawings, designer attribution differs (TURATH/Daher+Gehl vs GAM), critical case; Baana 0 drawings (plan only in PDF), no boundary, dates 2009–2012 vs 2010–2013."
   }
  ]
 }
