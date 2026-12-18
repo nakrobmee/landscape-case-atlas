@@ -442,6 +442,17 @@
     "baana-helsinki"
    ],
    "note": "1 new app link: IG @landschaftsarchitekturfotograf → Brauiplatz Hochdorf (BNP, confirmed on BNP website + Gemeinde/Nau.ch/Seetaler Bote) staged. Re-checked Shenyang CR Land & Changsha Luyin (still no exact location, checks=2). 4 press picks by subagents. Caveats: Brauiplatz only 4 photos + 1 plan, no area/boundary (OSM square polygon only 529 m²); Lycée Schorge area = built area 1,660 m², coords = school-campus polygon centre (shared with BIT); Tabacón facts only from designer write-up on Landezine, includes before/construction photos (not first), no area; Wakalat 0 drawings, designer attribution differs (TURATH/Daher+Gehl vs GAM), critical case; Baana 0 drawings (plan only in PDF), no boundary, dates 2009–2012 vs 2010–2013."
+  },
+  {
+   "date": "2026-12-18",
+   "staged": [
+    "greenway-inner-west-sydney",
+    "bjorvika-public-realm-oslo",
+    "kita-langebusch-muenster",
+    "tipon-archaeological-park-cusco",
+    "al-shaheed-monument-baghdad"
+   ],
+   "note": "4 new app links (IG): GreenWay Sydney (ASPECT), Bjørvika Oslo (SLA), Kita Langebusch Münster (die Planergruppe) staged; The Botanical Incision skipped (concept). No re-checks (quota full). 2 press picks by subagents. Caveats: GreenWay 0 drawings, 2026 AILA National award only from designer IG (NSW award on ASPECT page), cost $49.2M vs $57–58M; Bjørvika area = SLA urban spaces 80,000 m², no boundary, IG usage stats unconfirmed and omitted; Kita 0 drawings (plan only in council PDF), no area, photos from operator Fröbel site; Tipón ancient heritage (designer unknown), photos 960/1280px Commons thumbs; Al-Shaheed 0 drawings, only 13 photos (Commons rate-limited), cost conflict."
   }
  ]
 }

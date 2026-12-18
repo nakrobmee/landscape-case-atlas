@@ -49,6 +49,9 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-18 · https://www.instagram.com/share/LiuU7xlHv → staged: greenway-inner-west-sydney (The GreenWay, Inner West Sydney)
+- 2026-12-18 · https://www.instagram.com/share/Ie0tsN8OU → staged: bjorvika-public-realm-oslo (Bjørvika Masterplan and Urban Spaces)
+- 2026-12-18 · https://www.instagram.com/share/E1Eq79ZfG → staged: kita-langebusch-muenster (Kita Langebusch — Outdoor Play Landscape)
 - 2026-12-17 · https://www.instagram.com/share/GI8DrTjEe → staged: brauiplatz-hochdorf (Brauiplatz)
 - 2026-12-15 · https://www.instagram.com/share/BAT79nBVmU → staged: lange-erlen-wolf-enclosure (Lange Erlen Wolf Enclosure)
 - 2026-12-14 · https://www.instagram.com/share/HkWZKle3K → staged: serendipity-school-playground-belmont (Serendipity School Playground)
@@ -56,6 +59,7 @@
 
 ## ดำเนินการแล้ว
 
+- 2026-12-18 · https://www.instagram.com/share/MK-GkRtrc → ข้าม: The Botanical Incision (Le Marais, ปารีส) เป็นงานแนวคิด/ภาพ render ไม่พบหลักฐานว่าสร้างจริง
 - 2026-12-13 · https://www.instagram.com/share/_qtzj0vOU → ขึ้นเว็บแล้ว: klimagarten-schwerte
 - 2026-12-13 · https://www.instagram.com/share/BBjA6AmfDJ → ขึ้นเว็บแล้ว: falck-pocket-park-katrinebjerg-aarhus
 - 2026-12-13 · https://www.instagram.com/share/_8m-kvrgR → ขึ้นเว็บแล้ว: beitang-street-grand-canal-waterfront-wuxi
