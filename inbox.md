@@ -41,7 +41,6 @@
 - https://www.instagram.com/share/BAYgWFqMzt | Shenyang CR Land Zhonghuan Yuefu Exhibition Hall (Change Studio) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว archiposition ยืนยันโครงการ (0.9 เฮกตาร์, ปี 2024) แต่ไม่ระบุถนนหรือที่ตั้ง จึงยังหาพิกัดแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-12-17)
 - https://www.instagram.com/share/_qjgf8H03 | La Possonnière Town Hall Square (Résonance Urbanisme & Paysage), ฝรั่งเศส — ยังรอดำเนินการ: ยังไม่พบหน้าโครงการของ Résonance หรือข่าวเทศบาลที่ยืนยันการแล้วเสร็จ (เว็บไซต์ทั้งสองเชื่อมต่อจาก cloud ไม่ได้) (ตรวจล่าสุด 2026-12-16)
 - https://www.instagram.com/share/BAG7zMAAae | Hefei Vanke Langshi Senyu (A&N Shangyuan Landscape), เหอเฝย — ยังรอดำเนินการ: ยังไม่พบหน้าโครงการที่ยืนยันขนาด ที่ตั้ง และชุดภาพ (1 ธ.ค. ครบโควตา) (ตรวจล่าสุด 2026-12-01)
-- https://www.instagram.com/share/BAQCVaAKxK | สวนบนสนามเทนนิสเก่าของ Ann-Maree Winter (Timothy Mitchell), ออสเตรเลีย — ยังรอดำเนินการ: เป็นสวนส่วนตัวที่ยังไม่ระบุเมือง ปี และขนาด ต้องหาแหล่งยืนยัน (ตรวจล่าสุด 2026-12-01)
 - https://www.instagram.com/p/DgalvclCGUP/ | Heerhugowaard 1865 (DELVA), เนเธอร์แลนด์ — ยังรอดำเนินการ: พบเพียงแบบผังในเอกสารราชการ (HHW-1865-PRO6) ยังไม่พบหน้าโครงการ DELVA หรือข่าวยืนยันการส่งมอบ ที่ตั้ง และชุดภาพ (ตรวจล่าสุด 2026-12-16)
 - https://www.instagram.com/p/DgN2Drwo5ka/?img_index=7&gwpx=OGJxOXY5aHVxMHk1 | Parque San Francisco, Malagueño, Córdoba (IASE) — ยังรอดำเนินการ: ยังไม่พบข่าวเปิดใช้และแหล่งที่ยืนยันว่า IASE เป็นผู้ออกแบบ (มีเพียงข่าวเริ่มก่อสร้าง 28 พ.ค. 2026) (ตรวจล่าสุด 2026-12-16)
 - https://www.instagram.com/reel/Dgmb-a4sAL2/ | สะพานคนเดิน Seri Negara – Perdana Botanical Garden, Kuala Lumpur — ยังรอดำเนินการ: ยืนยันแล้วว่าสะพานยาว 626 ม. เปิดเมื่อ 6 ธ.ค. 2026 (สร้างโดย Pengurusan Aset Warisan/Khazanah ดูแลโดย DBKL) แต่ยังไม่พบชื่อผู้ออกแบบและชุดภาพที่เพียงพอ (ตรวจล่าสุด 2026-12-16)
@@ -49,6 +48,12 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-19 · https://www.instagram.com/share/H8Pt5jj3h → staged: chak-phupha-su-maha-nathee-park-bangkok (Chak Phupha Su Maha Nathee Park)
+- 2026-12-19 · https://www.instagram.com/share/EUO9jXBUx → staged: sjovikstorget-stockholm (Sjövikstorget)
+- 2026-12-19 · https://www.instagram.com/share/IRZ0roJpy → staged: dorfzentrum-evilard (Dorfgestaltung Evilard)
+- 2026-12-19 · https://www.instagram.com/share/BAQCVaAKxK → staged: winter-garden-tennis-court-mornington-peninsula (The Winter Garden Tennis Court)
+- 2026-12-19 · https://www.instagram.com/share/H3Pb-2GpM → update: passerelle-zwolle (เพิ่มแหล่งอ้างอิง: ลง Yearbook Landscape Architecture 2026)
+- 2026-12-19 · https://www.instagram.com/share/FdbXVGoOh → update: jingyue-central-park-changchun (เพิ่มแหล่งอ้างอิง IG)
 - 2026-12-18 · https://www.instagram.com/share/LiuU7xlHv → staged: greenway-inner-west-sydney (The GreenWay, Inner West Sydney)
 - 2026-12-18 · https://www.instagram.com/share/Ie0tsN8OU → staged: bjorvika-public-realm-oslo (Bjørvika Masterplan and Urban Spaces)
 - 2026-12-18 · https://www.instagram.com/share/E1Eq79ZfG → staged: kita-langebusch-muenster (Kita Langebusch — Outdoor Play Landscape)
