@@ -48,24 +48,24 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
-- 2026-12-20 · https://www.instagram.com/share/JXMQe_LIV → staged: hide-and-seek-park-chengdu (Hide-and-Seek Park)
-- 2026-12-20 · https://www.instagram.com/share/FSEo5r3td → staged: penn-park-philadelphia (Penn Park)
-- 2026-12-19 · https://www.instagram.com/share/H8Pt5jj3h → staged: chak-phupha-su-maha-nathee-park-bangkok (Chak Phupha Su Maha Nathee Park)
-- 2026-12-19 · https://www.instagram.com/share/EUO9jXBUx → staged: sjovikstorget-stockholm (Sjövikstorget)
-- 2026-12-19 · https://www.instagram.com/share/IRZ0roJpy → staged: dorfzentrum-evilard (Dorfgestaltung Evilard)
-- 2026-12-19 · https://www.instagram.com/share/BAQCVaAKxK → staged: winter-garden-tennis-court-mornington-peninsula (The Winter Garden Tennis Court)
-- 2026-12-19 · https://www.instagram.com/share/H3Pb-2GpM → update: passerelle-zwolle (เพิ่มแหล่งอ้างอิง: ลง Yearbook Landscape Architecture 2026)
-- 2026-12-19 · https://www.instagram.com/share/FdbXVGoOh → update: jingyue-central-park-changchun (เพิ่มแหล่งอ้างอิง IG)
-- 2026-12-18 · https://www.instagram.com/share/LiuU7xlHv → staged: greenway-inner-west-sydney (The GreenWay, Inner West Sydney)
-- 2026-12-18 · https://www.instagram.com/share/Ie0tsN8OU → staged: bjorvika-public-realm-oslo (Bjørvika Masterplan and Urban Spaces)
-- 2026-12-18 · https://www.instagram.com/share/E1Eq79ZfG → staged: kita-langebusch-muenster (Kita Langebusch — Outdoor Play Landscape)
-- 2026-12-17 · https://www.instagram.com/share/GI8DrTjEe → staged: brauiplatz-hochdorf (Brauiplatz)
-- 2026-12-15 · https://www.instagram.com/share/BAT79nBVmU → staged: lange-erlen-wolf-enclosure (Lange Erlen Wolf Enclosure)
-- 2026-12-14 · https://www.instagram.com/share/HkWZKle3K → staged: serendipity-school-playground-belmont (Serendipity School Playground)
-- 2026-12-14 · https://www.instagram.com/share/BAYWx0ip7a → staged: deakin-university-reflection-garden (Deakin University Reflection Garden)
 
 ## ดำเนินการแล้ว
 
+- 2026-12-20 · https://www.instagram.com/share/JXMQe_LIV → ขึ้นเว็บแล้ว: hide-and-seek-park-chengdu
+- 2026-12-20 · https://www.instagram.com/share/FSEo5r3td → ขึ้นเว็บแล้ว: penn-park-philadelphia
+- 2026-12-20 · https://www.instagram.com/share/H8Pt5jj3h → ขึ้นเว็บแล้ว: chak-phupha-su-maha-nathee-park-bangkok
+- 2026-12-20 · https://www.instagram.com/share/EUO9jXBUx → ขึ้นเว็บแล้ว: sjovikstorget-stockholm
+- 2026-12-20 · https://www.instagram.com/share/IRZ0roJpy → ขึ้นเว็บแล้ว: dorfzentrum-evilard
+- 2026-12-20 · https://www.instagram.com/share/BAQCVaAKxK → ขึ้นเว็บแล้ว: winter-garden-tennis-court-mornington-peninsula
+- 2026-12-20 · https://www.instagram.com/share/H3Pb-2GpM → อัปเดตแล้ว: passerelle-zwolle
+- 2026-12-20 · https://www.instagram.com/share/FdbXVGoOh → อัปเดตแล้ว: jingyue-central-park-changchun
+- 2026-12-20 · https://www.instagram.com/share/LiuU7xlHv → ขึ้นเว็บแล้ว: greenway-inner-west-sydney
+- 2026-12-20 · https://www.instagram.com/share/Ie0tsN8OU → ขึ้นเว็บแล้ว: bjorvika-public-realm-oslo
+- 2026-12-20 · https://www.instagram.com/share/E1Eq79ZfG → ขึ้นเว็บแล้ว: kita-langebusch-muenster
+- 2026-12-20 · https://www.instagram.com/share/GI8DrTjEe → ขึ้นเว็บแล้ว: brauiplatz-hochdorf
+- 2026-12-20 · https://www.instagram.com/share/BAT79nBVmU → ขึ้นเว็บแล้ว: lange-erlen-wolf-enclosure
+- 2026-12-20 · https://www.instagram.com/share/HkWZKle3K → ขึ้นเว็บแล้ว: serendipity-school-playground-belmont
+- 2026-12-20 · https://www.instagram.com/share/BAYWx0ip7a → ขึ้นเว็บแล้ว: deakin-university-reflection-garden
 - 2026-12-18 · https://www.instagram.com/share/MK-GkRtrc → ข้าม: The Botanical Incision (Le Marais, ปารีส) เป็นงานแนวคิด/ภาพ render ไม่พบหลักฐานว่าสร้างจริง
 - 2026-12-13 · https://www.instagram.com/share/_qtzj0vOU → ขึ้นเว็บแล้ว: klimagarten-schwerte
 - 2026-12-13 · https://www.instagram.com/share/BBjA6AmfDJ → ขึ้นเว็บแล้ว: falck-pocket-park-katrinebjerg-aarhus
