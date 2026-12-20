@@ -464,6 +464,17 @@
     "bisate-lodge-reforestation-rwanda"
    ],
    "note": "5 new app links (IG): Chak Phupha (Shma), Sjövikstorget (Sweco), Evilard (Weber+Brönnimann) staged; Passerelle Zwolle + Jingyue Central Park already published → inbox_updates (sources only). Re-check: Ann-Maree Winter tennis-court garden verified via Landscape Australia → staged. 1 press pick (Bisate, Rwanda). Caveats: Evilard 0 images (none hotlinkable; only stages 1–2 built, no area); Winter garden coords = Arthurs Seat locality centre (private address unpublished); Sjövikstorget year conflict 2009/2010/2011, no boundary; Chak Phupha year 2024 (opened 2023, royal inauguration 2025), WLA/Shma sites blocked; Bisate tree counts self-reported by operator."
+  },
+  {
+   "date": "2026-12-20",
+   "staged": [
+    "hide-and-seek-park-chengdu",
+    "penn-park-philadelphia",
+    "daile-theatre-square-riga",
+    "memorial-ex-presas-politicas-montevideo",
+    "alto-de-bomba-urban-rehabilitation-mindelo"
+   ],
+   "note": "2 new app links (IG): Hide-and-Seek Park Chengdu (Atelier Scale, confirmed via mooool + 川观新闻) and Penn Park Philadelphia (MVVA, confirmed via MVVA site + Wikipedia) staged. Re-checked Hefei Vanke Langshi & Chengdu CMSK Times Park — still unverified (checks=2). 3 press picks by subagents. Caveats: Hide-and-Seek area 11,000 m² from news vs OSM polygon ~7,700 m², no research; Penn Park photo credits generic MVVA, award not confirmed so omitted; Riga research item dropped (could not confirm the paper discusses the square), no boundary; Montevideo some counts from competition proposal, no boundary; Alto de Bomba coords = Monte Sossego suburb point (site not in OSM), year 2020 vs 2021/2023 conflict, last photo is construction."
   }
  ]
 }

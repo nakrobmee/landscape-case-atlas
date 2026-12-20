@@ -40,14 +40,16 @@
 
 - https://www.instagram.com/share/BAYgWFqMzt | Shenyang CR Land Zhonghuan Yuefu Exhibition Hall (Change Studio) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว archiposition ยืนยันโครงการ (0.9 เฮกตาร์, ปี 2024) แต่ไม่ระบุถนนหรือที่ตั้ง จึงยังหาพิกัดแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-12-17)
 - https://www.instagram.com/share/_qjgf8H03 | La Possonnière Town Hall Square (Résonance Urbanisme & Paysage), ฝรั่งเศส — ยังรอดำเนินการ: ยังไม่พบหน้าโครงการของ Résonance หรือข่าวเทศบาลที่ยืนยันการแล้วเสร็จ (เว็บไซต์ทั้งสองเชื่อมต่อจาก cloud ไม่ได้) (ตรวจล่าสุด 2026-12-16)
-- https://www.instagram.com/share/BAG7zMAAae | Hefei Vanke Langshi Senyu (A&N Shangyuan Landscape), เหอเฝย — ยังรอดำเนินการ: ยังไม่พบหน้าโครงการที่ยืนยันขนาด ที่ตั้ง และชุดภาพ (1 ธ.ค. ครบโควตา) (ตรวจล่าสุด 2026-12-01)
+- https://www.instagram.com/share/BAG7zMAAae | Hefei Vanke Langshi Senyu (A&N Shangyuan Landscape), เหอเฝย — ยังรอดำเนินการ: พบเพียงข่าวว่าโครงการ 万科朗拾 เขตเปาเหอ ส่งมอบบ้านชุดแรก 30 พ.ย. 2024 ยังไม่พบแหล่งยืนยันผู้ออกแบบภูมิทัศน์ ขนาด และที่ตั้งแน่ชัด (ตรวจล่าสุด 2026-12-20)
 - https://www.instagram.com/p/DgalvclCGUP/ | Heerhugowaard 1865 (DELVA), เนเธอร์แลนด์ — ยังรอดำเนินการ: พบเพียงแบบผังในเอกสารราชการ (HHW-1865-PRO6) ยังไม่พบหน้าโครงการ DELVA หรือข่าวยืนยันการส่งมอบ ที่ตั้ง และชุดภาพ (ตรวจล่าสุด 2026-12-16)
 - https://www.instagram.com/p/DgN2Drwo5ka/?img_index=7&gwpx=OGJxOXY5aHVxMHk1 | Parque San Francisco, Malagueño, Córdoba (IASE) — ยังรอดำเนินการ: ยังไม่พบข่าวเปิดใช้และแหล่งที่ยืนยันว่า IASE เป็นผู้ออกแบบ (มีเพียงข่าวเริ่มก่อสร้าง 28 พ.ค. 2026) (ตรวจล่าสุด 2026-12-16)
 - https://www.instagram.com/reel/Dgmb-a4sAL2/ | สะพานคนเดิน Seri Negara – Perdana Botanical Garden, Kuala Lumpur — ยังรอดำเนินการ: ยืนยันแล้วว่าสะพานยาว 626 ม. เปิดเมื่อ 6 ธ.ค. 2026 (สร้างโดย Pengurusan Aset Warisan/Khazanah ดูแลโดย DBKL) แต่ยังไม่พบชื่อผู้ออกแบบและชุดภาพที่เพียงพอ (ตรวจล่าสุด 2026-12-16)
-- https://www.instagram.com/p/DgpScM6EeQB/ | Chengdu CMSK · Times Park (Jia Lian Design), Shuangliu — ยังรอดำเนินการ: บน mooool พบเพียงส่วนอื่นของ Times Park ที่ออกแบบโดย MAXI Studio/Dashu ยังไม่พบหน้าที่ยืนยันผู้ออกแบบ ขนาด และที่ตั้งแน่ชัด (ตรวจล่าสุด 2026-12-08)
+- https://www.instagram.com/p/DgpScM6EeQB/ | Chengdu CMSK · Times Park (Jia Lian Design) — ยังรอดำเนินการ: mooool ระบุว่าส่วนจัดแสดง 招商·时代公园 อยู่เขตเทียนฝู่ใหม่ ออกแบบโดย MAXI Studio ยังไม่พบแหล่งยืนยันบทบาทของ Jia Lian Design (ตรวจล่าสุด 2026-12-20)
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-20 · https://www.instagram.com/share/JXMQe_LIV → staged: hide-and-seek-park-chengdu (Hide-and-Seek Park)
+- 2026-12-20 · https://www.instagram.com/share/FSEo5r3td → staged: penn-park-philadelphia (Penn Park)
 - 2026-12-19 · https://www.instagram.com/share/H8Pt5jj3h → staged: chak-phupha-su-maha-nathee-park-bangkok (Chak Phupha Su Maha Nathee Park)
 - 2026-12-19 · https://www.instagram.com/share/EUO9jXBUx → staged: sjovikstorget-stockholm (Sjövikstorget)
 - 2026-12-19 · https://www.instagram.com/share/IRZ0roJpy → staged: dorfzentrum-evilard (Dorfgestaltung Evilard)
