@@ -475,6 +475,17 @@
     "alto-de-bomba-urban-rehabilitation-mindelo"
    ],
    "note": "2 new app links (IG): Hide-and-Seek Park Chengdu (Atelier Scale, confirmed via mooool + 川观新闻) and Penn Park Philadelphia (MVVA, confirmed via MVVA site + Wikipedia) staged. Re-checked Hefei Vanke Langshi & Chengdu CMSK Times Park — still unverified (checks=2). 3 press picks by subagents. Caveats: Hide-and-Seek area 11,000 m² from news vs OSM polygon ~7,700 m², no research; Penn Park photo credits generic MVVA, award not confirmed so omitted; Riga research item dropped (could not confirm the paper discusses the square), no boundary; Montevideo some counts from competition proposal, no boundary; Alto de Bomba coords = Monte Sossego suburb point (site not in OSM), year 2020 vs 2021/2023 conflict, last photo is construction."
+  },
+  {
+   "date": "2026-12-21",
+   "staged": [
+    "shenzhen-natural-history-museum",
+    "longyou-railway-heritage-park",
+    "pflegeheim-herose-aarau",
+    "feldstrasse-hubelstrasse-sempach",
+    "parque-paisajes-del-agua-rionegro"
+   ],
+   "note": "5 new app links (IG): Shenzhen NHM (B+H landscape), Longyou Railway Heritage Park (Metrostudio), Herosé Aarau (vetschpartner), Sempach Hubelstrasse (freiraumarchitektur) staged; Ziegeleipark Horw link already a source of published entry → status published. Re-check: Rionegro Paisajes del Agua designer confirmed via TAP Arquitectura page → staged (both IG docs). Caveats: Shenzhen no landscape area (GFA dropped), roof garden phased opening, no site plan; Longyou images from i.mooool.com verified by ranged GET (206), coords placed from rail bridge/museum; Herosé senior flats are a later phase, some photos found by filename on vetschpartner server; Sempach 0 drawings, no area, Feldstrasse name unconfirmed; Rionegro coords approximate, research item is a UdeA thesis (handle, abstract not read), area 71,771 m² vs TAP 350,000 m²."
   }
  ]
 }

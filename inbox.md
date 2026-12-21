@@ -24,7 +24,6 @@
 - https://www.instagram.com/p/De-cDePkYEr/?img_index=8&obrf=MXJiYjRkMHh4MHlkdg== | Parque Cuscatlán Master Plan, San Salvador (UDEB) — ยังรอดำเนินการ: คำบรรยาย IG เป็นวิสัยทัศน์แผนแม่บท ยังไม่ชัดว่าส่วนใดของแผน UDEB สร้างจริง (ตรวจล่าสุด 2026-12-09)
 - https://www.instagram.com/p/De0-F_lEdjn/?img_index=10&cplk=aW52bWkwY3p0bnFn | Amphia Hospital, Breda — ยังรอดำเนินการ: คำบรรยาย IG ระบุ BoschSlabbers (2013–2024, สวนพาทิโอ 7 แห่ง) ขัดกับบทความ Boomzorg ที่ระบุ MTD ยังไม่พบหน้าโครงการที่ยืนยัน (ตรวจล่าสุด 2026-12-09)
 - https://www.instagram.com/p/DfJ_mktkRGZ/?img_index=10&vrfl=cmlxM3hoajMwMml0 | Parc de Can Badell (Aquidos), Bigues i Riells del Fai, 2022 — ยังรอดำเนินการ: อ่านคำบรรยาย IG ได้แล้ว แต่ยังต้องหาแหล่งยืนยันอื่นและชุดภาพ (ตรวจล่าสุด 2026-12-09)
-- https://www.instagram.com/p/DfXxUxMKbyL/?rpxt=MWxvdGthNW1xcWo1Nw== | Parque Paisajes del Agua / Memorias del Agua, Rionegro — ยังรอดำเนินการ: เอกสาร EDESO ยืนยันว่าเปิดโซน 1 อย่างเป็นทางการเมื่อ 5 พ.ย. 2025 (71,771 ตร.ม.) แต่ยังไม่พบแหล่งที่ระบุชื่อผู้ออกแบบ (ตรวจล่าสุด 2026-12-12)
 - https://www.instagram.com/p/DfrNtZ9IH7c/?img_index=7&vrfl=MXNyejcwOGlybGs4Mw== | SKMS Institute, Icheon (ภูมิทัศน์โดย BEOH) — ยังรอดำเนินการ: อ่านคำบรรยาย IG ได้แล้ว (ออกแบบและก่อสร้างภูมิทัศน์โดย BEOH) แต่ยังไม่พบแหล่งอื่นที่ยืนยันงานภูมิทัศน์ ปี ขนาด และชุดภาพ (ตรวจล่าสุด 2026-12-10)
 - https://www.instagram.com/p/Df09T5PDknb/?img_index=9&vrfl=bDM3b245MnIzaGx0 | Blossom Gully, Yichang (HID Landscape Architecture) — ยังรอดำเนินการ: gooood ระบุว่าเป็นแนวสีเขียว 260×30 ม. ด้านเหนือถนนตงฟาง ส่วนหนึ่งของ Yichang Canal Park ช่วงเขตอี๋หลิง แต่ OSM ยังไม่มีช่วงนี้ จึงยังหาพิกัดแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-12-10)
 - https://www.instagram.com/p/Df4kgJvodHo/?img_index=9&jplx=OHFod2hheW40M2Rs | Elyson / Adventure Point, Katy TX (SWA) — ยังรอดำเนินการ: คำบรรยาย IG ของ SWA ระบุว่า Adventure Point สร้างแล้ว แต่ยังไม่พบหน้าโครงการหรือสื่อที่ยืนยันวันเปิด ขนาด และชุดภาพ (ตรวจล่าสุด 2026-12-10)
@@ -33,7 +32,6 @@
 - https://www.facebook.com/share/p/1MipetVn7F/?mibextid=wwXIfr | Taru Villas Maia, Habarana (Palinda Kannangara Architects) — ยังรอดำเนินการ: พบเพียงหน้าจองโรงแรม (SLH, andBeyond, Hilton) ยังไม่มีแหล่งใดระบุบทบาทของ Palinda Kannangara หรือข้อมูลผังภูมิทัศน์ (ตรวจล่าสุด 2026-12-11)
 - https://www.instagram.com/p/Df_q0CIFC80/?utm_source=ig_web_copy_link&lqvp=NTc4MTIwNjQ2YQ== | SH Yongsan PR Center exterior space, Seoul (CA Landscape) — ยังรอดำเนินการ: ค้นภาษาเกาหลีพบเพียงสวน 'มีรีแนจิบ' ของ SH ในงาน Seoul International Garden Show 2025 ยังไม่พบแหล่งยืนยันพื้นที่ภายนอกศาลา SH ยงซาน (ตรวจล่าสุด 2026-12-11)
 - https://www.instagram.com/p/DfZxXjxlmse/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ== | Praça Saldanha Marinho revitalization, Santa Maria RS (Escritório Burle Marx) — ยังรอดำเนินการ: ตรวจซ้ำแล้วยังพบเพียงข่าวติดไฟ LED และร่างกฎหมายเขตประวัติศาสตร์ ไม่มีแหล่งยืนยันงานของ Escritório Burle Marx (ตรวจล่าสุด 2026-12-16)
-- https://www.instagram.com/p/DfpMnGtm1rv/?img_index=3&evlk=MW5uZ3o0ZWpuaHNhag== | Memorias del Agua – Jardines del Río, Rionegro (Geográfica Sur?) — โครงการเดียวกับ Parque Paisajes del Agua — ยังรอดำเนินการ: ยืนยันการเปิดใช้โซน 1 (พ.ย. 2025) ได้แล้ว แต่ยังไม่พบแหล่งที่สองยืนยันว่า Geográfica Sur เป็นผู้ออกแบบ (ตรวจล่าสุด 2026-12-12)
 - https://www.instagram.com/p/DfUU8GCkzmi/?img_index=7&fqnt=MTFyYzRmcnlnc3V5ZA== | สวนศิลปิน 'อากิ คาโอรี Nursery' งาน 2026 Namdo K-Garden Festival, ถนนวัฒนธรรมยอมุน เมืองยอซู (최다빈) — ยังรอดำเนินการ: เทศกาลจัด 11 ก.ย.–31 ต.ค. 2026 ยังไม่พบหลักฐานว่าสวนนี้ถาวร หากยืนยันไม่ได้ควรข้ามเพราะเป็นสวนแสดงชั่วคราว (ตรวจล่าสุด 2026-12-14)
 - https://www.instagram.com/p/DgDFKq-EztY/?img_index=14&cnvx=MXZ6ODc4ZWN0MHpvcA== | สวนใหม่ของ Fukuoka City Museum (福岡市博物館) — ยังรอดำเนินการ: เอกสารเมืองยืนยันว่าเปิด 18 ต.ค. 2026 แต่ยังไม่พบชื่อผู้ออกแบบ พื้นที่ และภาพถ่ายเพียงพอจากแหล่งที่ไม่ใช่โซเชียล (ตรวจล่าสุด 2026-12-14)
 - https://www.instagram.com/p/Df3RJrlDPQD/?img_index=6&knvt=dndjbHptbHhveHJt | 땅의 정원 (Garden of the Land) — ออกแบบโดย 김종보 (นิตยสาร 환경과조경 ฉบับ พ.ย. 2026) — ยังรอดำเนินการ: ยืนยันได้เพียงว่าลงในนิตยสาร 환경과조경 ฉบับ พ.ย. 2026 แต่ยังไม่พบที่ตั้ง ปี ขนาด และภาพจากแหล่งที่ไม่ใช่โซเชียล (เว็บ lak.co.kr ถูกบล็อก) (ตรวจล่าสุด 2026-12-14)
@@ -47,6 +45,13 @@
 - https://www.instagram.com/p/DgpScM6EeQB/ | Chengdu CMSK · Times Park (Jia Lian Design) — ยังรอดำเนินการ: mooool ระบุว่าส่วนจัดแสดง 招商·时代公园 อยู่เขตเทียนฝู่ใหม่ ออกแบบโดย MAXI Studio ยังไม่พบแหล่งยืนยันบทบาทของ Jia Lian Design (ตรวจล่าสุด 2026-12-20)
 
 ## รอขึ้นเว็บวันอาทิตย์
+
+- 2026-12-21 · https://www.instagram.com/share/FRAYa0v8- → staged: shenzhen-natural-history-museum (Shenzhen Natural History Museum)
+- 2026-12-21 · https://www.instagram.com/share/GHspGI5Bw → staged: longyou-railway-heritage-park (Railway Heritage Park, Longyou)
+- 2026-12-21 · https://www.instagram.com/share/FzgaMoUpG → staged: pflegeheim-herose-aarau (Pflegeheim Areal Herosé, Aarau)
+- 2026-12-21 · https://www.instagram.com/share/GHWOOelSS → staged: feldstrasse-hubelstrasse-sempach (Wohnüberbauung Feldstrasse/Hubelstrasse, Sempach)
+- 2026-12-21 · https://www.instagram.com/p/DfXxUxMKbyL/?rpxt=MWxvdGthNW1xcWo1Nw== → staged: parque-paisajes-del-agua-rionegro (Parque Paisajes del Agua, Rionegro)
+- 2026-12-21 · https://www.instagram.com/p/DfpMnGtm1rv/?img_index=3&evlk=MW5uZ3o0ZWpuaHNhag== → staged: parque-paisajes-del-agua-rionegro (Parque Paisajes del Agua, Rionegro)
 
 
 ## ดำเนินการแล้ว
