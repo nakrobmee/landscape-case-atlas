@@ -20,10 +20,6 @@
 ## กำลังตรวจสอบ (ยังยืนยันข้อมูลไม่ได้ — งานรายวันจะตรวจซ้ำ)
 
 - https://www.instagram.com/p/DgerA-XEZ8U/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ== | Changsha Luyin Qingzhuhu (长沙麓隐青竹湖, Weimar Group) — ยังรอดำเนินการ: ยืนยันโครงการจาก mooool ได้ (ภูมิทัศน์ราว 20,000 ตร.ม., เปิด ส.ค. 2024) แต่ยังหาพิกัดที่ตั้งที่แน่นอนไม่ได้ (ตรวจล่าสุด 2026-12-17)
-- https://www.instagram.com/p/DewQdUWDgvi/?rpxt=YjIxd3hoN3dleGJi | Climate Courtyard at Statholdervej (MASU Planning), โคเปนเฮเกน — ยังรอดำเนินการ: คำบรรยาย IG ยืนยันว่าลานเสร็จแล้ว (รับน้ำฝนรอบ 10 ปี) แต่ยังไม่พบหน้าโครงการ ภาพที่ลิงก์ได้ และพิกัด (ตรวจล่าสุด 2026-12-09)
-- https://www.instagram.com/p/De-cDePkYEr/?img_index=8&obrf=MXJiYjRkMHh4MHlkdg== | Parque Cuscatlán Master Plan, San Salvador (UDEB) — ยังรอดำเนินการ: คำบรรยาย IG เป็นวิสัยทัศน์แผนแม่บท ยังไม่ชัดว่าส่วนใดของแผน UDEB สร้างจริง (ตรวจล่าสุด 2026-12-09)
-- https://www.instagram.com/p/De0-F_lEdjn/?img_index=10&cplk=aW52bWkwY3p0bnFn | Amphia Hospital, Breda — ยังรอดำเนินการ: คำบรรยาย IG ระบุ BoschSlabbers (2013–2024, สวนพาทิโอ 7 แห่ง) ขัดกับบทความ Boomzorg ที่ระบุ MTD ยังไม่พบหน้าโครงการที่ยืนยัน (ตรวจล่าสุด 2026-12-09)
-- https://www.instagram.com/p/DfJ_mktkRGZ/?img_index=10&vrfl=cmlxM3hoajMwMml0 | Parc de Can Badell (Aquidos), Bigues i Riells del Fai, 2022 — ยังรอดำเนินการ: อ่านคำบรรยาย IG ได้แล้ว แต่ยังต้องหาแหล่งยืนยันอื่นและชุดภาพ (ตรวจล่าสุด 2026-12-09)
 - https://www.instagram.com/p/DfrNtZ9IH7c/?img_index=7&vrfl=MXNyejcwOGlybGs4Mw== | SKMS Institute, Icheon (ภูมิทัศน์โดย BEOH) — ยังรอดำเนินการ: อ่านคำบรรยาย IG ได้แล้ว (ออกแบบและก่อสร้างภูมิทัศน์โดย BEOH) แต่ยังไม่พบแหล่งอื่นที่ยืนยันงานภูมิทัศน์ ปี ขนาด และชุดภาพ (ตรวจล่าสุด 2026-12-10)
 - https://www.instagram.com/p/Df09T5PDknb/?img_index=9&vrfl=bDM3b245MnIzaGx0 | Blossom Gully, Yichang (HID Landscape Architecture) — ยังรอดำเนินการ: gooood ระบุว่าเป็นแนวสีเขียว 260×30 ม. ด้านเหนือถนนตงฟาง ส่วนหนึ่งของ Yichang Canal Park ช่วงเขตอี๋หลิง แต่ OSM ยังไม่มีช่วงนี้ จึงยังหาพิกัดแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-12-10)
 - https://www.instagram.com/p/Df4kgJvodHo/?img_index=9&jplx=OHFod2hheW40M2Rs | Elyson / Adventure Point, Katy TX (SWA) — ยังรอดำเนินการ: คำบรรยาย IG ของ SWA ระบุว่า Adventure Point สร้างแล้ว แต่ยังไม่พบหน้าโครงการหรือสื่อที่ยืนยันวันเปิด ขนาด และชุดภาพ (ตรวจล่าสุด 2026-12-10)
@@ -46,6 +42,7 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-22 · https://www.instagram.com/p/De0-F_lEdjn/?img_index=10&cplk=aW52bWkwY3p0bnFn → staged: amphia-hospital-breda-landscape (Amphia Hospital Outdoor Space and Patio Gardens, Breda)
 - 2026-12-21 · https://www.instagram.com/share/FRAYa0v8- → staged: shenzhen-natural-history-museum (Shenzhen Natural History Museum)
 - 2026-12-21 · https://www.instagram.com/share/GHspGI5Bw → staged: longyou-railway-heritage-park (Railway Heritage Park, Longyou)
 - 2026-12-21 · https://www.instagram.com/share/FzgaMoUpG → staged: pflegeheim-herose-aarau (Pflegeheim Areal Herosé, Aarau)
@@ -56,6 +53,9 @@
 
 ## ดำเนินการแล้ว
 
+- 2026-12-22 · https://www.instagram.com/p/DewQdUWDgvi/?rpxt=YjIxd3hoN3dleGJi → ข้าม: ตรวจครบ 4 ครั้ง ยืนยันได้ว่าลาน Statholdervej (MASU Planning) สร้างเสร็จ แต่ไม่มีหน้าโครงการหรือภาพที่ลิงก์ได้จากแหล่งนอกโซเชียล
+- 2026-12-22 · https://www.instagram.com/p/DfJ_mktkRGZ/?img_index=10&vrfl=cmlxM3hoajMwMml0 → ข้าม: ตรวจครบ 4 ครั้ง ไม่พบแหล่งยืนยัน Parc de Can Badell (Aquidos) นอกโซเชียล
+- 2026-12-22 · https://www.instagram.com/p/De-cDePkYEr/?img_index=8&obrf=MXJiYjRkMHh4MHlkdg== → ข้าม: ตรวจครบ 4 ครั้ง เป็นวิสัยทัศน์แผนแม่บท Parque Cuscatlán ไม่พบหลักฐานว่าส่วนใดของแผน UDEB สร้างจริง
 - 2026-12-20 · https://www.instagram.com/share/JXMQe_LIV → ขึ้นเว็บแล้ว: hide-and-seek-park-chengdu
 - 2026-12-20 · https://www.instagram.com/share/FSEo5r3td → ขึ้นเว็บแล้ว: penn-park-philadelphia
 - 2026-12-20 · https://www.instagram.com/share/H8Pt5jj3h → ขึ้นเว็บแล้ว: chak-phupha-su-maha-nathee-park-bangkok

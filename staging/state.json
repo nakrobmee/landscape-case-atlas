@@ -486,6 +486,17 @@
     "parque-paisajes-del-agua-rionegro"
    ],
    "note": "5 new app links (IG): Shenzhen NHM (B+H landscape), Longyou Railway Heritage Park (Metrostudio), Herosé Aarau (vetschpartner), Sempach Hubelstrasse (freiraumarchitektur) staged; Ziegeleipark Horw link already a source of published entry → status published. Re-check: Rionegro Paisajes del Agua designer confirmed via TAP Arquitectura page → staged (both IG docs). Caveats: Shenzhen no landscape area (GFA dropped), roof garden phased opening, no site plan; Longyou images from i.mooool.com verified by ranged GET (206), coords placed from rail bridge/museum; Herosé senior flats are a later phase, some photos found by filename on vetschpartner server; Sempach 0 drawings, no area, Feldstrasse name unconfirmed; Rionegro coords approximate, research item is a UdeA thesis (handle, abstract not read), area 71,771 m² vs TAP 350,000 m²."
+  },
+  {
+   "date": "2026-12-22",
+   "staged": [
+    "amphia-hospital-breda-landscape",
+    "bonteheuwel-freedom-square-cape-town",
+    "newton-enslaved-burial-ground-memorial-barbados",
+    "yanweizhou-park-jinhua",
+    "ecoparque-cienaga-de-mallorquin-barranquilla"
+   ],
+   "note": "No new app links; re-checked 4 oldest pending IG links (checks 3→4): Amphia Breda confirmed via BoschSlabbers project page → staged; Statholdervej courtyard, Parc de Can Badell, Parque Cuscatlán skipped after 4 checks. Press: Bonteheuwel (LILA 2024 entry), Newton memorial Barbados (Adjaye, opened 2026), Yanweizhou (Turenscape), Ecoparque Mallorquín (ArchDaily). Caveats: Bonteheuwel coords = library/Freedom Square point, no area published (70 m² is artwork only), no boundary; Newton coords = OSM burial-ground polygon (memorial adjacent), no area; Ecopark no drawings, no area (figures inconsistent), trail lengths from press (5–6 km); Amphia no research; Yanweizhou OSM polygon ~30 ha vs 26 ha stated."
   }
  ]
 }
