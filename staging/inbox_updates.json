@@ -1,1 +1,49 @@
-[]
+[
+ {
+  "date": "2026-12-23",
+  "inbox_url": "https://www.instagram.com/share/F6bXwKsjf",
+  "project_id": "new-sydney-fish-market-public-domain",
+  "url": "https://www.instagram.com/p/DhPPNUomL6H/",
+  "add_sources": [
+   {
+    "title": "Instagram — @aspectstudios (AILA National Landscape Architecture Awards 2026, Civic Landscape)",
+    "url": "https://www.instagram.com/p/DhPPNUomL6H/"
+   },
+   {
+    "title": "ArchitectureAU — 2026 National Award for Commercial Architecture: New Sydney Fish Market",
+    "url": "https://architectureau.com/articles/2026-national-award-for-commercial-architecture/"
+   }
+  ],
+  "add_images": [],
+  "add_research": [],
+  "field_changes": {
+   "awards": [
+    "NSW Architecture Awards 2026 — Public Architecture Award",
+    "NSW Architecture Awards 2026 — Sir Arthur G Stephenson Award (Commercial Architecture)",
+    "NSW Architecture Awards 2026 — Premier's Prize",
+    "Architizer A+Awards 2026 — Jury Winner, Architecture+Landscape",
+    "ULI Asia Pacific Awards for Excellence 2026 — Winner",
+    "MIPIM Awards 2026 — Best Cultural, Sports & Education Project",
+    "MIPIM Awards 2026 — Special Jury Award",
+    "National Architecture Awards 2026 — National Award for Commercial Architecture (Australian Institute of Architects)"
+   ]
+  },
+  "note_th": "เพิ่มลิงก์โพสต์ของ ASPECT Studios ที่ประกาศว่าได้รางวัล AILA National Landscape Architecture Award 2026 สาขา Civic Landscape (ยังยืนยันจากเว็บ AILA ไม่ได้ จึงยังไม่ใส่ในรายการรางวัล) และเพิ่มรางวัล National Award for Commercial Architecture 2026 ที่ยืนยันจาก ArchitectureAU"
+ },
+ {
+  "date": "2026-12-23",
+  "inbox_url": "https://www.instagram.com/share/RNvYCsHNV",
+  "project_id": "doca-linear-park-belem",
+  "url": "https://www.instagram.com/p/DhQmDo-JSlk/",
+  "add_sources": [
+   {
+    "title": "Instagram — @v2com_newswire (press kit Doca Linear Park, Natureza Urbana)",
+    "url": "https://www.instagram.com/p/DhQmDo-JSlk/"
+   }
+  ],
+  "add_images": [],
+  "add_research": [],
+  "field_changes": {},
+  "note_th": "โพสต์ข่าวประชาสัมพันธ์ของ v2com เรื่อง Doca Linear Park (ภาพโดย Manuel Sá + Leonardo Finotti) — โครงการขึ้นเว็บแล้ว จึงเพิ่มเป็นแหล่งอ้างอิงเท่านั้น ไม่มีข้อมูลใหม่ที่ยืนยันได้"
+ }
+]
