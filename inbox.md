@@ -21,7 +21,7 @@
 
 - https://www.instagram.com/p/DgerA-XEZ8U/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ== | Changsha Luyin Qingzhuhu (长沙麓隐青竹湖, Weimar Group) — ยังรอดำเนินการ: ยืนยันโครงการจาก mooool ได้ (ภูมิทัศน์ราว 20,000 ตร.ม., เปิด ส.ค. 2024) แต่ยังหาพิกัดที่ตั้งที่แน่นอนไม่ได้ (ตรวจล่าสุด 2026-12-17)
 - https://www.instagram.com/p/DfrNtZ9IH7c/?img_index=7&vrfl=MXNyejcwOGlybGs4Mw== | SKMS Institute, Icheon (ภูมิทัศน์โดย BEOH) — ยังรอดำเนินการ: พบหน้า WA Award ของอาคาร (สถาปนิก Chang Hyun Park, 2007–2008) แต่ยังไม่มีแหล่งนอกโซเชียลยืนยันงานภูมิทัศน์ของ BEOH ปี และขนาด (ตรวจล่าสุด 2026-12-23)
-- https://www.instagram.com/p/Df09T5PDknb/?img_index=9&vrfl=bDM3b245MnIzaGx0 | Blossom Gully, Yichang (HID Landscape Architecture) — ยังรอดำเนินการ: gooood ระบุว่าเป็นแนวสีเขียว 260×30 ม. ด้านเหนือถนนตงฟาง ส่วนหนึ่งของ Yichang Canal Park ช่วงเขตอี๋หลิง แต่ OSM ยังไม่มีช่วงนี้ จึงยังหาพิกัดแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-12-10)
+- https://www.instagram.com/p/Df09T5PDknb/?img_index=9&vrfl=bDM3b245MnIzaGx0 | Blossom Gully, Yichang (HID Landscape Architecture) — ยังรอดำเนินการ: OSM มีเพียง 运河公园 ช่วงเขตซีหลิง ส่วนช่วงเขตอี๋หลิงริมถนนตงฟางตาม gooood ยังไม่มีในแผนที่ จึงยังหาพิกัดแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-12-24)
 - https://www.instagram.com/p/Df4kgJvodHo/?img_index=9&jplx=OHFod2hheW40M2Rs | Elyson / Adventure Point, Katy TX (SWA) — ยังรอดำเนินการ: Community Impact ระบุว่า Adventure Point กำหนดเปิดฤดูใบไม้ผลิ 2026 แต่ยังไม่พบแหล่งยืนยันว่า SWA ออกแบบ ขนาด และชุดภาพ (ตรวจล่าสุด 2026-12-23)
 - https://www.instagram.com/p/DfinOUNCEvq/?img_index=10&gwpx=MTZnanZqbXRha2M5YQ== | Luxe Lakes Eco-City, Chengdu (10 Design) — ยังรอดำเนินการ: หน้า Park Area at Luxelakes Eco-City ของ 10 Design เน้นอาคารสูง ไม่ระบุปีแล้วเสร็จและขอบเขตงานภูมิทัศน์ (ตรวจล่าสุด 2026-12-11)
 - https://www.instagram.com/p/Df6mLZuiOMz/?img_index=5&lqvp=MXF2YWZ0OG8zZWN5Yg== | Orientkaj, Nordhavn Copenhagen (SLETH) — ยังรอดำเนินการ: Cobe/e-architect/Archello ระบุว่า Cobe ร่วมกับ SLETH และ Polyform ออกแบบพื้นที่เมืองรอบสถานี Orientkaj แต่ยังไม่พบหน้าโครงการของ SLETH ขนาด และชุดภาพที่ลิงก์ได้ (ตรวจล่าสุด 2026-12-11)
@@ -42,6 +42,8 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-24 · https://www.instagram.com/share/GGpjkz4ip → staged: ueberlandpark-zurich-schwamendingen (Ueberlandpark, Zürich-Schwamendingen)
+- 2026-12-24 · https://www.instagram.com/share/FYQqTNg4k → staged: triangle-park-urban-forest-cambridge (Triangle Park Urban Forest, Cambridge MA)
 - 2026-12-23 · https://www.instagram.com/share/DucL4T2XE → staged: ford-foundation-atrium-garden-new-york (Ford Foundation Atrium Garden, New York)
 - 2026-12-23 · https://www.instagram.com/share/EPnZkFjWO → staged: grand-chemin-est-ensemble (Le Grand Chemin, Est Ensemble)
 - 2026-12-23 · https://www.instagram.com/share/F6bXwKsjf → update: new-sydney-fish-market-public-domain (เพิ่มลิงก์โพสต์ ASPECT และรางวัล National Award for Commercial Architecture 2026)
