@@ -519,6 +519,17 @@
     "prague-riverfront-revitalisation-naplavky"
    ],
    "note": "2 new app links (IG): Ueberlandpark Zürich (Krebs und Herde, Binding Preis 2026) and Triangle Park Urban Forest Cambridge (Stoss) staged. Re-checked Blossom Gully (checks 2→3, still no location). Press: Rock Garden Chandigarh (Nek Chand, Commons photos), Revitalisation of Historic Esna (Takween, AKAA 2025), Prague riverfront vaults (petrjanda/brainwork). Caveats: Wikimedia API rate-limited (HTML pages + 429 retries used; 3 Rock Garden photos dropped unverified); Rock Garden area 40 acres vs OSM polygon ~10 ha; Triangle coords from Google place link on LILA page, no boundary, no research; Esna no area/boundary, coords = Temple of Khnum, project ongoing; Prague no area (≈4 km), coords on Rašínovo nábřeží; stadt-zuerich.ch unreachable from cloud."
+  },
+  {
+   "date": "2026-12-25",
+   "staged": [
+    "mao-khe-mining-park-revitalization",
+    "ben-msik-gardens-casablanca",
+    "lukiskes-square-vilnius",
+    "parque-de-la-muralla-lima",
+    "indianapolis-cultural-trail"
+   ],
+   "note": "1 new app link (IG @landscapeindia, Quarry Park Palava) kept pending (checks 1, designer/images unverified; MDP Palava page is an unbuilt study). Re-checked Orientkaj (checks 3). Press (5, researched by parallel subagents): Mao Khe Mining Park (H&P), Ben M'sik Gardens Casablanca (Tarik Zoubdi), Lukiškės Square Vilnius (Architektūros linija), Parque de la Muralla Lima, Indianapolis Cultural Trail (REA). Caveats: Ben M'sik mainly housing, 6 photos, coords estimated from site plan, area omitted (may be floor area); Mao Khe no boundary (OSM polygon smaller than 33,000 m2); Lukiškės/Muralla 0 drawings; Muralla designer unpublished; Indy no LAF case study found, 2 indyculturaltrail.org images dropped (unverifiable), no drawings; Wikimedia API rate-limited."
   }
  ]
 }
