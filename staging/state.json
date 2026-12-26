@@ -530,6 +530,17 @@
     "indianapolis-cultural-trail"
    ],
    "note": "1 new app link (IG @landscapeindia, Quarry Park Palava) kept pending (checks 1, designer/images unverified; MDP Palava page is an unbuilt study). Re-checked Orientkaj (checks 3). Press (5, researched by parallel subagents): Mao Khe Mining Park (H&P), Ben M'sik Gardens Casablanca (Tarik Zoubdi), Lukiškės Square Vilnius (Architektūros linija), Parque de la Muralla Lima, Indianapolis Cultural Trail (REA). Caveats: Ben M'sik mainly housing, 6 photos, coords estimated from site plan, area omitted (may be floor area); Mao Khe no boundary (OSM polygon smaller than 33,000 m2); Lukiškės/Muralla 0 drawings; Muralla designer unpublished; Indy no LAF case study found, 2 indyculturaltrail.org images dropped (unverifiable), no drawings; Wikimedia API rate-limited."
+  },
+  {
+   "date": "2026-12-26",
+   "staged": [
+    "gardens-by-the-bay-bay-south-singapore",
+    "anillo-verde-vitoria-gasteiz",
+    "sitio-roberto-burle-marx-rio",
+    "unity-park-addis-ababa",
+    "ballast-point-park-sydney"
+   ],
+   "note": "No new inbox links (24 pending app docs, all re-checks). Re-checked 3 oldest (Taru Villas Maia, SH Yongsan, Luxe Lakes) -> still unverified, checks 3. Press (5, parallel subagents): Gardens by the Bay Bay South, Vitoria-Gasteiz Green Belt, Sitio Roberto Burle Marx, Unity Park Addis Ababa, Ballast Point Park. Freedom Park Pretoria was researched but dropped (already published as freedom-park-pretoria; agent found possible awards/research additions: ILASA awards 2005-2013, WAF 2008 special mention, DOIs 10.4324/9781003085546-2, 10.2307/j.ctv28bqm06.27). Caveats: GBTB ArchDaily credits generic, masterplan is 2006 competition version; Vitoria 1 drawing (Commons map), area 900 ha per council (sources vary 645-1000 ha); Burle Marx UNESCO/IPHAN pages blocked, area from MDPI/ArchDaily; Unity Park no named landscape designer, 1 drawing, 14 photos (2 lion photos dropped as unverifiable location), no boundary (OSM 12 ha vs 20+ ha); Ballast Point WAF 2010 unconfirmed so omitted, no Commons images; Wikimedia heavily rate-limited."
   }
  ]
 }
