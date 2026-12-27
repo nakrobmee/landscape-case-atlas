@@ -14280,7 +14280,8 @@ window.PROJECTS = [
    "Architizer A+Awards 2026 — Jury Winner, Architecture+Landscape",
    "ULI Asia Pacific Awards for Excellence 2026 — Winner",
    "MIPIM Awards 2026 — Best Cultural, Sports & Education Project",
-   "MIPIM Awards 2026 — Special Jury Award"
+   "MIPIM Awards 2026 — Special Jury Award",
+   "National Architecture Awards 2026 — National Award for Commercial Architecture (Australian Institute of Architects)"
   ],
   "wikipedia": "Sydney_Fish_Market",
   "summary_th": "พื้นที่สาธารณะริมน้ำของตลาดปลาซิดนีย์แห่งใหม่ที่อ่าว Blackwattle Bay เปิดเมื่อ 19 มกราคม 2026 เปลี่ยนท่าเรือประมงที่เคยปิดกั้นให้เป็นลานและทางเดินริมฝั่งราว 6,000 ตร.ม. โดยยังคงให้เรือประมงเทียบท่าขนถ่ายปลาอยู่กลางพื้นที่สาธารณะ",
@@ -14455,17 +14456,29 @@ window.PROJECTS = [
    {
     "title": "Australasian Leisure Management — 230,000 visitors in opening week (3 Feb 2026)",
     "url": "https://www.ausleisure.com.au/news/sydneys-new-fish-market-attracts-230000-visitors-in-opening-week"
+   },
+   {
+    "title": "Instagram — @aspectstudios (AILA National Landscape Architecture Awards 2026, Civic Landscape)",
+    "url": "https://www.instagram.com/p/DhPPNUomL6H/"
+   },
+   {
+    "title": "ArchitectureAU — 2026 National Award for Commercial Architecture: New Sydney Fish Market",
+    "url": "https://architectureau.com/articles/2026-national-award-for-commercial-architecture/"
    }
   ],
   "found_via": "press",
   "added_week": "2026-W43",
   "added_date": "2026-10-22",
   "last_reviewed": "2026-11-01",
-  "updated_date": "2026-11-01",
+  "updated_date": "2026-12-27",
   "updates": [
    {
     "date": "2026-11-01",
     "note_th": "เพิ่มภาพ 1 ภาพ, เพิ่มรางวัลปี 2026 และข้อมูลการเปิดตลาด"
+   },
+   {
+    "date": "2026-12-27",
+    "note_th": "เพิ่มลิงก์โพสต์ของ ASPECT Studios ที่ประกาศว่าได้รางวัล AILA National Landscape Architecture Award 2026 สาขา Civic Landscape (ยังยืนยันจากเว็บ AILA ไม่ได้ จึงยังไม่ใส่ในรายการรางวัล) และเพิ่มรางวัล National Award for Commercial Architecture 2026 ที่ยืนยันจาก ArchitectureAU"
    }
   ],
   "category": "industrial-commercial"
@@ -21622,11 +21635,22 @@ window.PROJECTS = [
    {
     "title": "CNN Brasil — Lula inaugura parque linear para a COP30 em Belém",
     "url": "https://www.cnnbrasil.com.br/politica/lula-inaugura-parque-linear-para-a-cop30-em-belem/"
+   },
+   {
+    "title": "Instagram — @v2com_newswire (press kit Doca Linear Park, Natureza Urbana)",
+    "url": "https://www.instagram.com/p/DhQmDo-JSlk/"
    }
   ],
   "found_via": "user-link",
   "added_week": "2026-W44",
   "added_date": "2026-10-29",
+  "updates": [
+   {
+    "date": "2026-12-27",
+    "note_th": "โพสต์ข่าวประชาสัมพันธ์ของ v2com เรื่อง Doca Linear Park (ภาพโดย Manuel Sá + Leonardo Finotti) — โครงการขึ้นเว็บแล้ว จึงเพิ่มเป็นแหล่งอ้างอิงเท่านั้น ไม่มีข้อมูลใหม่ที่ยืนยันได้"
+   }
+  ],
+  "updated_date": "2026-12-27",
   "category": "greenways"
  },
  {
@@ -96821,5 +96845,13753 @@ window.PROJECTS = [
   "added_week": "2026-W51",
   "added_date": "2026-12-20",
   "category": "housing"
+ },
+ {
+  "id": "shenzhen-natural-history-museum",
+  "name": "Shenzhen Natural History Museum",
+  "name_local": "深圳自然博物馆",
+  "designer": "3XN–B+H Architects–Zhubo Design Consortium (3XN: lead designer/concept design; B+H Architects: lead consultant, executive architect, landscape architect, interior design; Zhubo Design: local technical compliance and delivery, structural & MEP)",
+  "client": "Shenzhen Municipal Government / Bureau of Public Works of Shenzhen Municipality; tenant: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports",
+  "city": "Shenzhen",
+  "country": "China",
+  "lat": 22.6954,
+  "lng": 114.3588,
+  "year": 2026,
+  "categories": [
+   "living-roofs",
+   "urban-design",
+   "flood-suds"
+  ],
+  "tags": [
+   "walkable roof park",
+   "roof garden",
+   "museum landscape",
+   "civic landscape",
+   "landscape as architecture",
+   "erosion concept",
+   "river delta",
+   "wetland edge",
+   "Yanzi Hill",
+   "Pingshan River",
+   "sunken garden",
+   "sponge city",
+   "rainwater harvesting",
+   "thematic planting",
+   "native planting",
+   "granite façade",
+   "Walking Pingshan trails",
+   "subtropical"
+  ],
+  "awards": [],
+  "summary_th": "พิพิธภัณฑ์ประวัติศาสตร์ธรรมชาติขนาด 105,300 ตร.ม. ในเขตผิงซาน เซินเจิ้น ที่ออกแบบอาคารทั้งหลังให้เป็นภูมิประเทศถูกกัดเซาะระหว่างเนินเขาเยี่ยนจื่อกับแม่น้ำผิงซาน มีหลังคาลาดเป็นสวนสาธารณะเดินขึ้นได้ห้าโซนพืชพรรณ สวนจมต่ำขั้นบันได และระบบน้ำฝนแบบเมืองฟองน้ำ เปิดเมื่อกรกฎาคม 2026",
+  "description_th": "พิพิธภัณฑ์ประวัติศาสตร์ธรรมชาติเซินเจิ้น (深圳自然博物馆) ตั้งอยู่ย่านทะเลสาบเยี่ยนจื่อ (Yanzi Lake) เขตผิงซาน ทางตะวันออกของเซินเจิ้น บนขอบด้านใต้ของสามเหลี่ยมปากแม่น้ำจูเจียง ที่ราบชายฝั่ง เนินเขา และภูมิอากาศมรสุมกึ่งเขตร้อนหล่อหลอมให้เกิดความหลากหลายทางชีวภาพสูง พื้นที่โครงการอยู่ระหว่างเมืองที่หนาแน่นทางทิศใต้ กับสวนพื้นที่ชุ่มน้ำ เนินเขาเยี่ยนจื่อ (Yanzi Hill/燕子岭) และแม่น้ำผิงซาน (Pingshan River) ทางทิศเหนือ อาคารเป็นโครงการเรือธงของโครงการ 'สิ่งอำนวยความสะดวกทางวัฒนธรรมสำคัญแห่งยุคใหม่' ของเทศบาลเซินเจิ้น มีพื้นที่อาคารรวม 105,300 ตร.ม. นับเป็นพิพิธภัณฑ์ประวัติศาสตร์ธรรมชาติที่ใหญ่ที่สุดในจีนตอนใต้ เปิดให้ประชาชนเข้าชมเมื่อ 28 กรกฎาคม 2026 หลังเริ่มก่อสร้างในเดือนมีนาคม 2022\n\nแนวคิดหลักคือ 'ในธรรมชาติไม่มีอะไรเป็นสี่เหลี่ยม' ผู้ออกแบบจึงไม่ได้มองพิพิธภัณฑ์เป็นก้อนอาคารเรขาคณิต แต่เป็น 'ภูมิทัศน์สาธารณะ' (civic landscape) ที่ถูกกัดเซาะด้วยแรงเดียวกับที่ก่อรูประบบนิเวศสองระบบของพื้นที่ ได้แก่ เนินเขาเยี่ยนจื่อและแม่น้ำผิงซาน ผังอาคารที่ไหลลื่นได้เค้าจากแนวคดเคี้ยวของแม่น้ำผิงซานและภูมิประเทศแบบสามเหลี่ยมปากแม่น้ำ หลังคาลาดเอียงต่อเนื่องจากสวนโดยรอบกลายเป็นสวนสาธารณะที่เดินขึ้นไปได้ทั้งหมด ส่วนผนังครีบหินแกรนิตจากซานตงทำให้อาคารดูเหมือนหน้าผาที่โผล่ขึ้นจากขอบน้ำ ช่องเปิดถูกออกแบบเหมือนรอยแยกของหน้าผา 3XN เป็นผู้ออกแบบหลัก ส่วน B+H Architects เป็นที่ปรึกษาหลัก สถาปนิกผู้ดำเนินงาน และภูมิสถาปนิก\n\nในการวางผัง อาคารทำหน้าที่เป็น 'บานพับ' ระหว่างเมืองกับภูมิทัศน์ ประตูหลักด้านใต้เชื่อมถนนในเมืองเข้ากับสวนพื้นที่ชุ่มน้ำด้านหลัง หลังคาและลานระดับพื้นต่อเชื่อมเส้นทางเดินเท้าเดิม และเป็นส่วนหนึ่งของเส้นทาง 'Walking Pingshan' 15 สาย ยาวรวม 106 กม. ที่ร้อยภูเขา แม่น้ำ สวน และสถานที่ทางวัฒนธรรมของเขตผิงซานเข้าด้วยกัน การเข้าถึงหลังคาใช้ลำดับชั้นของทางเดิน ความลาดที่คำนวณไว้ จุดขึ้นกลางทางด้านตะวันออกและตะวันตก และแกนลิฟต์ขึ้นหลังคา ความสูงสูงสุด 36 ม. แต่ราวครึ่งหนึ่งของมวลอาคารคุมให้สูงใกล้เคียงโรงเรียนและศูนย์ประชุมข้างเคียง เพื่อรักษาแนวมองไปยังภูเขาทางทิศเหนือ ที่ระดับพื้นดิน ลานต้อนรับ ลานจมต่ำ และสระสะท้อนเงาต่อขยายภูมิประเทศริมแม่น้ำเข้ามาในลานหน้า ส่วนสวนจมต่ำใช้การปลูกพืชแบบขั้นบันไดรับระดับต่างกันถึง 30 ม. จากระดับพื้นถึงชั้น B2\n\nสวนหลังคาแบ่งเป็นห้าโซนธีม ได้แก่ พืชอวบน้ำ พืชหายากและมีลักษณะเฉพาะ พืชพื้นถิ่น พืชเขตร้อน และพืชที่ปรากฏในวรรณกรรมจีน ทำหน้าที่เป็น 'ห้องจัดแสดงประวัติศาสตร์ธรรมชาติกลางแจ้ง' สำหรับกิจกรรมเดินชมพรรณไม้และดูดาวยามค่ำคืน B+H ระบุว่าเน้นเพิ่มพื้นที่ปลูกพืชให้มากที่สุดทั้งบนพื้นและบนหลังคา และเสนอพืชพื้นถิ่นเพื่อเพิ่มถิ่นอาศัย วัสดุใช้หินธรรมชาติปิดผิวภายในและผนังภายนอกรวมราว 78,700 ตร.ม. (ราว 7,670 ตัน) ผนังภายนอกเป็นหินลายตรงวางเอียงเลียนแบบหน้าผาที่ถูกคลื่นกัดเซาะ ภายในเป็นกรวยห้องจัดแสดงห้าหลังหุ้มหินอ่อนลายไม้สีทองจากกวางสีที่สื่อถึงชั้นหิน เชื่อมกันด้วยทางเดินคล้ายถ้ำ ห้องโถงกลาง ทางลาด และระเบียง\n\nด้านระบบน้ำและสิ่งแวดล้อม โครงการวางโครงสร้างพื้นฐานสีเขียว–สีน้ำเงินให้สอดคล้องกับนโยบายเมืองฟองน้ำ (sponge city) ของเซินเจิ้น น้ำฝนจากหลังคาถูกกักเก็บและบำบัดก่อนนำกลับมาใช้ระบายความร้อน รดน้ำต้นไม้ และชักโครก ภูมิทัศน์โดยรอบออกแบบให้จัดการน้ำฝน ลดภาระท่อระบายน้ำ และเติมน้ำใต้ดิน ขณะที่สวนหลังคาและภูมิทัศน์ข้างเคียงต่อเนื่องระบบนิเวศของพื้นที่ชุ่มน้ำเพื่อสนับสนุนความหลากหลายทางชีวภาพ ภายในมีห้องจัดแสดงแปดห้องเล่าประวัติโลก 4,600 ล้านปี ผลงานจึงเป็นทั้งพิพิธภัณฑ์ สวนสาธารณะ และเส้นทางสัญจรสาธารณะในตัวเดียว (หมายเหตุ: สื่อจีนรายงานในวันเปิดว่าสวนหลังคาจะทยอยเปิดให้เข้าชมภายหลัง)",
+  "design_strategies": [
+   "ออกแบบอาคารเป็นภูมิประเทศ: รูปทรงได้จากแนวคิดการกัดเซาะของเนินเขาและแม่น้ำ ผังอาคารเลียนแนวคดเคี้ยวของแม่น้ำผิงซาน",
+   "หลังคาลาดต่อเนื่องจากสวนโดยรอบให้เป็นสวนสาธารณะเดินขึ้นได้ มีทางลาดที่คุมความชัน จุดขึ้นด้านตะวันออก–ตะวันตก และลิฟต์ขึ้นหลังคา",
+   "สวนหลังคาห้าโซนธีมพืช (อวบน้ำ หายาก พื้นถิ่น เขตร้อน พืชในวรรณกรรมจีน) เป็นห้องจัดแสดงกลางแจ้งต่อเนื่องจากนิทรรศการในอาคาร",
+   "สวนจมต่ำปลูกพืชแบบขั้นบันไดรับระดับต่าง 30 ม. ถึงชั้น B2 พร้อมลานและสระสะท้อนเงาที่ช่วยจัดการน้ำฝนและให้ร่มเงา",
+   "เก็บน้ำฝนจากหลังคา บำบัดแล้วนำมาใช้ระบายความร้อน รดน้ำ และชักโครก ภูมิทัศน์รอบอาคารช่วยหน่วงน้ำและเติมน้ำใต้ดินตามแนวคิดเมืองฟองน้ำ",
+   "เชื่อมโครงการเข้ากับเครือข่ายเส้นทางเดิน Walking Pingshan 15 สาย (106 กม.) และคุมความสูงครึ่งหนึ่งของอาคารเพื่อรักษาแนวมองสู่ภูเขา"
+  ],
+  "lessons_th": [
+   "อาคารสาธารณะขนาดใหญ่ในไทย (พิพิธภัณฑ์ ศูนย์ราชการ ศูนย์ประชุม) สามารถคืนพื้นที่สีเขียวให้เมืองได้ด้วยหลังคาที่เดินขึ้นได้และต่อเนื่องจากสวนระดับพื้น แทนการมีหลังคาแบนที่ปิดตาย",
+   "การวางธีมพืชบนหลังคาให้สอดคล้องกับเนื้อหาของอาคาร ทำให้ภูมิทัศน์เป็นส่วนหนึ่งของการเรียนรู้ ไม่ใช่แค่องค์ประกอบตกแต่ง",
+   "ในภูมิอากาศมรสุมแบบไทย การเก็บน้ำฝนจากหลังคาขนาดใหญ่มาใช้รดน้ำและระบายความร้อน ควบคู่กับลานจมต่ำ/สระที่หน่วงน้ำ ช่วยลดภาระท่อระบายน้ำได้จริง",
+   "การยกสวนขึ้นหลังคาต้องออกแบบการเข้าถึง (ความชัน จุดขึ้นหลายจุด ลิฟต์) และแผนเปิดใช้งานตั้งแต่ต้น — กรณีนี้สวนหลังคาทยอยเปิดหลังวันเปิดพิพิธภัณฑ์"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       114.357379,
+       22.696258
+      ],
+      [
+       114.357384,
+       22.695843
+      ],
+      [
+       114.3574,
+       22.694608
+      ],
+      [
+       114.36016,
+       22.694789
+      ],
+      [
+       114.360144,
+       22.694912
+      ],
+      [
+       114.360182,
+       22.694937
+      ],
+      [
+       114.36015,
+       22.695796
+      ],
+      [
+       114.358861,
+       22.695942
+      ],
+      [
+       114.357804,
+       22.696411
+      ],
+      [
+       114.357483,
+       22.696468
+      ],
+      [
+       114.357384,
+       22.696404
+      ],
+      [
+       114.357379,
+       22.696258
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/1448550277"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/6a69/aeae/f4d2/6d01/88b1/7260/large_jpg/shenzhen-natural-history-museum-opens-in-china-by-3xn-b-plus-h-architects-and-zhubo-design_6.jpg",
+    "type": "photo",
+    "caption": "ภูมิทัศน์บนหลังคา: ทางเดินคดเคี้ยวไต่ระดับไปตามลานปลูกพืชบนหลังคาลาดเอียง โดยมีเนินเขาและตึกสูงของเมืองเป็นฉากหลัง",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.archdaily.com/1181785/shenzhen-natural-history-museum-designed-by-3xn-b-plus-h-architects-and-zhubo-opens-in-china",
+    "year": 2026
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6a69/aeb8/f4d2/6d01/88b1/7263/large_jpg/shenzhen-natural-history-museum-opens-in-china-by-3xn-b-plus-h-architects-and-zhubo-design_7.jpg",
+    "type": "photo",
+    "caption": "พิพิธภัณฑ์มองจากพื้นที่ชุ่มน้ำริมน้ำ อาคารยกตัวขึ้นจากภูมิทัศน์เหมือนหน้าผาหินที่ขอบน้ำ",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.archdaily.com/1181785/shenzhen-natural-history-museum-designed-by-3xn-b-plus-h-architects-and-zhubo-opens-in-china",
+    "year": 2026
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6a69/aeb5/f4d2/6d01/88b1/7262/large_jpg/shenzhen-natural-history-museum-opens-in-china-by-3xn-b-plus-h-architects-and-zhubo-design_5.jpg",
+    "type": "photo",
+    "caption": "มุมสูงยามเย็น อาคารวางตัวต่อเนื่องกับสวนพื้นที่ชุ่มน้ำและบ่อน้ำ กั้นกลางระหว่างเมืองกับภูเขา",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.archdaily.com/1181785/shenzhen-natural-history-museum-designed-by-3xn-b-plus-h-architects-and-zhubo-opens-in-china",
+    "year": 2026
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6a69/aeb3/f4d2/6d01/88b1/7261/large_jpg/shenzhen-natural-history-museum-opens-in-china-by-3xn-b-plus-h-architects-and-zhubo-design_8.jpg",
+    "type": "photo",
+    "caption": "สนามหญ้าและแนวต้นไม้ของสวนสาธารณะโดยรอบเชื่อมขึ้นสู่ลานขั้นบันไดบนหลังคา",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.archdaily.com/1181785/shenzhen-natural-history-museum-designed-by-3xn-b-plus-h-architects-and-zhubo-opens-in-china",
+    "year": 2026
+   },
+   {
+    "url": "https://www.e-architect.com/wp-content/uploads/2026/08/shenzhen-natural-history-museum-building-china-i240926-am10.webp",
+    "type": "photo",
+    "caption": "ลานขั้นบันไดปลูกพืชบนหลังคา ทางเดินและที่นั่งพักบนสวนหลังคา มองเห็นแนวเขาเขียวด้านหลัง",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.e-architect.com/shenzhen/shenzhen-natural-history-museum-building",
+    "year": 2026
+   },
+   {
+    "url": "https://www.e-architect.com/wp-content/uploads/2026/08/shenzhen-natural-history-museum-building-china-i240926-am3.webp",
+    "type": "photo",
+    "caption": "พื้นที่ชุ่มน้ำและบ่อน้ำด้านหน้า กับรูปทรงอาคารสีขาวที่ทอดยาวเหมือนแนวหินกัดเซาะ",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.e-architect.com/shenzhen/shenzhen-natural-history-museum-building",
+    "year": 2026
+   },
+   {
+    "url": "https://www.e-architect.com/wp-content/uploads/2026/08/shenzhen-natural-history-museum-building-china-i240926-am4.webp",
+    "type": "photo",
+    "caption": "มุมสูงเหนือยอดไม้ เห็นทางเดินบนหลังคาที่ไต่ขึ้นตามความลาดของอาคาร",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.e-architect.com/shenzhen/shenzhen-natural-history-museum-building",
+    "year": 2026
+   },
+   {
+    "url": "https://www.e-architect.com/wp-content/uploads/2026/08/shenzhen-natural-history-museum-building-china-i240926-am2.webp",
+    "type": "photo",
+    "caption": "มุมสูงของสวนสาธารณะรอบพิพิธภัณฑ์ ทางเดินในสวน และเทือกเขาด้านหลัง",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.e-architect.com/shenzhen/shenzhen-natural-history-museum-building",
+    "year": 2026
+   },
+   {
+    "url": "https://www.e-architect.com/wp-content/uploads/2026/08/shenzhen-natural-history-museum-building-china-i240926-am1.webp",
+    "type": "photo",
+    "caption": "ลานหน้าอาคารและแนวปลูกต้นไม้ใหม่ ภายใต้ท้องฟ้าเมฆฝนแบบกึ่งเขตร้อน",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.e-architect.com/shenzhen/shenzhen-natural-history-museum-building",
+    "year": 2026
+   },
+   {
+    "url": "https://www.e-architect.com/wp-content/uploads/2026/08/shenzhen-natural-history-museum-building-china-i240926-am6.webp",
+    "type": "photo",
+    "caption": "สวนปลูกไม้พุ่มและทางเดินระหว่างกรวยอาคารผนังครีบหิน",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.e-architect.com/shenzhen/shenzhen-natural-history-museum-building",
+    "year": 2026
+   },
+   {
+    "url": "https://www.e-architect.com/wp-content/uploads/2026/08/shenzhen-natural-history-museum-building-china-i240926-am7.webp",
+    "type": "photo",
+    "caption": "สนามหญ้ายามเย็นที่ผู้คนมานั่งพักผ่อนหน้ากรวยอาคาร — อาคารเป็นพื้นที่สาธารณะในชีวิตประจำวัน",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.e-architect.com/shenzhen/shenzhen-natural-history-museum-building",
+    "year": 2026
+   },
+   {
+    "url": "https://www.e-architect.com/wp-content/uploads/2026/08/shenzhen-natural-history-museum-building-china-i240926-am5.webp",
+    "type": "photo",
+    "caption": "ผนังครีบหินแกรนิต (lamella) ที่เลียนแบบหน้าผาหินชั้น ตัดกับแนวต้นไม้",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.e-architect.com/shenzhen/shenzhen-natural-history-museum-building",
+    "year": 2026
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6a69/ae9c/f4d2/6d01/88b1/725d/large_jpg/shenzhen-natural-history-museum-opens-in-china-by-3xn-b-plus-h-architects-and-zhubo-design_4.jpg",
+    "type": "photo",
+    "caption": "ช่องเปิดเหมือนรอยแยกของหน้าผาที่ฐานกรวยอาคาร พร้อมแนวต้นไม้ที่ปลูกใหม่",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.archdaily.com/1181785/shenzhen-natural-history-museum-designed-by-3xn-b-plus-h-architects-and-zhubo-opens-in-china",
+    "year": 2026
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6a69/aea2/f4d2/6d01/88b1/725e/large_jpg/shenzhen-natural-history-museum-opens-in-china-by-3xn-b-plus-h-architects-and-zhubo-design_2.jpg",
+    "type": "photo",
+    "caption": "ทางลาดโค้งรอบคอร์ตกลาง แสงธรรมชาติส่องลงจากช่องแสงหลังคา",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.archdaily.com/1181785/shenzhen-natural-history-museum-designed-by-3xn-b-plus-h-architects-and-zhubo-opens-in-china",
+    "year": 2026
+   },
+   {
+    "url": "https://www.e-architect.com/wp-content/uploads/2026/08/shenzhen-natural-history-museum-building-china.webp",
+    "type": "photo",
+    "caption": "ห้องโถงกลางแนวคิด 'ต้นไม้แห่งชีวิต' ระเบียงโค้งซ้อนชั้นใต้ช่องแสงหลังคา",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.e-architect.com/shenzhen/shenzhen-natural-history-museum-building",
+    "year": 2026
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6a69/aea8/f4d2/6d01/88b1/725f/large_jpg/shenzhen-natural-history-museum-opens-in-china-by-3xn-b-plus-h-architects-and-zhubo-design_3.jpg",
+    "type": "photo",
+    "caption": "มองขึ้นสู่ช่องแสงหลังคาของห้องโถงกลาง แสงตกลงเป็นวงบนพื้น",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.archdaily.com/1181785/shenzhen-natural-history-museum-designed-by-3xn-b-plus-h-architects-and-zhubo-opens-in-china",
+    "year": 2026
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6a69/ae9b/ae3a/0b01/8910/b546/large_jpg/shenzhen-natural-history-museum-opens-in-china-by-3xn-b-plus-h-architects-and-zhubo-design_1.jpg",
+    "type": "photo",
+    "caption": "ทางสัญจรภายในใต้ผนังครีบหินเอียง คล้ายเดินในโพรงหน้าผา",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.archdaily.com/1181785/shenzhen-natural-history-museum-designed-by-3xn-b-plus-h-architects-and-zhubo-opens-in-china",
+    "year": 2026
+   },
+   {
+    "url": "https://www.e-architect.com/wp-content/uploads/2026/08/shenzhen-natural-history-museum-building-china-i240926-am8.webp",
+    "type": "photo",
+    "caption": "โถงภายในกับผนังกรวยหุ้มหินอ่อนลายไม้สีทองจากกวางสี สื่อถึงชั้นหินทางธรณีวิทยา",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.e-architect.com/shenzhen/shenzhen-natural-history-museum-building",
+    "year": 2026
+   },
+   {
+    "url": "https://www.e-architect.com/wp-content/uploads/2026/08/shenzhen-natural-history-museum-building-china-i240926-am15.webp",
+    "type": "photo",
+    "caption": "ทางเดินคล้ายถ้ำระหว่างกรวยอาคาร ผนังหินโค้งและแสงจากช่องเปิด",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.e-architect.com/shenzhen/shenzhen-natural-history-museum-building",
+    "year": 2026
+   },
+   {
+    "url": "https://www.e-architect.com/wp-content/uploads/2026/08/shenzhen-natural-history-museum-building-china-i240926-am11.webp",
+    "type": "photo",
+    "caption": "ห้องจัดแสดงไดโนเสาร์ใต้จอภาพโค้งขนาดใหญ่ — หนึ่งในแปดห้องจัดแสดงตามประวัติโลก 4,600 ล้านปี",
+    "credit": "Adam Mørk / 3XN–B+H Architects–Zhubo Design",
+    "source": "https://www.e-architect.com/shenzhen/shenzhen-natural-history-museum-building",
+    "year": 2026
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6a6a/ca4e/0364/d201/89e9/6ef9/large_jpg/snhm-axo-diagram-5.jpg",
+    "type": "diagram",
+    "caption": "ไดอะแกรมแอกโซโนเมตริก: สวนหลังคาและทางเดินบนหลังคาคลุมกรวยห้องจัดแสดงห้าหลัง",
+    "credit": "3XN",
+    "source": "https://www.archdaily.com/1181841/shenzhen-natural-history-museum-3xn-plus-b-plus-h-architects-plus-zhubo-design"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6a6a/ca49/0364/d201/89e9/6ef7/large_jpg/3xn-snmh-conceptdiagram-volume01-1.jpg",
+    "type": "diagram",
+    "caption": "ไดอะแกรมแนวคิด 1: ภูมิประเทศแบบสามเหลี่ยมปากแม่น้ำ (river delta) และร่องน้ำกัดเซาะที่เป็นที่มาของรูปทรงผัง",
+    "credit": "3XN",
+    "source": "https://www.archdaily.com/1181841/shenzhen-natural-history-museum-3xn-plus-b-plus-h-architects-plus-zhubo-design"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6a6a/ca49/4ea2/e41f/c011/3b5f/large_jpg/3xn-snmh-conceptdiagram-volume02-2.jpg",
+    "type": "diagram",
+    "caption": "ไดอะแกรมแนวคิด 2: วางกรวยห้องจัดแสดงห้าหลังลงในแผ่นภูมิประเทศ",
+    "credit": "3XN",
+    "source": "https://www.archdaily.com/1181841/shenzhen-natural-history-museum-3xn-plus-b-plus-h-architects-plus-zhubo-design"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6a6a/ca49/0364/d201/89e9/6ef8/large_jpg/3xn-snmh-conceptdiagram-volume03-3.jpg",
+    "type": "diagram",
+    "caption": "ไดอะแกรมแนวคิด 3: เส้นทางสัญจรเชื่อมเมืองด้านใต้กับพื้นที่ชุ่มน้ำและขึ้นสู่หลังคา",
+    "credit": "3XN",
+    "source": "https://www.archdaily.com/1181841/shenzhen-natural-history-museum-3xn-plus-b-plus-h-architects-plus-zhubo-design"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "Instagram — @worldlandscapearch",
+    "url": "https://www.instagram.com/p/DgyNMLsBZz0/"
+   },
+   {
+    "title": "e-architect — Shenzhen Natural History Museum building news (3XN press release, 28 Jul & 24 Sep 2026)",
+    "url": "https://www.e-architect.com/shenzhen/shenzhen-natural-history-museum-building"
+   },
+   {
+    "title": "B+H Architects — Shenzhen Natural History Museum: A civic landscape connecting nature, culture and the city",
+    "url": "https://bharchitects.com/en/project/shenzhen-natural-history-museum/"
+   },
+   {
+    "title": "ArchDaily — Shenzhen Natural History Museum Designed by 3XN, B+H Architects, and Zhubo Opens in China",
+    "url": "https://www.archdaily.com/1181785/shenzhen-natural-history-museum-designed-by-3xn-b-plus-h-architects-and-zhubo-opens-in-china"
+   },
+   {
+    "title": "ArchDaily — Shenzhen Natural History Museum / 3XN + B+H Architects + ZHUBO Design",
+    "url": "https://www.archdaily.com/1181841/shenzhen-natural-history-museum-3xn-plus-b-plus-h-architects-plus-zhubo-design"
+   },
+   {
+    "title": "designboom — shenzhen natural history museum by 3XN, B+H, and zhubo opens to the public",
+    "url": "https://www.designboom.com/architecture/shenzhen-natural-history-museum-3xn-bh-architects-zhubo-design-china/"
+   },
+   {
+    "title": "gooood — 深圳自然博物馆 / 3XN + B+H Architects + 筑博设计",
+    "url": "https://www.gooood.cn/shenzhen-natural-history-museum-by-3xn-bh-architects-zhubo-design.htm"
+   },
+   {
+    "title": "科技日报 (stdaily) — 深圳自然博物馆正式开馆",
+    "url": "https://www.stdaily.com/web/gdxw/2026-07/29/content_555087.html"
+   },
+   {
+    "title": "深圳市人民政府 — 深圳自然博物馆开馆",
+    "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_12914075.html"
+   },
+   {
+    "title": "OpenStreetMap — 深圳自然博物馆 (way 1448550277)",
+    "url": "https://www.openstreetmap.org/way/1448550277"
+   }
+  ],
+  "found_via": "user-link",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-21",
+  "category": "living-roofs"
+ },
+ {
+  "id": "longyou-railway-heritage-park",
+  "name": "Railway Heritage Park (Phase 1), Longyou Waterfront Cultural Living Room",
+  "name_local": "衢州龙游滨水文化客厅 · 铁路遗址公园一期",
+  "designer": "Metrostudio 迈丘设计 (Division 3) — landscape; urban design: China Academy of Urban Planning & Design, Shenzhen Branch; planning & architecture: Shenzhen Tianqing Architectural Design",
+  "client": "Longyou County Cultural Tourism Development Co., Ltd. (龙游县文化旅游发展有限公司)",
+  "city": "Longyou County, Quzhou",
+  "country": "China",
+  "lat": 29.0276,
+  "lng": 119.1782,
+  "year": 2024,
+  "area": "20,960 sq. m. (13.1 ไร่) — พื้นที่ออกแบบภูมิทัศน์ระยะที่ 1; โครงการห้องนั่งเล่นวัฒนธรรมริมน้ำทั้งหมดราว 243,000 ตร.ม.",
+  "area_sqm": 20960,
+  "categories": [
+   "historic",
+   "public-parks",
+   "derelict-land",
+   "transport-corridors"
+  ],
+  "tags": [
+   "railway heritage",
+   "adaptive reuse",
+   "abandoned railway",
+   "railway bridge",
+   "waterfront",
+   "riverfront",
+   "cultural living room",
+   "remove-retain-modify-add",
+   "elevated boardwalk",
+   "outdoor theatre",
+   "rain garden",
+   "red steel structures",
+   "urban renewal",
+   "cultural tourism",
+   "Zhejiang-Jiangxi Railway"
+  ],
+  "awards": [],
+  "summary_th": "สวนมรดกทางรถไฟระยะที่ 1 ขนาด 20,960 ตร.ม. ริมแม่น้ำหลิงซานเจียง อำเภอหลงโหยว มณฑลเจ้อเจียง โดย Metrostudio เปลี่ยนทางรถไฟสายเจ้อเจียง–เจียงซีช่วงร้างและสะพานรถไฟเก่าให้เป็น 'ห้องนั่งเล่นวัฒนธรรมริมน้ำ' ด้วยกลยุทธ์ 'ตัด–คง–ปรับ–เติม' เพิ่มโรงละครป่าเขา ทางเดินลอยฟ้าสีแดง และลานชมวิวบนสะพาน เปิดใช้ปี 2024",
+  "description_th": "อำเภอหลงโหยว (Longyou) เมืองฉวีโจว ตั้งอยู่กลางแอ่งจินฉวีทางตะวันตกของมณฑลเจ้อเจียง หันหน้าสู่แม่น้ำหลิงซานเจียง (灵山江) โครงการ 'ห้องนั่งเล่นวัฒนธรรมริมน้ำหลงโหยว' (龙游滨水文化客厅) ครอบคลุมพื้นที่ราว 243,000 ตร.ม. คร่อมสองฝั่งแม่น้ำในย่านเมืองเก่า และถูกวางให้เป็นประตูสำคัญบนแกน 'ไม้กางเขนหลงเจียง' ของการขยายเมืองไปทางตะวันออก พื้นที่มีทั้งริมตลิ่งเขียวขจี พื้นที่ชุ่มน้ำ ลำน้ำคดเคี้ยว และมรดกที่ถูกทิ้งร้าง ได้แก่ ทางรถไฟสายเจ้อเจียง–เจียงซี (浙赣铁路) ช่วงที่เลิกใช้ สะพานรถไฟข้ามแม่น้ำ และไซโลเก็บธัญพืชเก่า ซึ่งเป็นความทรงจำร่วมของชาวเมือง สวนมรดกทางรถไฟระยะที่ 1 เป็นหัวใจของโครงการ ตั้งอยู่บนฝั่งตะวันออกของแม่น้ำ พิงเนินเขาจีหมิงซาน (鸡鸣山) ติดถนนเป่าถ่า พิพิธภัณฑ์เทศมณฑล และหมิงจวีหยวน (龙游民居苑) หมู่บ้านอาคารโบราณที่เป็นโบราณสถานสำคัญระดับชาติ\n\nMetrostudio (迈丘设计) วางแนวคิด 'บริบทวัฒนธรรมเป็นแก่น นิเวศเป็นฐาน การเล่าเรื่องผ่านพื้นที่เป็นโครง' เพื่อเปลี่ยนรางรถไฟร้างให้เป็นห้องนั่งเล่นวัฒนธรรมริมน้ำสำหรับคนทุกวัย รองรับทั้งการทำงานและการพักผ่อน และเป็นจุดตั้งต้นของแกนพัฒนาเมืองที่ฟื้นภาพลักษณ์ เศรษฐกิจ และวัฒนธรรมของย่าน แผนรวมจัดเป็นโครงสร้าง 'หนึ่งศูนย์กลาง สองแกน สามรูปแบบธุรกิจ' ส่วนแกนวัฒนธรรมรถไฟแบ่งเป็นหกพื้นที่ย่อย ห้าเส้นทางสัญจร และสิบหกจุดหมายตา หัวใจของการออกแบบคือกลยุทธ์สี่ข้อ 'ตัด–คง–ปรับ–เติม' (去、留、改、添) เพื่อสร้างบทสนทนาใหม่ระหว่างประวัติศาสตร์กับหน้าที่ร่วมสมัย\n\nกลยุทธ์ 'ตัด' คือรื้อจอภาพอิเล็กทรอนิกส์และองค์ประกอบสมัยใหม่ที่ขัดกับจิตวิญญาณของพื้นที่บริเวณทางเข้า 'คง' คือเก็บรางรถไฟ หัวรถจักร ประติมากรรม ทางเข้าหลัก และพื้นทางเท้าเดิมไว้ (ข้อความภาษาจีนและอังกฤษของผู้ออกแบบระบุรายการต่างกันเล็กน้อย) 'ปรับ' คือแก้ระดับพื้นและขนาดพื้นที่ให้เข้ากับสเกลมนุษย์ คงโครงสร้างหอหัวสะพานแต่เปลี่ยนวัสดุผิวอาคาร และถอดตะปูออกจากหมอนรถไฟเดิมก่อนนำมาจัดวางเป็นพื้นปูใหม่ 'เติม' คือเพิ่มโรงละครป่าเขา ปลูกไม้ยืนต้นและแถบภูมิทัศน์ และนำรถไฟพาณิชย์ขนาดเล็กเข้ามาให้ผู้มาเยือนนั่งย้อนเวลา\n\nลำดับพื้นที่เริ่มจากลานทางเข้า Skylight Square ซึ่งใช้ทางเข้าร่วมกับหมิงจวีหยวน ผู้ออกแบบจึงลดบทบาทของสวนด้านที่ติดหมู่บ้านโบราณเพื่อรักษาภาพเดิม แล้ววางจุดหมายตาของสวน (แผ่นเหล็กคอร์เทนและป้ายชื่อ) ไว้ด้านขวาของทางเข้า ต่อด้วยโรงละครป่าเขาที่ใช้ลำดับ 'เริ่ม–รับ–เปลี่ยน–ปิด' ตามภูมิประเทศ พร้อมสวนฝนที่ช่วยลดน้ำหลากสูงสุด กรองน้ำฝน เติมน้ำใต้ดิน และเป็นถิ่นอาศัยของสัตว์ป่า จากนั้นทางเดินลอยฟ้าสีแดงพาขึ้นสู่ป่าบนเนินเขา ลงสู่ลานความทรงจำ (Memory Square) ที่จัดการระดับต่างด้วยขั้นบันไดและนำวัสดุเก่ากลับมาใช้เพื่อลดคาร์บอน และสิ้นสุดที่สะพานรถไฟข้ามแม่น้ำ ซึ่งถูกเปลี่ยนเป็นลานพักผ่อนและจุดชมวิวที่มีร้านกาแฟ/ร้านอาหาร และขั้นบันไดริมน้ำให้คนนั่งพักชมแม่น้ำ\n\nภาษาของวัสดุชัดเจน: เหล็กพับและโครงถักสีแดงสดเป็นองค์ประกอบใหม่ทั้งหมด (หลังคาโรงละคร ราวทางเดินลอยฟ้า หอบันได โครงหลังคาลานความทรงจำ และราวสะพาน) ตัดกับรางเหล็ก หมอนไม้ หินโรยราง และกำแพงขาวแบบฮุยโจวที่เป็นของเดิม เหล็กคอร์เทนใช้ทำป้ายเล่าประวัติและประติมากรรมทางเข้า ภาพถ่ายแสดงหัวรถจักรไอน้ำบนสะพาน ตู้รถไฟสีเขียวที่กลายเป็นร้านค้า ชุดล้อรถไฟวางเป็นประติมากรรม ประติมากรรมสำริดคนงานรถไฟ และแปลงหญ้าประดับกับสนน้ำตามแนวทางเดิน\n\nสวนระยะที่ 1 มีพื้นที่ออกแบบภูมิทัศน์ 20,960 ตร.ม. ออกแบบปี 2022 และเปิดให้บริการปี 2024 เจ้าของโครงการคือบริษัทพัฒนาวัฒนธรรมการท่องเที่ยวอำเภอหลงโหยว ทำงานร่วมกับสถาบันวางแผนและออกแบบเมืองแห่งประเทศจีน สาขาเซินเจิ้น (ผังเมือง) Shenzhen Tianqing (ผังและสถาปัตยกรรม) และผู้รับเหมา EPC กลุ่ม Zhejiang Construction Engineering ผู้ออกแบบวางสวนนี้ให้เป็นต้นแบบของการฟื้นฟูเมืองในหลงโหยวและเป็นแลนด์มาร์กทางวัฒนธรรมการท่องเที่ยว อย่างไรก็ตาม แหล่งข้อมูลที่พบยังไม่มีตัวเลขผู้ใช้งานหรือผลการตรวจวัดหลังเปิดใช้งาน",
+  "design_strategies": [
+   "ใช้กรอบ 'ตัด–คง–ปรับ–เติม' (去留改添) คัดแยกว่าองค์ประกอบใดต้องรื้อ เก็บ ปรับ หรือเพิ่ม แทนการรื้อสร้างใหม่ทั้งหมด",
+   "คงรางรถไฟ หัวรถจักร ตู้โดยสาร และสะพานเดิมไว้เป็นตัวเล่าเรื่อง แล้วเปลี่ยนหน้าที่สะพานเป็นลานชมวิวและร้านกาแฟเพื่อสร้างรายได้ให้เจ้าของโครงการ",
+   "นำวัสดุเก่ากลับมาใช้ เช่น ถอดตะปูหมอนรถไฟแล้วจัดเป็นพื้นปูใหม่ และคงโครงสร้างหอหัวสะพานแต่เปลี่ยนผิว เพื่อลดคาร์บอนและรักษาร่องรอยประวัติศาสตร์",
+   "ใช้โครงสร้างเหล็กสีแดง (หลังคาพับ ทางเดินลอยฟ้า โครงถัก) เป็นภาษาใหม่ที่แยกชัดจากของเดิม และเชื่อมระดับเนินเขากับแนวรางและริมแม่น้ำ",
+   "ลดบทบาทของสวนบริเวณที่ติดโบราณสถานหมิงจวีหยวน และย้ายจุดหมายตาไปด้านข้างทางเข้า เพื่อเคารพบริบทมรดกข้างเคียง",
+   "แทรกสวนฝนในโรงละครป่าเขาเพื่อลดน้ำหลาก กรองน้ำฝน เติมน้ำใต้ดิน และเพิ่มถิ่นอาศัยสัตว์ป่า"
+  ],
+  "lessons_th": [
+   "ทางรถไฟและสะพานเลิกใช้ในเมืองไทย (เช่น ทางรถไฟสายเก่าและสะพานเหล็กในเมืองภูมิภาค) ปรับเป็นสวนเส้นตรงริมน้ำได้ โดยคงรางและล้อรถไฟไว้เป็นเฟอร์นิเจอร์และสื่อเล่าเรื่อง",
+   "กรอบ 'ตัด–คง–ปรับ–เติม' เป็นเครื่องมือสื่อสารกับเจ้าของโครงการและชุมชนได้ง่าย ช่วยตัดสินใจเรื่องมรดกแบบทีละองค์ประกอบ",
+   "สะพานหรืออาคารมรดกที่มีวิวดีควรใส่กิจกรรมเชิงพาณิชย์เล็ก ๆ (ร้านกาแฟในตู้รถไฟ) เพื่อสร้างรายได้ดูแลรักษาพื้นที่สาธารณะ",
+   "เมื่อออกแบบติดโบราณสถาน ควรให้งานใหม่ถอยหลังและใช้สีหรือวัสดุตัดกันชัดเจน เพื่อไม่แย่งความสำคัญของมรดกเดิม"
+  ],
+  "images": [
+   {
+    "url": "https://i.mooool.com/img/2024/11/2-z3c-scaled.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงยามพลบค่ำของสวนมรดกทางรถไฟระยะที่ 1 ทางเดินลอยฟ้าสีแดงเรืองแสงพาดผ่านเนินป่าและลานโรงละครกลางแจ้ง โดยมีหมู่บ้านอาคารสถาปัตยกรรมฮุยโจวของหมิงจวีหยวนและเจดีย์บนเขาเป็นฉากหลัง",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/11-龙游铁路遗址公园总图-scaled.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณสวนมรดกทางรถไฟระยะที่ 1 แสดงสะพานรถไฟเก่าข้ามแม่น้ำหลิงซานเจียง แนวรางรถไฟเดิม ลานทางเข้า โรงละครป่าเขา และทางเดินยกระดับบนเนินเขาจีหมิงซาน",
+    "credit": "Metrostudio",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/7-衢州龙游滨水文化客厅总图-scaled.jpg",
+    "type": "plan",
+    "caption": "ผังรวมโครงการ 'ห้องนั่งเล่นวัฒนธรรมริมน้ำหลงโหยว' ราว 243,000 ตร.ม. คร่อมสองฝั่งแม่น้ำหลิงซานเจียง ซึ่งสวนมรดกทางรถไฟเป็นส่วนหนึ่ง",
+    "credit": "Metrostudio",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/12-整体轴测图-scaled.jpg",
+    "type": "diagram",
+    "caption": "แผนภาพไอโซเมตริกรวมของงานระยะที่ 1 แสดงลำดับพื้นที่ตั้งแต่ลานทางเข้า โรงละครป่าเขา ทางเดินลอยฟ้า ลานความทรงจำ ไปจนถึงสะพานรถไฟ พร้อมตำแหน่งพิพิธภัณฑ์เทศมณฑลและหมิงจวีหยวน",
+    "credit": "Metrostudio",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/51-铁路桥设计图-scaled.jpg",
+    "type": "diagram",
+    "caption": "แผนภาพการปรับปรุงสะพานรถไฟ: คงหัวรถจักรและรางเดิม เพิ่มชานชาลาริมน้ำและจุดชมวิว และเพิ่มโครงหลังคาเหล็กเพื่อขยายพื้นที่ใช้งานบนสะพาน",
+    "credit": "Metrostudio",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/3-acj-scaled.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงยามค่ำ แนวรางรถไฟเก่าทอดคู่ขนานกับทางเดินยกระดับสีแดงที่หักมุมไต่ขึ้นเนินป่า เชื่อมลานต่าง ๆ ของสวนเข้ากับหมู่บ้านโบราณหมิงจวีหยวน",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/20-ss8-scaled.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงลานโรงละครป่าเขา (Mountain Theater) ทางเดินลอยสีแดงโอบรอบลานหญ้าและเวทีกลางแจ้ง ข้างแนวรางรถไฟและรถไฟพาณิชย์ขนาดเล็กที่เพิ่มเข้ามาใหม่",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/21-fxp-scaled.jpg",
+    "type": "photo",
+    "caption": "มุมสูงของโรงละครป่าเขาที่แทรกตัวในพื้นที่ลาดชัน ลานพื้นแข็งรูปทรงอิสระล้อมด้วยแปลงปลูกพืชและสวนฝน ใต้ทางเดินยกระดับสีแดง",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/24-due-scaled.jpg",
+    "type": "photo",
+    "caption": "เวทีโรงละครป่าเขายามค่ำ หลังคาพับเหล็กเจาะรูสีแดงเรืองแสงเหนือลานขั้นบันได กลายเป็นจุดรวมกิจกรรมการแสดงของเมือง",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/17-mvd-scaled.jpg",
+    "type": "photo",
+    "caption": "ลานทางเข้าสวน (Skylight Square) ยามพลบ แผ่นเหล็กคอร์เทนสูงชะลูดและตัวอักษรชื่อสวน 'สวนมรดกทางรถไฟหลงโหยว' ท่ามกลางแนวต้นสนน้ำ วางไว้ด้านขวาของทางเข้าร่วมกับหมิงจวีหยวน",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/25-ug8-scaled.jpg",
+    "type": "photo",
+    "caption": "หลังคาเหล็กพับสีแดงยื่นคลุมทางเดินและที่นั่งใต้ร่มไม้ในบริเวณโรงละครป่าเขา ผู้คนนั่งพักใต้โครงสร้าง",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/26-2-scaled.jpg",
+    "type": "photo",
+    "caption": "ลานริมรางรถไฟยามพลบ รางเดิมฝังเรียบไปกับพื้น ข้างหลังคาพับสีแดงที่กลายเป็นซุ้มทางเข้าโรงละคร",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/28-4ho-scaled.jpg",
+    "type": "photo",
+    "caption": "ขั้นบันไดนั่งไม้และพื้นหินแทรกแปลงหญ้าเลียบแนวรางรถไฟเก่า ด้านหลังเป็นกำแพงขาวแบบบ้านฮุยโจวของหมิงจวีหยวน",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/29-hun-scaled.jpg",
+    "type": "photo",
+    "caption": "ม้านั่งไม้ยาวหน้าแนวกำแพงขาวหลังคาขั้นบันไดแบบฮุยโจว ที่มีตัวเลข '1938' ระลึกประวัติทางรถไฟ ลานโล่งรองรับกิจกรรมของคนทุกวัย",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/30-47k-scaled.jpg",
+    "type": "photo",
+    "caption": "รางรถไฟโค้งที่คงไว้ทอดผ่านใต้ต้นไม้ใหญ่ ทางเดินคอนกรีตสีอ่อนคู่ขนาน และแปลงหญ้าประดับ",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/DSC04318-scaled.jpg",
+    "type": "photo",
+    "caption": "ประติมากรรมสำริดกลุ่มคนงานรถไฟหน้าผนังเหล็กฉลุเงาคนบนรางเดิม ผู้เยี่ยมชมหยุดดูเรื่องเล่าประวัติศาสตร์ทางรถไฟของเมือง",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/37-zco-scaled.jpg",
+    "type": "photo",
+    "caption": "หอบันไดเหล็กสีแดงแทรกตัวในพุ่มไม้ เชื่อมระดับพื้นดินขึ้นสู่ทางเดินลอยฟ้าในป่าเขา (Mountain Forest Boardwalk)",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/38-7iv-scaled.jpg",
+    "type": "photo",
+    "caption": "ทางเดินลอยฟ้าราวระแนงสีแดงลัดเลาะใต้ร่มไม้บนเนินเขา ชาวเมืองเดินเล่นพร้อมสุนัข",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/44-kqk-scaled.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงลานความทรงจำ (Memory Square) หอหัวสะพานเดิมที่คงโครงสร้างไว้แต่เปลี่ยนวัสดุผิวอาคาร โครงถักเหล็กสีแดงคลุมลาน และขั้นบันไดจัดการระดับต่างลงสู่แนวราง",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/46-xav-scaled.jpg",
+    "type": "photo",
+    "caption": "โครงหลังคาถักเหล็กสีแดงเหนือลานความทรงจำ ข้างตู้รถไฟโดยสารสีเขียวเก่า และชุดล้อรถไฟที่นำมาวางเป็นประติมากรรม",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/52-rfb-scaled.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงสะพานรถไฟเก่าข้ามแม่น้ำหลิงซานเจียงที่ปรับเป็นลานพักผ่อนและจุดชมวิว ราวสะพานทาสีแดง มีขบวนรถไฟจอดอยู่บนสะพาน",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/53-m4x-scaled.jpg",
+    "type": "photo",
+    "caption": "หัวรถจักรไอน้ำที่คงไว้บนรางกลางสะพาน ขนาบด้วยทางเดินและราวกันตกสีแดงสองข้าง",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/54-cis-scaled.jpg",
+    "type": "photo",
+    "caption": "ตู้รถไฟสีเขียวเก่าบนสะพานที่ปรับเป็นร้านกาแฟ/ร้านอาหาร มีบันไดและชานไม้ให้ผู้คนขึ้นลง",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "url": "https://i.mooool.com/img/2024/11/SNR07382-scaled.jpg",
+    "type": "photo",
+    "caption": "ตอม่อคอนกรีตของสะพานรถไฟเก่าสะท้อนผิวน้ำแม่น้ำหลิงซานเจียงยามเย็น ราวสะพานสีแดงตัดกับร่มไม้ริมฝั่ง",
+    "credit": "NATURESPACE 然也空间·建筑摄影",
+    "source": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "mooool — Phase 1 of the Railway Heritage Park by Metrostudio (EN)",
+    "url": "https://mooool.com/en/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "title": "mooool — 衢州龙游滨水文化客厅，铁路遗址公园一期 / Metrostudio 迈丘设计 (CN)",
+    "url": "https://mooool.com/phase-1-of-the-railway-heritage-park-by-metrostudio.html"
+   },
+   {
+    "title": "OpenStreetMap — 浙赣铁路废弃段 railway bridge (way 528505134)",
+    "url": "https://www.openstreetmap.org/way/528505134"
+   },
+   {
+    "title": "Instagram — @landscape.first",
+    "url": "https://www.instagram.com/p/DhKugALkevh/"
+   }
+  ],
+  "found_via": "user-link",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-21",
+  "category": "historic"
+ },
+ {
+  "id": "pflegeheim-herose-aarau",
+  "name": "Herosé Nursing Home Grounds (Pflegeheim Areal Herosé)",
+  "name_local": "Pflegeheim Areal Herosé, Aarau",
+  "designer": "vetschpartner Landschaftsarchitekten AG (Zürich); architecture: ARGE Meyer Gadient Architekten AG, Luzern / Rogger Ambauen AG, Emmenbrücke",
+  "client": "Einwohnergemeinde Aarau (Stadt Aarau)",
+  "city": "Aarau",
+  "country": "Switzerland",
+  "lat": 47.3895,
+  "lng": 8.0537,
+  "year": "2026 (ประกวดแบบ 2020 ชนะเลิศ; ออกแบบ 2021–2024; ก่อสร้างงานภูมิทัศน์ 2025–2026)",
+  "area": "5,800 sq. m. (3.63 ไร่) — พื้นที่ออกแบบตามที่ vetschpartner ระบุ (ทั้งแปลง Herosé ราว 16,019 sq. m.)",
+  "area_sqm": 5800,
+  "categories": [
+   "hospital-gardens",
+   "historic",
+   "housing"
+  ],
+  "tags": [
+   "nursing home",
+   "dementia garden",
+   "elderly care",
+   "historic park",
+   "listed landscape",
+   "landscape garden",
+   "heritage pond",
+   "tree preservation",
+   "therapeutic garden",
+   "sensory garden",
+   "design competition",
+   "Switzerland"
+  ],
+  "awards": [
+   "Projektwettbewerb Areal Herosé 2020 — 1. Rang / 1. Preis (projekt AUBERGE)"
+  ],
+  "summary_th": "งานภูมิทัศน์ของบ้านพักคนชราและพักฟื้น Herosé ในเมือง Aarau สวิตเซอร์แลนด์ ขนาดราว 5,800 ตร.ม. ที่ vetschpartner วางอาคารใหม่ลงในสวนประวัติศาสตร์ที่ขึ้นทะเบียนอนุรักษ์ โดยเก็บรักษา 'ใจกลางเปิด' สระน้ำพร้อมเกาะต้นสนดำ และต้นไม้เก่า พร้อมสร้างสวนภาวะสมองเสื่อมที่ปลอดภัยด้านหลังอาคาร แล้วเสร็จปี 2026",
+  "description_th": "พื้นที่ Herosé อยู่ในย่านที่พักอาศัยของเมือง Aarau เมืองหลวงของรัฐ Aargau ประกอบด้วยคฤหาสน์ Herzoghaus (หรือ Herosé-Stift) ที่อยู่ในบัญชีอนุรักษ์ระดับรัฐและได้รับการคุ้มครองทั้งหลัง กับสวนภูมิทัศน์ประวัติศาสตร์ที่มีสระน้ำ ซึ่งก็อยู่ในบัญชีมรดกเช่นกัน นครบาล Aarau ในฐานะผู้ดำเนินกิจการบ้านพักคนชราของเมืองต้องการแทนที่อาคารบ้านพักและอาคารที่พักผู้สูงอายุอายุราว 50 ปีด้วยอาคารใหม่ โดยไม่หยุดการให้บริการ จึงต้องทยอยรื้อและสร้างเป็นขั้นตอน โจทย์สำคัญคือจะวางอาคารขนาดใหญ่ (ห้องพักฟื้นราว 116 ห้อง) ลงในสวนที่ได้รับการคุ้มครองโดยไม่ทำลายคุณค่าของสวนและคฤหาสน์\n\nปี 2020 เมืองจัดการประกวดแบบแบบคัดเลือกล่วงหน้า มีทีมเข้าร่วม 12 ทีม เงื่อนไขของหน่วยงานอนุรักษ์ระบุว่าสวนทางใต้ต้องคงไว้โดยไม่มีสิ่งปลูกสร้าง ต้องรักษา 'ใจกลางเปิด' (freie Mitte) และต้องคงสระน้ำไว้แม้จะย้ายหรือปรับรูปได้ ผลการสำรวจเชิงมรดกสวน (โดย Hager Partner และ Tilia Baumpflege) ระบุว่าต้นไม้หลายต้น 'มีคุณค่าเชิงแนวคิด' ต้องปลูกทดแทนหากตัด ทีม AUBERGE ของ Meyer Gadient Architekten กับ Rogger Ambauen และ vetschpartner ได้รับรางวัลชนะเลิศอย่างเป็นเอกฉันท์ คณะกรรมการชื่นชมการวางอาคารกะทัดรัดชิดขอบ ทำให้รักษาความกว้างขวางของใจกลางสวน และสืบทอดหลักการของสวนประวัติศาสตร์ ได้แก่ กลุ่มต้นไม้ตามขอบ สนามหญ้ากลาง และสระน้ำเฉียงตรงข้ามคฤหาสน์\n\nอาคารพักฟื้น 5 ชั้นรูปตัว Z สมมาตรแบบจุด แบ่งพื้นที่ภายนอกออกเป็นสองโลก ด้านทิศตะวันตกเฉียงใต้คือลานทางเข้าและพื้นที่พบปะรอบสระน้ำ ที่ไหลต่อเนื่องจากคฤหาสน์ผ่านสนามหญ้ากลางเข้าสู่ 'โซนหน้าบ้าน' ของอาคารพักฟื้นและที่พักผู้สูงอายุ ซึ่งเปิดให้ทั้งผู้อยู่อาศัยและประชาชนทั่วไปใช้ ส่วนด้านหลังทางทิศตะวันออกเฉียงเหนือเป็นสวนภาวะสมองเสื่อมที่ปิดล้อมปลอดภัยและพื้นที่ขนส่งสินค้า โครงข่ายทางเดินรับแนวทางสัญจรเดิมและเพิ่มเส้นทางใหม่จากสามด้านของแปลง สลับกันระหว่างทางเดินใต้ร่มไม้กับทางเลียบสนามหญ้าโล่ง เพื่อให้เกิดทางเลือกในการเดินเล่น นั่งพัก และพบปะ\n\nสระน้ำเดิมพร้อมเกาะที่มีต้นสนดำ (Schwarzkiefer) โดดเด่นถูกผนวกเข้ากับผังใหม่อย่างระมัดระวัง ด้านที่ติดอาคารมีทางเดินกว้างแบบลานล้อมขอบสระ มีม้านั่งไม้ กระถางต้นไม้ขนาดใหญ่ และราวกันตกเหล็กสีดำ ต้นไม้เก่าที่มีคุณค่าถูกเสริมด้วยต้นไม้เดี่ยวและกลุ่มต้นไม้ปลูกใหม่ ใต้ร่มไม้เป็นแปลงไม้ล้มลุกยืนต้น ไฮเดรนเยีย และไม้คลุมดิน ในสวนภาวะสมองเสื่อมมีทางเดินวนผิวกรวดอัดสีเหลืองนวลพร้อมราวจับตลอดแนว ผ่านเกาะไม้ดอก โต๊ะปลูกต้นไม้ กองฟืน กำแพงหินเตี้ยที่นั่งได้ และน้ำพุหมู่บ้าน (Dorfbrunnen) ตรงกลางบนลานปูหินก้อน องค์ประกอบที่คุ้นเคยเหล่านี้ช่วยการรับรู้ทิศทาง กระตุ้นความทรงจำ และชวนให้ผู้อยู่อาศัยออกมาเคลื่อนไหวด้วยตนเอง\n\nตามข้อมูลของ vetschpartner งานออกแบบดำเนินระหว่างปี 2021–2024 และก่อสร้างงานภายนอกปี 2025–2026 บนพื้นที่ออกแบบราว 5,800 ตร.ม. ภายในแปลงที่ดินรวม 16,019 ตร.ม. ภาพถ่ายเดือนกันยายน 2026 แสดงให้เห็นว่าสระน้ำ เกาะต้นสน และต้นไม้ใหญ่เดิมรอบสระยังคงอยู่ร่วมกับอาคารใหม่ ขณะที่สนามหญ้าโล่งยังเปิดมุมมองไปยังคฤหาสน์ อย่างไรก็ตาม คณะกรรมการประกวดระบุว่าแนวต้นบีชใหญ่ทางเหนือของสวนต้องถูกตัดเพื่อเปิดพื้นที่อาคารและต้องปลูกทดแทนด้วยต้นไม้ที่มีคุณค่าเทียบเท่า ส่วนอาคารที่พักผู้สูงอายุใหม่เป็นโครงการระยะถัดไปที่จะสร้างแทนอาคารบ้านพักหลังเดิม",
+  "design_strategies": [
+   "วางอาคารกะทัดรัดชิดขอบแปลงตามเงื่อนไขอนุรักษ์ เพื่อรักษา 'ใจกลางเปิด' ของสวนประวัติศาสตร์และมุมมองสู่คฤหาสน์ที่ขึ้นทะเบียนมรดก",
+   "สืบทอดหลักการของสวนภูมิทัศน์เดิม — กลุ่มต้นไม้ตามขอบ สนามหญ้ากลาง สระน้ำพร้อมเกาะต้นสนดำ — และเสริมด้วยต้นไม้เดี่ยว/กลุ่มต้นไม้ใหม่แทนที่จะออกแบบใหม่ทั้งหมด",
+   "ใช้รูปทรงอาคารรูปตัว Z แบ่งพื้นที่ภายนอกเป็นลานพบปะสาธารณะด้านหน้า (รอบสระ) กับสวนภาวะสมองเสื่อมที่ปิดล้อมปลอดภัยด้านหลัง",
+   "ออกแบบสวนภาวะสมองเสื่อมด้วยทางเดินวนต่อเนื่องที่มีราวจับ ผิวทางเรียบสีอ่อน และองค์ประกอบคุ้นตา (น้ำพุหมู่บ้าน กองฟืน โต๊ะปลูกต้นไม้ แปลงดอกไม้) เพื่อการรับรู้ทิศทางและกระตุ้นความทรงจำ",
+   "เปิดสวนให้ทั้งผู้อยู่อาศัยและประชาชนใช้ผ่านโครงข่ายทางเดินจากสามด้าน ทำให้บ้านพักคนชราเป็นส่วนหนึ่งของชีวิตชุมชน"
+  ],
+  "lessons_th": [
+   "เมื่อสร้างสถานดูแลผู้สูงอายุในพื้นที่ที่มีต้นไม้ใหญ่หรือสวนเก่า (เช่น บ้านเก่าหรือวัดในเมืองไทย) ควรสำรวจคุณค่าต้นไม้และองค์ประกอบสวนก่อน แล้วให้ตำแหน่งอาคารตามหาพื้นที่เปิดกลางและต้นไม้สำคัญ",
+   "แยกสวนผู้ป่วยสมองเสื่อมที่ปิดล้อมปลอดภัยออกจากพื้นที่สาธารณะด้วยรูปทรงอาคารแทนรั้วสูง และใช้ทางเดินวนไม่มีทางตันพร้อมราวจับ",
+   "ใช้องค์ประกอบที่คุ้นเคยตามวัฒนธรรมท้องถิ่น (ในบริบทไทยอาจเป็นศาลา โอ่งน้ำ แปลงผักสวนครัว ไม้ดอกหอม) เพื่อกระตุ้นความทรงจำและการใช้งานอย่างกระตือรือร้นของผู้สูงอายุ",
+   "กำหนดเงื่อนไขอนุรักษ์ที่ชัดเจน (เช่น ห้ามก่อสร้างบนพื้นที่เปิดกลาง ต้องคงสระน้ำ ต้องปลูกทดแทนต้นไม้) ตั้งแต่ขั้นประกวดแบบ ทำให้ทุกทีมออกแบบบนฐานคุณค่ามรดกเดียวกัน"
+  ],
+  "images": [
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_5_.png",
+    "type": "photo",
+    "caption": "ลานรอบสระน้ำประวัติศาสตร์หน้าอาคารพักฟื้นใหม่ เกาะกลางสระที่มีต้นสนดำ (Schwarzkiefer) เก่าถูกเก็บรักษาไว้ ล้อมด้วยทางเดินโค้งกว้างและราวกันตกเหล็กสีดำ โดยมีอาคาร 5 ชั้นผนังกระเบื้องสีเข้มเป็นฉากหลัง",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/vetschpartner_1000_pflegeheim_herose_aarau_08.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณงานภูมิทัศน์ที่ก่อสร้าง แสดงอาคารพักฟื้นรูปตัว Z ทางเหนือ สระน้ำกลมพร้อมเกาะ สนามหญ้าโล่ง 'ใจกลางเปิด' ของสวนประวัติศาสตร์ กลุ่มต้นไม้รอบขอบ และสวนภาวะสมองเสื่อมด้านหลังอาคาร",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/"
+   },
+   {
+    "url": "https://www.meyergadient.ch/wp-content/uploads/2020/06/Situation-1200x675.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณจากแบบประกวด AUBERGE (2020) แสดงแนวคิดภาพรวมพื้นที่ Herosé: อาคารพักฟื้นและอาคารที่พักผู้สูงอายุ (ระยะถัดไป) วางชิดขอบ เปิดสวนกลางและสระน้ำต่อเนื่องถึง Herzoghaus",
+    "credit": "Meyer Gadient Architekten / Rogger Ambauen / vetschpartner",
+    "source": "https://www.meyergadient.ch/projekte/bauten/neubau-pflegeheim-herose-aarau-2/"
+   },
+   {
+    "url": "https://www.meyergadient.ch/wp-content/uploads/2020/06/EG-1200x675.jpg",
+    "type": "plan",
+    "caption": "ผังชั้นล่างจากแบบประกวด แสดงความสัมพันธ์ระหว่างพื้นที่ส่วนกลางชั้นล่างกับสวนรอบอาคาร: ลานหน้าสระทางทิศตะวันตกเฉียงใต้และสวนภาวะสมองเสื่อมทางทิศตะวันออกเฉียงเหนือ",
+    "credit": "Meyer Gadient Architekten / Rogger Ambauen",
+    "source": "https://www.meyergadient.ch/projekte/bauten/neubau-pflegeheim-herose-aarau-2/"
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_1_.png",
+    "type": "photo",
+    "caption": "มองจากลานหน้าสระไปยังคฤหาสน์ Herzoghaus (Herosé-Stift) ที่ได้รับการคุ้มครองทางมรดก กระถางต้นไม้ทรงกลมขนาดใหญ่และราวกันตกโค้งตามขอบสระ ขณะที่สนามหญ้าโล่งกลางสวนประวัติศาสตร์ยังคงเปิดกว้าง",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_4_.png",
+    "type": "photo",
+    "caption": "ทางเดินคอนกรีตสีอ่อนเลียบขอบสระ มีม้านั่งไม้และไฟทางเดินเตี้ย เชื่อมทางเข้าอาคารพักฟื้นกับสวนสาธารณะ ใต้ร่มต้นไม้ใหญ่เดิมบนเกาะกลางสระ",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_13_.png",
+    "type": "photo",
+    "caption": "ต้นสนดำบนเกาะกลางสระสะท้อนบนผิวน้ำในแสงเย็น ขอบเกาะเป็นแนวโค้งต่อเนื่องและลานนั่งด้านหน้าเปิดออกสู่ระเบียงร้านกาแฟชั้นล่างของอาคาร",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_3_.png",
+    "type": "photo",
+    "caption": "ลานด้านหน้าอาคารพักฟื้นที่ผนังพับแบบหีบเพลง (Leporello) ทางเดินโค้งสีอ่อนแทรกระหว่างแปลงไม้พุ่มและไม้ยืนต้นปลูกใหม่ รับกับรูปทรงอาคารที่โค้งงอ",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_10_.png",
+    "type": "photo",
+    "caption": "ทางเดินคดเคี้ยวใต้ร่มไม้ใหญ่เดิมของสวน แปลงไม้ล้มลุกยืนต้นและไม้คลุมดินใต้ร่มเงา ม้านั่งไม้ยาวเป็นจุดพักระหว่างทางเดินเล่นของผู้สูงอายุ",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_22_.png",
+    "type": "photo",
+    "caption": "ทางเดินผ่านแปลงไฮเดรนเยียดอกขาวและไม้ล้มลุกยืนต้นในส่วนสวนด้านหลัง ภายใต้ร่มไม้เดิม เปิดมุมมองต่อเนื่องสู่สนามหญ้า",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_11_.png",
+    "type": "photo",
+    "caption": "มองจากแปลงปลูกริมทางไปยังเกาะกลางสระและอาคารพักฟื้น ไม้ยืนต้นต้นเล็กปลูกใหม่เสริมกลุ่มต้นไม้เก่าที่เป็นเอกลักษณ์ของสวนประวัติศาสตร์",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_25_.png",
+    "type": "photo",
+    "caption": "ขอบอาคารด้านสวนภาวะสมองเสื่อม ทางเดินผิวกรวดอัดสีเหลืองนวล (resin-bound) ลัดเลาะผ่านแปลงไม้ดอก ร่มกันแดดหน้าห้องพักรวมชั้นล่าง",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_27_.png",
+    "type": "photo",
+    "caption": "ลานนั่งในสวนภาวะสมองเสื่อม (Dementengarten) ชุดโต๊ะเก้าอี้ใต้ร่มไม้ กองฟืนในกรอบเหล็กเป็นองค์ประกอบคุ้นตาที่ช่วยกระตุ้นความทรงจำ",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_31_.png",
+    "type": "photo",
+    "caption": "น้ำพุหมู่บ้าน (Dorfbrunnen) หินสีขาวกลางลานปูหินก้อนในสวนภาวะสมองเสื่อม ล้อมด้วยทางเดินผิวกรวดอัดสีเหลืองและราวจับเหล็กสำหรับผู้สูงอายุ",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_32_.png",
+    "type": "photo",
+    "caption": "ส่วนหนึ่งของทางเดินวนรอบสวนภาวะสมองเสื่อม มีโต๊ะปลูกต้นไม้/ม้านั่ง ต้นสนและไม้ยืนต้นปลูกใหม่ ราวจับตลอดแนวช่วยให้ผู้อยู่อาศัยเดินได้อย่างอิสระและปลอดภัย",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_33_.png",
+    "type": "photo",
+    "caption": "ทางเดินโค้งในสวนภาวะสมองเสื่อมขนาบด้วยกำแพงหินก่อเตี้ยที่ใช้นั่งพักได้และแปลงไม้ดอก มองเห็นบ้านเรือนข้างเคียงเป็นฉากหลัง",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/half_width/vp_1000_pflegeheim_areal_heros_aarau_2026-09-04_36_.png",
+    "type": "photo",
+    "caption": "ทางเดินผิวกรวดอัดสีเหลืองเลียบกำแพงหินเตี้ยและแปลงกุหลาบ นำสายตาไปสู่อาคารพักฟื้นที่ส่องประกายในแสงเย็น",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/vetschpartner_1000_pflegeheim_herose_aarau_04.jpg",
+    "type": "photo",
+    "caption": "อาคารพักฟื้นใหม่มองจากสนามหญ้ากลางสวน ต้นสนเก่าสูงใหญ่ด้านซ้ายถูกรักษาไว้ ด้านหน้าเป็นแปลงไม้ดอกและลานทางเข้าที่เชื่อมสวนกับอาคาร",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/"
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/vetschpartner_1000_pflegeheim_herose_aarau_05.jpg",
+    "type": "photo",
+    "caption": "ระเบียงร้านกาแฟใต้ชายคาอาคาร เปิดออกสู่ลานรอบสระและต้นไม้ใหญ่บนเกาะ เป็นพื้นที่พบปะของผู้อยู่อาศัย ญาติ และผู้มาเยือนสวน",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/"
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/vetschpartner_1000_pflegeheim_herose_aarau_06.jpg",
+    "type": "photo",
+    "caption": "เกาะกลางสระกับต้นสนดำประวัติศาสตร์และไม้น้ำ ราวกันตกเตี้ยรอบสระ มองเห็นอาคาร 5 ชั้นที่พับรับกับแนวต้นไม้",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/"
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/vetschpartner_1000_pflegeheim_herose_aarau_07.jpg",
+    "type": "photo",
+    "caption": "ทางเดินผิวกรวดอัดสีเหลืองระหว่างแปลงไม้พุ่มและไม้ดอก นำไปสู่ทางเข้าด้านสวนของอาคารพักฟื้น",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/"
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/vetschpartner_1000_pflegeheim_herose_aarau_01.jpg",
+    "type": "photo",
+    "caption": "สระน้ำประวัติศาสตร์ของสวน Herosé ที่เต็มไปด้วยบัวสายและพืชน้ำ ขอบสระธรรมชาติและกอหญ้าสูง สะท้อนท้องฟ้าและกลุ่มต้นไม้เก่า",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/"
+   },
+   {
+    "url": "https://www.vetschpartner.ch/media/vetschpartner_1000_pflegeheim_herose_aarau_02.jpg",
+    "type": "photo",
+    "caption": "มุมมองอีกด้านของสระน้ำ พืชริมน้ำและต้นไม้ใหญ่รอบขอบสวนสร้างบรรยากาศสวนภูมิทัศน์แบบอังกฤษที่สืบทอดมา",
+    "credit": "vetschpartner Landschaftsarchitekten AG",
+    "source": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "vetschpartner Landschaftsarchitekten — Pflegeheim Areal Herosé, Aarau",
+    "url": "https://www.vetschpartner.ch/projekte/1000-pflegeheim-areal-herose-aarau-kopie/"
+   },
+   {
+    "title": "Meyer Gadient Architekten — Neubau Pflegeheim Herosé, Aarau",
+    "url": "https://www.meyergadient.ch/projekte/bauten/neubau-pflegeheim-herose-aarau-2/"
+   },
+   {
+    "title": "Projektwettbewerb Areal Herosé, Aarau — Jurybericht (Stadt Aarau / SUTER • VON KÄNEL • WILD, 2020)",
+    "url": "https://espazium.s3.eu-central-1.amazonaws.com/files/2020-07/herose%CC%81-aarau-jurybericht.pdf"
+   },
+   {
+    "title": "Instagram — @landschaftsarchitekturfotograf",
+    "url": "https://www.instagram.com/p/DhKofY7iJzc/"
+   }
+  ],
+  "found_via": "user-link",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-21",
+  "category": "hospital-gardens"
+ },
+ {
+  "id": "feldstrasse-hubelstrasse-sempach",
+  "name": "Feldstrasse/Hubelstrasse Housing Open Spaces",
+  "name_local": "Wohnüberbauung Feldstrasse/Hubelstrasse, Sempach",
+  "designer": "freiraumarchitektur gmbh, Luzern (landscape architecture); Rogger Ambauen AG (architecture, general planning)",
+  "client": "UBS Fund Management AG, Basel",
+  "city": "Sempach",
+  "country": "Switzerland",
+  "lat": 47.1271,
+  "lng": 8.1944,
+  "year": "2022",
+  "categories": [
+   "housing"
+  ],
+  "tags": [
+   "residential open space",
+   "extensive meadow",
+   "biodiversity",
+   "native trees",
+   "play area",
+   "neighbourhood meeting place",
+   "seating planters",
+   "perennial borders",
+   "private gardens",
+   "timber buildings",
+   "rental housing",
+   "Canton Lucerne"
+  ],
+  "awards": [],
+  "summary_th": "ภูมิทัศน์ของโครงการบ้านเช่า 52 หน่วยที่ Hubelstrasse 3a–3e เมือง Sempach ประเทศสวิตเซอร์แลนด์ ออกแบบโดย freiraumarchitektur (แล้วเสร็จ 2022) ใช้ทุ่งหญ้า extensive เป็นโครงหลักเชิงนิเวศของทั้งโครงการ มีลานเด็กเล่นใกล้บ้านและลานพบปะชุมชนที่มีกระบะปลูกเป็นที่นั่ง ใต้ร่มไม้ยืนต้นขนาดเล็กพันธุ์พื้นถิ่น และใช้แถบไม้ล้มลุกกับระดับพื้นแบ่งสวนส่วนตัวออกจากพื้นที่ส่วนกลางอย่างนุ่มนวล",
+  "description_th": "โครงการที่อยู่อาศัย Feldstrasse/Hubelstrasse ตั้งอยู่ในย่าน Seesatz เมืองเล็ก Sempach รัฐลูเซิร์น ห่างจากทะเลสาบ Sempachersee เพียงไม่กี่นาทีเดิน เป็นกลุ่มอาคารอพาร์ตเมนต์ให้เช่าห้าหลังที่ Hubelstrasse 3a–3e รวม 52 หน่วย ของเจ้าของ UBS Fund Management AG ออกแบบและบริหารงานก่อสร้างแบบ general planning โดย Rogger Ambauen AG (ช่วงงาน 2019–2023 มูลค่าก่อสร้างราว 27 ล้านฟรังก์สวิส) อาคารเป็นทรงลูกบาศก์สี่ชั้นกรุไม้ ตั้งกระจายบนที่ดินที่ล้อมด้วยบ้านเดี่ยวและพื้นที่เกษตรชานเมือง โจทย์สำคัญคือทำให้พื้นที่ว่างระหว่างอาคารเป็นทั้งที่ใช้งานของคนทุกวัยและที่อยู่อาศัยของสิ่งมีชีวิต\n\nfreiraumarchitektur gmbh จากลูเซิร์นรับผิดชอบงานภูมิทัศน์ในช่วงปี 2016–2022 แนวคิดคือพื้นที่ภายนอกคุณภาพสูงที่ 'ตอบความต้องการของทั้งเด็กเล็กและผู้ใหญ่' ควบคู่กับคุณค่าทางนิเวศ โดยใช้ทุ่งหญ้า extensive (Extensivwiese) ที่ตัดน้อยครั้งเป็นเส้นนำสายตาและองค์ประกอบหลักของทั้งโครงการ ผู้ออกแบบระบุว่าทุ่งหญ้าธรรมชาตินี้มีคุณค่าทางนิเวศสูงและเป็นถิ่นอาศัยของพืชและสัตว์หลากหลายชนิดในบริบทเมือง\n\nการวางผังมีพื้นที่พักผ่อนหลักสองแห่ง ได้แก่ ลานเด็กเล่นใกล้บ้านที่ปลอดภัยสำหรับเด็กเล็ก ซึ่งภาพถ่ายแสดงลานทรายและกรวด ก๊อกน้ำ ม้านั่งและกระดานหกไม้ซุง ชิงช้า และก้อนหินใหญ่ กับ 'ลานพบปะของย่าน' (Quartiertreffpunkt) ที่ออกแบบให้มีลักษณะเมืองมากขึ้น ด้วยกระบะปลูกคอนกรีตที่มีที่นั่งในตัวบนลานกรวดบดอัด ทั้งสองแห่งได้ร่มเงาจากไม้ยืนต้นขนาดเล็กพันธุ์พื้นถิ่น สนามหญ้าตัดสั้นเสริมพื้นที่ส่วนกลางให้วิ่งเล่นและทำกิจกรรมได้ ทางเดินแอสฟัลต์โค้งและถนนภายในเชื่อมทางเข้าอาคารแต่ละหลัง โดยมีที่จอดจักรยานและศาลาเล็กกระจายอยู่\n\nรายละเอียดสำคัญคือรอยต่อระหว่างส่วนตัวกับส่วนรวม สวนส่วนตัวของห้องชั้นล่างถูกยกระดับเล็กน้อยและแยกด้วยแถบไม้ล้มลุกยืนต้น (Staudenband) และกำแพงคอนกรีตเตี้ย แต่ยังเข้าถึงได้ง่ายด้วยขั้นบันได จึงไม่มีรั้วทึบและย่านยังคงความเปิดโล่งมีชีวิตชีวา วัสดุใช้คอนกรีตผิวหยาบ กรวด ไม้ซุง และหินก้อนใหญ่ สอดรับกับเปลือกอาคารไม้ ส่วนพืชพรรณผสมทุ่งดอกไม้ป่า หญ้าประดับ ไม้พุ่ม และไม้ยืนต้นแบบหลายลำต้น\n\nผลลัพธ์คือพื้นที่ภายนอกที่ภาพถ่ายของช่างภาพแสดงให้เห็นว่ามีผู้อยู่อาศัยใช้งานจริงตั้งแต่เช้า เด็ก ๆ ขี่จักรยานบนถนนภายในและเล่นที่ลานเด็กเล่น ขณะที่ทุ่งหญ้าที่ปล่อยให้ออกดอกทำหน้าที่เป็นถิ่นอาศัยของพืชและสัตว์ตามที่ผู้ออกแบบตั้งใจ แหล่งข้อมูลที่เผยแพร่ไม่ได้ระบุขนาดพื้นที่ภูมิทัศน์หรือข้อมูลการตรวจวัดความหลากหลายทางชีวภาพ จึงยังไม่มีตัวเลขเชิงประสิทธิภาพ",
+  "design_strategies": [
+   "ใช้ทุ่งหญ้า extensive ที่ตัดน้อยครั้งเป็นโครงสีเขียวหลักต่อเนื่องทั่วโครงการ แทนสนามหญ้าตัดสั้นทั้งผืน เพื่อสร้างถิ่นอาศัยและลดงานดูแล",
+   "จัดพื้นที่ส่วนกลางเป็นสองขั้ว — ลานเด็กเล่นธรรมชาติใกล้บ้าน (ทราย น้ำ ไม้ซุง หิน) กับลานพบปะแบบเมืองที่มีกระบะปลูกเป็นที่นั่ง — ให้ตอบต่างวัยต่างกิจกรรม",
+   "ปลูกไม้ยืนต้นขนาดเล็กพันธุ์พื้นถิ่นให้ร่มเงาลานพักผ่อนทั้งสองแห่ง โดยไม่บดบังแสงของอาคารเตี้ย",
+   "แบ่งสวนส่วนตัวกับพื้นที่ส่วนกลางด้วยการยกระดับเล็กน้อย แถบไม้ล้มลุก และกำแพงเตี้ย แทนรั้ว เพื่อคงความเปิดโล่งแต่ยังมีความเป็นส่วนตัว",
+   "ใช้วัสดุเรียบง่ายทนทาน (คอนกรีตผิวหยาบ กรวดบดอัด ไม้ซุง หินก้อนใหญ่) ที่เข้ากับอาคารกรุไม้"
+  ],
+  "lessons_th": [
+   "โครงการคอนโดหรือหมู่บ้านจัดสรรในไทยสามารถเปลี่ยนสนามหญ้าบางส่วนเป็นทุ่งหญ้าพื้นถิ่นที่ตัดปีละไม่กี่ครั้ง เพื่อลดค่าดูแลและเพิ่มแมลงผสมเกสร โดยทำขอบทางเดินตัดสั้นให้ดูตั้งใจ",
+   "ขอบเขตระหว่างสวนส่วนตัวชั้นล่างกับพื้นที่ส่วนกลางใช้ต่างระดับเล็กน้อยกับแถบไม้ล้มลุกหรือไม้พุ่มแทนรั้วทึบได้ ช่วยให้พื้นที่ดูกว้างและปลอดภัยด้วยสายตาเพื่อนบ้าน",
+   "กระบะต้นไม้ที่ขอบสูงพอนั่งได้ทำหน้าที่สองอย่างในงบเดียว — ที่ปลูกไม้ให้ร่มและม้านั่งพบปะ — เหมาะกับลานกลางโครงการที่อยู่อาศัยขนาดกลาง",
+   "ลานเด็กเล่นธรรมชาติที่มีน้ำ ทราย และไม้ซุง ใช้ต้นทุนอุปกรณ์ต่ำแต่กระตุ้นการเล่นสร้างสรรค์ได้มากกว่าเครื่องเล่นสำเร็จรูป"
+  ],
+  "images": [
+   {
+    "url": "https://freiraumarchitektur.ch/pics/content/large/feldstrasse_hubelstrasse_referenz9.jpg",
+    "type": "photo",
+    "caption": "ลานพบปะของชุมชน (Quartiertreffpunkt) ที่ออกแบบแบบเมือง: กระบะปลูกคอนกรีตทรงต่ำที่มีขอบเป็นที่นั่ง ปลูกไม้ยืนต้นขนาดเล็กหลายต้นให้ร่มเงา ล้อมด้วยลานกรวดบดอัดและอาคารไม้สี่ชั้น",
+    "credit": "Stefanie Würsch / freiraumarchitektur gmbh",
+    "source": "https://freiraumarchitektur.ch/projekte/werkliste/ueberbauung_feldstrassehubelstrasse_sempach/"
+   },
+   {
+    "url": "https://freiraumarchitektur.ch/pics/content/large/feldstrasse_hubelstrasse_referenz6.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงยามเช้า เห็นกลุ่มอาคารที่อยู่อาศัยไม้ทรงลูกบาศก์ที่มีแผงโซลาร์บนหลังคา ตั้งอยู่ท่ามกลางพื้นที่สีเขียว ห่างจากทะเลสาบ Sempachersee เพียงไม่กี่นาทีเดิน",
+    "credit": "Stefanie Würsch / freiraumarchitektur gmbh",
+    "source": "https://freiraumarchitektur.ch/projekte/werkliste/ueberbauung_feldstrassehubelstrasse_sempach/"
+   },
+   {
+    "url": "https://freiraumarchitektur.ch/pics/content/large/feldstrasse_hubelstrasse_referenz8.jpg",
+    "type": "photo",
+    "caption": "กระบะปลูกคอนกรีตที่มีขอบนั่งได้ ปลูกไม้พุ่ม หญ้าประดับ และไม้ยืนต้นขนาดเล็ก หน้าทางเข้าอาคาร พร้อมโรงจอดจักรยานด้านหลัง",
+    "credit": "Stefanie Würsch / freiraumarchitektur gmbh",
+    "source": "https://freiraumarchitektur.ch/projekte/werkliste/ueberbauung_feldstrassehubelstrasse_sempach/"
+   },
+   {
+    "url": "https://freiraumarchitektur.ch/pics/content/large/feldstrasse_hubelstrasse_referenz11.jpg",
+    "type": "photo",
+    "caption": "ลานเด็กเล่นใกล้บ้านปูทรายใต้ร่มไม้ขนาดเล็ก มีกระดานหกและชิงช้าทำจากไม้ซุง ตอไม้และก้อนหินให้ปีนป่าย",
+    "credit": "Stefanie Würsch / freiraumarchitektur gmbh",
+    "source": "https://freiraumarchitektur.ch/projekte/werkliste/ueberbauung_feldstrassehubelstrasse_sempach/"
+   },
+   {
+    "url": "https://freiraumarchitektur.ch/pics/content/large/feldstrasse_hubelstrasse_referenz7.jpg",
+    "type": "photo",
+    "caption": "มุมเล่นน้ำ-ทรายในแสงเช้า: ก๊อกน้ำสเตนเลส ม้านั่งไม้ซุง ก้อนหินใหญ่ และกรวดแม่น้ำ ล้อมด้วยทุ่งหญ้าธรรมชาติและไม้พุ่มพื้นถิ่น",
+    "credit": "Stefanie Würsch / freiraumarchitektur gmbh",
+    "source": "https://freiraumarchitektur.ch/projekte/werkliste/ueberbauung_feldstrassehubelstrasse_sempach/"
+   },
+   {
+    "url": "https://freiraumarchitektur.ch/pics/content/large/feldstrasse_hubelstrasse_referenz10.jpg",
+    "type": "photo",
+    "caption": "แถบไม้ยืนต้นเล็กและไม้ล้มลุกยืนต้น (Staudenband) หลังกำแพงคอนกรีตเตี้ย ทำหน้าที่แบ่งสวนส่วนตัวของห้องชั้นล่างออกจากพื้นที่ส่วนกลาง",
+    "credit": "Stefanie Würsch / freiraumarchitektur gmbh",
+    "source": "https://freiraumarchitektur.ch/projekte/werkliste/ueberbauung_feldstrassehubelstrasse_sempach/"
+   },
+   {
+    "url": "https://freiraumarchitektur.ch/pics/content/large/feldstrasse_hubelstrasse_referenz2.jpg",
+    "type": "photo",
+    "caption": "ลานเด็กเล่นระหว่างอาคารไม้ มีม้านั่ง ก๊อกน้ำ และเนินหญ้าทุ่งดอกไม้ป่าที่ปล่อยให้ขึ้นสูงตามธรรมชาติ",
+    "credit": "Stefanie Würsch / freiraumarchitektur gmbh",
+    "source": "https://freiraumarchitektur.ch/projekte/werkliste/ueberbauung_feldstrassehubelstrasse_sempach/"
+   },
+   {
+    "url": "https://freiraumarchitektur.ch/pics/content/large/feldstrasse_hubelstrasse_referenz5.jpg",
+    "type": "photo",
+    "caption": "ทางเดินแอสฟัลต์โค้งผ่านทุ่งหญ้า extensive ที่ตัดน้อยครั้ง ปลูกไม้ยืนต้นขนาดเล็กแบบหลายลำต้น เชื่อมระหว่างอาคาร",
+    "credit": "Stefanie Würsch / freiraumarchitektur gmbh",
+    "source": "https://freiraumarchitektur.ch/projekte/werkliste/ueberbauung_feldstrassehubelstrasse_sempach/"
+   },
+   {
+    "url": "https://freiraumarchitektur.ch/pics/content/large/feldstrasse_hubelstrasse_referenz1.jpg",
+    "type": "photo",
+    "caption": "อาคารไม้สี่ชั้นมองจากทางเดินกรวด ด้านหน้าเป็นทุ่งหญ้าธรรมชาติที่เป็นเอกลักษณ์ของทั้งโครงการ",
+    "credit": "Stefanie Würsch / freiraumarchitektur gmbh",
+    "source": "https://freiraumarchitektur.ch/projekte/werkliste/ueberbauung_feldstrassehubelstrasse_sempach/"
+   },
+   {
+    "url": "https://freiraumarchitektur.ch/pics/content/large/feldstrasse_hubelstrasse_referenz3.jpg",
+    "type": "photo",
+    "caption": "ทางเข้าอาคารจากถนนภายใน มีเสาไฟ ทางเท้า และแปลงปลูกไม้พุ่มกับไม้ยืนต้นขนาดเล็กขนาบสองข้าง",
+    "credit": "Stefanie Würsch / freiraumarchitektur gmbh",
+    "source": "https://freiraumarchitektur.ch/projekte/werkliste/ueberbauung_feldstrassehubelstrasse_sempach/"
+   },
+   {
+    "url": "https://freiraumarchitektur.ch/pics/content/large/feldstrasse_hubelstrasse_referenz4.jpg",
+    "type": "photo",
+    "caption": "รายละเอียดขอบกำแพงคอนกรีตผิวหยาบที่หักมุม ตัดกับหญ้าและดอกโคลเวอร์ในทุ่งหญ้า แสดงการใช้ระดับและกำแพงเตี้ยแบ่งพื้นที่",
+    "credit": "Stefanie Würsch / freiraumarchitektur gmbh",
+    "source": "https://freiraumarchitektur.ch/projekte/werkliste/ueberbauung_feldstrassehubelstrasse_sempach/"
+   },
+   {
+    "url": "https://freiraumarchitektur.ch/pics/content/additional/feldstrasse_hubelstrasse_kopfbild2.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมกว้างของลานเด็กเล่นและม้านั่งในแสงเย็น พื้นที่ทุ่งหญ้าและไม้พุ่มพื้นถิ่นต่อเนื่องไปจนถึงรั้วขอบโครงการ",
+    "credit": "Stefanie Würsch / freiraumarchitektur gmbh",
+    "source": "https://freiraumarchitektur.ch/projekte/werkliste/ueberbauung_feldstrassehubelstrasse_sempach/"
+   },
+   {
+    "url": "https://www.roggerambauen.ch/bilder/projekte/1204/_AUTOxAUTO_crop_center-center_none_ns/1204-wohnueberbauung-hubelstrasse-basel-rogger-ambauen-ag-architektur-baumanagement-21.jpg",
+    "type": "photo",
+    "caption": "ถนนภายในหน้ากลุ่มอาคารไม้ เด็ก ๆ ขี่จักรยานและเล่นบนถนน ริมทางเป็นทุ่งหญ้าและไม้ยืนต้นแนวถนน",
+    "credit": "Rogger Ambauen AG",
+    "source": "https://www.roggerambauen.ch/architektur/wohnueberbauung-hubelstrasse"
+   },
+   {
+    "url": "https://www.roggerambauen.ch/bilder/projekte/1204/_AUTOxAUTO_crop_center-center_none_ns/1204-wohnueberbauung-hubelstrasse-basel-rogger-ambauen-ag-architektur-baumanagement-14.jpg",
+    "type": "photo",
+    "caption": "ลานส่วนกลางระหว่างอาคาร: กำแพงคอนกรีตเตี้ยกั้นแปลงไม้ล้มลุก ทางเดิน และทุ่งหญ้า ด้านหลังเป็นศาลาโครงเหล็กสีเขียว",
+    "credit": "Rogger Ambauen AG",
+    "source": "https://www.roggerambauen.ch/architektur/wohnueberbauung-hubelstrasse"
+   },
+   {
+    "url": "https://www.roggerambauen.ch/bilder/projekte/1204/_AUTOxAUTO_crop_center-center_none_ns/1204-wohnueberbauung-hubelstrasse-basel-rogger-ambauen-ag-architektur-baumanagement-12.jpg",
+    "type": "photo",
+    "caption": "ทางเดินโค้งระหว่างอาคารไม้ ขนาบด้วยหญ้าทุ่งและไม้ยืนต้นขนาดเล็ก พร้อมเสาไฟและที่จอดจักรยาน",
+    "credit": "Rogger Ambauen AG",
+    "source": "https://www.roggerambauen.ch/architektur/wohnueberbauung-hubelstrasse"
+   },
+   {
+    "url": "https://www.roggerambauen.ch/bilder/projekte/1204/_AUTOxAUTO_crop_center-center_none_ns/1204-wohnueberbauung-hubelstrasse-basel-rogger-ambauen-ag-architektur-baumanagement-11.jpg",
+    "type": "photo",
+    "caption": "ลานเด็กเล่นกับก๊อกน้ำ ม้านั่งไม้ซุง และก้อนหิน ล้อมด้วยทุ่งหญ้าดอกไม้ ต่อเนื่องไปยังอาคารไม้",
+    "credit": "Rogger Ambauen AG",
+    "source": "https://www.roggerambauen.ch/architektur/wohnueberbauung-hubelstrasse"
+   },
+   {
+    "url": "https://www.roggerambauen.ch/bilder/projekte/1204/_AUTOxAUTO_crop_center-center_none_ns/1204-wohnueberbauung-hubelstrasse-basel-rogger-ambauen-ag-architektur-baumanagement-13.jpg",
+    "type": "photo",
+    "caption": "ทางเข้าอาคาร 3c ที่ผิวกรวดบดอัด ราวจอดจักรยาน และแปลงปลูกริมกำแพงคอนกรีตเตี้ย",
+    "credit": "Rogger Ambauen AG",
+    "source": "https://www.roggerambauen.ch/architektur/wohnueberbauung-hubelstrasse"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "freiraumarchitektur gmbh — Überbauung Feldstrasse/Hubelstrasse Sempach",
+    "url": "https://freiraumarchitektur.ch/projekte/werkliste/ueberbauung_feldstrassehubelstrasse_sempach/"
+   },
+   {
+    "title": "Rogger Ambauen AG — Wohnüberbauung Hubelstrasse",
+    "url": "https://www.roggerambauen.ch/architektur/wohnueberbauung-hubelstrasse"
+   },
+   {
+    "title": "OpenStreetMap / Nominatim — Hubelstrasse 3a–3e, Sempach (building footprints)",
+    "url": "https://www.openstreetmap.org/way/1303566480"
+   },
+   {
+    "title": "Instagram — @landschaftsarchitekturfotograf",
+    "url": "https://www.instagram.com/p/Dg9j5b8CFlN/"
+   }
+  ],
+  "found_via": "user-link",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-21",
+  "category": "housing"
+ },
+ {
+  "id": "parque-paisajes-del-agua-rionegro",
+  "name": "Parque Paisajes del Agua — Memorias del Agua",
+  "name_local": "Parque Paisajes del Agua del Río Negro / Memorias del Agua – Jardines del Río",
+  "designer": "TAP Arquitectura with Estudio COSME (Cosme Arquitectura/Paisaje), Rojas Arquitectos and Geográfica Sur (competition team led by 1_25 Arquitectos with Juan Manuel Bernal Arias and EMS Arquitectos)",
+  "client": "Alcaldía de Rionegro; built by EDESO (Empresa de Desarrollo Sostenible); co-funded by Gobernación de Antioquia and Cornare",
+  "city": "Rionegro, Antioquia",
+  "country": "Colombia",
+  "lat": 6.1476,
+  "lng": -75.375,
+  "year": "2025 (ประกวดแบบชนะเลิศ 2021; เปิดโซน 1 อย่างเป็นทางการ 5 พ.ย. 2025)",
+  "area": "71,771 sq. m. (44.9 ไร่) — พื้นที่แทรกแซงรวมสองโซนตาม EDESO (เปิดใช้โซน 1 ก่อน)",
+  "area_sqm": 71771,
+  "categories": [
+   "public-parks",
+   "flood-suds",
+   "greenways",
+   "historic"
+  ],
+  "tags": [
+   "riverfront",
+   "floodplain park",
+   "flood adaptation",
+   "amphibious infrastructure",
+   "elevated boardwalks",
+   "ecological restoration",
+   "native planting",
+   "wildlife-sensitive lighting",
+   "design competition",
+   "participatory design",
+   "Latin America"
+  ],
+  "awards": [
+   "Concurso Público Nacional Paisajes del Agua del Río Negro 2021 — รางวัลที่ 1 (จาก 17 ทีม)",
+   "Holcim Awards 2023 — Acknowledgement Prize, Latin America",
+   "Salones Regionales de Arquitectura 2023 — Proyecto Seleccionado",
+   "Premio Lápiz de Acero 2024 — ผู้ชนะประเภท Proyecto Urbano",
+   "Bienal Internacional de Santa Cruz 2024 — รางวัลที่ 1 Proyecto Internacional",
+   "VII Bienal Latinoamericana de Arquitectura de Paisaje 2026 — รางวัลที่ 1 Obra Construida (Espacio Público, Parques y Áreas Recreativas) และ Mención de Honor",
+   "Architecture Hunter Awards 2026 — รางวัลที่ 1 Urban Design, Landscape Design & Masterplans"
+  ],
+  "summary_th": "สวนสาธารณะเชิงเส้นริมแม่น้ำเนโกรในเมืองรีโอเนโกร ประเทศโคลอมเบีย ที่ออกแบบให้ 'อยู่ร่วมกับน้ำท่วม' ด้วยทางเดินยกระดับ ลานที่ยอมให้น้ำท่วม และการฟื้นฟูพืชริมน้ำพื้นถิ่น พัฒนาจากแบบชนะการประกวดระดับชาติปี 2021 และเปิดโซนแรกเมื่อพฤศจิกายน 2025",
+  "description_th": "แม่น้ำเนโกร (río Negro) ไหลผ่านเขตเมืองรีโอเนโกร จังหวัดอันติโอเกีย ประเทศโคลอมเบีย ติดกับย่านศูนย์กลางประวัติศาสตร์ สะพานเก่า Puente Mejía และศูนย์กีฬา Alberto Grisales แต่การขยายเมือง การถมดิน และการแบ่งแยกระบบนิเวศ ทำให้แม่น้ำกลายเป็นหลังบ้านของเมือง พื้นที่ริมน้ำราว 70% อยู่ในเขตน้ำท่วมคาบอุบัติซ้ำ 100 ปี ในปี 2021 เทศบาลรีโอเนโกรร่วมกับสมาคมสถาปนิกโคลอมเบีย (SCA) และรัฐบาลจังหวัดอันติโอเกียจัดการประกวดแบบระดับชาติ 'Paisajes del Agua del Río Negro' มีผู้ส่งแบบ 17 ทีม ข้อเสนอ 'Memorias del Agua' ได้รางวัลที่ 1 และนำไปพัฒนาเป็นแบบก่อสร้าง\n\nแนวคิดหลักคือ 'ออกแบบร่วมกับน้ำแทนการต่อสู้กับน้ำ' ทีมออกแบบไม่สร้างคันกั้นน้ำ แต่ใช้ภาวะน้ำท่วมเป็นตัวกำหนดผัง ผ่านหลักการสามข้อ ได้แก่ Re-Conciliar (คืนดีระหว่างพลวัตแม่น้ำกับเมือง ฟื้นดินและไบโอโทปริมน้ำเพื่อให้สัตว์พื้นถิ่นกลับมา) Re-Memorar (ใช้สวนเป็นที่เรียนรู้และรำลึกความสัมพันธ์ระหว่างชาวเมืองกับแม่น้ำ) และ Re-Adaptar (โครงสร้าง 'สะเทินน้ำสะเทินบก' ที่ยืดหยุ่นและแทรกแซงน้อย ให้น้ำเข้ามา ท่วม และลดลงได้)\n\nผังแบ่งเป็นสามช่วง (ámbitos) ต่อเนื่องกันตามแม่น้ำ ได้แก่ Alameda Patrimonial ที่เชื่อมสวนกับย่านเมืองเก่าและมี Jardín de la Memoria กับ Jardín de las Placentas, Malecón Deportivo ที่เปลี่ยนขอบสนามกีฬาและโคลิเซียมให้เป็นหน้าน้ำที่เข้าถึงได้ และ Alameda Jardín ซึ่งเป็นช่วงที่จมอยู่ในธรรมชาติมากที่สุด มีโปรแกรมสะเทินน้ำสะเทินบก เช่น El Agua y el Tiempo, Santuarios de Ribera, Ágora de Agua และ Casas de la Lluvia ทางเดินยกระดับบนเสา สะพาน และจุดชมวิวทำให้การสัญจรต่อเนื่องแม้ช่วงน้ำหลาก ขณะที่ระยะที่ 1 ที่เปิดใช้มีโซน Patrimonio (ทางเดินนิเวศ สนามเด็กเล่น ประติมากรรม) Jardín (พื้นที่สีเขียวพืชพื้นถิ่น คาเฟ่ชมวิวและร้านอาหาร) และ Deportivo (ศาลาจัดงานกลางแจ้ง เชื่อมลานสเกต สนามเทนนิส และลู่ BMX เดิม)\n\nวัสดุถูกเลือกให้ทนความชื้นและซึมน้ำได้ ได้แก่ หินแผ่น (piedra laja) หิน royal veta ไม้พื้นถิ่นผ่านการปรับสภาพ และคอนกรีตผสมสี ร่วมกับกำแพงหินเกเบียน ทางเดินตะแกรง และราวโลหะสีทองแดง พื้นที่สีเขียวปลูกพืชพื้นถิ่นและไม้ดอก เช่น เวอร์บีนาสีม่วงและเพนตาส ส่วนไฟส่องสว่างออกแบบโดยคำนึงถึง 'ผู้ใช้สี่กลุ่ม' คือ แม่น้ำ เมือง สัตว์ และผู้คน กำหนดความเข้มและเวลาเปิดให้เหมาะกับนก สัตว์สะเทินน้ำสะเทินบก และแมลง\n\nตามข้อมูลของผู้ออกแบบ จากพื้นที่ 25% ที่ใช้เป็นพื้นที่ใช้งาน มีถึง 93% ที่ยังคงความสามารถซึมน้ำ อาคารครอบคลุมพื้นที่เพียง 2% และการฟื้นฟูพืชพื้นถิ่นมุ่งคืนถิ่นอาศัยให้สัตว์ 21 ชนิดที่สำรวจพบ เทศบาลรีโอเนโกรและ EDESO เปิดตัวสวนอย่างเป็นทางการเมื่อ 5 พฤศจิกายน 2025 ด้วยงบประมาณ 32,100 ล้านเปโซ ครอบคลุมพื้นที่แทรกแซงรวม 71,771 ตร.ม. แบ่งเป็นสองโซน (ส่งมอบโซน 1 ก่อน) งบประมาณมาจากเทศบาล รัฐบาลจังหวัดอันติโอเกีย (11,387 ล้านเปโซ) และ Cornare (2,000 ล้านเปโซ) โครงการได้รับรางวัลหลายรายการ เช่น Holcim Awards 2023 (Acknowledgement Latin America) และรางวัลที่ 1 ประเภทงานสร้างแล้วเสร็จ–พื้นที่สาธารณะ สวน และพื้นที่นันทนาการ ในงาน VII Bienal Latinoamericana de Arquitectura de Paisaje 2026",
+  "design_strategies": [
+   "ใช้แผนที่น้ำท่วมคาบ 100 ปี (ราว 70% ของพื้นที่) เป็นโครงสร้างหลักของผัง — วางกิจกรรมถาวรบนที่สูง และปล่อยให้ลาน ลานหญ้า และพื้นที่ชุ่มน้ำรับน้ำได้",
+   "โครงสร้าง 'สะเทินน้ำสะเทินบก' ทางเดินยกระดับบนเสา สะพาน และจุดชมวิว ทำให้สัญจรต่อเนื่องได้แม้ช่วงน้ำหลาก โดยแตะพื้นดินน้อยที่สุด",
+   "แบ่งสวนเป็นสามช่วง (มรดก–กีฬา–สวน) ตามบริบทเมืองที่ติดกัน เชื่อมย่านเมืองเก่าและศูนย์กีฬาเดิมเข้ากับแม่น้ำ",
+   "รักษาพื้นที่ซึมน้ำ — 93% ของพื้นที่ใช้งานยังซึมน้ำได้ และอาคารครอบคลุมพื้นที่เพียง 2%",
+   "ฟื้นฟูพืชริมน้ำพื้นถิ่นและออกแบบแสงสว่างเพื่อสัตว์ (นก สัตว์สะเทินน้ำสะเทินบก แมลง)",
+   "นำความทรงจำของชุมชนจากเวทีประชุมเชิงปฏิบัติการมาสร้างเป็นสวนเชิงสัญลักษณ์ เช่น Jardín de la Memoria และ Jardín de las Placentas"
+  ],
+  "lessons_th": [
+   "สวนริมแม่น้ำหรือริมคลองในไทยที่น้ำท่วมทุกปีสามารถออกแบบให้ 'ท่วมได้' แทนการสร้างเขื่อนคอนกรีต — ใช้ทางเดินยกระดับ ลานหญ้ารับน้ำ และวัสดุทนชื้น",
+   "เริ่มออกแบบจากแผนที่น้ำท่วมและข้อมูลอุทกวิทยา แล้วจึงวางโปรแกรมตามระดับความเสี่ยง เป็นแนวทางที่ใช้ได้กับพื้นที่ราบลุ่มเจ้าพระยา",
+   "การประกวดแบบระดับชาติร่วมกับสมาคมวิชาชีพ ตามด้วยการก่อสร้างโดยหน่วยงานพัฒนาของเทศบาล เป็นแบบอย่างการได้มาซึ่งงานภูมิทัศน์สาธารณะคุณภาพสูงของท้องถิ่น",
+   "ออกแบบแสงสว่างในสวนริมน้ำโดยคำนึงถึงสัตว์กลางคืน ช่วยรักษาคุณค่าทางนิเวศของทางเชื่อมสีเขียวในเมือง"
+  ],
+  "images": [
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-General.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงยามเย็นของสวนสาธารณะริมแม่น้ำเนโกร แสดงทางเดินโค้งวงรีและลานหญ้าที่สอดแทรกในป่าริมน้ำ แม่น้ำคดเคี้ยวไหลผ่าน มีอาคารพลศึกษาและเมืองรีโอเนโกรเป็นฉากหลัง",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-ilustracion.png",
+    "type": "plan",
+    "caption": "ผังภาพรวมโครงการ แสดงแนวแม่น้ำเนโกรที่คดเคี้ยว พื้นที่น้ำท่วมถึง (สีฟ้า) ทางเดินและลานในสวน กับสนามกีฬาและอาคารกีฬาเดิมทางฝั่งเมือง",
+    "credit": "TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-Mancha-Inundacion-1.jpg",
+    "type": "plan",
+    "caption": "แผนที่ขอบเขตน้ำท่วม (mancha de inundación) ของพื้นที่โครงการ ซึ่งราว 70% ของพื้นที่อาจถูกน้ำท่วมในเหตุการณ์คาบอุบัติซ้ำ 100 ปี — เป็นฐานการตัดสินใจหลักของผัง",
+    "credit": "TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-Seccion-Rio-1.jpg",
+    "type": "section",
+    "caption": "รูปตัดแม่น้ำแสดงสามสภาวะ — ฤดูแล้ง ระดับน้ำขึ้น และพื้นที่สาธารณะที่ปรับตัวรับน้ำ — พร้อมทางเดินยกระดับบนเสา แนวพืชริมตลิ่ง และลานพบปะที่ยอมให้น้ำท่วมได้",
+    "credit": "TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-ciclo-hidrosocial.png",
+    "type": "diagram",
+    "caption": "แผนภาพ 'วัฏจักรน้ำ-สังคม' (Ciclo Hidro-Social) เชื่อมระดับประเทศ จังหวัดอันติโอเกีย และเมืองรีโอเนโกร เข้ากับโปรแกรมต่าง ๆ ในสวน",
+    "credit": "TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-proyecto-completo-1.png",
+    "type": "photo",
+    "caption": "ภาพมุมสูงของโซนกีฬาและโซนสวน แสดงโครงข่ายทางเดินโค้งใต้ร่มไม้ใหญ่ ศาลาจัดงานกลางแจ้ง และอาคารกีฬาเดิมที่ถูกเชื่อมเข้ากับแม่น้ำ",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-borde-rio-1.png",
+    "type": "photo",
+    "caption": "ภาพมุมสูงของริมแม่น้ำที่ติดถนนเมือง แสดงสวนวงกลม (Jardín de la Memoria) ทางเดินโค้งเลียบตลิ่ง และแนวต้นไม้ที่ถูกเก็บรักษาไว้",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-puente-2.png",
+    "type": "photo",
+    "caption": "สะพานคนเดินข้ามแม่น้ำเนโกรเชื่อมไปยังโซนกีฬา ที่มีสนามเทนนิส ลานสเกต และศาลาหลังคาโค้ง ท่ามกลางพืชพรรณริมน้ำ",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-pasaje-1.png",
+    "type": "photo",
+    "caption": "ภาพมุมสูงของลานวงกลมริมแม่น้ำ ขอบหินก่อแบบเกเบียนและทางเดินตัดผ่านเชื่อมกับทางยกระดับ",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-puente-1.png",
+    "type": "photo",
+    "caption": "มุมมองจากด้านบนของสะพานไม้-โลหะ มีม้านั่งสีเหลืองติดราวสะพานให้ผู้คนนั่งชมแม่น้ำ",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-Infraestructura-Anfibia-1.jpg",
+    "type": "photo",
+    "caption": "ทางเดินยกระดับเลียบแม่น้ำ (infraestructura anfibia) ที่น้ำไหลลอดใต้ได้ ขอบด้วยกำแพงหินเกเบียน แปลงดอกไม้ และลานหญ้าที่ยอมให้น้ำท่วม",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-Infraestructuras-1.jpg",
+    "type": "photo",
+    "caption": "ทางเดินไม้ยกระดับบนเสาเหล็กพร้อมราวกันตกสีทองแดง ลัดเลาะผ่านป่าริมน้ำ",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-camino-elevado-1.png",
+    "type": "photo",
+    "caption": "มุมมองจากด้านบนของทางเดินยกระดับแบบตะแกรงที่น้ำและแสงผ่านได้ ทอดผ่านแนวพืชริมน้ำ",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-jardines-1-1.jpg",
+    "type": "photo",
+    "caption": "สวนริมน้ำ (Alameda Jardín) ทางเดินคอนกรีตโค้งกับแผงป้ายสื่อความหมาย ขอบหินเกเบียน และศาลาคาเฟ่ชมวิวด้านหลัง",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Cafe-Mirador-Pasaje.png",
+    "type": "photo",
+    "caption": "ทางเดินยกระดับข้ามพื้นที่ชุ่มน้ำนำไปสู่บริเวณคาเฟ่ชมวิว (Café Mirador) ท่ามกลางต้นไม้เดิม",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-rionegro-galeria-2.jpg",
+    "type": "photo",
+    "caption": "ลานหญ้าเปิดโล่งริมน้ำกับลานนั่งขั้นบันไดขอบหินและซุ้มโครงเหล็กสีส้ม ผู้คนนั่งพักใต้ต้นไม้",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-rionegro-galeria-3.jpg",
+    "type": "photo",
+    "caption": "บันไดหินและทางลาดที่มีราวกันตก เชื่อมลานหญ้ากับศาลาหลังคาเรียบ แนวสนเดิมเป็นฉากหลัง",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-rionegro-galeria-6.jpg",
+    "type": "photo",
+    "caption": "เครื่องเล่นเด็กโครงเหล็กสีส้มในโซนมรดก (Ámbito Patrimonio) ล้อมด้วยแปลงดอกไม้พื้นถิ่นและต้นไม้ใหญ่",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-rionegro-galeria-7.jpg",
+    "type": "photo",
+    "caption": "ทางเดินดินอัดใต้ร่มยูคาลิปตัสและไม้ใหญ่เดิม มีขอบหินเกเบียนและไฟส่องทางระดับต่ำ",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-rionegro-galeria-8.png",
+    "type": "photo",
+    "caption": "ทางเดินแคบในสวนยามเย็น ขนาบด้วยแปลงหญ้าประดับและไฟส่องทาง",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-Ciclo-de-inundacion-1.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงแม่น้ำเนโกรช่วงน้ำหลาก น้ำล้นตลิ่งเข้าสู่ที่ราบน้ำท่วมถึง — สภาวะที่ผังสวนออกแบบให้รองรับ",
+    "credit": "ZUM Studio / TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "url": "https://taparquitectura.com/wp-content/uploads/2026/07/tap-MdA-Memorias-del-Agua-talleres-comunidad-1.jpeg",
+    "type": "photo",
+    "caption": "เวทีประชุมเชิงปฏิบัติการร่วมกับชุมชนในอาคารเก่าของรีโอเนโกร ซึ่งข้อมูลความทรงจำท้องถิ่นถูกนำมาใช้ในการออกแบบ",
+    "credit": "TAP Arquitectura",
+    "source": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   }
+  ],
+  "research": [
+   {
+    "title": "Instrumentos de financiación de espacios públicos asociados a cuerpos de agua. El caso del proyecto “Paisajes del Agua” en el municipio de Rionegro, Antioquia",
+    "authors": "Jean Carlo Figueroa Santamaría",
+    "year": 2023,
+    "journal": "Universidad de Antioquia (bachelor's thesis, Repositorio Institucional)",
+    "url": "https://hdl.handle.net/10495/42465",
+    "note_th": "วิทยานิพนธ์ระดับปริญญาตรีที่ศึกษาเครื่องมือทางการเงินสำหรับพื้นที่สาธารณะริมแหล่งน้ำ โดยใช้โครงการ Paisajes del Agua ของรีโอเนโกรเป็นกรณีศึกษา"
+   }
+  ],
+  "sources": [
+   {
+    "title": "TAP Arquitectura — Memorias del agua (project page)",
+    "url": "https://taparquitectura.com/proyecto/110-memorias-de-agua/"
+   },
+   {
+    "title": "ArchDaily — Conoce los proyectos ganadores del Concurso Paisajes del Agua en Antioquia, Colombia (2021)",
+    "url": "https://www.archdaily.com/es/972682/conoce-los-proyectos-ganadores-del-concurso-paisajes-del-agua-en-antioquia-colombia"
+   },
+   {
+    "title": "EDESO — Rionegro presenta oficialmente el Parque Paisajes del Agua (5 Nov 2025)",
+    "url": "https://edeso.gov.co/wp-content/uploads/2026/07/edeso-rionegro-presenta-oficialmente-el-parque-paisajes-del-agua-nov-2025.pdf"
+   },
+   {
+    "title": "EDESO — Paisajes del Agua será una realidad (Sep 2023)",
+    "url": "https://edeso.gov.co/wp-content/uploads/2026/07/edeso-paisajes-del-agua-sera-una-realidad-sep-2023.pdf"
+   },
+   {
+    "title": "Gobernación de Antioquia — MGA 2023003050019 Paisajes del Agua (project file)",
+    "url": "https://www.antioquia.gov.co/images/PDF2/Planeacion/OCAD-SecretariaPlaneacion/2023/Aprobacion-de-proyectos/Regional/Documentos%20aprobacion%20-%202023003050019%20-%20Paisajes%20del%20Agua/MGA%20-%202023003050019.pdf"
+   },
+   {
+    "title": "El Colombiano — inauguración Parque Paisajes del Agua, Rionegro (6 Nov 2025)",
+    "url": "https://www.elcolombiano.com/antioquia/parques-del-rio-paisajes-agua-rionegro-inauguracion-AA30651504"
+   },
+   {
+    "title": "Instagram — @cosme_paisaje (Memorias del Agua)",
+    "url": "https://www.instagram.com/p/DfXxUxMKbyL/"
+   },
+   {
+    "title": "Instagram — @geograficasur (Memorias del Agua – Jardines del Río)",
+    "url": "https://www.instagram.com/p/DfpMnGtm1rv/"
+   }
+  ],
+  "found_via": "user-link",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-21",
+  "category": "public-parks"
+ },
+ {
+  "id": "amphia-hospital-breda-landscape",
+  "name": "Amphia Hospital Outdoor Space and Patio Gardens",
+  "name_local": "Buitenruimte Amphia Ziekenhuis Breda",
+  "designer": "BoschSlabbers landschapsarchitecten (ร่วมกับ Wiegerinck — สถาปนิก, Deerns — งานระบบ, cm3 — เสาไฟ)",
+  "client": "Stichting Amphia",
+  "city": "Breda",
+  "country": "Netherlands",
+  "lat": 51.5817,
+  "lng": 4.7976,
+  "year": "2024 (ช่วงงานออกแบบและก่อสร้าง 2013–2024)",
+  "area": "150,000 sq. m. (93.75 ไร่) — พื้นที่ภายนอกทั้งหมด 15 เฮกตาร์ตามที่ BoschSlabbers ระบุ",
+  "area_sqm": 150000,
+  "categories": [
+   "hospital-gardens",
+   "flood-suds",
+   "masterplanning"
+  ],
+  "tags": [
+   "healing environment",
+   "patio gardens",
+   "courtyard",
+   "stylised woodland",
+   "dry-stone walls",
+   "flower-rich meadow",
+   "water management plan",
+   "BREEAM",
+   "custom street furniture",
+   "biodiversity"
+  ],
+  "awards": [],
+  "summary_th": "งานออกแบบพื้นที่ภายนอกทั้งหมดราว 15 เฮกตาร์ของโรงพยาบาล Amphia แห่งใหม่ในเมืองเบรดา โดย BoschSlabbers ที่ใช้แนวคิด 'สภาพแวดล้อมที่ช่วยเยียวยา' ด้วยสวนพาทิโอ 7 แห่งที่ออกแบบเป็นป่าจำลองแบบบราบันต์ให้ผู้ป่วยทุกคนมองเห็นธรรมชาติ และ 'เปลือกภูมิทัศน์' ทุ่งดอกไม้ แนวพุ่มไม้ และแหล่งน้ำขนาดใหญ่ล้อมรอบอาคาร",
+  "description_th": "โรงพยาบาล Amphia แห่งใหม่ที่ Molengracht เมืองเบรดา ประเทศเนเธอร์แลนด์ ประกอบด้วยอาคารหลายปีกที่มีหอผู้ป่วยและคลินิกผู้ป่วยนอก ภูมิสถาปนิก BoschSlabbers ได้รับมอบหมายให้ออกแบบพื้นที่ภายนอกทั้งหมดตั้งแต่ร่างแนวคิดจนถึงแบบรายละเอียดและข้อกำหนดก่อสร้าง รวมถึงสวนภายในอาคารและแผนจัดการน้ำของพื้นที่ ช่วงงานยาวนานระหว่างปี 2013–2024 บนพื้นที่ราว 15 เฮกตาร์ โดยมี Wiegerinck เป็นสถาปนิกอาคาร\n\nแนวคิดหลักตั้งอยู่บนงานวิจัยที่ว่าผู้ป่วยที่มองเห็นธรรมชาติจะพักฟื้นในโรงพยาบาลสั้นกว่าผู้ป่วยที่มองเห็นเพียงผนัง และเมื่อโรงพยาบาลอยู่ในสภาพแวดล้อมสีเขียว ผู้ป่วยและบุคลากรก็มีแนวโน้มออกมาเดินเล่นมากขึ้น ผู้ออกแบบจึงวางโรงพยาบาลให้เป็น 'สภาพแวดล้อมที่ช่วยเยียวยา' (helende omgeving) ทั้งภายในลานและพื้นที่โดยรอบ\n\nภายในอาคารมีสวนพาทิโอใหม่ 7 แห่ง แต่ละปีกอาคารของหอผู้ป่วยและคลินิกมีสวนภายในที่มีลักษณะเฉพาะของตัวเอง ทำให้ผู้ป่วยทุกคนมองเห็นพื้นที่สีเขียวที่สงบ สวนเหล่านี้ออกแบบเป็นภูมิทัศน์ป่าแบบเรียบง่ายที่ได้แรงบันดาลใจจากป่าต่าง ๆ รอบเมืองเบรดา และเป็น 'สวนสำหรับมอง' จากห้องตรวจและห้องรอเป็นหลัก เพื่อรักษาความเป็นส่วนตัวระหว่างห้องที่หันหน้าเข้าหากัน ผู้ออกแบบใช้กำแพงหินเรียงรูปลิ่มและยกระดับดินขึ้นพิงกำแพง ทำให้บังสายตาไปยังฝั่งตรงข้ามแต่ยังเห็นป่าเต็มตา\n\nรอบอาคารเป็น 'เปลือกภูมิทัศน์' (landschappelijke schil) ที่ส่งเสริมการใช้พื้นที่ภายนอกและมีคุณค่าทางนิเวศ ประกอบด้วยภูมิประเทศลูกคลื่นที่เต็มไปด้วยดอกไม้ แนวคันดินพุ่มไม้ (houtwallen) ทางเดินคดเคี้ยว และกำแพงเตี้ยสำหรับนั่ง ต้นไม้หลากชนิดปลูกกระจายและพรมไม้ดอกล้มลุกต่อเนื่องเป็นฐานธรรมชาติเดียวกันทั้งพื้นที่ แหล่งน้ำขนาดใหญ่ทำหน้าที่ทั้งเปิดมุมมองและเป็นขอบเขตของที่ดินโรงพยาบาล ส่วนรถยนต์ถูกวางให้เป็นเพียง 'แขก' ในภูมิทัศน์ ลานทางเข้าหลักซึ่งเป็นจุดรวมการสัญจรทั้งหมดจัดเป็นพื้นที่พักผ่อนระหว่างบล็อกรั้วต้นไม้รูปลิ่มและแปลงดอกไม้\n\nBoschSlabbers ออกแบบไปจนถึงรายละเอียดเล็กอย่างลวดลายการปูพื้นและเสากั้นที่ทำขึ้นเฉพาะ เสากั้นและเสาไฟมีรูปทรงกากบาทตามสัญลักษณ์โรงพยาบาล เสาไฟมีช่อง 4 ช่อง — 3 ช่องเป็นไฟบรรยากาศ และ 1 ช่องส่องลงทางเดิน — และเสา 5 ต้นติดตั้งจุดชาร์จจักรยานไฟฟ้า งานออกแบบได้ระดับ BREEAM Very Good (ระดับแบบ) ภาพถ่ายทางอากาศแสดงลานภายในสีเขียวที่ฝังอยู่กลางอาคารและแหล่งน้ำโค้งที่โอบรอบพื้นที่",
+  "design_strategies": [
+   "ใช้หลักฐานงานวิจัยด้านการเยียวยา (มุมมองสู่ธรรมชาติช่วยลดวันนอนโรงพยาบาล) เป็นโจทย์ตั้งต้นของการวางผังภายนอกทั้งหมด",
+   "สร้างสวนพาทิโอ 7 แห่งที่มีบุคลิกต่างกันตามปีกอาคาร ให้ผู้ป่วยทุกห้องมองเห็นสีเขียว และช่วยการจดจำทิศทางภายในโรงพยาบาล",
+   "ออกแบบลานเป็นป่าจำลองจากป่าท้องถิ่นรอบเบรดา พร้อมกำแพงหินเรียงรูปลิ่มและเนินดินที่บังสายตาเพื่อความเป็นส่วนตัว",
+   "ล้อมอาคารด้วยเปลือกภูมิทัศน์ทุ่งดอกไม้ แนวพุ่มไม้ และแหล่งน้ำขนาดใหญ่ที่ทำหน้าที่ทั้งนิเวศ การจัดการน้ำ และขอบเขตที่ดิน",
+   "ออกแบบเฟอร์นิเจอร์และเสาไฟเฉพาะโครงการที่สื่ออัตลักษณ์โรงพยาบาลและรวมจุดชาร์จจักรยานไฟฟ้า"
+  ],
+  "lessons_th": [
+   "โรงพยาบาลในไทยที่มีอาคารหนาแน่นสามารถใช้ลานภายในเป็น 'สวนสำหรับมอง' จากห้องพักและห้องรอ แม้ผู้ป่วยจะออกไปใช้ไม่ได้ ก็ยังได้ประโยชน์จากมุมมองสู่ธรรมชาติ",
+   "ใช้กำแพงเตี้ยหรือเนินดินจัดมุมมองแทนการปิดม่านทึบ ช่วยรักษาความเป็นส่วนตัวระหว่างห้องที่หันหน้าเข้าหากันโดยไม่สูญเสียสีเขียว",
+   "พื้นที่จอดรถและถนนภายในโรงพยาบาลควรถูกวางเป็นส่วนรองในภูมิทัศน์ พร้อมทางเดินวงรอบให้ผู้ป่วยและบุคลากรเดินออกกำลัง",
+   "บ่อหรือแหล่งน้ำขนาดใหญ่ในโรงพยาบาลชานเมืองไทยใช้ได้ทั้งเป็นแก้มลิง ขอบเขตที่ดิน และฉากธรรมชาติในเวลาเดียวกัน"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.791955,
+       51.582239
+      ],
+      [
+       4.796994,
+       51.580554
+      ],
+      [
+       4.798824,
+       51.579841
+      ],
+      [
+       4.798977,
+       51.579958
+      ],
+      [
+       4.799376,
+       51.579731
+      ],
+      [
+       4.800993,
+       51.580541
+      ],
+      [
+       4.801891,
+       51.580806
+      ],
+      [
+       4.801487,
+       51.581378
+      ],
+      [
+       4.801144,
+       51.581643
+      ],
+      [
+       4.798733,
+       51.582467
+      ],
+      [
+       4.795494,
+       51.584057
+      ],
+      [
+       4.794739,
+       51.583103
+      ],
+      [
+       4.793154,
+       51.583585
+      ],
+      [
+       4.792996,
+       51.583563
+      ],
+      [
+       4.791955,
+       51.582239
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/126621912"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-Jeroen-Musch-patio1-1.jpg",
+    "type": "photo",
+    "caption": "สวนพาทิโอภายในอาคารที่ออกแบบเป็นป่าจำลอง ต้นไม้ลำต้นเรียวขึ้นกลางพืชคลุมดินและทุ่งหญ้า มีทางเดินแผ่นไม้ลัดเลาะ ล้อมด้วยผนังอาคารหอผู้ป่วยหลายชั้น",
+    "credit": "Jeroen Musch",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-Jeroen-Musch-patio5-1.jpg",
+    "type": "photo",
+    "caption": "มุมสูงของสวนพาทิโอยาวแคบ แสดงทางเดินแผ่นหินซิกแซกผ่านแปลงไม้ล้มลุกและกำแพงหินเรียงรูปลิ่มกลางลานระหว่างปีกอาคาร",
+    "credit": "Jeroen Musch",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-Jeroen-Musch-patio3-1.jpg",
+    "type": "photo",
+    "caption": "ทางเดินอิฐริมกระจกห้องตรวจในสวนพาทิโอ ขนานกับแปลงไม้พุ่ม กำแพงหินเรียง และอ่างน้ำทรงกลมที่สะท้อนท้องฟ้า",
+    "credit": "Jeroen Musch",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-Jeroen-Musch-patio4.jpg",
+    "type": "photo",
+    "caption": "สวนพาทิโอมุมกว้างที่ยกระดับดินเป็นเนินปลูกต้นไม้และหญ้า มีแนวทางเดินแผ่นหินตัดผ่าน ด้านหลังเป็นอาคารผนังกระเบื้องสีเหลืองครีม",
+    "credit": "Jeroen Musch",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-Jeroen-Musch-patio2-1.jpg",
+    "type": "photo",
+    "caption": "มุมมองจากภายในอาคารผ่านประตูกระจกสู่สวนพาทิโอ เห็นกำแพงหินเรียง ต้นไม้ และทุ่งไม้ดอก — ตัวอย่างของ 'สวนสำหรับมอง' จากห้องรอ",
+    "credit": "Jeroen Musch",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/08/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-luchtfoto.jpg",
+    "type": "photo",
+    "caption": "ภาพถ่ายทางอากาศแสดงอาคารหอผู้ป่วยสองบล็อกที่มีลานสวนสีเขียวอยู่ตรงกลาง และแหล่งน้ำโค้งกับทางเดินในเปลือกภูมิทัศน์ด้านล่าง",
+    "credit": "BoschSlabbers",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-Jeroen-Musch-schil2-1.jpg",
+    "type": "photo",
+    "caption": "เปลือกภูมิทัศน์รอบโรงพยาบาล: ทางเดินโค้งผ่านทุ่งดอกไม้ป่าที่ยกเป็นเนินเตี้ยหน้าอาคารผนังโค้ง",
+    "credit": "Jeroen Musch",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-Jeroen-Musch-schil3-1.jpg",
+    "type": "photo",
+    "caption": "ทุ่งดอกไม้ป่าหลากสีเลียบผนังอาคารโรงพยาบาล แสดงพรมไม้ล้มลุกที่ปลูกต่อเนื่องเป็นฐานธรรมชาติของทั้งพื้นที่",
+    "credit": "Jeroen Musch",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-Jeroen-Musch-schil8b-1.jpg",
+    "type": "photo",
+    "caption": "ทางเดินคดเคี้ยวกลางสนามหญ้าและทุ่งดอกไม้หน้าอาคาร มีผู้คนเดินเล่นตามแนวคิดให้ผู้ป่วยและบุคลากรออกมา 'เดินรอบ' (ommetje)",
+    "credit": "Jeroen Musch",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-Jeroen-Musch-schil4-1.jpg",
+    "type": "photo",
+    "caption": "มุมกว้างของภูมิทัศน์ลูกคลื่นปลูกหญ้าและไม้ดอกด้านหน้าอาคาร มีแนวต้นไม้และเสาไฟเรียงตามถนนภายใน",
+    "credit": "Jeroen Musch",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-Jeroen-Musch-schil6-1.jpg",
+    "type": "photo",
+    "caption": "แนวต้นไม้ปลูกใหม่กลางทุ่งหญ้าหน้าอาคารจอดรถผนังตะแกรง แสดงการลดทอนบทบาทของรถยนต์ให้เป็นส่วนรองในภูมิทัศน์",
+    "credit": "Jeroen Musch",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-cm3-verlichting-1.jpg",
+    "type": "photo",
+    "caption": "แปลงไม้ดอกสีขาวและเสากั้นทรงกากบาทที่ออกแบบเฉพาะโครงการ ด้านหลังเป็นอาคารเดิมและบันไดภายนอก",
+    "credit": "cm3 / BoschSlabbers",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/Amphia-ZiekenhuisBoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-cm3-verlichting-17-1.jpg",
+    "type": "photo",
+    "caption": "เสากั้นทรงกากบาทที่ได้แรงบันดาลใจจากสัญลักษณ์โรงพยาบาล เรียงหน้าทางออกรถพยาบาล บนพื้นอิฐลวดลายที่ออกแบบโดย BoschSlabbers",
+    "credit": "cm3 / BoschSlabbers",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-omgeving-1.jpg",
+    "type": "photo",
+    "caption": "ถนนเข้าโรงพยาบาลเลียบคลองและทางจักรยาน ขนาบด้วยแนวไม้พุ่มและทุ่งดอกไม้ โดยมีอาคารโรงพยาบาลเป็นฉากหลัง",
+    "credit": "BoschSlabbers",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-ontwerp-1.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณงานภูมิทัศน์ของโรงพยาบาล แสดงอาคาร ลานพาทิโอ ลานทางเข้า ที่จอดรถ แนวต้นไม้ แหล่งน้ำ และทางเดินในเปลือกภูมิทัศน์",
+    "credit": "BoschSlabbers",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-doorsnede-1.jpg",
+    "type": "section",
+    "caption": "รูปตัดผ่านสวนพาทิโอระหว่างปีกอาคาร แสดงการยกระดับดินพิงกำแพงหินเรียงและการปลูกต้นไม้แบบป่าจำลอง",
+    "credit": "BoschSlabbers",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "url": "https://www.boschslabbers.nl/wp-content/uploads/2024/01/BoschSlabbers-landschapsarchitecten-Amphia-ziekenhuis-breda-concept-1.jpg",
+    "type": "diagram",
+    "caption": "แผนภาพแนวคิดพรรณไม้ประจำสวนพาทิโอแต่ละปีก (เช่น ปีกมะเร็งวิทยา ปีกแม่และเด็ก ปีกหัวใจและหลอดเลือด) ซึ่งอ้างอิงป่าต่างชนิดรอบเบรดา",
+    "credit": "BoschSlabbers",
+    "source": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "BoschSlabbers — Amphia Ziekenhuis Breda: Brabants landschap geeft herstel",
+    "url": "https://www.boschslabbers.nl/project/amphia-ziekenhuis-breda/"
+   },
+   {
+    "title": "Instagram — @landscape.first (Amphia Hospital, BoschSlabbers, photo Jeroen Musch)",
+    "url": "https://www.instagram.com/p/De0-F_lEdjn/"
+   },
+   {
+    "title": "OpenStreetMap — Amphia Breda (way 126621912)",
+    "url": "https://www.openstreetmap.org/way/126621912"
+   }
+  ],
+  "found_via": "user-link",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-22",
+  "category": "hospital-gardens"
+ },
+ {
+  "id": "bonteheuwel-freedom-square-cape-town",
+  "name": "Bonteheuwel Town Centre Upgrade — Freedom Square",
+  "designer": "Terra+ Landscape Architects (แบบรายละเอียดและควบคุมงาน) ร่วมกับ Tarna Klitzner Landscape Architects (แนวคิดและการมีส่วนร่วม); งานศิลปะ Lorenzo Nassimbeni Conceptual Architect",
+  "client": "City of Cape Town (Mayoral Urban Regeneration Programme)",
+  "city": "Cape Town (Bonteheuwel)",
+  "country": "South Africa",
+  "lat": -33.9515,
+  "lng": 18.5524,
+  "year": "2023 (แนวคิดโดย TKLA ปี 2020; Terra+ รับช่วงต่อ มี.ค. 2021; แล้วเสร็จ ต.ค. 2023)",
+  "categories": [
+   "urban-squares",
+   "land-art",
+   "historic"
+  ],
+  "tags": [
+   "township regeneration",
+   "apartheid heritage",
+   "provincial heritage site",
+   "community participation",
+   "children's art",
+   "playground",
+   "indigenous trees",
+   "library forecourt",
+   "market space",
+   "Cape Flats"
+  ],
+  "awards": [],
+  "summary_th": "การฟื้นฟูลาน Freedom Square ใจกลางย่าน Bonteheuwel ซึ่งรัฐบาลยุคอพาร์ไทด์สร้างขึ้นเพื่อคนผิวสีที่ถูกบังคับย้ายถิ่น ให้เป็นพื้นที่สาธารณะอเนกประสงค์สำหรับตลาด กิจกรรม สนามเด็กเล่น และการรำลึก พร้อมงานศิลปะบนพื้นที่ออกแบบร่วมกับเด็กในชุมชน และปลูกไม้ท้องถิ่นกว่า 60 ต้น",
+  "description_th": "Bonteheuwel เป็นย่านในที่ราบ Cape Flats ของเคปทาวน์ที่รัฐบาลยุคอพาร์ไทด์สร้างขึ้นเป็นที่อยู่ของคนผิวสีซึ่งถูกบังคับย้ายออกจากบ้านเดิม Freedom Square หน้าห้องสมุดประชาชนถือเป็น 'หัวใจ' ของชุมชน เป็นที่สัญจร พบปะ และเคลื่อนไหวทางการเมืองในอดีต จนได้รับการประกาศเป็นแหล่งมรดกระดับจังหวัด เทศบาลนครเคปทาวน์จึงปรับปรุงลานนี้ภายใต้โครงการฟื้นฟูเมืองของนายกเทศมนตรี (MURP)\n\nเป้าหมายคือเปลี่ยนลานให้เป็นพื้นที่อเนกประสงค์ที่ครอบคลุมทุกกลุ่ม ปลอดภัยและสบายสำหรับการรวมตัว รองรับตลาด งานกิจกรรม การแสดง สนามเด็กเล่น และการรักษาความทรงจำ พร้อมเป็นตัวจุดประกายกิจกรรมของชุมชน เช่น การทำสวน การดูแลความปลอดภัย ทางออกกำลังกาย และการทำความสะอาด แนวคิดและกระบวนการมีส่วนร่วมเริ่มต้นโดย Tarna Klitzner Landscape Architects ในปี 2020 ก่อนที่ Terra+ จะรับช่วงพัฒนาแบบรายละเอียดและควบคุมการก่อสร้างตั้งแต่ มี.ค. 2021\n\nผังใช้ระบบการปูพื้นที่ต่อเนื่องเป็นภาษาเดียวกันทั้งพื้นที่ นำทางผู้คนจากทางเข้าห้องสมุดผ่านลานกลางรูปวงรีไปยังโซนต่าง ๆ ได้แก่ ลานทางเข้าห้องสมุดกับบันไดห้องสมุดเก่าที่มีคุณค่าทางมรดก ลานกลาง สนามเด็กเล่นใต้ร่มไม้ พื้นที่ผู้ค้า ลานอเนกประสงค์ที่ใช้เป็นที่จอดรถและสนามเล่น และทางเชื่อมถนน Honeysuckle นอกจากนี้ยังปรับปรุงทางเข้าออก เส้นทางสัญจร และที่จอดรถ\n\nต้นไม้เดิมและบันไดห้องสมุดเก่าถูกเก็บรักษาไว้ และปลูกไม้ยืนต้นท้องถิ่นเพิ่มกว่า 60 ต้นร่วมกับพืชทนแล้งหลายชนิดเพื่อสร้างร่มเงาและไมโครไคลเมต งานศิลปะเป็นอัตลักษณ์สำคัญ — Lorenzo Nassimbeni จัดเวิร์กช็อปกับเด็กเพื่อออกแบบชิ้นงานที่ฝังในพื้นลานกลางรูปวงรี กระจายออกจากจุดศูนย์กลางไปจนถึงฉากกั้นรักษาความปลอดภัยของห้องสมุด มีภาพจิตรกรรมฝาผนัง 2 ภาพโดยศิลปินท้องถิ่น และหินก้าวในสนามเด็กเล่นที่ทาสีเหลือง น้ำเงิน แดง ตามโทนสีของโครงการ\n\nโครงการแล้วเสร็จในเดือน ต.ค. 2023 และส่งเข้าประกวด LILA 2024 ความท้าทายหลักคือบริบทของพื้นที่ คุณภาพฝีมือช่างที่ต่ำกว่ามาตรฐาน และการดูแลหลังก่อสร้าง ทีมจึงต้องตรวจหน้างานถี่ขึ้นและทำรายการแก้ไขซ้ำจนได้คุณภาพที่ยอมรับได้ ผลลัพธ์คือลานที่ร่มรื่นซึ่งเด็กใช้เล่น ผู้ค้าใช้ตั้งแผง และชุมชนใช้จัดกิจกรรม พร้อมงานศิลปะที่เด็กมีส่วนสร้างเป็นเครื่องยึดโยงความเป็นเจ้าของ",
+  "design_strategies": [
+   "ใช้ลานหน้าห้องสมุดเป็นแกนกลางของย่าน และเชื่อมทุกโซนด้วยลวดลายการปูพื้นต่อเนื่องที่นำทางจากทางเข้าห้องสมุด",
+   "เก็บต้นไม้เดิมและบันไดห้องสมุดเก่าที่มีคุณค่าทางมรดก พร้อมปลูกไม้ท้องถิ่นกว่า 60 ต้นเพื่อร่มเงา",
+   "ออกแบบพื้นที่ยืดหยุ่นรองรับตลาด งานกิจกรรม การแสดง สนามเด็กเล่น และที่จอดรถที่ใช้เป็นสนามเล่นได้",
+   "ให้เด็กในชุมชนร่วมออกแบบงานศิลปะบนพื้นและฉากกั้นห้องสมุดผ่านเวิร์กช็อปกับศิลปิน เพื่อสร้างความเป็นเจ้าของ",
+   "ใช้ชุดสีเหลือง–น้ำเงิน–แดงร่วมกันในงานศิลปะ หินก้าว และเฟอร์นิเจอร์ เพื่อสร้างอัตลักษณ์ที่จดจำได้"
+  ],
+  "lessons_th": [
+   "ลานหน้าห้องสมุด ตลาด หรือศูนย์ชุมชนในชุมชนแออัดของไทยปรับเป็นพื้นที่สาธารณะอเนกประสงค์ได้ด้วยงบไม่มาก หากเก็บต้นไม้ใหญ่เดิมไว้เป็นร่มเงา",
+   "กระบวนการเวิร์กช็อปศิลปะกับเด็กช่วยให้งานภูมิทัศน์มีเรื่องเล่าของชุมชนและลดการทำลายทรัพย์สิน",
+   "พื้นที่จอดรถควรออกแบบให้ใช้เป็นลานเล่นหรือลานตลาดได้นอกเวลาใช้งาน",
+   "ในพื้นที่ที่ฝีมือช่างและการบำรุงรักษาเป็นข้อจำกัด ควรเลือกวัสดุทนทานเรียบง่ายและเพิ่มการตรวจงานระหว่างก่อสร้าง"
+  ],
+  "images": [
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/00-Freedom-Square-1.jpg",
+    "type": "photo",
+    "caption": "ลานกลางรูปวงรีของ Freedom Square ที่มีงานศิลปะสีเหลือง น้ำเงิน แดงฝังในพื้น ล้อมด้วยต้นไม้ใหญ่เดิม ม้านั่งคอนกรีต และผู้คนนั่งใต้ร่มไม้",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS30.jpg",
+    "type": "photo",
+    "caption": "มุมกว้างของลานกลางจากใต้ร่มไม้ เห็นแนวม้านั่งคอนกรีต พื้นปูอิฐ และฉากกั้นศิลปะสีสดของห้องสมุดด้านหลัง",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS303.jpg",
+    "type": "photo",
+    "caption": "ลานกลางหน้าฉากกั้นห้องสมุดลวดลายเรขาคณิตสีสด มีเก้าอี้ทรงกระบอกสีและม้านั่งไม้ให้ผู้คนนั่งพัก",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS304.jpg",
+    "type": "photo",
+    "caption": "สนามเด็กเล่นใต้ร่มไม้ที่ใช้คานไม้ เสาไม้ และหินก้าวทาสี เด็กกำลังปีนเล่นอยู่บนเครื่องเล่น",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS308.jpg",
+    "type": "photo",
+    "caption": "ลานกลางกับม้านั่งคอนกรีตยาวรอบต้นไม้ใหญ่ ผู้คนนั่งพักใต้ร่มเงาระหว่างวัน",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3011.jpg",
+    "type": "photo",
+    "caption": "ฉากกั้นศิลปะของห้องสมุดลายรูปทรงเรขาคณิตสีแดง เหลือง น้ำเงิน ที่ออกแบบโดย Lorenzo Nassimbeni ร่วมกับเด็ก มีเด็กเตะบอลอยู่หน้าฉาก",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3013.jpg",
+    "type": "photo",
+    "caption": "ลานทางเข้าห้องสมุดและบันไดห้องสมุดเก่าที่เก็บรักษาไว้เป็นมรดก กับมุมมองจากลานกลางสู่ทางเข้าห้องสมุด",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3014.jpg",
+    "type": "photo",
+    "caption": "ทางเข้าห้องสมุดเมื่อมองจากลานกลาง พื้นปูมีแถบสีจากงานศิลปะ ต้นไม้ใหญ่ และเครื่องเล่นไม้",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3015.jpg",
+    "type": "photo",
+    "caption": "ลานอเนกประสงค์ที่ใช้เป็นที่จอดรถและสนามเล่น เด็ก ๆ เตะฟุตบอลบนพื้นปูที่มีเส้นวงกลม",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3017.jpg",
+    "type": "photo",
+    "caption": "ทางเชื่อมถนน Honeysuckle พร้อมจิตรกรรมฝาผนังลายเรขาคณิตบนผนังอาคารและต้นไม้ปลูกใหม่ริมทางเดิน",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3019.jpg",
+    "type": "photo",
+    "caption": "สนามเด็กเล่นที่ใช้คานไม้และเก้าอี้ทรงกระบอกสีบนพื้นเศษไม้ใต้ร่มไม้ใหญ่",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3020.jpg",
+    "type": "photo",
+    "caption": "ทางเดินปูอิฐผ่านสนามเด็กเล่นใต้ร่มไม้ มีผู้ปกครองและเด็กใช้พื้นที่",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3021.jpg",
+    "type": "photo",
+    "caption": "มุมสนามเด็กเล่นกับเก้าอี้ทรงกระบอกสีเหลืองและน้ำเงิน ฉากหลังเป็นอาคารห้องสมุดที่มีงานศิลปะ",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3023.jpg",
+    "type": "photo",
+    "caption": "ต้นไม้เดิมที่ให้ร่มเงาแก่ทางเดินและม้านั่งริมอาคาร พร้อมจิตรกรรมฝาผนังสีสด",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3024.jpg",
+    "type": "photo",
+    "caption": "พื้นที่ผู้ค้าหลักใต้แนวต้นไม้ใหญ่ ปูพื้นเป็นแถบและแปลงปลูกคลุมด้วยวัสดุคลุมดิน",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3025.jpg",
+    "type": "photo",
+    "caption": "พื้นที่ผู้ค้าและทางเดินใต้ร่มไม้ เด็ก ๆ เดินผ่านแปลงปลูกที่ขอบด้วยคอนกรีต",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3027.jpg",
+    "type": "photo",
+    "caption": "ม้านั่งคอนกรีตยาวพร้อมพนักไม้ใต้ร่มไม้ ผู้คนนั่งพักหน้าอาคารที่มีงานศิลปะ",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3029.jpg",
+    "type": "photo",
+    "caption": "พื้นที่จอดรถใหม่และทางเดินเท้าเลียบแนวต้นไม้ใหญ่ที่เก็บไว้ตามขอบลาน",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3030.jpg",
+    "type": "photo",
+    "caption": "มุมมองข้ามลานกลางรูปวงรีที่มีงานศิลปะบนพื้นไปยังอาคารห้องสมุดและจิตรกรรมฝาผนัง",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS307.jpg",
+    "type": "photo",
+    "caption": "ภาพถ่ายทางอากาศของ Freedom Square แสดงลานกลางรูปวงรี เส้นแนวปูพื้นที่แผ่ออกจากศูนย์กลาง กลุ่มต้นไม้ใหญ่ และห้องสมุด",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/zz-2023-12-11-Bonteheuwel-entire-LP.jpg",
+    "type": "plan",
+    "caption": "ผังภูมิทัศน์ทั้งโครงการ (Landscape Plan) แสดงลานกลาง ลานทางเข้าห้องสมุด สนามเด็กเล่น พื้นที่ผู้ค้า ที่จอดรถ และทางเชื่อมถนน Honeysuckle",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS3018.jpg",
+    "type": "plan",
+    "caption": "ผังสนามเด็กเล่นแสดงตำแหน่งเครื่องเล่นไม้ หินก้าวทาสี และต้นไม้เดิม",
+    "credit": "Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS309.jpg",
+    "type": "diagram",
+    "caption": "แผนภาพงานศิลปะบนพื้นและฉากกั้นห้องสมุดที่แผ่ออกจากลานกลาง (ออกแบบโดย Lorenzo Nassimbeni)",
+    "credit": "Lorenzo Nassimbeni / Terra+ Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2024/05/Terra_bonteheuwel_LILA-AWARDS302.jpg",
+    "type": "diagram",
+    "caption": "ภาพร่างวิสัยทัศน์ของลานใต้ร่มไม้ที่มีผู้คนใช้พื้นที่ จากขั้นตอนพัฒนาแนวคิด",
+    "credit": "Terra+ / Tarna Klitzner Landscape Architects",
+    "source": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "LILA — Landezine International Landscape Award: Bonteheuwel Town Centre Upgrade (Terra+)",
+    "url": "https://landezine-award.com/bonteheuwel-town-centre-upgrade/"
+   },
+   {
+    "title": "ArchDaily — Present Shapes, Bonteheuwel Freedom Square Landscape Art Intervention / Lorenzo Nassimbeni",
+    "url": "https://www.archdaily.com/1024742/present-shapes-bonteheuwel-freedom-square-landscape-art-intervention-lorenzo-nassimbeni-conceptual-architect"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-22",
+  "category": "urban-squares"
+ },
+ {
+  "id": "newton-enslaved-burial-ground-memorial-barbados",
+  "name": "The Enslaved Burial Ground & Ancestral Memorial at Newton Plantation",
+  "designer": "Adjaye Associates (design architect); FORMwork (architect of record)",
+  "client": "Barbados Tourism Investment Inc., Prime Minister's Office และ National Cultural Foundation (รัฐบาลบาร์เบโดส)",
+  "city": "Newton, Christ Church",
+  "country": "Barbados",
+  "lat": 13.0872,
+  "lng": -59.534,
+  "year": "2026",
+  "categories": [
+   "monuments",
+   "historic",
+   "land-art"
+  ],
+  "tags": [
+   "memorial landscape",
+   "slavery",
+   "African diaspora",
+   "burial ground",
+   "rammed earth",
+   "red laterite",
+   "sugarcane field",
+   "Barbados Heritage District",
+   "commemoration",
+   "sacred landscape"
+  ],
+  "awards": [],
+  "summary_th": "อนุสรณ์สถานกลางแจ้งข้างสุสานทาสแห่งไร่อ้อย Newton ประเทศบาร์เบโดส ซึ่งการสำรวจ LIDAR พบการฝังศพชาวแอฟริกาตะวันตกที่ถูกกดขี่เป็นทาส 570 ศพ ออกแบบโดย Adjaye Associates เป็นเนินดินอัดวงกลมที่โอบเสาไม้ 570 ต้น ทางลาดลอยผ่านไร่อ้อย และโดมดินแดงที่เป็นจุดเริ่มต้นของเส้นทางรำลึก",
+  "description_th": "ไร่อ้อย Newton ในเขต Christ Church ประเทศบาร์เบโดส เป็นที่ตั้งของสุสานทาสที่การสำรวจด้วย LIDAR พบการฝังศพชาวแอฟริกาตะวันตกที่ถูกกดขี่เป็นทาสถึง 570 ศพ อนุสรณ์สถานนี้เป็นส่วนหนึ่งของ Barbados Heritage District ภายใต้โครงการ Reclaiming our Atlantic Destiny (R.O.A.D.) ของรัฐบาล และเปิดอย่างเป็นทางการในพิธีที่นำโดยนายกรัฐมนตรี Mia Amor Mottley โดย ArchDaily ระบุปีแล้วเสร็จ 2026\n\nAdjaye Associates ดึงเทคนิคและปรัชญาของสุสาน ศาลบูชา และพีระมิดแบบแอฟริกันมาเป็นแนวคิด เพื่อเปลี่ยนพื้นที่แห่งโศกนาฏกรรมให้เป็นสถานที่แห่งการรำลึกและการเชื่อมโยง วงจรการเกิดจากดินและการกลับคืนสู่ดินถูกแสดงผ่านสถาปัตยกรรมที่ฝังตัวต่ำในภูมิประเทศ ให้ภูมิทัศน์ เส้นขอบฟ้า และความสัมพันธ์กับทะเลยังคงเป็นศูนย์กลาง งานออกแบบพัฒนาร่วมกับนักประวัติศาสตร์ นักโบราณคดี ที่ปรึกษาด้านวัฒนธรรม และชุมชน โดยวางองค์ประกอบทั้งหมดไม่ให้รบกวนหลุมศพ\n\nลำดับการเข้าถึงเริ่มจากริมถนนที่โดมดินแดงปิดคลุม มีช่องเปิด (oculus) มองฟ้าและภายในใช้จัดแสดงข้อมูลประวัติศาสตร์ของสุสานและการค้าทาส จากนั้นทางลาดที่ค่อย ๆ ไต่ขึ้นและ 'ลอย' เหนือพื้นดินพาผู้มาเยือนผ่านไร่อ้อยไปยังจุดสูงสุดของที่ดินลาดเอียง ที่นั่นเนินวงกลมจากดินอัดของบาร์เบโดสโอบล้อมลานสี่เหลี่ยมของเสาไม้ตั้ง 570 ต้น เท่ากับจำนวนผู้ถูกฝัง ทำให้ผู้คนมองเห็นทะเลแคริบเบียนซึ่งชี้ไปสู่ทวีปแอฟริกาและท้องฟ้า\n\nวัสดุหลักคือดินแร่สีแดง (laterite) ดินอัด หินปะการัง และไม้ ซึ่งอ้างอิงภูมิภาคป่าของแอฟริกาตะวันตก ตามรายงานของ Graphic Online เสาเป็นไม้สักจากกานาที่ปลูกทดแทน ปิดหัวด้วยแผ่นทองเหลืองขัดเงาที่หันรับแสงแดด รวมกันเป็น 'ป่า' เชิงสัญลักษณ์ที่ให้ทุกคนมีความสำคัญเท่ากันโดยไม่มีลำดับชั้น ม้านั่งต่อเนื่องเลียบผนังด้านในของเนินให้ผู้คนนั่งพิจารณา ส่วนช่องว่างกลางกลุ่มเสาใช้ทำพิธีเซ่นไหว้ พิธีการ และกิจกรรมทั่วไป\n\nภาพถ่ายทางอากาศแสดงวงแหวนดินแดงขนาดใหญ่ที่ต่อด้วยทางลาดโค้งไปยังโดมและลานจอดรถ ท่ามกลางไร่อ้อยที่เปิดมุมมองสู่ทะเล ผลงานนี้แสดงให้เห็นว่าภูมิสถาปัตยกรรมเพื่อการรำลึกสามารถใช้การปั้นดิน ลำดับการเดิน และวัสดุพื้นถิ่น เพื่อให้ความทรงจำที่เจ็บปวดถูกเก็บไว้ 'กลางแจ้ง' อย่างมีศักดิ์ศรี ข้อมูลพื้นที่โครงการยังไม่ได้รับการเผยแพร่",
+  "design_strategies": [
+   "วางอนุสรณ์ไว้ข้างสุสานโดยไม่รบกวนหลุมศพ และใช้ข้อมูลโบราณคดี (การสำรวจ LIDAR พบ 570 ศพ) เป็นตัวกำหนดองค์ประกอบหลัก",
+   "จัดลำดับการเข้าถึงเป็นพิธีกรรม: โดมให้ข้อมูล → ทางลาดลอยผ่านไร่อ้อย → เนินวงกลมที่จุดสูงสุดของที่ดิน",
+   "ใช้เสาไม้ 570 ต้นแทนผู้เสียชีวิตแต่ละคนอย่างเท่าเทียม เกิดเป็น 'ป่า' เชิงสัญลักษณ์ที่เดินเข้าไปได้",
+   "ฝังสถาปัตยกรรมต่ำในภูมิประเทศด้วยดินอัด ดินแดง และหินปะการัง ให้ทะเล เส้นขอบฟ้า และท้องฟ้าเป็นส่วนหนึ่งของอนุสรณ์",
+   "เว้นช่องว่างกลางสำหรับพิธีกรรมและกิจกรรมของชุมชน ควบคู่ม้านั่งต่อเนื่องสำหรับการรำลึกส่วนตัว"
+  ],
+  "lessons_th": [
+   "อนุสรณ์สถานหรือพื้นที่รำลึกประวัติศาสตร์บาดแผลในไทยสามารถใช้ 'การปั้นดิน' และเส้นทางเดินเป็นเครื่องมือหลัก แทนการสร้างอนุสาวรีย์ตั้งสูง",
+   "การใช้ตัวเลขจริงจากข้อมูลประวัติศาสตร์หรือโบราณคดีมาเป็นองค์ประกอบเชิงพื้นที่ช่วยให้ผู้มาเยือนรับรู้ขนาดของเหตุการณ์ได้ทันที",
+   "ภูมิทัศน์เกษตรเดิม (ไร่อ้อย) ถูกใช้เป็นฉากเล่าเรื่อง ซึ่งนำไปใช้กับพื้นที่มรดกในไทยที่ผูกกับนาข้าวหรือไร่อ้อยได้",
+   "การทำงานร่วมกับนักโบราณคดีและชุมชนตั้งแต่ต้นช่วยหลีกเลี่ยงการรบกวนแหล่งโบราณคดีและสร้างความชอบธรรมให้พื้นที่"
+  ],
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0cc/98bf/8f01/883a/25a3/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_4.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงของอนุสรณ์: วงแหวนดินแดงขนาดใหญ่ ทางลาดโค้ง และโดมดินแดงกลางไร่อ้อย โดยมีทะเลแคริบเบียนและท้องฟ้ามีเมฆฝนเป็นฉากหลัง",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0d1/098c/a839/cf95/08e5/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_14.jpg",
+    "type": "photo",
+    "caption": "ภายในเนินวงกลม: ลานพื้นสีแดงโค้งล้อมกลุ่มเสาไม้ตั้ง 570 ต้นที่เรียงเป็นสี่เหลี่ยม โดยมีโดมอยู่ไกลออกไป",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0da/098c/a801/8ad3/4a62/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_5.jpg",
+    "type": "photo",
+    "caption": "โดมดินแดงที่มีช่องเปิดวงกลมและทางลาดโค้งข้างไร่อ้อย มองเห็นทะเลและเมืองด้านหลัง",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0dc/098c/a801/8ad3/4a63/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_15.jpg",
+    "type": "photo",
+    "caption": "ทางเดินโค้งผ่านแปลงอ้อยสู่โดมดินแดงและกลุ่มเสาไม้บนเนินวงกลม",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0da/98bf/8f01/883a/25a7/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_18.jpg",
+    "type": "photo",
+    "caption": "ช่องทางเดินโค้งในผนังดินแดงที่เปิดมุมมองไปสู่กลุ่มเสาไม้ด้านใน",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0d3/098c/a801/8ad3/4a5d/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_2.jpg",
+    "type": "photo",
+    "caption": "ภาพถ่ายทางอากาศแสดงวงแหวนอนุสรณ์ ทางลาด โดม และลานจอดรถ ท่ามกลางไร่อ้อยและชุมชนรอบ ๆ",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0cd/098c/a801/8ad3/4a4f/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_7.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมบนแสดงวงแหวนเนินดินที่โอบลานเสา ทางลาดเชื่อมไปยังโดมและที่จอดรถ และพื้นที่สีเขียวโดยรอบ",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0d6/098c/a839/cf95/08e7/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_13.jpg",
+    "type": "photo",
+    "caption": "สันเนินดินแดงด้านบนที่เปิดมุมมองไปยังทะเลแคริบเบียน มีต้นไม้ใหญ่เดิมอยู่ริมขอบ",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0cc/098c/a801/8ad3/4a4e/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_8.jpg",
+    "type": "photo",
+    "caption": "เสาไม้ตั้งเรียงใกล้ผนังด้านในของเนินที่มีม้านั่งต่อเนื่องและช่องเปิดทางเดิน",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0e0/098c/a801/8ad3/4a66/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_17.jpg",
+    "type": "photo",
+    "caption": "เงาของเสาไม้ทอดลงบนลานสีแดงโค้งภายในวงแหวนในแสงแดดจัด",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0e1/098c/a801/8ad3/4a67/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_16.jpg",
+    "type": "photo",
+    "caption": "ผิวผนังโดมคอนกรีตสีแดงที่เห็นชั้นการหล่อเป็นริ้วตามแนวนอน",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0ce/098c/a801/8ad3/4a50/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_12.jpg",
+    "type": "photo",
+    "caption": "โดมดินแดงที่มีช่องเปิดวงกลมโผล่พ้นยอดอ้อยที่ปลูกเป็นส่วนหนึ่งของภูมิทัศน์",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0df/098c/a801/8ad3/4a65/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_19.jpg",
+    "type": "photo",
+    "caption": "ภายในโดมมองขึ้นสู่ช่องเปิด oculus ที่เปิดรับแสงและท้องฟ้า",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0c8/098c/a801/8ad3/4a4d/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_9.jpg",
+    "type": "photo",
+    "caption": "มุมมองจากกลางกลุ่มเสาขึ้นสู่ท้องฟ้า ปลายเสาที่เรียวเล็กดูเหมือนเรือนยอดป่า",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0e6/098c/a801/8ad3/4a68/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_20.jpg",
+    "type": "photo",
+    "caption": "แนวเสาไม้ปลายทองเหลืองเรียงเป็นทางเดินภายในลานเสา",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0de/098c/a801/8ad3/4a64/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_6.jpg",
+    "type": "photo",
+    "caption": "ระยะใกล้ของเสาไม้สีเข้มที่ติดแผ่นทองเหลืองวงกลมสะท้อนแสงอาทิตย์",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0c8/098c/a801/8ad3/4a4c/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_1.jpg",
+    "type": "photo",
+    "caption": "โดมและกลุ่มเสาในยามพลบค่ำเหนือไร่อ้อย",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0d1/098c/a801/8ad3/4a51/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_3.jpg",
+    "type": "photo",
+    "caption": "โดมเปิดไฟภายในยามค่ำ เห็นช่องทางเข้าวงกลมและผนังดินแดง",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0d2/098c/a839/cf95/08e6/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_10.jpg",
+    "type": "photo",
+    "caption": "แสงและเงาระหว่างเสาไม้กับผนังดินแดงภายในวงแหวนยามเย็น",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b0d7/098c/a801/8ad3/4a61/large_jpg/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates_11.jpg",
+    "type": "photo",
+    "caption": "แสงแดดลอดผ่านช่องเปิดตกกระทบผนังด้านในโดมที่มืด",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b1c2/98bf/8f01/883a/25b7/large_jpg/20261125-site-plan-29.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณแสดงวงแหวนอนุสรณ์ ทางลาด โดม ที่จอดรถ และพื้นที่สีเขียวโดยรอบ",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b1c2/98bf/8f01/883a/25b6/large_jpg/20261125-plan-26.jpg",
+    "type": "plan",
+    "caption": "ผังพื้นของวงแหวนดินอัดกับลานเสาสี่เหลี่ยมด้านใน ทางลาด และโดม",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/b1be/98bf/8f01/883a/25b5/large_jpg/20261125-short-section-28.jpg",
+    "type": "section",
+    "caption": "รูปตัดผ่านโดมแสดงห้องจัดแสดงภายใน ช่องเปิดด้านบน และความสัมพันธ์กับทางลาด",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6b0d/bc71/98bf/8f01/883a/2616/large_jpg/enslaved-burial-ground-and-ancestral-memorial-at-newton-plantation-memorial-exp-axon-21.jpg",
+    "type": "diagram",
+    "caption": "ภาพ axonometric แยกชั้นองค์ประกอบ: ทางลาด เนินวงกลม ลานเสา และโดม",
+    "credit": "Adjaye Associates",
+    "source": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "ArchDaily — Enslaved Burial Ground & Ancestral Memorial / Adjaye Associates",
+    "url": "https://www.archdaily.com/1189464/enslaved-burial-ground-and-ancestral-memorial-adjaye-associates"
+   },
+   {
+    "title": "Adjaye Associates — The Enslaved Burial Ground & Ancestral Memorial at Newton Plantation",
+    "url": "https://www.adjaye.com/work/newton-enslaved-burial-ground-memorial/"
+   },
+   {
+    "title": "Graphic Online — David Adjaye's Enslaved Burial Ground Memorial opens in Barbados",
+    "url": "https://www.graphic.com.gh/business/business-news/david-adjayes-enslaved-burial-ground-memorial-opens-in-barbados.html"
+   },
+   {
+    "title": "OpenStreetMap — Newton Slave Burial Ground (way 1075628038)",
+    "url": "https://www.openstreetmap.org/way/1075628038"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-22",
+  "category": "monuments"
+ },
+ {
+  "id": "yanweizhou-park-jinhua",
+  "name": "Yanweizhou Park",
+  "name_local": "燕尾洲公园",
+  "designer": "Turenscape (Kongjian Yu)",
+  "client": "Jinhua Municipal Government",
+  "city": "Jinhua, Zhejiang",
+  "country": "China",
+  "lat": 29.0967,
+  "lng": 119.6584,
+  "year": "2014 (เริ่มออกแบบ ส.ค. 2010; เปิด พ.ค. 2014)",
+  "area": "260,000 sq. m. (162.5 ไร่) — พื้นที่ชุ่มน้ำริมแม่น้ำที่เหลืออยู่ 26 เฮกตาร์ตามที่ Turenscape ระบุ",
+  "area_sqm": 260000,
+  "categories": [
+   "flood-suds",
+   "public-parks",
+   "greenways",
+   "derelict-land"
+  ],
+  "tags": [
+   "sponge city",
+   "floodable park",
+   "terraced embankment",
+   "riparian wetland",
+   "pedestrian bridge",
+   "sand quarry",
+   "climate resilience",
+   "native grasses",
+   "permeable paving",
+   "bio-swales"
+  ],
+  "awards": [
+   "WAF — Landscape of the Year 2015",
+   "China Architecture Design Award 2018 — First Prize, Landscape Architecture"
+  ],
+  "summary_th": "สวนสาธารณะริมน้ำบนพื้นที่ชุ่มน้ำ 26 เฮกตาร์ที่จุดบรรจบแม่น้ำ 3 สายใจกลางเมืองจินหัว ซึ่ง Turenscape เลือก 'เป็นมิตรกับน้ำท่วม' แทนการสร้างกำแพงกันน้ำคอนกรีต ด้วยคันดินขั้นบันไดปลูกพืชทนน้ำท่วม และสะพานคนเดินสีแดงเหลือง 'มังกรม้านั่ง' ยาว 700 ม. ที่สูงพ้นระดับน้ำท่วมรอบ 200 ปี เปิดในปี 2014 และมีผู้ใช้เฉลี่ยราว 40,000 คนต่อวัน",
+  "description_th": "เมืองจินหัว มณฑลเจ้อเจียง มีประชากรกว่าหนึ่งล้านคน ใจกลางเมืองยังเหลือพื้นที่ชุ่มน้ำริมแม่น้ำผืนสุดท้ายราว 26 เฮกตาร์ ที่แม่น้ำอู่อี้และแม่น้ำอี้อูบรรจบกันเป็นแม่น้ำจินหัว เรียกว่า Yanweizhou หรือ 'หางนกนางแอ่น' แม่น้ำทั้งสามกว้างกว่า 100 ม. แบ่งชุมชนออกจากกัน พื้นที่ชุ่มน้ำราว 20 เฮกตาร์ถูกแบ่งเป็นผืนเล็กหรือเสียหายจากการขุดทราย และปลายหางถูกถมสร้างโรงอุปรากรรูปทรงอิสระ ขณะที่เมืองมีแผนสร้างกำแพงคอนกรีตกันน้ำท่วมรอบ 20 และ 50 ปี\n\nTurenscape เสนอกลยุทธ์ที่ตรงข้ามและโน้มน้าวให้เมืองหยุดสร้างกำแพงกันน้ำบางส่วนและรื้อบางส่วนออก โดยเปลี่ยนเป็นคันดินริมแม่น้ำแบบขั้นบันไดที่ปลูกพืชพื้นถิ่นทนน้ำท่วม ใช้การขุด-ถมดินให้สมดุล และยอมให้สวนจมน้ำได้ในช่วงน้ำหลากสั้น ๆ ทางเดินและศาลาที่จมน้ำได้ถูกผสานไว้กับขั้นบันไดและปิดชั่วคราวเมื่อน้ำท่วม ตะกอนที่มากับน้ำช่วยเพิ่มความอุดมสมบูรณ์ ทำให้ไม่ต้องรดน้ำหรือใส่ปุ๋ยตลอดทั้งปี ขณะที่ขั้นบันไดยังช่วยกรองน้ำฝนจากพื้นผิวด้านบน\n\nการวางผังเริ่มจากการใช้หลุมขุดทรายเดิมโดยแทรกแซงให้น้อยที่สุด เก็บภูมิประเทศย่อยและพืชพรรณทุติยภูมิ (ต้นป็อปลาร์และ Pterocarya stenoptera) ที่เป็นแหล่งอาศัยของนกยาง แล้วเติมพืชชุ่มน้ำพื้นถิ่นที่เป็นอาหารของนก สะพานคนเดิน 'Bayong' ยาวรวม 700 ม. คดเคี้ยวข้ามแม่น้ำสองสายเชื่อมสวนริมฝั่งเหนือและใต้เข้ากับเกาะ ได้แรงบันดาลใจจากประเพณี 'มังกรม้านั่ง' ช่วงตรุษจีนที่ชาวบ้านผูกม้านั่งไม้ต่อกันเป็นขบวน ตัวสะพานกว้าง 5 ม. ทางลาดกว้าง 4 ม. อยู่สูงพ้นระดับน้ำท่วมรอบ 200 ปี ส่วนทางลาดลงสวนจมน้ำได้ในน้ำท่วมรอบ 20 ปีขึ้นไป\n\nรอบโรงอุปรากร ผู้ออกแบบใช้ภาษาของเส้นโค้งทั้งหมด — ขั้นบันไดปลูกพืชโค้ง ทางเดินคดเคี้ยว แถบปูพื้นขาวดำเป็นวงซ้อน และแปลงปลูกกับร่องซึมน้ำ (bio-swale) ทรงกลมที่ปลูกไม้ยืนต้นพื้นถิ่นและไผ่หนาแน่น ล้อมด้วยม้านั่งยาวไฟเบอร์กลาส คล้ายวงกระเพื่อมของหยดฝนบนแม่น้ำ ลานกว้างรองรับผู้ชมอุปรากรจำนวนมาก ขณะที่ซอกโค้งสร้างมุมส่วนตัวสำหรับคนเดียวหรือกลุ่มเล็ก พื้นที่ด้านในซึมน้ำได้ทั้งหมดด้วยกรวดที่นำกลับมาใช้จากพื้นที่ คอนกรีตพรุนสำหรับทางรถและที่จอด และบ่อน้ำภายในที่กรองน้ำแม่น้ำผ่านชั้นกรวดจนลงเล่นน้ำได้ สะพานโครงเหล็ก ราวไฟเบอร์กลาส และพื้นไม้ไผ่ทาสีแดง-เหลืองโดดเด่นทั้งกลางวันและกลางคืน\n\nหลังเปิดในเดือน พ.ค. 2014 มีผู้ใช้สวนและสะพานเฉลี่ยราว 40,000 คนต่อวัน สื่อท้องถิ่นพาดหัวว่า 'ทั้งเมืองคลั่งสะพานเดียว' โครงการได้รับรางวัล WAF Landscape of the Year 2015 และรางวัลที่หนึ่ง China Architecture Design Award 2018 สาขาภูมิสถาปัตยกรรม งานวิจัยใน Acta Ecologica Sinica (2019) จำลองด้วยแบบจำลอง SWAT 129 สถานการณ์ พบว่าการแทนคันคอนกรีตด้วยคันนิเวศแบบ Yanweizhou ลดอัตราการไหลสูงสุดรายปีได้สูงสุด 63% และงานวิจัยใน Sustainability (2025) พบว่าสวนนี้ให้ประโยชน์ทางสังคมสูงกว่าสวนแบบดั้งเดิมที่นำมาเปรียบเทียบ",
+  "design_strategies": [
+   "ยอม 'เป็นมิตรกับน้ำท่วม' — รื้อและงดสร้างกำแพงคอนกรีต แทนด้วยคันดินขั้นบันไดปลูกพืชพื้นถิ่นทนน้ำท่วมที่จมน้ำได้ชั่วคราว",
+   "ใช้หลุมขุดทรายและพืชพรรณเดิมโดยแทรกแซงน้อยที่สุด เพื่อรักษาแหล่งอาศัยของนกและความหลากหลายทางชีวภาพ",
+   "สร้างสะพานคนเดินยาว 700 ม. สูงพ้นน้ำท่วมรอบ 200 ปี เชื่อมชุมชนสองฝั่งกับเกาะ พร้อมทางลาดหลายจุดที่ยอมให้น้ำท่วมได้",
+   "ทำพื้นที่ด้านในให้ซึมน้ำได้ทั้งหมดด้วยกรวดจากพื้นที่ คอนกรีตพรุน ร่องซึมน้ำทรงกลม และบ่อกรองน้ำธรรมชาติ",
+   "ใช้ภาษาเส้นโค้งและวงกลมผสานอาคารโรงอุปรากรเข้ากับภูมิทัศน์ และสร้างทั้งลานรองรับฝูงชนและมุมส่วนตัว"
+  ],
+  "lessons_th": [
+   "เมืองริมแม่น้ำในไทย เช่น ริมเจ้าพระยา ปิง หรือมูล สามารถใช้คันดินขั้นบันไดปลูกพืชทนน้ำท่วมแทนเขื่อนคอนกรีตในพื้นที่สวนสาธารณะ ให้สวนทำหน้าที่เป็นพื้นที่รับน้ำหลาก",
+   "ออกแบบทางเดินและเฟอร์นิเจอร์ให้ทนการจมน้ำและเปิดใช้ใหม่ได้เร็วหลังน้ำลด พร้อมแยกโครงข่ายสัญจรหลัก (สะพาน) ให้อยู่เหนือระดับน้ำท่วม",
+   "พื้นที่ขุดทรายหรือบ่อดินร้างรอบเมืองไทยเป็นต้นทุนภูมิประเทศที่ดีสำหรับสวนชุ่มน้ำ หากเก็บร่องรอยเดิมไว้แทนการปรับระดับใหม่ทั้งหมด",
+   "สะพานคนเดินที่มีอัตลักษณ์จากประเพณีท้องถิ่นช่วยให้โครงสร้างพื้นฐานกลายเป็นแลนด์มาร์กและดึงดูดผู้ใช้จำนวนมาก"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       119.651779,
+       29.09839
+      ],
+      [
+       119.651796,
+       29.098167
+      ],
+      [
+       119.652049,
+       29.098016
+      ],
+      [
+       119.657437,
+       29.095203
+      ],
+      [
+       119.661843,
+       29.092675
+      ],
+      [
+       119.66266,
+       29.093882
+      ],
+      [
+       119.662623,
+       29.094049
+      ],
+      [
+       119.661887,
+       29.094787
+      ],
+      [
+       119.661609,
+       29.095446
+      ],
+      [
+       119.661631,
+       29.096018
+      ],
+      [
+       119.661831,
+       29.096614
+      ],
+      [
+       119.662251,
+       29.097151
+      ],
+      [
+       119.661351,
+       29.098795
+      ],
+      [
+       119.659736,
+       29.097895
+      ],
+      [
+       119.658473,
+       29.097697
+      ],
+      [
+       119.657363,
+       29.097741
+      ],
+      [
+       119.652311,
+       29.098759
+      ],
+      [
+       119.65196,
+       29.098656
+      ],
+      [
+       119.651779,
+       29.09839
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/676694010"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://www.turenscape.com/upload/project/coverpic/6bf7750aab4b92eb10dcf41b1dcf8fc6.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงของ Yanweizhou Park ที่จุดบรรจบแม่น้ำ เห็นสะพานคนเดินสีแดงเหลืองคดเคี้ยวเหนือพื้นที่ชุ่มน้ำและแนวเมืองจินหัวด้านหลัง",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201801/ab0173df6c039e36b80b53c527e0d9d1.jpg",
+    "type": "photo",
+    "caption": "ภาพถ่ายทางอากาศแสดงเกาะ Yanweizhou ระหว่างแม่น้ำสองสาย สะพาน Bayong ที่ทอดข้ามแม่น้ำและเมืองที่ล้อมรอบ",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201708/8b5b18f8e1719526b03d122573556a3e.jpg",
+    "type": "photo",
+    "caption": "มุมสูงของลานรอบโรงอุปรากรที่มีแปลงปลูกและร่องซึมน้ำทรงกลม ต่อเนื่องกับสะพานและพื้นที่ชุ่มน้ำ",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201708/3f5b40a1be35feb6e4958f6d87551f44.jpg",
+    "type": "photo",
+    "caption": "ผู้คนจำนวนมากเดินบนสะพานพื้นไม้ไผ่ ราวสีแดงเหลืองโค้งพลิ้วเหนือแม่น้ำ",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/2033/721f8f608f0b94d200531c4bd8c06311.jpg",
+    "type": "photo",
+    "caption": "สะพานคนเดินโค้งเป็นเกลียวเหนือพื้นที่ชุ่มน้ำที่มีต้นไม้ใบเปลี่ยนสีในฤดูใบไม้ร่วง",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201708/8d3d8a5a103b7c8abc1c9debb1dfc3e0.jpg",
+    "type": "photo",
+    "caption": "สะพานยกสูงโค้งตัดกับทางเดินริมน้ำระดับต่ำในยามเย็น สะท้อนบนผิวน้ำ",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201708/88a0e6f3614a9eaf108c22c5866ed8d0.jpg",
+    "type": "photo",
+    "caption": "ทางลาดของสะพานที่ทอดลงสู่เกาะพืชพรรณกลางบ่อน้ำ ผู้คนเดินชมพื้นที่ชุ่มน้ำ",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201801/677d702f5ff576c9852510cf7499f661.jpg",
+    "type": "photo",
+    "caption": "สะพานคนเดินสีแดงลอยเหนือแนวต้นไม้และบ่อน้ำในพื้นที่ชุ่มน้ำที่เก็บรักษาไว้",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201801/26227303a488bc071dd3865af9e43ca6.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมบนของคันดินขั้นบันไดริมแม่น้ำที่ปลูกหญ้าพื้นถิ่น สลับกับทางเดินโค้งที่จมน้ำได้",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201708/0a2b9dfb6424a8651dbba0c38b10c500.jpg",
+    "type": "photo",
+    "caption": "ทางเดินบนคันดินขั้นบันไดผ่านดงหญ้าสูงพื้นถิ่นที่ทนน้ำท่วม",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201708/20eebf77c0a38593f6d522891ffee438.jpg",
+    "type": "photo",
+    "caption": "ขั้นบันไดปลูกหญ้าสีแดงส้มและทางเดินหินเลียบแนวโค้งของคันดินริมน้ำ",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201801/0418109fb3de976f58c04ab50ea19a2e.jpg",
+    "type": "photo",
+    "caption": "ศาลาชมวิวโครงเหล็กยื่นเหนือดงหญ้าดอกขาวบนคันดินขั้นบันได",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/2031/2dbc673bf8e58f8cbd06286cf85ac56c.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมบนของแปลงปลูกทรงกลมกลางลาน ล้อมด้วยแถบปูพื้นขาวดำเป็นวงซ้อน คล้ายวงกระเพื่อมของหยดฝน",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/2033/98a76aac21c1c1bf43a1558eebfe0538.jpg",
+    "type": "photo",
+    "caption": "ม้านั่งยาวสีส้มทรงโค้งรอบแปลงปลูกทรงกลมในลาน มีครอบครัวใช้พื้นที่",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201708/f0622508821a5af3c35c714920556d20.jpg",
+    "type": "photo",
+    "caption": "แปลงปลูกไม้ยืนต้นและดอกไม้ล้อมด้วยม้านั่งสีส้ม ผู้คนนั่งพักริมทางกรวดซึมน้ำ",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201801/54f7b234d52c7213f5786189a9a9876a.jpg",
+    "type": "photo",
+    "caption": "ลานกว้างหน้าโรงอุปรากรที่ปูพื้นเป็นแถบโค้ง เด็กฝึกเล่นโรลเลอร์สเก็ต",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201801/0223c93c078b426dca2e2c88d029d3af.jpg",
+    "type": "photo",
+    "caption": "ทางเดินกรวดและม้านั่งโค้งสีส้มใต้ร่มไม้ในพื้นที่ด้านในของสวน",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201708/9d213346e0f517d92e63bbef802e57ef.jpg",
+    "type": "photo",
+    "caption": "ม้านั่งยาวสีส้มเลียบทางเดินใต้แนวต้นไม้ มีผู้ใช้ยืดเส้นออกกำลังกาย",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201801/ecf75f397a360245066ebf85eb48c3ae.jpg",
+    "type": "photo",
+    "caption": "ทางเดินกรวดใต้แนวต้นไม้ผลัดใบที่เปลี่ยนเป็นสีส้มในฤดูใบไม้ร่วง",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201801/70be906b4cd72c8ee54decab1355b39a.jpg",
+    "type": "photo",
+    "caption": "สะพานสีแดงในวันหิมะตก มองเห็นโดมโรงอุปรากรในหมอก",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201708/5407228f4c4b555ec2e94698112b2e95.jpg",
+    "type": "plan",
+    "caption": "ผังแม่บท Yanweizhou Park แสดงสะพานเชื่อมสองฝั่ง โรงอุปรากร ลาน แปลงปลูกทรงกลม และพื้นที่ชุ่มน้ำปลายเกาะ",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201708/a99a255b97576a06a6480c1c525afff1.jpg",
+    "type": "diagram",
+    "caption": "แผนที่ระดับความสูงของภูมิประเทศหลังออกแบบ แสดงคันดินขั้นบันไดที่ไล่ระดับจากริมน้ำขึ้นสู่ลานด้านใน",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201708/54749cd50822c6a5f3c68fdec8de34a8.jpg",
+    "type": "diagram",
+    "caption": "เปรียบเทียบสภาพพื้นที่เดิม (2011) กับหลังก่อสร้าง (2014) แสดงการเปลี่ยนแนวตลิ่งคอนกรีตเป็นคันดินขั้นบันได",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "url": "https://www.turenscape.com/upload/project/201708/448b25e85eb64d0fd7856fd95d5ea061.jpg",
+    "type": "diagram",
+    "caption": "ภาพเปรียบเทียบทางเดินริมน้ำในฤดูแล้งและฤดูน้ำหลากที่ทางเดินจมใต้น้ำชั่วคราว",
+    "credit": "Turenscape",
+    "source": "https://www.turenscape.com/en/project/detail/4629.html"
+   }
+  ],
+  "research": [
+   {
+    "title": "Yanweizhou ecological embankment strategy and its effects on flood control in the Jinhua River Basin",
+    "authors": "Li Yuqi (郦宇琦), Wang Chunlian (王春连)",
+    "year": 2019,
+    "journal": "Acta Ecologica Sinica",
+    "url": "https://doi.org/10.5846/stxb201812052667",
+    "note_th": "ใช้แบบจำลอง SWAT 129 สถานการณ์จำลองผลของคันนิเวศแบบ Yanweizhou ต่อการควบคุมน้ำท่วมในลุ่มน้ำจินหัว พบว่าลดอัตราการไหลสูงสุดรายปีได้สูงสุด 63% และดีกว่าคันคอนกรีต"
+   },
+   {
+    "title": "Evaluation of the Social Performance of Urban Stormwater Parks: A Case Study in Jinhua, Zhejiang",
+    "authors": "Yaohui Su, Lingxiao Shu",
+    "year": 2025,
+    "journal": "Sustainability",
+    "url": "https://doi.org/10.3390/su17010259",
+    "note_th": "ประเมินประโยชน์ทางสังคมของ Yanweizhou Park เทียบกับสวนแบบดั้งเดิม Wuzhou Park ผ่านแบบสำรวจผู้ใช้และแบบจำลองทางคณิตศาสตร์ พบว่าสวนที่ออกแบบโดยยึดนิเวศเป็นหลักให้ประโยชน์ทางสังคมดีกว่า"
+   },
+   {
+    "title": "Design Strategies for Resilient Landscapes in Urban Wetland Park - A Case Study of Jinhua Yanweizhou Park",
+    "authors": "Jinbei Zhou",
+    "year": 2024,
+    "journal": "Art and Design",
+    "url": "https://doi.org/10.31058/j.ad.2024.74021",
+    "note_th": "วิเคราะห์กลยุทธ์ภูมิทัศน์ที่ยืดหยุ่น (resilience) ของ Yanweizhou Park ในมิติระบบนิเวศ โครงสร้างพื้นที่ และวัฒนธรรม"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Turenscape — Jinhua Yanweizhou Park",
+    "url": "https://www.turenscape.com/en/project/detail/4629.html"
+   },
+   {
+    "title": "OpenStreetMap — 燕尾洲公园 (way 676694010)",
+    "url": "https://www.openstreetmap.org/way/676694010"
+   },
+   {
+    "title": "Crossref/OpenAlex — Acta Ecologica Sinica 2019 (doi:10.5846/stxb201812052667)",
+    "url": "https://doi.org/10.5846/stxb201812052667"
+   },
+   {
+    "title": "OpenAlex — Sustainability 2025 (doi:10.3390/su17010259)",
+    "url": "https://doi.org/10.3390/su17010259"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-22",
+  "category": "flood-suds"
+ },
+ {
+  "id": "ecoparque-cienaga-de-mallorquin-barranquilla",
+  "name": "Ecoparque Ciénaga de Mallorquín",
+  "designer": "DEB + El Equipo Mazzanti (creative directors Francisco Ricardo Marino, Giancarlo Mazzanti)",
+  "client": "Alcaldía de Barranquilla (ร่วมกับ Edubar)",
+  "city": "Barranquilla",
+  "country": "Colombia",
+  "lat": 11.035,
+  "lng": -74.8445,
+  "year": "2025 (ระยะที่ 2 'Sendero Estuario' เปิด 24 พ.ค. 2025; ระยะที่ 1 กำหนดเปิดปลาย ก.ย. 2023)",
+  "categories": [
+   "recreation",
+   "forestry",
+   "greenways"
+  ],
+  "tags": [
+   "mangrove",
+   "coastal lagoon",
+   "boardwalk",
+   "ecotourism",
+   "wetland restoration",
+   "birdwatching",
+   "timber structure",
+   "Magdalena River",
+   "climate adaptation",
+   "community livelihoods"
+  ],
+  "awards": [],
+  "summary_th": "อุทยานนิเวศริมลากูนชายฝั่ง Ciénaga de Mallorquín ทางเหนือของเมืองบาร์รันกียา ที่สร้างทางเดินไม้ยกพื้นยาวหลายกิโลเมตรลัดเลาะในป่าชายเลนและลอยเหนือผืนน้ำ พร้อมท่าเรือ จุดชมวิว ศาลา และพื้นที่ร้านค้าของชุมชน เพื่อเปลี่ยนพื้นที่ชุ่มน้ำที่ถูกละเลยให้เป็นพื้นที่พักผ่อนและการเรียนรู้ระบบนิเวศ",
+  "description_th": "Ciénaga de Mallorquín เป็นลากูนชายฝั่งทางตอนเหนือสุดของบาร์รันกียา บนฝั่งซ้ายของปากแม่น้ำมักดาเลนา แม่น้ำสายใหญ่ที่สุดของโคลอมเบีย ล้อมด้วยแนวป่าชายเลนที่เป็นกำแพงธรรมชาติปกป้องเมืองจากผลกระทบของการเปลี่ยนแปลงสภาพภูมิอากาศ แต่พื้นที่ถูกละเลยและได้รับผลกระทบจากมลพิษมาหลายทศวรรษ ชาวเมืองส่วนใหญ่ไม่รู้จักลากูนแห่งนี้ เทศบาลจึงริเริ่มโครงการอุทยานนิเวศเพื่อให้ผู้คนเข้ามารู้จักและรู้สึกเป็นเจ้าของ ก่อนจะฟื้นฟูต่อเนื่อง\n\nผู้ออกแบบ DEB และ El Equipo Mazzanti นิยามโครงการว่าเป็น 'สวนที่ปกป้อง เชื่อมต่อ และเปิดเผย' ให้ลากูนกลายเป็นพรมแดนที่มีชีวิตระหว่างเมืองกับธรรมชาติ โครงสร้างทั้งหมดเป็นไม้บนเสาเข็ม ยกลอยเหนือผืนน้ำและป่าชายเลน เพื่อให้คนเข้าถึงได้โดยรบกวนระบบนิเวศให้น้อยที่สุด\n\nตามรายงานข่าว ระยะแรกประกอบด้วยหน่วยงาน 2 ส่วนรวมทางเดินราว 6 กม. ราวครึ่งหนึ่งอยู่เหนือน้ำและอีกครึ่งอยู่ในแนวป่าชายเลน พร้อมการปลูกกล้าไม้ชายเลน หาดปวยร์โตโมโช รถไฟท่องเที่ยวบนแนวเขื่อนริมแม่น้ำ และกิจกรรมการศึกษาสิ่งแวดล้อม ภาพถ่ายแสดงองค์ประกอบหลัก ได้แก่ ท่าเรือรูปทรงสามเหลี่ยมที่มีบ่อกลาง ท่าจอดเรือแบบซี่หวี จุดชมวิวทรงกลม หอชมวิว และศาลาไม้ที่ปลายทางเดิน ระยะที่ 2 'Sendero Estuario' เปิดเมื่อ 24 พ.ค. 2025 เพิ่มทางเดินไม้อีกราว 2.5 กม. และลานจอดรถ\n\nพื้นที่รองรับการดูนก จักรยาน กีฬาทางน้ำแบบไม่ใช้เครื่องยนต์ กิจกรรมวัฒนธรรม ร้านอาหาร สระน้ำธรรมชาติ และท่าเรือ มีร้านค้าและร้านอาหาร 35 แห่งที่ชุมชนโดยรอบเป็นผู้ดำเนินการ ลากูนเป็นแหล่งอาศัยของนก 81 ชนิด สัตว์ไม่มีกระดูกสันหลังทางทะเล 15 ชนิด ปลา 9 ชนิด สัตว์เลื้อยคลาน 7 ชนิด และป่าชายเลน 4 ชนิด ปัจจุบันมีป่าชายเลนราว 350 เฮกตาร์ที่ได้รับการอนุรักษ์ตามคำกล่าวของนายกเทศมนตรี\n\nมูลค่าโครงการทั้งหมดราว 230,000 ล้านเปโซโคลอมเบียตามข้อมูลกระทรวงสิ่งแวดล้อม (ระยะแรกราว 118,000 ล้านเปโซจากงบเทศบาล และระยะที่ 2 ราว 115,000 ล้านเปโซจากงบประมาณแผ่นดิน) อย่างไรก็ตาม สื่อรายงานด้วยว่าชาวประมงบางส่วนกังวลว่าโครงการจะเปลี่ยนพื้นที่ที่เคยเป็นแหล่งทำมาหากิน ข้อมูลขนาดพื้นที่ออกแบบอย่างเป็นทางการยังไม่ได้รับการเผยแพร่ที่สอดคล้องกัน",
+  "design_strategies": [
+   "ยกทางเดินและอาคารทั้งหมดบนเสาเข็มไม้ ลอยเหนือน้ำและป่าชายเลนเพื่อลดการรบกวนระบบนิเวศ",
+   "ออกแบบเส้นทางเดินสองแบบ — ลอยกลางลากูนและลัดเลาะในป่าชายเลน — ให้ผู้มาเยือนสัมผัสทั้งผืนน้ำและป่า",
+   "กระจายจุดหมายตามเส้นทาง (ท่าเรือ จุดชมวิววงกลม หอชมวิว ศาลา) เพื่อสร้างลำดับประสบการณ์และกิจกรรมที่หลากหลาย",
+   "ผูกโครงการเข้ากับการปลูกป่าชายเลนและการศึกษาสิ่งแวดล้อม เพื่อใช้การท่องเที่ยวเป็นเครื่องมือสร้างการยอมรับและฟื้นฟู",
+   "ให้ชุมชนท้องถิ่นดำเนินการร้านค้าและร้านอาหารในโครงการเพื่อกระจายรายได้"
+  ],
+  "lessons_th": [
+   "ป่าชายเลนและพื้นที่ชุ่มน้ำชายฝั่งของไทย เช่น บางขุนเทียน หรือปากแม่น้ำ สามารถเปิดให้คนเข้าถึงด้วยทางเดินยกระดับที่ลดการรบกวน เพื่อให้ชาวเมืองรู้จักและหวงแหนพื้นที่",
+   "การท่องเที่ยวเชิงนิเวศควรออกแบบควบคู่กับการปลูกฟื้นฟูและโครงการการศึกษา ไม่ใช่เพียงสร้างทางเดิน",
+   "ควรวางกลไกให้ชาวประมงและชุมชนเดิมได้ประโยชน์ เช่น ร้านค้าหรือบริการนำเที่ยว เพื่อลดความขัดแย้งเรื่องการใช้พื้นที่",
+   "การแบ่งเปิดเป็นระยะช่วยให้ประเมินผลและปรับปรุงก่อนขยายโครงการใหญ่"
+  ],
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/0754/d88c/7038/5b3d/f8b5/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_24.jpg",
+    "type": "photo",
+    "caption": "ศาลาไม้ปลายทางเดินยกระดับเหนือลากูนในยามพระอาทิตย์ตก กรอบโครงไม้เปิดมุมมองสู่ผืนน้ำและแนวป่าชายเลน",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/04a9/d88c/7026/274b/1586/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_21.jpg",
+    "type": "photo",
+    "caption": "ท่าเรือไม้รูปทรงสามเหลี่ยมพร้อมอาคารหลังคาขาวและท่าจอดเรือลอยกลางลากูน โดยมีแนวป่าชายเลนและเมืองบาร์รันกียาเป็นฉากหลัง",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/04a9/9852/5e12/fb6d/6a7c/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_15.jpg",
+    "type": "photo",
+    "caption": "ท่าเรือรูปสามเหลี่ยมที่มีบ่อน้ำกลางและอาคารบริการ ทอดยาวสู่ผืนน้ำ",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/04aa/d88c/7038/5b3d/f879/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_14.jpg",
+    "type": "photo",
+    "caption": "ทางเดินไม้ยกระดับยาวตรงข้ามลากูนไปยังท่าเรือกลางน้ำ",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/04aa/9852/5e12/fb6d/6a7d/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_17.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมบนของท่าเรือ เห็นช่องเปิดสี่เหลี่ยม ท่าจอดเรือแบบซี่หวี และวงทางเดินรูปหยดน้ำ",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/04ab/d88c/7038/5b3d/f87a/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_20.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมบนของจุดชมวิวทรงกลมกลางป่าชายเลนที่เชื่อมด้วยทางเดินไม้",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/04a8/d88c/7038/5b3d/f877/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_12.jpg",
+    "type": "photo",
+    "caption": "ทางเดินไม้ซิกแซกเลียบขอบป่าชายเลนเหนือน้ำ มองจากมุมสูง",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/04a9/9852/5e30/2f0c/e930/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_11.jpg",
+    "type": "photo",
+    "caption": "ทางเดินไม้ยกระดับที่มีช่องเปิดยาวขนานกับแนวป่าชายเลน",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/04a8/d650/7618/d4b5/4ee7/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_10.jpg",
+    "type": "photo",
+    "caption": "ทางเดินโค้งวงแหวนที่มีช่องเปิดโอบรอบกลุ่มต้นโกงกาง",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/04a9/d650/7601/81fc/2f20/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_18.jpg",
+    "type": "photo",
+    "caption": "จุดชมวิวทรงกลมปลายทางเดินเหนือผืนน้ำ มองจากมุมบน",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/04a9/d88c/7038/5b3d/f878/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_13.jpg",
+    "type": "photo",
+    "caption": "ทางเดินยกระดับยาวทอดไปยังท่าเรือไกลออกไปกลางลากูน",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/048c/d88c/7038/5b3d/f874/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_8.jpg",
+    "type": "photo",
+    "caption": "แนวสะพานไม้ยาวเลียบป่าชายเลน และหอชมวิวไม้ที่โผล่เหนือเรือนยอด",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/048c/9852/5e12/fb6d/6a7a/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_1.jpg",
+    "type": "photo",
+    "caption": "ลานไม้และหลังคาทรงจั่วเอียงที่ทางเข้า ขนาบด้วยต้นไม้ชายเลน",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/048d/d88c/7038/5b3d/f875/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_7.jpg",
+    "type": "photo",
+    "caption": "หอชมวิวโครงไม้หลายชั้นท่ามกลางป่าชายเลน",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/048c/9852/5e12/fb6d/6a79/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_5.jpg",
+    "type": "photo",
+    "caption": "ทางเดินไม้กว้างใต้ร่มต้นไม้ริมลากูน",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/048d/9852/5e12/fb6d/6a7b/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_4.jpg",
+    "type": "photo",
+    "caption": "ทางเดินไม้ยกระดับกว้างแยกเป็นสองแนวเหนือน้ำ หันหน้าเข้าหาป่าชายเลน",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/04ae/9852/5e12/fb6d/6a7e/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_23.jpg",
+    "type": "photo",
+    "caption": "สะพานไม้ยาวบนเสาเข็มเลียบแนวป่าชายเลน โดยมีอาคารสูงของเมืองอยู่ไกลออกไป",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/0754/d88c/7038/5b3d/f8b6/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_25.jpg",
+    "type": "photo",
+    "caption": "ศาลาไม้ทรงเพอร์โกลาที่ปลายทางเดินกลางน้ำ",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/048c/d650/7601/81fc/2f1e/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_6.jpg",
+    "type": "photo",
+    "caption": "ภายในศาลาไม้ผนังโค้งที่เปิดมุมมองสู่ต้นไม้ชายเลน",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68f0/0754/d650/7601/81fc/2f29/large_jpg/ecoparque-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti_26.jpg",
+    "type": "photo",
+    "caption": "ทางเดินไม้ตรงยาวไปยังท่ากลางลากูน",
+    "credit": "Mónica Barreneche",
+    "source": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "ArchDaily — Ecopark Ciénaga de Mallorquín / DEB + El Equipo Mazzanti",
+    "url": "https://www.archdaily.com/1035092/ecopark-cienaga-de-mallorquin-deb-plus-el-equipo-mazzanti"
+   },
+   {
+    "title": "Voz de América — Ecoparque Ciénaga de Mallorquín, un proyecto ecoturístico en el Caribe colombiano",
+    "url": "https://www.vozdeamerica.com/a/ecoparque-cienaga-de-mallorquin-un-proyecto-ecoturistico-caribe-colombiano/7199319.html"
+   },
+   {
+    "title": "Publimetro — Ecoparque Mallorquín: desde esta fecha los turistas podrán visitar (17 ago 2023)",
+    "url": "https://www.publimetro.co/barranquilla/2023/08/17/ecoparque-mallorquin-desde-esta-fecha-los-turistas-podran-visitar-el-nuevo-atractivo-turistico-en-barranquilla/"
+   },
+   {
+    "title": "El Heraldo — Ecoparque Mallorquín cuenta con 2.5 kilómetros de nuevos senderos (24 may 2025)",
+    "url": "https://www.elheraldo.co/atlantico/2025/05/24/sendero-estuario-3220-metros-para-contemplar-la-riqueza-natural-de-mallorquin/"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-22",
+  "category": "recreation"
+ },
+ {
+  "id": "ford-foundation-atrium-garden-new-york",
+  "name": "Ford Foundation Atrium Garden (Ford Foundation Center for Social Justice)",
+  "designer": "Dan Kiley / Office of Dan Kiley (สวนเดิม 1967, ร่วมกับ Joe Karr) — สถาปัตยกรรม Kevin Roche John Dinkeloo and Associates; ปรับปรุง 2015–2018/19: Raymond Jungles, Inc. (ภูมิสถาปัตยกรรม) ร่วมกับ SiteWorks, สถาปนิก Gensler, ดินปลูก James Urban",
+  "client": "Ford Foundation",
+  "city": "New York (Manhattan)",
+  "country": "United States",
+  "lat": 40.7497,
+  "lng": -73.9711,
+  "year": 1967,
+  "area": "929 sq. m. (0.58 ไร่) — ห้องโถงสวนขนาดราว 100×100 ฟุต ตาม Wikipedia; Raymond Jungles ระบุ 5,290 ตร.ฟุต (~491 ตร.ม.) ส่วน TCLF ระบุราว 1,350 ตร.ม.",
+  "area_sqm": 929,
+  "categories": [
+   "interior-planting",
+   "historic",
+   "industrial-commercial"
+  ],
+  "tags": [
+   "atrium garden",
+   "indoor garden",
+   "modernist landscape",
+   "Dan Kiley",
+   "landmark restoration",
+   "subtropical planting",
+   "privately owned public space",
+   "accessibility",
+   "grow lights",
+   "tree acclimation"
+  ],
+  "awards": [
+   "Albert S. Bard Civic Award (1968)",
+   "AIA Twenty-five Year Award (1995)",
+   "New York City Landmark — อาคารและห้องโถง (1997)",
+   "AIA COTE Top Ten Award (2020) — งานปรับปรุงโดย Gensler",
+   "Docomomo US Civic/Institutional Design Award of Excellence — งานปรับปรุงโดย Gensler"
+  ],
+  "wikipedia": "Ford_Foundation_Center_for_Social_Justice",
+  "summary_th": "สวนในห้องโถงกระจกสูง 12 ชั้น (160 ฟุต) ของสำนักงานใหญ่ Ford Foundation ในแมนฮัตตัน ออกแบบโดย Dan Kiley ในปี 1967 นับเป็นสวนในห้องโถงขนาดใหญ่แห่งแรกของสหรัฐฯ และเปิดให้สาธารณะเข้าฟรี ต่อมา Raymond Jungles ฟื้นฟูสวนร่วมกับการปรับปรุงอาคารโดย Gensler (2015–2019) ด้วยพืชกึ่งเขตร้อน ไฟเลี้ยงพืช และทางเดินที่เข้าถึงได้ทุกคน",
+  "description_th": "อาคาร Ford Foundation ที่ 320 E 43rd St ใกล้สำนักงานใหญ่สหประชาชาติและย่าน Tudor City ออกแบบโดย Kevin Roche และ John Dinkeloo และเปิดใช้เมื่อ 8 ธันวาคม 1967 แทนที่จะสร้างพื้นที่สำนักงานเต็มสิทธิ์ตามกฎหมายผังเมือง Roche เลือกเว้นมุมตะวันออกเฉียงใต้ของแปลงไว้เป็นห้องโถงกระจกสูง 160 ฟุต พื้นราว 100×100 ฟุต ล้อมด้วยสำนักงานรูปตัว L ทางเหนือและตะวันตก เพื่อให้พนักงาน 'มองเห็นเพื่อนร่วมงานข้ามสวน' และให้ความเขียวต่อเนื่องกับสวน Tudor City ทางตะวันออก Wikipedia และ Ford Foundation ระบุว่าสวนในห้องโถงนี้เป็นแห่งแรกในลักษณะนี้ของสหรัฐฯ และเป็นห้องโถงแรกในอาคารสำนักงานของแมนฮัตตันที่เปิดให้สาธารณะเข้าฟรีในเวลากลางวัน\n\nDan Kiley ซึ่งทำงานร่วมกับ Roche–Dinkeloo มาหลายโครงการ (ร่วมกับ Joe Karr แห่ง Office of Dan Kiley) ออกแบบสวนเป็น 'ป่าเขตอบอุ่นแบบนิวอิงแลนด์' ที่มีลักษณะอินทรีย์กว่างานโมเดิร์นทั่วไปของเขา โจทย์หลักคือความต่างระดับ 13 ฟุตระหว่างทางเข้าถนน 42 กับถนน 43 Kiley แก้ด้วยบันไดหลักสามช่วงที่ชานพักเชื่อมกับลานปลูกขั้นบันไดสามระดับ ไล่ลงสู่จุดศูนย์กลางคือสระน้ำนิ่งสี่เหลี่ยมจัตุรัสขอบคอนกรีตกว้างที่ระดับต่ำสุด และขยายสวนขึ้นแนวตั้งด้วยกระบะปลูกตามระเบียงชั้น 3, 4, 5 และ 11 ที่หันเข้าห้องโถง\n\nตาม TCLF สวนเดิมมีต้นไม้ราว 40 ต้น ไม้พุ่ม 1,000 ต้น และไม้เลื้อย/ไม้คลุมดินกว่า 22,000 ต้น โดยมีแมกโนเลียสูง 25–30 ฟุตที่ย้ายมาจากริชมอนด์ รัฐเวอร์จิเนีย เป็นโครงหลัก ร่วมกับจาคารันดา (ทำแนวต้นไม้ข้างบันไดถนน 42) สาลี่ไม่ผลัดใบ ยูคาลิปตัส และสนญี่ปุ่น Cryptomeria ชั้นล่างเป็นคามีเลีย อะซาเลีย เฟิร์น และหญ้า ดินปลูกราว 650 ลูกบาศก์หลา วางบนแผ่นไฟเบอร์กลาสและชั้นกรวด น้ำฝนจากหลังคาถูกเก็บในถังใต้ดินและน้ำควบแน่นเก็บในบ่อพักเพื่อใช้รดน้ำ หลังคากระจกแบบฟันเลื่อยราว 9,000 ตร.ฟุต และไฟส่องจากชั้น 11 ช่วยเสริมแสง อย่างไรก็ตาม ความชื้นที่แปรผันราว 10–50% แสงน้อย ทางลาดชันถึง 2:1 และแมลงศัตรูพืช ทำให้พืชเดิมจำนวนมากไม่รอด และถูกแทนที่ด้วยพืชที่ผิดไปจากเจตนาเดิมจนสวน 'แน่นทึบ ไร้แนวมอง' เมื่อเริ่มปรับปรุงในปี 2015\n\nการปรับปรุงอาคารมูลค่าราว 205 ล้านดอลลาร์โดย Gensler (2015–2018) ได้ Raymond Jungles มาฟื้นฟูสวน ทีมศึกษาผังเดิมของ Kiley อย่างละเอียด เลือกพืชกึ่งเขตร้อนที่ทนสภาพห้องโถงแต่ให้รูปทรงคล้ายเดิม เช่น ไทร Ficus 'Amstel King' ลำต้นบิดยืนแทนแมกโนเลีย ร่วมกับ Powderpuff และ Shady Lady black olive ยืนยันจะปลูกลงดินโดยตรงตามแนวทาง Kiley ติดตั้งไฟเลี้ยงพืชใหม่ ซื้อต้นไม้ล่วงหน้า ตัดราก ล้างรากแล้วปรับสภาพในกล่องใต้ร่มเงาราว 8 เดือนด้วยวิธี Missouri Gravel โดยวางความลาดของกรวดให้ตรงกับตำแหน่งปลูกจริง เนื่องจากประตูทางเข้ามีขนาดเพียง 9.5×11 ฟุต ต้นไม้ใหญ่จึงถูกยกด้วยปั้นจั่นเข้าห้องโถงโดยไม่ทำลายพื้นอิฐเดิม และใช้ใยเสริมดิน (geofiber) ยึดลาดชันถึง 1:1 ชั้นล่างยังคงเป็นเฟิร์น ไม้พุ่มดอก และไม้คลุมดินตามแบบเดิม\n\nผลลัพธ์: สวนเปิดอีกครั้งพร้อมอาคารที่เปลี่ยนชื่อเป็น Ford Foundation Center for Social Justice (ธันวาคม 2018; Raymond Jungles ระบุงานสวนแล้วเสร็จปี 2019) เรือนยอดโปร่งเหนือไม้คลุมดินต่ำคืนแนวมองจากถนน 42 ถึงถนน 43 ตามที่ Kiley ตั้งใจ AIANY ระบุว่าทางเดินอิฐใหม่เพิ่มการเข้าถึงด้วยรถเข็นราว 50% มีลิฟต์แก้วที่มุมตะวันออกเฉียงใต้ และสวนสัมผัส-กลิ่นสำหรับผู้พิการทางสายตาพร้อมป้ายอักษรเบรลล์ อาคารและห้องโถงได้ขึ้นทะเบียนเป็นโบราณสถานของนิวยอร์กตั้งแต่ปี 1997 ในฐานะอาคารที่อายุน้อยที่สุดในขณะนั้น และงานปรับปรุงได้รางวัล AIA COTE Top Ten ปี 2020 สวนนี้ยังเป็นต้นแบบให้ห้องโถงปลูกต้นไม้กลายเป็นองค์ประกอบสามัญของอาคารสำนักงานและโรงแรมในช่วงปลายศตวรรษที่ 20",
+  "design_strategies": [
+   "สละพื้นที่ที่สร้างได้ตามกฎหมายให้เป็นห้องโถงสวนสาธารณะในอาคาร ทำให้สวนเป็นหัวใจทั้งของสำนักงานและของเมือง",
+   "ใช้ลานขั้นบันไดสามระดับและบันไดหลักแก้ความต่างระดับ 13 ฟุตระหว่างสองถนน แล้วนำสายตาลงสู่สระน้ำนิ่งที่จุดต่ำสุด",
+   "ขยายสวนขึ้นแนวตั้งด้วยกระบะปลูกตามระเบียงสำนักงานหลายชั้น ให้ผู้ทำงานทุกชั้นมองเห็นและสัมผัสสวน",
+   "ฟื้นฟูโดยยึด 'เจตนา' ของผู้ออกแบบเดิม (เรือนยอดโปร่ง ไม้คลุมดินต่ำ แนวมองทะลุ) แต่เปลี่ยนชนิดพืชเป็นกึ่งเขตร้อนที่ทนสภาพในอาคารได้จริง",
+   "เตรียมต้นไม้ล่วงหน้าด้วยการปรับสภาพแสงน้อยและลาดชันในกล่องราว 8 เดือน ร่วมกับไฟเลี้ยงพืช ใยเสริมดิน และการยกด้วยปั้นจั่นที่ไม่ทำลายพื้นอิฐเดิม",
+   "ปรับปรุงทางเดินให้รถเข็นเข้าถึงได้มากขึ้น เพิ่มลิฟต์ และสวนสัมผัส-กลิ่นพร้อมป้ายเบรลล์ โดยไม่ลบลักษณะทางประวัติศาสตร์"
+  ],
+  "lessons_th": [
+   "อาคารสำนักงานหรือศูนย์ราชการในไทยสามารถเปิดห้องโถงสวนให้สาธารณะใช้ได้ฟรี เป็นพื้นที่สีเขียวในเมืองที่ร่มและพ้นฝนตลอดปี",
+   "สวนในอาคารต้องเลือกพืชตามแสง ความชื้น และอุณหภูมิภายในที่เกิดขึ้นจริง และวางระบบไฟเลี้ยงพืช น้ำ และการบำรุงรักษาระยะยาวตั้งแต่ต้น",
+   "การปรับสภาพต้นไม้ให้ชินกับแสงน้อยก่อนปลูก ช่วยลดการตายของต้นไม้ใหญ่ในห้องโถงหรือใต้หลังคาโปร่งแสงของห้างและสนามบินในไทย",
+   "งานปรับปรุงสวนประวัติศาสตร์ควรศึกษาแบบเดิมและรักษาเจตนาเชิงพื้นที่ แม้ต้องเปลี่ยนชนิดพืชให้เข้ากับสภาพแวดล้อม"
+  ],
+  "images": [
+   {
+    "url": "https://raymondjungles.com/wp-content/uploads/2019/08/FordFoundation_%C2%A9BarrettDoherty_IMG_4896-Edit-Edit_20190506-1440x960.jpg",
+    "type": "photo",
+    "caption": "สวนในห้องโถงหลังปรับปรุงปี 2019: ต้นไทร Ficus 'Amstel King' ลำต้นบิดเกลียวยืนเหนือสระน้ำนิ่งสี่เหลี่ยมจัตุรัสที่จุดต่ำสุด ล้อมด้วยไม้พุ่มคลุมดินและบันไดหินแกรนิตขึ้นสู่ระดับถนน 43",
+    "credit": "Barrett Doherty / Raymond Jungles, Inc.",
+    "source": "https://raymondjungles.com/project/ford-foundation/",
+    "year": 2019
+   },
+   {
+    "url": "https://raymondjungles.com/wp-content/uploads/2019/08/FordFoundation_%C2%A9BarrettDoherty_IMG_5355-Edit-Edit-Edit_20190506-1440x960.jpg",
+    "type": "photo",
+    "caption": "สระน้ำนิ่งขอบคอนกรีตกว้างใจกลางสวน มองผ่านลำต้นไทรเห็นทางเดินอิฐและผนังกระจกของอาคาร",
+    "credit": "Barrett Doherty / Raymond Jungles, Inc.",
+    "source": "https://raymondjungles.com/project/ford-foundation/",
+    "year": 2019
+   },
+   {
+    "url": "https://raymondjungles.com/wp-content/uploads/2019/08/FordFoundation_%C2%A9BarrettDoherty_IMG_5382-Edit_20190506-1440x960.jpg",
+    "type": "photo",
+    "caption": "ทางเดินอิฐคดเคี้ยวระหว่างลานลาดชันที่ปลูกไม้คลุมดินและเฟิร์นใต้ร่มไม้ โปร่งพอให้มองทะลุถึงถนน 42",
+    "credit": "Barrett Doherty / Raymond Jungles, Inc.",
+    "source": "https://raymondjungles.com/project/ford-foundation/",
+    "year": 2019
+   },
+   {
+    "url": "https://raymondjungles.com/wp-content/uploads/2019/08/FordFoundation_%C2%A9BarrettDoherty_IMG_5616-Edit_20190506-1440x960.jpg",
+    "type": "photo",
+    "caption": "มุมมองจากระดับบนลงสู่สวน เห็นลานขั้นบันไดหลายระดับที่ปรับความต่างระดับ 13 ฟุต และเรือนยอดไม้โปร่งตามแนวคิดเดิมของ Kiley",
+    "credit": "Barrett Doherty / Raymond Jungles, Inc.",
+    "source": "https://raymondjungles.com/project/ford-foundation/",
+    "year": 2019
+   },
+   {
+    "url": "https://raymondjungles.com/wp-content/uploads/2019/08/FordFoundation_%C2%A9BarrettDoherty_IMG_5710-Edit_20190506-1440x960.jpg",
+    "type": "photo",
+    "caption": "มุมมองจากชั้นบนลงตรงสู่ห้องโถง เห็นเรือนยอดไม้หนาแน่น บันไดหลักฝั่งตะวันตก และกระบะปลูกตามระเบียงชั้นสำนักงาน",
+    "credit": "Barrett Doherty / Raymond Jungles, Inc.",
+    "source": "https://raymondjungles.com/project/ford-foundation/",
+    "year": 2019
+   },
+   {
+    "url": "https://raymondjungles.com/wp-content/uploads/2019/08/FordFoundation_%C2%A9BarrettDoherty_IMG_5933-Edit_20190506-1440x960.jpg",
+    "type": "photo",
+    "caption": "มองลงจากระเบียงสำนักงาน เห็นทางเดินอิฐซิกแซกตัดผ่านแปลงปลูกลาดชันและผู้คนเดินในสวน",
+    "credit": "Barrett Doherty / Raymond Jungles, Inc.",
+    "source": "https://raymondjungles.com/project/ford-foundation/",
+    "year": 2019
+   },
+   {
+    "url": "https://raymondjungles.com/wp-content/uploads/2019/08/FordFoundation_%C2%A9BarrettDoherty_IMG_6110-Edit_20190506-1440x960.jpg",
+    "type": "photo",
+    "caption": "ลานอิฐระดับล่างกับเนินปลูกไม้พุ่มและไม้คลุมดิน ฉากหลังเป็นผนังสำนักงานกระจกโครงเหล็ก Cor-Ten ที่หันหน้าเข้าสวน",
+    "credit": "Barrett Doherty / Raymond Jungles, Inc.",
+    "source": "https://raymondjungles.com/project/ford-foundation/",
+    "year": 2019
+   },
+   {
+    "url": "https://raymondjungles.com/wp-content/uploads/2019/08/FordFoundation_%C2%A9BarrettDoherty_IMG_6151-Edit_20190506-1440x960.jpg",
+    "type": "photo",
+    "caption": "บันไดหินแกรนิตกว้างพร้อมราวทองเหลืองที่เชื่อมทางเข้าถนน 42 กับถนน 43 สองข้างเป็นแปลงไม้คลุมดินใต้ต้นไม้",
+    "credit": "Barrett Doherty / Raymond Jungles, Inc.",
+    "source": "https://raymondjungles.com/project/ford-foundation/",
+    "year": 2019
+   },
+   {
+    "url": "https://raymondjungles.com/wp-content/uploads/2019/08/FordFoundation_%C2%A9BarrettDoherty_IMG_6209-Edit_20190506-1440x960.jpg",
+    "type": "photo",
+    "caption": "บริเวณทางเข้าฝั่งถนน 42 ภายในห้องโถง ต้นไม้สูงโปร่งหน้าผนังกระจกสูงหลายชั้น มองเห็นอาคารสูงรอบข้าง",
+    "credit": "Barrett Doherty / Raymond Jungles, Inc.",
+    "source": "https://raymondjungles.com/project/ford-foundation/",
+    "year": 2019
+   },
+   {
+    "url": "https://raymondjungles.com/wp-content/uploads/2019/08/HIPNY_FordFoundation_GarrettRowland_190505_27-1440x960.jpg",
+    "type": "photo",
+    "caption": "ทางเดินและบันไดย่อยไต่ระดับผ่านแปลงปลูกแน่นขนัด โดยมีชั้นสำนักงานกระจกหันเข้าสวนเป็นฉากหลัง",
+    "credit": "Garrett Rowland / Raymond Jungles, Inc.",
+    "source": "https://raymondjungles.com/project/ford-foundation/",
+    "year": 2019
+   },
+   {
+    "url": "https://raymondjungles.com/wp-content/uploads/2019/08/HIPNY_FordFoundation_GarrettRowland_190505_49-1440x2160.jpg",
+    "type": "photo",
+    "caption": "ภาพแนวตั้งแสดงสัดส่วนห้องโถงสูง 160 ฟุต: สวนที่พื้นล่างกับชั้นสำนักงานโครงเหล็กและเสาแกรนิตที่ล้อมสองด้าน",
+    "credit": "Garrett Rowland / Raymond Jungles, Inc.",
+    "source": "https://raymondjungles.com/project/ford-foundation/",
+    "year": 2019
+   },
+   {
+    "url": "https://raymondjungles.com/wp-content/uploads/2019/08/HIPNY_FordFoundation_GarrettRowland_190505_87-1440x2160.jpg",
+    "type": "photo",
+    "caption": "อาคารยามค่ำจากถนน 42 เห็นห้องโถงกระจกที่ส่องสว่าง โดยมีตึก Chrysler เป็นฉากหลัง",
+    "credit": "Garrett Rowland / Raymond Jungles, Inc.",
+    "source": "https://raymondjungles.com/project/ford-foundation/",
+    "year": 2019
+   },
+   {
+    "url": "https://www.tclf.org/sites/default/files/styles/full_width/public/thumbnails/image/NY_NewYorkCity_FordFoundationBuilding_courtesySimonLuethiFordFoundation_2018_001_sig_007.jpg",
+    "type": "photo",
+    "caption": "สวนในห้องโถงหลังการปรับปรุงปี 2018 มองข้ามสระน้ำนิ่งไปยังลานต้นไม้และบันได แสงธรรมชาติลอดหลังคากระจก",
+    "credit": "Simon Luethi, courtesy Ford Foundation (via TCLF)",
+    "source": "https://tclf.org/landscapes/ford-foundation-atrium",
+    "year": 2018
+   },
+   {
+    "url": "https://www.tclf.org/sites/default/files/styles/full_width/public/thumbnails/image/NY_NewYorkCity_FordFoundationBuilding_courtesySiteWorks_2018_003_Sig_02_0.jpg",
+    "type": "photo",
+    "caption": "บันไดหลักกลางสวนขึ้นสู่ล็อบบี้ฝั่งถนน 43 ขนาบด้วยต้นไม้และไม้คลุมดินที่ปลูกใหม่",
+    "credit": "SiteWorks (via TCLF)",
+    "source": "https://tclf.org/landscapes/ford-foundation-atrium",
+    "year": 2018
+   },
+   {
+    "url": "https://www.tclf.org/sites/default/files/styles/full_width/public/thumbnails/image/NY_NewYork_FordFoundation_byCharlesABirnbaum_2019_003-edit_sig.jpg",
+    "type": "photo",
+    "caption": "มุมมองจากด้านบนลงสู่ห้องโถง เห็นเรือนยอดไม้เป็นกลุ่มก้อน ทางเดิน และสระน้ำ",
+    "credit": "Charles A. Birnbaum / TCLF",
+    "source": "https://tclf.org/landscapes/ford-foundation-atrium",
+    "year": 2019
+   },
+   {
+    "url": "https://www.tclf.org/sites/default/files/styles/full_width/public/thumbnails/image/NY_NewYork_FordFoundation_byCharlesABirnbaum_2019_019_sig_005.jpg",
+    "type": "photo",
+    "caption": "ทางเดินอิฐโค้งลัดเลาะผ่านต้นไทรลำต้นบิดและแปลงเฟิร์น ไปยังขอบสระน้ำ",
+    "credit": "Charles A. Birnbaum / TCLF",
+    "source": "https://tclf.org/landscapes/ford-foundation-atrium",
+    "year": 2019
+   },
+   {
+    "url": "https://www.tclf.org/sites/default/files/styles/full_width/public/thumbnails/image/NY_NewYork_FordFoundation_byCharlesABirnbaum_2019_023_sig_006.jpg",
+    "type": "photo",
+    "caption": "สระน้ำนิ่งสี่เหลี่ยมสะท้อนเงาต้นไม้ ล้อมด้วยไม้พุ่มใบใหญ่และลำต้นไทร",
+    "credit": "Charles A. Birnbaum / TCLF",
+    "source": "https://tclf.org/landscapes/ford-foundation-atrium",
+    "year": 2019
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5248/db37/e8e4/4ecb/1700/02d5/large_jpg/ford_gar.jpg",
+    "type": "photo",
+    "caption": "สวนในห้องโถงยุคแรกตามแบบของ Dan Kiley: สระน้ำสี่เหลี่ยม ต้นไม้เรือนยอดโปร่ง และบันไดที่ไต่ขึ้นตามลาน (ภาพเก่า)",
+    "credit": "via ArchDaily (AD Classics)",
+    "source": "https://www.archdaily.com/436653/ad-classics-the-ford-foundation-kevin-roche-john-dinkeloo-and-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5248/de9e/e8e4/4eff/0200/02ea/large_jpg/Richard_Anderson_2.jpg",
+    "type": "photo",
+    "caption": "มุมมองในห้องโถงก่อนการปรับปรุง เห็นต้นไม้และไม้พุ่มใต้โครงเหล็ก Cor-Ten และระเบียงสำนักงาน",
+    "credit": "Richard Anderson (via ArchDaily)",
+    "source": "https://www.archdaily.com/436653/ad-classics-the-ford-foundation-kevin-roche-john-dinkeloo-and-associates"
+   },
+   {
+    "url": "https://static2.gensler.com/uploads/image/28462/filename/3_Ford%20Foundation_1561148866.jpg",
+    "type": "photo",
+    "caption": "มองขึ้นจากสวนสู่หลังคากระจกโครงถักแบบฟันเลื่อย ชั้นสำนักงานหันเข้าห้องโถง และเรือนยอดไม้ที่พื้นล่าง",
+    "credit": "Gensler",
+    "source": "https://www.gensler.com/projects/ford-foundation-center-for-social-justice"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5248/dd7a/e8e4/4e67/bf00/02b8/large_jpg/Garden-Plan.jpg",
+    "type": "plan",
+    "caption": "ผังพื้นระดับสวน (Garden Plan): ห้องโถงสวนกินพื้นที่มุมตะวันออกเฉียงใต้ของแปลง สำนักงานรูปตัว L ทางเหนือและตะวันตก พร้อมแปลงปลูกขั้นบันไดและสระน้ำกลาง",
+    "credit": "Kevin Roche John Dinkeloo and Associates (via ArchDaily)",
+    "source": "https://www.archdaily.com/436653/ad-classics-the-ford-foundation-kevin-roche-john-dinkeloo-and-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5248/df23/e8e4/4ecb/1700/02dc/large_jpg/Ford-Sec.jpg",
+    "type": "section",
+    "caption": "รูปตัดอาคาร แสดงห้องโถงสูง 12 ชั้น ชั้นสำนักงานที่ร่นเป็นระเบียงหันเข้าสวน และพื้นดินที่ลาดลงตามความต่างระดับระหว่างถนน 43 กับถนน 42",
+    "credit": "© KRJDA (via ArchDaily)",
+    "source": "https://www.archdaily.com/436653/ad-classics-the-ford-foundation-kevin-roche-john-dinkeloo-and-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5248/dd8a/e8e4/4ecb/1700/02db/large_jpg/East_Elevation.jpg",
+    "type": "diagram",
+    "caption": "รูปด้านทิศตะวันออก (หันสู่ Tudor City) แสดงผนังกระจกสูงของห้องโถงสวนและส่วนผนังแกรนิต",
+    "credit": "Kevin Roche John Dinkeloo and Associates (via ArchDaily)",
+    "source": "https://www.archdaily.com/436653/ad-classics-the-ford-foundation-kevin-roche-john-dinkeloo-and-associates"
+   }
+  ],
+  "research": [
+   {
+    "title": "A subtropical second take: Raymond Jungles renews Dan Kiley's landmark Ford Foundation atrium garden",
+    "authors": "Jane Margolies",
+    "year": 2020,
+    "journal": "Landscape Architecture Magazine 110(8): 82–99",
+    "url": "https://openalex.org/W3093772289",
+    "note_th": "บทความเชิงลึกในนิตยสาร Landscape Architecture (ASLA) เกี่ยวกับการฟื้นฟูสวนในห้องโถงของ Dan Kiley โดย Raymond Jungles ด้วยพืชกึ่งเขตร้อน (บทความนิตยสารวิชาชีพ ไม่ใช่งานวิจัย peer-reviewed; ระเบียนจาก OpenAlex)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia — Ford Foundation Center for Social Justice",
+    "url": "https://en.wikipedia.org/wiki/Ford_Foundation_Center_for_Social_Justice"
+   },
+   {
+    "title": "TCLF — Ford Foundation Atrium",
+    "url": "https://tclf.org/landscapes/ford-foundation-atrium"
+   },
+   {
+    "title": "TCLF — The Landscape Architecture Legacy of Dan Kiley: Ford Foundation",
+    "url": "https://tclf.org/sites/default/files/microsites/kiley-legacy/FordFoundation.html"
+   },
+   {
+    "title": "Raymond Jungles, Inc. — Ford Foundation Center for Social Justice",
+    "url": "https://raymondjungles.com/project/ford-foundation/"
+   },
+   {
+    "title": "Gensler — Ford Foundation Center for Social Justice",
+    "url": "https://www.gensler.com/projects/ford-foundation-center-for-social-justice"
+   },
+   {
+    "title": "Architectural Record — Renovated Ford Foundation Center for Social Justice by Gensler",
+    "url": "https://www.architecturalrecord.com/articles/13870-renovated-ford-foundation-center-for-social-justice-by-gensler"
+   },
+   {
+    "title": "AIANY — Ford Foundation for Social Justice Restoration",
+    "url": "https://www.aiany.org/architecture/featured-projects/view/ford-foundation-for-social-justice-restoration/"
+   },
+   {
+    "title": "Ford Foundation — Our building's history",
+    "url": "https://www.fordfoundation.org/about/the-ford-foundation-center-for-social-justice/our-buildings-history/"
+   },
+   {
+    "title": "Ford Foundation — Introducing the Ford Foundation Center for Social Justice",
+    "url": "https://www.fordfoundation.org/news-and-stories/stories/introducing-the-ford-foundation-center-for-social-justice/"
+   },
+   {
+    "title": "ArchDaily — AD Classics: The Ford Foundation",
+    "url": "https://www.archdaily.com/436653/ad-classics-the-ford-foundation-kevin-roche-john-dinkeloo-and-associates"
+   },
+   {
+    "title": "Instagram — @llaurenallyson",
+    "url": "https://www.instagram.com/reel/DhNOlN-ukUq/"
+   }
+  ],
+  "found_via": "user-link",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-23",
+  "category": "interior-planting"
+ },
+ {
+  "id": "grand-chemin-est-ensemble",
+  "name": "Le Grand Chemin (Est Ensemble green loop)",
+  "name_local": "Le Grand Chemin — la boucle verte de l'Est parisien",
+  "designer": "Agence TER (mandataire; paysagiste-urbaniste coordonnateur) with Cabinet Merlin, Hekladonia, Coopérative Cuesta, Concepto, Agence Thierry Maytraud (ATM), Citec, C&E Ingénierie, Collectif ETC, Remix, Equal Saree, 24 Avril; Agence Babylone (Bagnolet, Le Pré Saint-Gervais) and Agence D'Ici Là (Romainville, Pantin) as section designers",
+  "client": "Est Ensemble (Établissement public territorial)",
+  "city": "Est Ensemble (Les Lilas, Bagnolet, Montreuil…), Seine-Saint-Denis",
+  "country": "France",
+  "lat": 48.8759,
+  "lng": 2.4205,
+  "year": "2025",
+  "categories": [
+   "greenways",
+   "green-streets",
+   "urban-design",
+   "masterplanning"
+  ],
+  "tags": [
+   "urban greening",
+   "de-sealing / débitumage",
+   "climate adaptation",
+   "urban heat island",
+   "dark corridor (trame noire)",
+   "participatory design",
+   "phased implementation",
+   "social justice",
+   "Grand Paris"
+  ],
+  "awards": [
+   "Les Victoires du Paysage 2026 (VALHOR) — Grand Prix"
+  ],
+  "summary_th": "วงรอบสีเขียวยาว 55 กม. ทางตะวันออกของปารีสที่เปลี่ยนถนนในเมืองหนาแน่นของ Est Ensemble ให้เป็น 'ถนน-สวน' ต่อเนื่องสำหรับคนเดินและจักรยาน ช่วงแรกใน Les Lilas, Montreuil และ Bagnolet สร้างเสร็จปี 2025–2026 และได้ Grand Prix Victoires du Paysage 2026",
+  "description_th": "Est Ensemble เป็นกลุ่มเทศบาล 9 เมืองทางตะวันออกของปารีสในจังหวัด Seine-Saint-Denis มีประชากรราว 440,000–450,000 คน พื้นที่เป็นเมืองมากกว่า 98% และมีพื้นที่สีเขียวเพียงราว 6.4 ตร.ม. ต่อคน ประชากรกว่า 37% อาศัยในย่านที่รัฐจัดเป็นพื้นที่ด้อยโอกาส (QPV) และเมืองเผชิญปรากฏการณ์เกาะความร้อนรุนแรง แนวคิดเส้นทางเดินบนขอบที่ราบสูง Romainville ซึ่งมีสวนสาธารณะใหญ่จากเหมืองยิปซัมเก่าเรียงรายนั้นถูกศึกษามาตั้งแต่ราวปี 1990 ในชื่อ 'Promenade des Hauteurs' ก่อนเปลี่ยนชื่อเป็น 'Le Grand Chemin'\n\nแนวคิดคือไม่สร้างสวนใหม่ในเมืองที่ไม่มีที่ว่าง แต่เปลี่ยน 'ถนน' ที่มีอยู่ให้เป็น 'rue-parc' หรือถนน-สวน ที่เป็นโครงสร้างพื้นฐานภูมิทัศน์ต่อเนื่อง วงรอบสีเขียวยาว 55 กม. (36 กม. ใน 9 เมืองของ Est Ensemble และต่อไปยัง Paris, Fontenay-sous-Bois, Rosny-sous-Bois) เชื่อมสวนใหญ่บนที่ราบสูง Romainville กับที่ราบ Ourcq ครอบคลุมพื้นที่สาธารณะที่จะฟื้นฟูราว 220 เฮกตาร์ภายในปี 2030 บนเสาหลัก 4 ข้อ ได้แก่ Renaturer (คืนธรรมชาติ/รื้อผิวแข็ง) Apaiser (ลดบทบาทรถยนต์) Animer (กิจกรรมวัฒนธรรมกับชาวบ้าน) และ Équiper (เฟอร์นิเจอร์และพื้นที่ใช้ร่วม)\n\nAgence TER เป็นผู้นำกลุ่มที่ปรึกษาในฐานะภูมิสถาปนิก-นักผังเมืองผู้ประสานงาน จัดทำ plan guide กำหนดแนวเส้นทางและหลักการ และออกแบบช่วงสาธิตใน Les Lilas, Montreuil และ Noisy-le-Sec ส่วนช่วง Bagnolet และ Le Pré Saint-Gervais ออกแบบโดย Agence Babylone และ Romainville กับ Pantin โดย Agence D'Ici Là การก่อสร้างทยอยทำเป็นช่วงถนน: Les Lilas เริ่มรื้อผิวยางมะตอยครั้งแรก 1 กุมภาพันธ์ 2024 บน avenue du Président Robert Schuman, rue Paul Langevin และ place Pierre Brossolette (แล้วเสร็จปี 2025) ตามด้วย rue Lecouteux (พ.ค.–ต.ค. 2025) และ rue du Garde-Chasse (ถึง มี.ค. 2026) Montreuil เริ่ม ก.ค. 2024 บน rue Hoche, Alexis Lepère, Pépin, Pierre de Montreuil ฯลฯ และ Bagnolet ระยะแรก (rue Molière, avenue de la Dhuys, rue Sadi Carnot) เสร็จฤดูใบไม้ผลิ 2026 ถนนหลายสายปรับเป็น zone de rencontre ความเร็วไม่เกิน 20 กม./ชม. มีทางจักรยานสองทิศทางและทางเท้ากว้าง\n\nการปลูกพืชเลียนแบบป่าละเมาะ oak–hornbeam (chênaie-charmaie) แบบหลายชั้น เลือกชนิดตามสภาพดิน แสง น้ำ และสภาพภูมิอากาศอนาคต บน avenue Schuman ปลูกต้นไม้และไม้กอราว 200 ต้น (เมเปิลทุ่ง แอช สน โอ๊ก เอล์ม ซิกามอร์ เบิร์ช เชอร์รี่ป่า) กับไม้พุ่ม 1,200 ต้น รวมกว่า 1,400 ต้น 20 ชนิด โดย 57 ต้นมาจากเรือนเพาะชำของเมือง Montreuil รื้อผิวแข็ง 3,700 ตร.ม. เป็นดินเปิด 3,000 ตร.ม. น้ำฝนจัดการบนผิวดิน พื้นใช้หินปูแทรกหญ้า รั้วไม้เกาลัด ม้านั่งหินก้อน และไฟโทนอุ่นติดตั้งต่ำตามแนวคิด 'trame noire' เพื่อรักษาทางเดินมืดของสัตว์กลางคืน พร้อมนำวัสดุและเฟอร์นิเจอร์เดิมกลับมาใช้ใหม่ และมี 'action pilote' สร้างเฟอร์นิเจอร์ร่วมกับชุมชนและนักเรียน\n\nภายในปี 2025 โครงการปรับปรุงถนนแล้ว 2.5 กม. ใน Bagnolet, Les Lilas และ Montreuil คืนธรรมชาติพื้นที่กว่า 10,000 ตร.ม. และปลูกต้นไม้ 368 ต้น (ตามข่าวประชาสัมพันธ์ของ Est Ensemble) ระยะแรกที่ Bagnolet เพิ่มอีก 66 ต้นและพื้นที่สีเขียว 2,441 ตร.ม. ทั้งโครงการตั้งเป้าเพาะต้นไม้ 2,200 ต้นในเรือนเพาะชำเพื่อนำมาปลูกบนเส้นทาง และได้รับ Grand Prix ของ Les Victoires du Paysage 2026 จาก VALHOR ในเดือนธันวาคม 2026 ทั้งยังใช้เป็นเส้นทางกิจกรรม 'Grande Rando' และ 'Trail des Hauteurs' ประจำปี",
+  "design_strategies": [
+   "เปลี่ยนถนนเดิมเป็น 'rue-parc' แทนการหาที่ดินสร้างสวนใหม่ ใช้โครงข่ายถนนเป็นโครงสร้างพื้นฐานสีเขียวต่อเนื่องเชื่อมสวนใหญ่บนขอบที่ราบสูง",
+   "รื้อผิวแข็ง (débitumage) ลดที่จอดรถและผิวจราจร เพื่อสร้างดินเปิด แปลงปลูกหลายชั้น และจัดการน้ำฝนบนผิวดิน",
+   "ปลูกพืชเลียนแบบชุมชนป่าท้องถิ่น (oak–hornbeam) เลือกชนิดตามสภาพพื้นที่และภูมิอากาศอนาคต และเพาะกล้าในเรือนเพาะชำของท้องถิ่นเอง",
+   "ปรับถนนเป็น zone de rencontre 20 กม./ชม. พร้อมทางจักรยานสองทิศทางและทางเท้ากว้าง",
+   "ออกแบบแสงสว่างแบบ 'trame noire' — ไฟโทนอุ่น ติดตั้งต่ำ และปล่อยบางช่วงให้มืดเพื่อสัตว์กลางคืน",
+   "ใช้ plan guide ระดับภูมิภาคกับการก่อสร้างทีละช่วงถนน ร่วมกับ 'action pilote' และกิจกรรมเดิน/วิ่งเพื่อสร้างการรับรู้ของชุมชน"
+  ],
+  "lessons_th": [
+   "เมืองไทยที่ขาดที่ดินสร้างสวน (เช่น ย่านชั้นในกรุงเทพฯ หรือเทศบาลรอบนอก) สามารถใช้ถนนซอยและถนนรองเป็น 'ถนน-สวน' เชื่อมสวนเดิมเป็นวงรอบได้ โดยเริ่มจากช่วงสาธิตสั้น ๆ",
+   "การลดที่จอดรถริมถนนเพื่อรื้อผิวแข็งและปลูกต้นไม้เป็นมาตรการลดความร้อนและน้ำท่วมขังที่วัดผลได้ (ตร.ม. ที่รื้อ จำนวนต้นไม้) — ควรตั้งตัวชี้วัดแบบนี้ตั้งแต่แรก",
+   "ให้องค์กรระดับเหนือเทศบาล (เทียบได้กับ กทม. หรือจังหวัด) ถือ plan guide และมาตรฐานร่วม แล้วให้ผู้ออกแบบหลายรายทำทีละช่วง ช่วยให้เส้นทางยาวมีเอกภาพแม้ทยอยสร้างหลายปี",
+   "เวิร์กช็อปสร้างเฟอร์นิเจอร์และปลูกต้นไม้ร่วมกับโรงเรียนและชุมชนช่วยสร้างความเป็นเจ้าของ เหมาะกับการปรับปรุงถนนหน้าโรงเรียนในไทย"
+  ],
+  "images": [
+   {
+    "url": "https://www.lesvictoiresdupaysage.com/wp-content/uploads/2026/09/3-24-BN24-Le-Grand-Chemin-3-Agence-ter.webp",
+    "type": "photo",
+    "caption": "ทางเดินเท้าและทางจักรยานผิวเรียบปูขอบด้วยหินแกรนิต ขนาบด้วยแปลงปลูกพรรณไม้หลายชั้นหลังรั้วไม้เกาลัดเตี้ย แถวต้นไม้ใหญ่เดิมด้านซ้ายและม้านั่งก้อนหินวางเป็นจังหวะ ผู้คนเดินเล่นไปตามแนวถนนที่เคยเป็นพื้นที่รถยนต์",
+    "credit": "Agence TER / Les Victoires du Paysage (VALHOR)",
+    "source": "https://www.lesvictoiresdupaysage.com/laureat/infrastructure/le-grand-chemin/"
+   },
+   {
+    "url": "https://www.lesvictoiresdupaysage.com/wp-content/uploads/2026/09/4-24-BN24-Le-Grand-Chemin-3-Agence-ter.webp",
+    "type": "photo",
+    "caption": "ลานพักริมเส้นทางปูหินก้อนสลับพื้นหญ้าแทรกร่อง (pavés enherbés) มีที่จอดจักรยานและม้านั่งหินก้อน ผู้ปั่นจักรยานสัญจรผ่านแปลงต้นไม้ปลูกใหม่ที่ทำหน้าที่เป็นพื้นที่ซึมน้ำ",
+    "credit": "Agence TER / Les Victoires du Paysage (VALHOR)",
+    "source": "https://www.lesvictoiresdupaysage.com/laureat/infrastructure/le-grand-chemin/"
+   },
+   {
+    "url": "https://www.lesvictoiresdupaysage.com/wp-content/uploads/2026/09/5-24-BN24-Le-Grand-Chemin-3-Agence-ter.webp",
+    "type": "photo",
+    "caption": "มุมมองยาวของแนวเส้นทางสีเขียวในยามเย็น ทางเท้ากว้างหนึ่งฝั่งและแปลงพรรณไม้แบบป่าละเมาะอีกฝั่ง ล้อมด้วยรั้วไม้เตี้ย ต้นไม้ปลูกใหม่ค้ำยันด้วยหลักไม้",
+    "credit": "Agence TER / Les Victoires du Paysage (VALHOR)",
+    "source": "https://www.lesvictoiresdupaysage.com/laureat/infrastructure/le-grand-chemin/"
+   },
+   {
+    "url": "https://www.lesvictoiresdupaysage.com/wp-content/uploads/2026/09/6-24-BN24-Le-Grand-Chemin-3-Agence-ter.webp",
+    "type": "photo",
+    "caption": "ซอยแคบในย่านพักอาศัยที่ถูกปรับเป็นถนนร่วมใช้ ระดับพื้นเดียวกัน ปลูกไม้พุ่มดอกขาวและหญ้าแทรกหินปูพื้นริมทาง มีเสาหลักกั้นรถ",
+    "credit": "Agence TER / Les Victoires du Paysage (VALHOR)",
+    "source": "https://www.lesvictoiresdupaysage.com/laureat/infrastructure/le-grand-chemin/"
+   },
+   {
+    "url": "https://www.lesvictoiresdupaysage.com/wp-content/uploads/2026/09/1-24-BN24-Le-Grand-Chemin-3-Agence-ter.webp",
+    "type": "photo",
+    "caption": "ผู้คนเดินผ่านแปลงไม้พุ่มและต้นไม้เล็กหนาแน่นที่ปลูกบนพื้นที่ที่รื้อผิวยางมะตอยออก (débitumage) แนวรั้วไม้เตี้ยแยกพื้นที่ปลูกจากทางเดิน",
+    "credit": "Agence TER / Les Victoires du Paysage (VALHOR)",
+    "source": "https://www.lesvictoiresdupaysage.com/laureat/infrastructure/le-grand-chemin/"
+   },
+   {
+    "url": "https://www.lesvictoiresdupaysage.com/wp-content/uploads/2026/09/2-24-BN24-Le-Grand-Chemin-3-Agence-ter.webp",
+    "type": "photo",
+    "caption": "แปลงไม้ดอกและไม้พุ่มหน้าซากกำแพงหินเก่า รั้วไม้เกาลัดเตี้ยและขอบหินปูพื้น แสดงการผสานมรดกภูมิทัศน์เดิมเข้ากับการปลูกพืชพรรณใหม่",
+    "credit": "Agence TER / Les Victoires du Paysage (VALHOR)",
+    "source": "https://www.lesvictoiresdupaysage.com/laureat/infrastructure/le-grand-chemin/"
+   },
+   {
+    "url": "https://www.lesvictoiresdupaysage.com/wp-content/uploads/2026/08/24-BN24-Le-Grand-Chemin-19-Agence-Ter-e1788874386542.webp",
+    "type": "photo",
+    "caption": "ภาพแนวตั้งของทางเดินที่มองผ่านแปลงพืชพรรณหลายชั้นซึ่งเติบโตเต็มที่ ทางเท้าอยู่ด้านหลังและตึกพักอาศัยของเมืองหนาแน่นเป็นฉากหลัง",
+    "credit": "Agence TER / Les Victoires du Paysage (VALHOR)",
+    "source": "https://www.lesvictoiresdupaysage.com/laureat/infrastructure/le-grand-chemin/"
+   },
+   {
+    "url": "https://assets3.keepeek.com/medias/domain57/media100635/190506-b0dyi1ken8-whr.jpg",
+    "type": "photo",
+    "caption": "ถนนในย่านพักอาศัยที่เปลี่ยนแนวจอดรถเป็นแปลงต้นไม้และไม้พุ่มหนาแน่นริมขอบหินปู มีเสาไฟระดับต่ำ ภาพยามเย็นพร้อมตราผู้เข้ารอบ Victoires du Paysage 2026",
+    "credit": "© Agence TER / Est Ensemble",
+    "source": "https://est-ensemble.keepeek.com/publicLink?t=pbZKtLE9JD"
+   },
+   {
+    "url": "https://assets3.keepeek.com/medias/domain57/media100635/190509-i5orr8pa47-whr.jpg",
+    "type": "photo",
+    "caption": "แนวแปลงปลูกต้นไม้ไม้พุ่มยาวต่อเนื่องเลียบถนน แยกพื้นที่เท้าออกจากผิวจราจรที่ลดขนาดลง หน้าร้านค้าในย่านอาคารชุดสมัยใหม่",
+    "credit": "© Agence TER / Est Ensemble",
+    "source": "https://est-ensemble.keepeek.com/publicLink?t=pbZKtLE9JD"
+   },
+   {
+    "url": "https://assets3.keepeek.com/medias/domain57/media100635/190515-xhvovju8sb-whr.jpg",
+    "type": "photo",
+    "caption": "ผู้ใช้สกู๊ตเตอร์บนทางสัญจรที่ปูแถบหินก้อนตามแนวยาว ขนาบด้วยแปลงปลูกและม้านั่งหินก้อน ในแสงยามเย็น",
+    "credit": "© Agence TER / Est Ensemble",
+    "source": "https://est-ensemble.keepeek.com/publicLink?t=pbZKtLE9JD"
+   },
+   {
+    "url": "https://www.est-ensemble.fr/sites/default/files/ecl_vue_nocturne_lepere.jpg",
+    "type": "photo",
+    "caption": "บรรยากาศยามค่ำบนเส้นทาง Grand Chemin: ไฟโทนอุ่นจากเสาที่เตี้ยกว่าไฟถนนทั่วไปและไฟส่องระดับพื้นบริเวณแปลงปลูก ตามแนวคิด 'trame noire' ที่ลดแสงรบกวนสัตว์กลางคืน",
+    "credit": "Est Ensemble",
+    "source": "https://www.est-ensemble.fr/le-grand-chemin-la-nuit"
+   },
+   {
+    "url": "https://www.est-ensemble.fr/sites/default/files/photo_avant-apres_lgc_bagnolet_rue_moliere.jpg",
+    "type": "photo",
+    "caption": "ภาพก่อน–หลังถนน rue Molière เมือง Bagnolet: จากถนนที่มีรถจอดเรียงสองฝั่ง กลายเป็นถนนร่วมใช้ (zone de rencontre) ที่มีแปลงปลูกต้นไม้และทางเท้า (ช่วง Bagnolet ออกแบบโดย Agence Babylone ภายใต้กรอบของ Agence TER)",
+    "credit": "Est Ensemble",
+    "source": "https://www.est-ensemble.fr/le-grand-chemin-bagnolet"
+   },
+   {
+    "url": "https://www.est-ensemble.fr/sites/default/files/photo_avant-apres_lgc_bagnolet_rue_sadi_carnot.jpg",
+    "type": "photo",
+    "caption": "ภาพก่อน–หลังถนน rue Sadi Carnot เมือง Bagnolet หน้าโรงเรียน: ผิวจราจรถูกลดลง เพิ่มแปลงต้นไม้ ทางเท้ากว้าง และทางข้ามยกระดับ",
+    "credit": "Est Ensemble",
+    "source": "https://www.est-ensemble.fr/le-grand-chemin-bagnolet"
+   },
+   {
+    "url": "https://www.est-ensemble.fr/sites/default/files/Ddp/lgc_plantation_lilas_0.png",
+    "type": "photo",
+    "caption": "ช่วงปลูกต้นไม้บนถนน avenue du Président Robert Schuman เมือง Les Lilas (ต้นปี 2025): ต้นไม้ตุ้มดินวางรอปลูกในร่องดินที่รื้อผิวแข็งออก และทีมงานใช้รถขุดลงต้นไม้",
+    "credit": "Est Ensemble",
+    "source": "https://www.est-ensemble.fr/nouvelles-avancees-dans-le-projet-le-grand-chemin-aux-lilas"
+   },
+   {
+    "url": "https://www.est-ensemble.fr/sites/default/files/photos_lgc_2.jpg",
+    "type": "photo",
+    "caption": "'action pilote' หน้าโรงเรียน Henri Wallon เมือง Bagnolet: ม้านั่งไม้ซุงขาเหล็กสีแดงและเส้นทางเล่นจากตอไม้ที่ชาวบ้านและเด็กร่วมกันสร้าง",
+    "credit": "Est Ensemble / Cuesta",
+    "source": "https://www.est-ensemble.fr/le-grand-chemin-bagnolet"
+   },
+   {
+    "url": "https://www.est-ensemble.fr/sites/default/files/Ddp/plantation_participative_bagnolet.png",
+    "type": "photo",
+    "caption": "กิจกรรมปลูกต้นไม้แบบมีส่วนร่วมที่ Bagnolet: เด็กและผู้ใหญ่ลงมือปลูกพืช ร่วมดูแผนผังโครงการ และงานเลี้ยงชุมชน '1 plantation = 1 goûter'",
+    "credit": "Est Ensemble",
+    "source": "https://www.est-ensemble.fr/le-grand-chemin-bagnolet"
+   },
+   {
+    "url": "https://www.est-ensemble.fr/sites/default/files/Ddp/mosaique_lgc_rue_pepin.png",
+    "type": "photo",
+    "caption": "เวิร์กช็อปงานไม้และการสร้างเฟอร์นิเจอร์ถนนร่วมกับนักเรียนมัธยมบน rue Pépin เมือง Montreuil (มิถุนายน 2024) โดย Cuesta, Agence TER และ Collectif ETC",
+    "credit": "Est Ensemble",
+    "source": "https://www.est-ensemble.fr/le-grand-chemin-montreuil"
+   },
+   {
+    "url": "https://images.prismic.io/agence-ter/55a6bb11-159e-42c9-bfd8-fa85115d95d4_4.agence-ter-architecture-urbanisme-promenade-des-hauteurs-ParisEst-2019.jpg",
+    "type": "plan",
+    "caption": "แผนผังแนวคิดเส้นทาง Promenade des Hauteurs (ชื่อเดิมของ Le Grand Chemin, กรกฎาคม 2019) แสดงวงรอบเชื่อมสวนสาธารณะและจุดชมวิวบนขอบที่ราบสูง Romainville",
+    "credit": "Agence TER",
+    "source": "https://agenceter.com/project/promenade-des-hauteurs/",
+    "year": "2019"
+   },
+   {
+    "url": "https://www.est-ensemble.fr/sites/default/files/Ddp/carte_site_schumman_brossolette.png",
+    "type": "plan",
+    "caption": "ผังตำแหน่งช่วงสาธิตแรกบน avenue du Président Robert Schuman, rue Paul Langevin และ place Pierre Brossolette เมือง Les Lilas (ก่อสร้างมกราคม 2024 – ไตรมาสแรก 2025)",
+    "credit": "Est Ensemble",
+    "source": "https://www.est-ensemble.fr/le-grand-chemin-aux-lilas"
+   },
+   {
+    "url": "https://www.est-ensemble.fr/sites/default/files/Ddp/carte_lgc_les_lilas_.png",
+    "type": "plan",
+    "caption": "แผนที่แนวเส้นทาง Grand Chemin ในเมือง Les Lilas ยาวรวม 2.2 กม. จากที่ราบสูง Romainville ผ่านใจกลางเมืองสู่ Bagnolet",
+    "credit": "Est Ensemble",
+    "source": "https://www.est-ensemble.fr/le-grand-chemin-aux-lilas"
+   },
+   {
+    "url": "https://www.est-ensemble.fr/sites/default/files/Ddp/carte_lgc_montreuil.png",
+    "type": "plan",
+    "caption": "แผนที่แนวเส้นทางในเมือง Montreuil จากสวน Guilands ผ่าน rue Alexis Lepère, rue Pépin ถึง rue Pierre de Montreuil ใกล้ Murs à pêches และสวน Beaumonts",
+    "credit": "Est Ensemble",
+    "source": "https://www.est-ensemble.fr/le-grand-chemin-montreuil"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "Les Victoires du Paysage — Le Grand Chemin (Grand prix 2026)",
+    "url": "https://www.lesvictoiresdupaysage.com/laureat/infrastructure/le-grand-chemin/"
+   },
+   {
+    "title": "Est Ensemble — Le Grand Chemin, grand vainqueur des Victoires du Paysage (communiqué, 10 Dec 2026)",
+    "url": "https://www.est-ensemble.fr/le-grand-chemin-grand-vainqueur-des-victoires-du-paysage-quand-le-paysage-devient-un-levier-de"
+   },
+   {
+    "title": "Est Ensemble — Le Grand Chemin",
+    "url": "https://www.est-ensemble.fr/grand-chemin"
+   },
+   {
+    "title": "Est Ensemble — Le Grand Chemin aux Lilas",
+    "url": "https://www.est-ensemble.fr/le-grand-chemin-aux-lilas"
+   },
+   {
+    "title": "Est Ensemble — Le Grand Chemin à Bagnolet",
+    "url": "https://www.est-ensemble.fr/le-grand-chemin-bagnolet"
+   },
+   {
+    "title": "Est Ensemble — Le Grand Chemin à Montreuil",
+    "url": "https://www.est-ensemble.fr/le-grand-chemin-montreuil"
+   },
+   {
+    "title": "Est Ensemble — Nouvelles avancées dans le projet Le Grand Chemin aux Lilas (Jan 2025)",
+    "url": "https://www.est-ensemble.fr/nouvelles-avancees-dans-le-projet-le-grand-chemin-aux-lilas"
+   },
+   {
+    "title": "Est Ensemble — Le Grand Chemin : début des travaux à Montreuil (Jul 2024)",
+    "url": "https://www.est-ensemble.fr/le-grand-chemin-debut-des-travaux-montreuil"
+   },
+   {
+    "title": "Est Ensemble — Le Grand Chemin la nuit (Nov 2026)",
+    "url": "https://www.est-ensemble.fr/le-grand-chemin-la-nuit"
+   },
+   {
+    "title": "Ville des Lilas — Réunion publique Le Grand Chemin, Place Charles de Gaulle (15 Jun 2026)",
+    "url": "https://www.ville-leslilas.fr/wp-content/uploads/2026/06/Presentation-travaux-Place-Charles-de-Gaulle-15-juin-2026.pdf"
+   },
+   {
+    "title": "Agence TER — Promenade des hauteurs / Le Grand Chemin",
+    "url": "https://agenceter.com/project/promenade-des-hauteurs/"
+   },
+   {
+    "title": "Agence TER — Actualités (Le Grand Chemin, premier débitumage)",
+    "url": "https://agenceter.com/actualites/"
+   },
+   {
+    "title": "FFRandonnée — Le Grand Chemin nommé aux Victoires du Paysage 2026",
+    "url": "https://www.ffrandonnee.fr/s-informer/actualites/en-seine-saint-denis-le-grand-chemin-est-nomme-aux-victoires-du-paysages-2026"
+   },
+   {
+    "title": "Sortir à Paris — Le Grand Chemin: a green walkway between Paris, Les Lilas, Bagnolet and Montreuil",
+    "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/308231-le-grand-chemin-a-green-walkway-between-paris-les-lilas-bagnolet-and-montreuil"
+   },
+   {
+    "title": "Est Ensemble — galerie photos (Keepeek)",
+    "url": "https://est-ensemble.keepeek.com/publicLink?t=pbZKtLE9JD"
+   },
+   {
+    "title": "Instagram — @agence_ter",
+    "url": "https://www.instagram.com/p/DhQeN2vHvJp/"
+   }
+  ],
+  "found_via": "user-link",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-23",
+  "category": "greenways"
+ },
+ {
+  "id": "heroes-acre-windhoek",
+  "name": "Heroes' Acre (Namibia)",
+  "name_local": "Heldenacker",
+  "designer": "Mansudae Overseas Projects (North Korea), with the City of Windhoek, the Ministry of Basic Education and Culture, the National Monuments Council and the Ministry of Works, Transport and Communication",
+  "client": "Government of the Republic of Namibia",
+  "city": "Windhoek (10 km south, Khomas Region)",
+  "country": "Namibia",
+  "lat": -22.6638,
+  "lng": 17.0783,
+  "year": 2002,
+  "categories": [
+   "monuments",
+   "historic"
+  ],
+  "tags": [
+   "war memorial",
+   "national cemetery",
+   "axial hillside terraces",
+   "ceremonial landscape",
+   "North Korean Mansudae design",
+   "post-colonial memory",
+   "Africa"
+  ],
+  "awards": [
+   "National monument / national heritage site of Namibia (2002)"
+  ],
+  "wikipedia": "Heroes'_Acre_(Namibia)",
+  "summary_th": "อนุสรณ์สถานสงครามและสุสานวีรชนแห่งชาตินามิเบีย (2002) ออกแบบ-ก่อสร้างโดย Mansudae Overseas Projects ของเกาหลีเหนือ วางผังรูปหลายเหลี่ยมสมมาตรไต่ลาดเขาทางใต้ของวินด์ฮุก จากลานสวนสนาม 5,000 ที่นั่ง ขึ้นบันไดหลุมศพ 174 หลุม สู่เสาโอเบลิสก์หินอ่อนขาวและรูปปั้นทหารนิรนาม",
+  "description_th": "Heroes' Acre คืออนุสรณ์สถานสงครามแห่งชาติและสุสานวีรชนของนามิเบีย ตั้งอยู่บนเนินเขาที่ไม่มีผู้อยู่อาศัยราว 10 กิโลเมตรทางใต้ของใจกลางกรุงวินด์ฮุก ริมถนน B1 ไปเมืองเรโฮโบท โครงการริเริ่มโดยแซม นูโจมา ประธานาธิบดีคนแรก หลังเยือน Heroes' Acre ที่ฮาราเร ซิมบับเว ในปี 1997 คณะรัฐมนตรีอนุมัติคณะกรรมการเทคนิคระดับสูงเมื่อ 2 มิถุนายน 1998 และเทศบาลวินด์ฮุกมอบที่ดินราว 732.9 เฮกตาร์ ก่อสร้างเริ่มกลางปี 2001 ใช้เวลา 13 เดือน และเปิดเมื่อ 26 สิงหาคม 2002 ซึ่งตรงกับวันวีรชน (วันเริ่มการต่อสู้ด้วยอาวุธปี 1966) ได้รับประกาศเป็นอนุสรณ์สถานแห่งชาติในปีเดียวกัน\n\nผู้ออกแบบและก่อสร้างคือบริษัทรัฐของเกาหลีเหนือ Mansudae Overseas Projects ร่วมกับเทศบาลวินด์ฮุก กระทรวงศึกษาธิการและวัฒนธรรม สภาอนุสรณ์สถานแห่งชาติ และกระทรวงโยธาธิการ การว่าจ้างโดยไม่มีการประกวดแบบและงบประมาณที่บานปลายเป็นราวสองเท่าของสัญญา 60 ล้านดอลลาร์นามิเบียถูกวิจารณ์อย่างกว้างขวาง งานวิจัยของ Roland & Stevens (2023) ชี้ว่าผังจำลององค์ประกอบเชิงพื้นที่ของสุสานวีรชนปฏิวัติ (National Martyrs Cemetery) นอกกรุงเปียงยางเกือบทั้งหมด ทั้งประตูทางเข้า ลานพิธี เหรียญสัญลักษณ์เป็น 'ประตูเชิงพื้นที่' สู่เขตศักดิ์สิทธิ์ ขั้นบันไดหลุมศพสมมาตร และอนุสาวรีย์บนยอด แต่ปรับให้เข้ากับภูมิประเทศและสัญลักษณ์ใหม่ของชาตินามิเบีย\n\nผังเป็นรูปหลายเหลี่ยมสมมาตรยาว 286.7 เมตร กว้าง 134.2 เมตร วางบนลาดด้านเหนือของเนินเขาลูกใหญ่ทางใต้ ในหุบระหว่างเนินสองลูก ลำดับการเข้าถึงเริ่มจากประตูทางเข้าสไตล์เกาหลีเหนือที่มีภาพนูนรูปหญิงคุกเข่าถือพวงหรีด ผ่านวงเวียนที่มีประติมากรรมคู่ชายหญิง สู่ลานจอดรถราว 9,800 ตร.ม. แล้วจึงถึงลานสวนสนามปูพื้นแข็งกับอัฒจันทร์ขั้นบันไดจุ 5,000 ที่นั่งซึ่งหันหน้าเข้าหาสุสาน ด้านหน้าขั้นบันไดคือเหรียญวีรชนและเปลวไฟนิรันดร์ จากนั้นบันไดข้างนำขึ้นสู่บันไดยาวตามแกนกลาง ขนาบด้วยลานหลุมศพขั้นบันได 174 หลุม (แถวบนสุดเป็นหลุมเชิงสัญลักษณ์ของวีรชนประวัติศาสตร์ เช่น Hendrik Witbooi) ยอดแกนคือเสาโอเบลิสก์หินอ่อนขาวที่มองเห็นได้จากใจกลางเมือง ด้านหน้าเป็นรูปปั้นทหารนิรนามทองสัมฤทธิ์สูง 8 เมตร ล้อมด้วยกำแพงโค้งภาพนูนต่ำเล่าการต่อสู้สี่ช่วง และมีบันไดต่อขึ้นสู่ศาลาชมวิวที่มองเห็นวินด์ฮุกแบบพาโนรามา พื้นที่ทั้งหมดล้อมรั้วยาวราว 3 กิโลเมตร\n\nวัสดุหลักคือหินอ่อนขาวและหินแกรนิตดำจากเมือง Karibib ริมทะเลทรายนามิบ ใช้กรุโครงสร้างคอนกรีตทั้งหมด สร้างคอนทราสต์ขาว-ดำที่เด่นชัดกับพื้นหลังสีน้ำตาลเขียวของพุ่มไม้สะวันนาบนเขา ภาพนูนต่ำทองสัมฤทธิ์และรูปปั้นหล่อที่เกาหลีเหนือแล้วขนส่งมาติดตั้ง ส่วนพืชพรรณจำกัดอยู่ที่แถบสนามหญ้าลาดเอียงริมบันไดและพุ่มไม้พื้นถิ่นที่คงไว้รอบผัง ภูมิทัศน์เขาธรรมชาติจึงทำหน้าที่เป็นฉากหลังขนาดใหญ่ของอนุสรณ์\n\nในเชิงผลลัพธ์ แหล่งนี้กลายเป็นสถานที่พิธีการระดับชาติ (ผู้นำต่างประเทศวางพวงหรีดที่เปลวไฟนิรันดร์ และมีการฝังศพวีรชนอย่างต่อเนื่อง เช่น การย้ายร่างวีรชนเจ็ดคนจากต่างแดนในปี 2014 และประธานาธิบดี Hage Geingob ผู้เป็นคนแรกที่ฝังในสุสานประธานาธิบดี) แต่งานวิจัยหลายชิ้นวิพากษ์ว่าที่ตั้งห่างเมือง ค่าเข้าชมและยามติดอาวุธทำให้ไม่ใช่พื้นที่สาธารณะในชีวิตประจำวัน และเรื่องเล่าที่เน้นการต่อสู้ด้วยอาวุธของ SWAPO ทำให้ความทรงจำกลุ่มอื่นถูกกันออก (Becker 2011; Roland & Stevens 2023) หลุมว่างจำนวนมากถูกตีความว่าเป็น 'บัลลังก์ว่าง' ที่รอวีรชนในอนาคต (Öberg 2016) อีกทั้งมีรายงานการเสื่อมสภาพของวัสดุตั้งแต่ปี 2005 ทำให้เป็นกรณีศึกษาสำคัญเรื่องอนุสรณ์สถานแบบภูมิทัศน์พิธีการ การเมืองของความทรงจำ และการดูแลรักษาระยะยาว",
+  "design_strategies": [
+   "ใช้แกนสมมาตรตั้งฉากกับแนวลาดเขา จัดลำดับพื้นที่จากต่ำไปสูง (ประตู–ลานพิธี–เปลวไฟนิรันดร์–ขั้นหลุมศพ–โอเบลิสก์–ศาลาชมวิว) ให้การเดินขึ้นเป็นพิธีกรรม",
+   "ใช้ภูมิประเทศเนินเขาเป็นฉากหลังและฐานยกระดับ ทำให้โอเบลิสก์สีขาวเป็นจุดหมายตาที่มองเห็นได้จากใจกลางเมืองห่างออกไป 10 กม.",
+   "ปรับระดับเป็นลานขั้นบันได (terraces) วางหลุมศพเป็นแถวตามลำดับชั้น โดยสงวนแถวบนสุดให้วีรชนประวัติศาสตร์และเผื่อหลุมว่างไว้สำหรับอนาคต",
+   "ลานสวนสนามพื้นแข็งกับอัฒจันทร์ 5,000 ที่นั่งหันหน้าเข้าหาสุสาน รองรับพิธีระดับชาติขนาดใหญ่",
+   "จำกัดวัสดุเพียงหินอ่อนขาว หินแกรนิตดำในท้องถิ่น และทองสัมฤทธิ์ เพื่อความคงทนและคอนทราสต์กับพุ่มไม้สะวันนา"
+  ],
+  "lessons_th": [
+   "อนุสรณ์สถานบนเนินเขา (เช่น พื้นที่อนุสรณ์ในภาคเหนือหรือภาคตะวันตกของไทย) สามารถใช้แกนและขั้นบันไดสร้างประสบการณ์พิธีกรรมได้ แต่ต้องวางระบบเข้าถึงด้วยขนส่งสาธารณะ ไม่เช่นนั้นจะกลายเป็นพื้นที่เฉพาะพิธีการที่คนทั่วไปเข้าไม่ถึง",
+   "การนำแบบอนุสรณ์สำเร็จรูปจากต่างประเทศมาใช้โดยไม่มีการประกวดแบบหรือการมีส่วนร่วม เสี่ยงต่อการถูกวิจารณ์เรื่องอัตลักษณ์และความโปร่งใส ควรเปิดกระบวนการออกแบบให้หลายกลุ่มความทรงจำมีส่วนร่วม",
+   "ลานแข็งและหินขนาดใหญ่ในภูมิอากาศร้อนต้องคิดเรื่องร่มเงา พืชพรรณพื้นถิ่น และงบดูแลรักษาตั้งแต่ต้น เพราะวัสดุเริ่มเสื่อมสภาพภายในไม่กี่ปีหลังเปิด",
+   "เผื่อพื้นที่สำหรับการขยายในอนาคต (หลุมว่าง) ช่วยให้อนุสรณ์ยังมีบทบาทต่อเนื่อง แต่ควรออกแบบให้ช่วงที่ยังว่างไม่ดูรกร้าง"
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Heldenacker_Namibia_Vogelperspektive._2017.jpg/1280px-Heldenacker_Namibia_Vogelperspektive._2017.jpg",
+    "type": "photo",
+    "caption": "มุมมองจากที่สูงเห็นอนุสรณ์สถานรูปหลายเหลี่ยมสมมาตรวางตัวบนลาดเขาที่ปกคลุมด้วยพุ่มไม้สะวันนา เสาโอเบลิสก์สีขาวเป็นจุดหมายตาเหนือขั้นบันไดและลานพิธี",
+    "credit": "Olga Ernst & Hp.Baumeler (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Heldenacker_Namibia_Vogelperspektive._2017.jpg",
+    "year": 2017
+   },
+   {
+    "url": "https://dark-tourism.com/images/Namibia/Windhoek/Heroes%20Acre/Heroes%20Acre%201%20-%20huge%20complex.jpg",
+    "type": "photo",
+    "caption": "มองจากลานสวนสนามขึ้นไปตามแกนกลาง ขั้นบันไดหินแกรนิตดำกว้างขวางไต่ระดับขึ้นสู่ลานหลุมศพและเสาโอเบลิสก์บนยอดเนิน",
+    "credit": "Peter Hohenhaus / dark-tourism.com",
+    "source": "https://dark-tourism.com/index.php/1478-heroes-acre",
+    "year": 2022
+   },
+   {
+    "url": "https://dark-tourism.com/images/Namibia/Windhoek/Heroes%20Acre/Heroes%20Acre%202%20-%20rather%20Germanic-looking%20symbol.jpg",
+    "type": "photo",
+    "caption": "เหรียญวีรชน (Heroes' Medal) บนพื้นหินแกรนิตดำหน้าขั้นบันได ด้านหน้าเป็นแท่นเปลวไฟนิรันดร์ และแนวหลุมศพขั้นบันไดทั้งสองข้างนำสายตาสู่โอเบลิสก์",
+    "credit": "Peter Hohenhaus / dark-tourism.com",
+    "source": "https://dark-tourism.com/index.php/1478-heroes-acre",
+    "year": 2022
+   },
+   {
+    "url": "https://dark-tourism.com/images/Namibia/Windhoek/Heroes%20Acre/Heroes%20Acre%204a%20-%20main%20statue%20in%20front%20of%20the%20obelisk.jpg",
+    "type": "photo",
+    "caption": "รูปปั้นทองสัมฤทธิ์ 'ทหารนิรนาม' สูง 8 เมตรบนฐานหินแกรนิตดำจารึกลายมือแซม นูโจมา ตั้งหน้าเสาโอเบลิสก์หินอ่อนขาว ขนาบด้วยกำแพงภาพนูนต่ำโค้ง",
+    "credit": "Peter Hohenhaus / dark-tourism.com",
+    "source": "https://dark-tourism.com/index.php/1478-heroes-acre",
+    "year": 2022
+   },
+   {
+    "url": "https://dark-tourism.com/images/Namibia/Windhoek/Heroes%20Acre/Heroes%20Acre%204b%20-%20granade-throwing%20unknown%20soldier%20in%20bronze.jpg",
+    "type": "photo",
+    "caption": "รายละเอียดรูปปั้นทหารนิรนามถือระเบิดมือและปืนกล ตัดกับท้องฟ้าโล่ง สะท้อนสุนทรียะแบบสัจนิยมสังคมนิยมของ Mansudae",
+    "credit": "Peter Hohenhaus / dark-tourism.com",
+    "source": "https://dark-tourism.com/index.php/1478-heroes-acre",
+    "year": 2022
+   },
+   {
+    "url": "https://dark-tourism.com/images/Namibia/Windhoek/Heroes%20Acre/Heroes%20Acre%205%20-%20bas%20relief.jpg",
+    "type": "photo",
+    "caption": "ภาพนูนต่ำทองสัมฤทธิ์บนกำแพงโค้งด้านหลังโอเบลิสก์ เล่าเรื่องการต่อต้านเจ้าอาณานิคมเยอรมันในช่วงต้นศตวรรษที่ 20",
+    "credit": "Peter Hohenhaus / dark-tourism.com",
+    "source": "https://dark-tourism.com/index.php/1478-heroes-acre",
+    "year": 2022
+   },
+   {
+    "url": "https://dark-tourism.com/images/Namibia/Windhoek/Heroes%20Acre/Heroes%20Acre%206%20-%20war%20depiction.jpg",
+    "type": "photo",
+    "caption": "ภาพนูนต่ำช่วงสงครามปลดปล่อยชาติ แสดงนักรบกองโจรเคลื่อนพลพร้อมเฮลิคอปเตอร์ที่ถูกยิงตก",
+    "credit": "Peter Hohenhaus / dark-tourism.com",
+    "source": "https://dark-tourism.com/index.php/1478-heroes-acre",
+    "year": 2022
+   },
+   {
+    "url": "https://dark-tourism.com/images/Namibia/Windhoek/Heroes%20Acre/Heroes%20Acre%207%20-%20very%20North-Korean-esque.jpg",
+    "type": "photo",
+    "caption": "ภาพนูนต่ำช่วงสุดท้ายบนกำแพงโค้ง แสดงขบวนประชาชนและทหารเชิญธงชาตินามิเบียสู่เอกราช ปลายกำแพงหินอ่อนขาวตัดกับท้องฟ้า",
+    "credit": "Peter Hohenhaus / dark-tourism.com",
+    "source": "https://dark-tourism.com/index.php/1478-heroes-acre",
+    "year": 2022
+   },
+   {
+    "url": "https://dark-tourism.com/images/Namibia/Windhoek/Heroes%20Acre/Heroes%20Acre%208%20-%20locked%20pavilion.jpg",
+    "type": "photo",
+    "caption": "ศาลาหินหลังคากระเบื้องสีส้มด้านข้างลานโอเบลิสก์ มีแนวสนามหญ้าลาดเอียงคั่นระหว่างขั้นบันไดกับผนังกันดิน",
+    "credit": "Peter Hohenhaus / dark-tourism.com",
+    "source": "https://dark-tourism.com/index.php/1478-heroes-acre",
+    "year": 2022
+   },
+   {
+    "url": "https://dark-tourism.com/images/Namibia/Windhoek/Heroes%20Acre/Heroes%20Acre%209a%20-%20visiting%20school%20children.jpg",
+    "type": "photo",
+    "caption": "มองลงจากลานด้านบนสู่ลานสวนสนามและอัฒจันทร์ขั้นบันไดจุ 5,000 คน กลุ่มนักเรียนมาทัศนศึกษา ฉากหลังเป็นทุ่งสะวันนาและเมืองวินด์ฮุก",
+    "credit": "Peter Hohenhaus / dark-tourism.com",
+    "source": "https://dark-tourism.com/index.php/1478-heroes-acre",
+    "year": 2022
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/JohnPandeniGrave.JPG/960px-JohnPandeniGrave.JPG",
+    "type": "photo",
+    "caption": "หลุมศพหินแกรนิตดำของ John Pandeni พร้อมพวงดอกไม้ วางเรียงหน้าผนังกันดินหินอ่อนบนลานหลุมศพขั้นบันได",
+    "credit": "Thomas.macmillan (Public domain)",
+    "source": "https://commons.wikimedia.org/wiki/File:JohnPandeniGrave.JPG",
+    "year": 2008
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/King_Mandume_Ya_Ndemufayo_Grave_in_Heroes%27_Acre_%28Namibia%29.jpg/960px-King_Mandume_Ya_Ndemufayo_Grave_in_Heroes%27_Acre_%28Namibia%29.jpg",
+    "type": "photo",
+    "caption": "หลุมศพเชิงสัญลักษณ์ของกษัตริย์ Mandume ya Ndemufayo บนแถวบนสุดที่สงวนไว้ให้วีรชนประวัติศาสตร์ แผ่นหินแกรนิตสลักชื่อและภาพเหมือน",
+    "credit": "Mr Data Angola (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:King_Mandume_Ya_Ndemufayo_Grave_in_Heroes%27_Acre_(Namibia).jpg",
+    "year": 2021
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Laika_ac_Heroe%27s_Acre_%288407798482%29.jpg/960px-Laika_ac_Heroe%27s_Acre_%288407798482%29.jpg",
+    "type": "photo",
+    "caption": "ยามพลบค่ำ มองข้ามทุ่งหญ้าและพุ่มไม้สะวันนาเห็นเสาโอเบลิสก์ที่เปิดไฟสว่างบนแนวเนินเขาไกลออกไป แสดงบทบาทจุดหมายตาในภูมิทัศน์กว้าง",
+    "credit": "Laika ac (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Laika_ac_Heroe%27s_Acre_(8407798482).jpg",
+    "year": 2012
+   }
+  ],
+  "research": [
+   {
+    "title": "Commemorating Heroes in Windhoek and Eenhana: Memory, Culture and Nationalism in Namibia, 1990–2010",
+    "authors": "Heike Becker",
+    "year": 2011,
+    "journal": "Africa 81(4): 519–543",
+    "url": "https://doi.org/10.1017/s0001972011000490",
+    "note_th": "เปรียบเทียบ Heroes' Acre ใกล้วินด์ฮุก (2002) ในฐานะ 'เรื่องเล่าชาตินิยมที่หล่อเป็นหิน' กับศาลวีรชนที่ Eenhana ซึ่งยอมรับประสบการณ์สงครามที่หลากหลายกว่า"
+   },
+   {
+    "title": "Enduring war: Heroes' Acre, 'the empty throne', and the politics of disappearance",
+    "authors": "Dan Öberg",
+    "year": 2016,
+    "journal": "Critical Military Studies 2(3): 155–172",
+    "url": "https://doi.org/10.1080/23337486.2016.1149299",
+    "note_th": "งานชาติพันธุ์วรรณนาจากการเยือนพื้นที่ ตีความหลุมศพว่างจำนวนมากใน Heroes' Acre ผ่านแนวคิด 'บัลลังก์ว่าง' ของ Agamben"
+   },
+   {
+    "title": "Monuments of power: the North Korean origin of nationalist monuments in Namibia and Zimbabwe",
+    "authors": "Tycho van der Hoog",
+    "year": 2019,
+    "journal": "African Studies Centre Leiden (monograph)",
+    "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/75067",
+    "note_th": "วิเคราะห์ Heroes' Acre ที่ฮาราเรและวินด์ฮุกที่สร้างโดย Mansudae และเหตุผลทางประวัติศาสตร์ที่ทั้งสองประเทศเลือกเกาหลีเหนือ"
+   },
+   {
+    "title": "Heroes and Victims in Divided Nationalism: The Case of Namibia",
+    "authors": "Elke Zuern, James M. Jasper",
+    "year": 2020,
+    "journal": "Journal of Nationalism, Memory & Language Politics 14(1): 1–27",
+    "url": "https://doi.org/10.2478/jnmlp-2020-0006",
+    "note_th": "ศึกษาการสร้างภาพวีรชนผ่านอนุสรณ์ของรัฐ รวมถึง Heroes Acre เทียบกับการรำลึกของกลุ่มพลเมืองที่เสนอวีรชนทางเลือก"
+   },
+   {
+    "title": "The Namibian Heroes Acre Created by North Korea's Mansudae Art Studio",
+    "authors": "Carey Park",
+    "year": 2021,
+    "journal": "한국동북아논총 (JNAS) 26(3): 161–181",
+    "url": "https://doi.org/10.21807/jnas.2021.09.100.161",
+    "note_th": "เปรียบเทียบ Heroes Acre กับสุสานวีรชนของเกาหลีเหนือและอนุสรณ์อื่นในนามิเบีย และวิเคราะห์ว่าชาวนามิเบียรับรู้และใช้พื้นที่อย่างไร"
+   },
+   {
+    "title": "North Korean Aesthetics within a Colonial Urban Form: Monuments to Independence and Democracy in Windhoek, Namibia",
+    "authors": "Stephanie Roland, Quentin Stevens",
+    "year": 2023,
+    "journal": "Proceedings of the Society of Architectural Historians, Australia and New Zealand (SAHANZ 2022 conference)",
+    "url": "https://doi.org/10.55939/a5038pxdax",
+    "note_th": "วิเคราะห์ผังเชิงพื้นที่ (มีภาพผังเปรียบเทียบ) ระหว่าง Heroes' Acre กับสุสาน National Martyrs นอกเปียงยาง ทั้งลำดับประตู ลานพิธี เหรียญ ขั้นหลุมศพ และโอเบลิสก์ รวมถึงการใช้งานและการเข้าถึงของสาธารณะ"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia — Heroes' Acre (Namibia)",
+    "url": "https://en.wikipedia.org/wiki/Heroes%27_Acre_(Namibia)"
+   },
+   {
+    "title": "City of Windhoek — Heroes' Acre",
+    "url": "https://www.windhoekcc.org.na/heroes-acre/"
+   },
+   {
+    "title": "Polynational War Memorial — Heroes Acre, Windhoek",
+    "url": "https://war-memorial.net/mem_det.asp?ID=173"
+   },
+   {
+    "title": "Namibian.org (Gondwana Collection) — Heroes' Acre Namibia",
+    "url": "https://namibian.org/blog/heroes-acre-namibia"
+   },
+   {
+    "title": "dark-tourism.com — Heroes' Acre",
+    "url": "https://dark-tourism.com/index.php/1478-heroes-acre"
+   },
+   {
+    "title": "Roland & Stevens (2023), SAHANZ proceedings PDF",
+    "url": "https://www.sahanz.net/wp-content/uploads/Roland_2022_SAHANZ.pdf"
+   },
+   {
+    "title": "OpenStreetMap — Heroes Acre (way 120802721)",
+    "url": "https://www.openstreetmap.org/way/120802721"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-23",
+  "category": "monuments"
+ },
+ {
+  "id": "jahad-metro-plaza-tehran",
+  "name": "Jahad Metro Plaza",
+  "name_local": "پلازای متروی میدان جهاد",
+  "designer": "KA Architecture Studio (Mohammad Khavarian)",
+  "client": "Municipality of Tehran",
+  "city": "Tehran",
+  "country": "Iran",
+  "lat": 35.7206,
+  "lng": 51.408,
+  "year": 2023,
+  "area": "1,000 sq. m. (0.6 ไร่)",
+  "area_sqm": 1000,
+  "categories": [
+   "urban-squares",
+   "transport-corridors"
+  ],
+  "tags": [
+   "metro station plaza",
+   "transit-oriented public space",
+   "handmade brick vaults",
+   "pedestrian-oriented city",
+   "adaptive reuse of leftover space",
+   "Aga Khan Award 2025"
+  ],
+  "awards": [
+   "Aga Khan Award for Architecture 2025 (2023–2025 cycle) — Award Recipient"
+  ],
+  "summary_th": "การเปลี่ยนทางขึ้นลงสถานีรถไฟใต้ดิน Meydan-e Jahad บนพื้นที่สามเหลี่ยมขนาดราว 1,000 ตร.ม. ณ ทางแยกถนน Valiasr–Fatemi กลางกรุงเตหะราน ให้เป็นลานสาธารณะใต้กลุ่มหลังคาโค้งอิฐทำมือ ที่ทั้งให้ร่มเงา ลดเสียงจราจร และเป็นที่นั่งพักพบปะของคนเมือง ได้รับรางวัล Aga Khan Award for Architecture 2025",
+  "description_th": "กรุงเตหะรานเคยมีย่านเมืองเก่าที่หนาแน่นต่ำและน่าอยู่ แต่หลังการปฏิวัติอิหร่านเมืองขยายตัวอย่างไร้ทิศทางตามการเพิ่มของประชากรและนโยบายรวมศูนย์ การพัฒนาเน้นรถยนต์ ทั้งทางด่วน ถนนจำนวนมาก และบล็อกเมืองหนาแน่น ทำให้คุณภาพชีวิตของคนเดินเท้าลดลงและแทบไม่เหลือพื้นที่ให้ผู้คนหยุดพักหรือพบปะกัน ระบบรถไฟใต้ดินของเตหะรานเปิดใช้ในปี 1999 และปัจจุบันมี 159 สถานี 7 สาย แต่ทางขึ้นลงสถานีส่วนใหญ่ยังเป็นเพียงโครงสร้างใช้งานล้วน ๆ\n\nโครงการนี้เป็นส่วนหนึ่งของความริเริ่มของกลุ่มผู้เชี่ยวชาญด้านเมืองร่วมกับเทศบาลกรุงเตหะรานชุดก่อน ที่มุ่งสู่ 'เมืองที่ให้ความสำคัญกับคนเดินเท้า' (pedestrian-oriented city) ด้วยการปลุกพื้นที่ที่ถูกใช้ประโยชน์น้อยหรือคุณภาพต่ำ ตั้งแต่สวนจนถึงทางลอดให้กลายเป็นจุดศูนย์รวมของเมือง และ Jahad Metro Plaza เป็นโครงการนำร่องที่ความสำเร็จมีผลต่อการขยายแนวคิดนี้ต่อไป เดิมผู้ว่าจ้างต้องการเพียงงานปูพื้นใหม่เพราะงบประมาณจำกัด แต่สถาปนิกโน้มน้าวให้ยอมรับแนวทางที่สร้างผลกระทบมากกว่า โดยเปลี่ยนทางขึ้นสถานีให้เป็นลานสาธารณะที่มีหลังคา\n\nพื้นที่เป็นเกาะรูปสามเหลี่ยมระหว่างถนน Dr. Fatemi ถนน Ghazali และถนน Valiasr ซึ่งเดิมมีเพียงกล่องกระจกทรงลูกบาศก์คุณภาพต่ำที่มีประตูเดียวสำหรับทั้งขาเข้าและขาออก กับอุปกรณ์ระบบรถไฟใต้ดินที่กระจัดกระจาย ผังใหม่จัดกลุ่มหลังคาโค้งรูปถัง (barrel vault) หลายขนาดเรียงต่อกัน ทำหน้าที่ทั้งรวบอาคารประกอบและทางลงสถานีไว้ด้วยกัน สร้างแกนทางเดิน แกลเลอรีภายใน และจุดมาถึงหลายจุด เปลี่ยนทางเข้าสถานีให้เป็น 'เขาวงกตเมือง' ที่เดินผ่านได้จากหลายทิศ รูปตัดแสดงลำดับพื้นที่จากขั้นบันไดนั่ง ลานสถานี บันไดลงชานชาลา จนถึงทางเท้าริมถนน Valiasr โดยความต่างระดับของหลังคาเชื่อมโยงพื้นที่ใต้ดินกับระดับถนนด้วยสายตา\n\nวัสดุหลักคืออิฐทำมือที่ก่อโดยช่างท้องถิ่นผู้ชำนาญบนโครงตะแกรง (mesh structure) ทำให้ก่อสร้างได้รวดเร็วและประหยัด พร้อมทั้งฟื้นวัสดุที่เคยโดดเด่นในสถาปัตยกรรมอิหร่านแต่ถูกละเลยไปในระยะหลัง และสื่อถึงรูปทรงโค้งในสถาปัตยกรรมประวัติศาสตร์ของอิหร่าน ความสูงของโค้งที่แตกต่างกันทำให้หลังคาโปร่งให้แสงและลมผ่าน ช่วยลดเสียงจราจร สร้างพื้นที่ที่หันเข้าด้านในและมีร่มเงา ผนังกระจกโค้งใต้ซุ้มหลักเปิดรับแสงลงสู่โถงบันไดเลื่อน ส่วนขั้นบันไดนั่งและม้านั่งอิฐเตี้ยที่ก่อติดกับโครงสร้างทำให้ไม่ต้องใช้เฟอร์นิเจอร์ลอยตัว\n\nโครงการแล้วเสร็จในปี 2023 บนพื้นที่ราว 1,000 ตร.ม. โดยมีเทศบาลกรุงเตหะรานเป็นผู้ว่าจ้าง นอกช่วงเวลาเร่งด่วนพื้นที่ทำหน้าที่เหมือนลานเมือง รองรับการนั่งพัก การรวมกลุ่ม การแสดง และผู้ค้ารายย่อย กลายเป็นศูนย์กลางทางสังคมและหมุดหมายของทางแยกที่พลุกพล่าน คณะกรรมการ Aga Khan Award for Architecture รอบปี 2023–2025 มอบรางวัลให้โครงการนี้ในฐานะตัวอย่างของการผสานโครงสร้างพื้นฐานขนส่งเข้ากับยุทธศาสตร์เมืองเพื่อคนเดินเท้า",
+  "design_strategies": [
+   "เปลี่ยนทางขึ้นลงสถานีรถไฟใต้ดินจากกล่องใช้งานล้วน ๆ ให้เป็นลานสาธารณะที่มีหลังคา ใช้งานได้ทั้งในและนอกช่วงเวลาเร่งด่วน",
+   "ใช้กลุ่มหลังคาโค้งอิฐหลายระดับรวบอาคารประกอบระบบรางที่กระจัดกระจายให้เป็นองค์ประกอบเดียว และเป็นหมุดหมายของทางแยก",
+   "ออกแบบหลังคาให้สูงต่ำสลับกันเพื่อให้แสงและลมผ่าน ลดเสียงจราจร และสร้างร่มเงาในสภาพอากาศร้อนแห้ง",
+   "ฝังที่นั่งไว้ในโครงสร้าง (ขั้นบันไดนั่ง ม้านั่งอิฐเตี้ย) แทนเฟอร์นิเจอร์ลอยตัว ทนทานและดูแลง่าย",
+   "ใช้อิฐทำมือและแรงงานช่างท้องถิ่นเพื่อลดต้นทุน ก่อสร้างเร็ว และฟื้นภูมิปัญญาวัสดุพื้นถิ่น",
+   "เปิดทางเดินหลายทิศและแกนทางเดินใต้โค้ง ให้ผู้สัญจรไหลเวียนสะดวกและเชื่อมกับทางเท้าโดยรอบ"
+  ],
+  "lessons_th": [
+   "ทางขึ้นลงสถานีรถไฟฟ้า BTS/MRT และพื้นที่เศษเหลือใต้หรือข้างโครงสร้างขนส่งในกรุงเทพฯ สามารถพัฒนาเป็นลานเมืองขนาดเล็กที่มีร่มเงาและที่นั่งได้ แทนที่จะเป็นเพียงทางผ่าน",
+   "แม้งบประมาณจำกัด (ผู้ว่าจ้างตั้งใจเพียงปูพื้นใหม่) การเลือกวัสดุท้องถิ่นและเทคนิคช่างที่คุ้นเคยก็สร้างงานที่มีคุณภาพสูงได้ — เทียบได้กับการใช้อิฐมอญหรือดินเผาของไทย",
+   "ในเมืองร้อน หลังคาที่โปร่งให้ลมและแสงผ่านพร้อมร่มเงาลึกช่วยให้พื้นที่กึ่งภายนอกใช้งานได้ทั้งวัน ควรออกแบบที่นั่งถาวรรองรับผู้ค้ารายย่อยและผู้รอรถ",
+   "โครงการนำร่องขนาดเล็กที่สำเร็จเป็นเครื่องมือผลักดันนโยบายเมืองเดินได้ระดับเมือง ควรเลือกจุดที่มีผู้สัญจรสูงและมองเห็นง่าย"
+  ],
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/68b5/8dab/b315/3301/87da/6712/large_jpg/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian_2.jpg",
+    "type": "photo",
+    "caption": "มุมสูงของลานทางขึ้นสถานีรถไฟใต้ดิน Jahad ที่หัวมุมถนน กลุ่มหลังคาโค้งอิฐสีส้มอ่อนล้อมลานปูพื้นซึ่งมีผู้คนเดินผ่านและแผงค้า",
+    "credit": "Mohammad Hassan Ettefagh / Athena Taleqani / KA architecture studio (via ArchDaily)",
+    "source": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68b5/8d1b/b315/3301/87da/6708/large_jpg/site-plan-5.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณ (Site plan) แสดงพื้นที่สามเหลี่ยมระหว่างถนน Dr. Fatemi ถนน Ghazali และถนน Valiasr กับกลุ่มหลังคาโค้งของทางขึ้นสถานี",
+    "credit": "KA architecture studio (via ArchDaily)",
+    "source": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68b5/8d1b/bfa2/0d01/8a1b/b713/large_jpg/plan-4.jpg",
+    "type": "plan",
+    "caption": "ผังพื้น (Plan) ลานสถานีและตำแหน่งซุ้มโค้ง บันได ขั้นนั่ง และอาคารประกอบระบบรถไฟใต้ดิน",
+    "credit": "KA architecture studio (via ArchDaily)",
+    "source": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68b5/8d1a/bfa2/0d01/8a1b/b712/large_jpg/03-new-3.jpg",
+    "type": "section",
+    "caption": "รูปตัด A-A แสดงลำดับจากตู้ไฟฟ้า ขั้นบันไดนั่ง ลานสถานี บันไดลงชานชาลา ทางเดินเท้า จนถึงถนน Valiasr",
+    "credit": "KA architecture studio (via ArchDaily)",
+    "source": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68b5/8d1a/b315/3301/87da/6707/large_jpg/02-2.jpg",
+    "type": "diagram",
+    "caption": "รูปด้านทิศเหนือ (Northern elevation) แสดงจังหวะหลังคาโค้งสูงต่ำต่อเนื่องจากถนน Valiasr ถึงขั้นบันไดนั่ง",
+    "credit": "KA architecture studio (via ArchDaily)",
+    "source": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1759485137-1-jahad-metro-plaza_203634.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงแสดงกลุ่มซุ้มโค้งอิฐท่ามกลางทางแยกที่การจราจรหนาแน่นและอาคารสูงของกรุงเตหะราน",
+    "credit": "Aga Khan Trust for Culture / Deed Studio (photographer)",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/jahad-metro-plaza"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748969594-jahad-metro-plaza_203592.jpg",
+    "type": "photo",
+    "caption": "มุมสูงใกล้ ๆ ของหลังคาโค้งรูปทรงถังหลายขนาดที่ซ้อนสลับกัน พร้อมต้นไม้รอบลาน",
+    "credit": "Aga Khan Trust for Culture / Deed Studio (photographer)",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/jahad-metro-plaza"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748969698-jahad-metro-plaza_203619.jpg",
+    "type": "photo",
+    "caption": "ซุ้มทางเข้าหลักยามค่ำคืน ผนังกระจกใต้โค้งอิฐเรืองแสงเป็นหมุดหมายของทางแยก",
+    "credit": "Aga Khan Trust for Culture / Deed Studio (photographer)",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/jahad-metro-plaza"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1759485137-4-jahad-metro-plaza_203613.jpg",
+    "type": "photo",
+    "caption": "ด้านหน้าทางเข้าสถานียามพลบค่ำ ผู้คนนั่งพักและค้าขายบริเวณลานหน้าซุ้มโค้ง",
+    "credit": "Aga Khan Trust for Culture / Deed Studio (photographer)",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/jahad-metro-plaza"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68b5/8dad/bfa2/0d01/8a1b/b717/large_jpg/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian_6.jpg",
+    "type": "photo",
+    "caption": "ลานหน้าทางเข้าสถานีในเวลากลางวัน มีผู้สัญจร แผงขายของ และกระถางต้นไม้",
+    "credit": "Mohammad Hassan Ettefagh / Athena Taleqani / KA architecture studio (via ArchDaily)",
+    "source": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68b5/8da0/b315/3301/87da/670c/large_jpg/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian_7.jpg",
+    "type": "photo",
+    "caption": "ลานสถานีช่วงเย็น ไฟส่องจากใต้โค้งกระจก ผู้คนเดินผ่านและพ่อค้าแม่ค้าวางแผงริมลาน",
+    "credit": "Mohammad Hassan Ettefagh / Athena Taleqani / KA architecture studio (via ArchDaily)",
+    "source": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68b5/8db1/b315/3301/87da/6717/large_jpg/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian_4.jpg",
+    "type": "photo",
+    "caption": "ซุ้มโค้งใหญ่ด้านหน้าพร้อมผนังกระจกโค้ง และโค้งเล็กด้านข้าง ลานกว้างให้ผู้คนเดินเข้าออกสถานี",
+    "credit": "Mohammad Hassan Ettefagh / Athena Taleqani / KA architecture studio (via ArchDaily)",
+    "source": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68b5/8db3/b315/3301/87da/6718/large_jpg/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian_1.jpg",
+    "type": "photo",
+    "caption": "รูปด้านตรงของซุ้มโค้งอิฐคู่ใหญ่และเล็ก แสดงสัดส่วนและฝีมือการก่ออิฐทำมือ",
+    "credit": "Mohammad Hassan Ettefagh / Athena Taleqani / KA architecture studio (via ArchDaily)",
+    "source": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68b5/8db3/bfa2/0d01/8a1b/b71a/large_jpg/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian_1.jpg",
+    "type": "photo",
+    "caption": "ภาพถ่ายทางอากาศจากด้านบนแสดงกลุ่มหลังคาโค้งบนเกาะสามเหลี่ยมระหว่างถนนสายหลัก",
+    "credit": "Mohammad Hassan Ettefagh / Athena Taleqani / KA architecture studio (via ArchDaily)",
+    "source": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748970179-jahad-metro-plaza_203700.jpg",
+    "type": "photo",
+    "caption": "รายละเอียดผิวหลังคาโค้งอิฐที่ตัดกันหลายระดับตัดกับท้องฟ้า",
+    "credit": "Aga Khan Trust for Culture / Deed Studio (photographer)",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/jahad-metro-plaza"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748969763-jahad-metro-plaza_203667.jpg",
+    "type": "photo",
+    "caption": "ใต้หลังคาโค้งที่เปิดช่องรับแสง ขั้นบันไดอิฐใช้เป็นที่นั่งและทางเดินเชื่อมระดับ",
+    "credit": "Aga Khan Trust for Culture / Deed Studio (photographer)",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/jahad-metro-plaza"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748969803-jahad-metro-plaza_203662.jpg",
+    "type": "photo",
+    "caption": "โถงทางลงสถานีใต้โค้งอิฐ แสงธรรมชาติส่องผ่านช่องกระจกโค้งด้านบนลงสู่บันไดเลื่อน",
+    "credit": "Aga Khan Trust for Culture / Deed Studio (photographer)",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/jahad-metro-plaza"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68b5/8daa/b315/3301/87da/6711/large_jpg/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian_19.jpg",
+    "type": "photo",
+    "caption": "ภายในซุ้มโค้งสูง ช่องเปิดรูปโค้งให้แสงและลมผ่าน ขั้นนั่งอิฐเรียงเป็นแนวด้านข้าง",
+    "credit": "Mohammad Hassan Ettefagh / Athena Taleqani / KA architecture studio (via ArchDaily)",
+    "source": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1759485137-12-jahad-metro-plaza_203608.jpg",
+    "type": "photo",
+    "caption": "ม้านั่งอิฐเตี้ยต่อเนื่องใต้ซุ้มโค้ง มีผู้คนนั่งพักและมองเห็นต้นไม้ภายนอก",
+    "credit": "Aga Khan Trust for Culture / Deed Studio (photographer)",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/jahad-metro-plaza"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1759485137-14-jahad-metro-plaza_203654.jpg",
+    "type": "photo",
+    "caption": "ทางเดินใต้ซุ้มโค้งเปิดสู่ถนน มีแผงขายดอกไม้และผู้สัญจรผ่าน",
+    "credit": "Aga Khan Trust for Culture / Deed Studio (photographer)",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/jahad-metro-plaza"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1759485137-15-jahad-metro-plaza_203655.jpg",
+    "type": "photo",
+    "caption": "อุโมงค์โค้งอิฐซ้อนลดหลั่นต่อเนื่องเป็นแกนทางเดิน ปลายทางมีช่องแสงรูปโค้ง",
+    "credit": "Aga Khan Trust for Culture / Deed Studio (photographer)",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/jahad-metro-plaza"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748970249-jahad-metro-plaza_203702.jpg",
+    "type": "photo",
+    "caption": "ทางเดินอิฐโค้งนำสายตาไปสู่ขั้นบันไดและช่องเปิดที่มีแสงธรรมชาติ",
+    "credit": "Aga Khan Trust for Culture / Deed Studio (photographer)",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/jahad-metro-plaza"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68b5/8db0/b315/3301/87da/6716/large_jpg/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian_14.jpg",
+    "type": "photo",
+    "caption": "ทางเดินใต้โค้งอิฐที่ลำแสงส่องผ่านช่องเปิดลงสู่พื้น มีผู้คนเดินผ่าน",
+    "credit": "Mohammad Hassan Ettefagh / Athena Taleqani / KA architecture studio (via ArchDaily)",
+    "source": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/68b5/8da5/b315/3301/87da/670f/large_jpg/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian_3.jpg",
+    "type": "photo",
+    "caption": "มุมมองไกลของกลุ่มหลังคาโค้งท่ามกลางต้นไม้และเมืองเตหะรานยามบ่ายแก่ ด้านหน้าเป็นลานจอดรถ",
+    "credit": "Mohammad Hassan Ettefagh / Athena Taleqani / KA architecture studio (via ArchDaily)",
+    "source": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   }
+  ],
+  "research": [
+   {
+    "title": "Jahad Metro Plaza",
+    "authors": "Aga Khan Award for Architecture (Lesley Lokko, ed.)",
+    "year": 2025,
+    "journal": "Optimism and Architecture (ArchiTangle), pp. 166–179",
+    "url": "https://doi.org/10.2307/jj.43553404.19",
+    "note_th": "บทในหนังสือรวมผลงานรางวัล Aga Khan Award for Architecture รอบ 2023–2025 ที่นำเสนอและวิเคราะห์โครงการนี้"
+   }
+  ],
+  "sources": [
+   {
+    "title": "AKDN — Aga Khan Award for Architecture: Jahad Metro Plaza",
+    "url": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/jahad-metro-plaza"
+   },
+   {
+    "title": "ArchDaily — Jahad Metro Plaza / KA architecture studio (Mohammad Khavarian)",
+    "url": "https://www.archdaily.com/1033623/jahad-metro-plaza-ka-architecture-studio-mohammad-khavarian"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-23",
+  "category": "urban-squares"
+ },
+ {
+  "id": "puesto-uruzu-urugua-i-landscape-amplifiers",
+  "name": "Puesto Uruzú – Landscape Amplifiers, Urugua-í Provincial Park",
+  "name_local": "Parque Provincial Urugua-í: Amplificadores de paisaje (Puesto Uruzú)",
+  "designer": "ENNE Arquitectura (Marcela Gadea, Matías Taborda)",
+  "client": "Ministerio de Turismo de Misiones (with Ministerio de Ecología and Subsecretaría de Gestión Estratégica)",
+  "city": "Comandante Andresito / San Antonio (Puesto Uruzú, Ruta Provincial 19), Misiones",
+  "country": "Argentina",
+  "lat": -25.8583,
+  "lng": -54.1696,
+  "year": 2024,
+  "area": "750 sq. m. (0.47 ไร่) — พื้นที่สิ่งก่อสร้างตามข้อมูลผู้ออกแบบ ภายในอุทยานขนาด 84,000 เฮกตาร์",
+  "area_sqm": 750,
+  "categories": [
+   "recreation",
+   "forestry"
+  ],
+  "tags": [
+   "ecotourism",
+   "nature reserve",
+   "Atlantic Forest",
+   "viewing tower",
+   "birdwatching",
+   "timber construction",
+   "universal access",
+   "low-impact design",
+   "award-winning"
+  ],
+  "awards": [
+   "Premio Bienal SCA–CPAU de Arquitectura Argentina 2025 — First Prize, subcategory A5 Paisajismo (Landscape)",
+   "XIV Bienal Iberoamericana de Arquitectura y Urbanismo (BIAU) — selected work"
+  ],
+  "summary_th": "ชุดโครงสร้างเบา ๆ เพื่อ 'ขยายการรับรู้ภูมิทัศน์' ในพื้นที่ใช้งานสาธารณะ Puesto Uruzú ของอุทยานจังหวัด Urugua-í ประเทศอาร์เจนตินา ประกอบด้วยหอชมวิวสูงราว 25 เมตรพร้อมลิฟต์ ซุ้มชมนก ศาลา และทางเดินไม้ที่วางแทรกตัวในป่าแอตแลนติก ได้รับรางวัลชนะเลิศสาขาภูมิสถาปัตยกรรมของ Bienal SCA–CPAU ปี 2025",
+  "description_th": "อุทยานจังหวัด Urugua-í ตั้งอยู่ทางตะวันออกเฉียงเหนือของจังหวัดมิซิโอเนส ในเขตเทศบาล Comandante Andresito และ San Antonio มีพื้นที่ราว 84,000 เฮกตาร์ และเมื่อรวมกับอุทยานแห่งชาติอีกวาซูอีก 65,000 เฮกตาร์ ถือเป็นผืนป่าแอตแลนติก (Selva Paranaense) ผืนใหญ่ที่เหลืออยู่ ขณะที่ในปารากวัยและบราซิลป่าประเภทเดียวกันถูกแทนที่ด้วยพื้นที่เกษตรกรรม ก่อนโครงการนี้ ผู้มาเยือนส่วนใหญ่เป็นนักวิทยาศาสตร์และผู้ศึกษาชีววิทยา ส่วนเส้นทางเดินบางสายก็เข้าถึงยากสำหรับคนทั่วไป\n\nโครงการเกิดจากความต้องการของกระทรวงการท่องเที่ยวจังหวัดมิซิโอเนสที่จะขยายกลุ่มผู้มาเยือนและเปิดให้ผู้ใช้วีลแชร์ ผู้สูงอายุ และเด็กเข้าถึงภูมิทัศน์ได้ ภายใต้โครงการ '50 Destinos' ที่ใช้งบประมาณทั้งระดับจังหวัดและระดับชาติ แนวคิดหลักของ ENNE Arquitectura คือการแทรกแซงพื้นที่โดยไม่ข่มธรรมชาติ สถาปนิก Matías Taborda อธิบายว่าสิ่งก่อสร้างเหล่านี้เป็น 'อุปกรณ์ที่ต้องวางลงอย่างแผ่วเบา' เพื่อให้ป่ากลับคืนสู่สภาพเดิมได้หากวันหนึ่งถูกรื้อออก\n\nงานออกแบบครอบคลุมพื้นที่ใช้งานสาธารณะรอบ Puesto Uruzú ริมทางหลวงจังหวัดหมายเลข 19 และลำธาร Arroyo Uruzú ผังบริเวณแบ่งเป็นพื้นที่ใช้งานเข้มข้นกับเส้นทางเดินศึกษาธรรมชาติ Luis Rolón และ Islas Malvinas ลานปูหินบะซอลต์เป็นตัวจัดระเบียบเส้นทางสัญจรและเชื่อมอาคารเดิมเข้ากับสิ่งก่อสร้างใหม่ที่มีผลกระทบต่ำ ได้แก่ หอชมวิวพร้อมประตูทางเข้า (portal-mirador) ซุ้มและชานชมนก ศาลา และชานชมวิวริมลำธาร ตามรายงานของเจ้าหน้าที่อุทยาน พื้นที่ยังมีถนนลาดยาง ลานจอดรถ ทางเดินสำหรับทุกคนยาว 400 เมตร และเส้นทางเดินป่ายาว 3,300 และ 2,700 เมตร\n\nสิ่งก่อสร้างส่วนใหญ่ใช้ไม้สนจากป่าปลูก (pino taeda) ซึ่งหาได้ในท้องถิ่นและเป็นวิธีก่อสร้างที่ช่างชนบทในมิซิโอเนสคุ้นเคย ส่วนคอนกรีตเสริมเหล็กใช้เฉพาะจุดที่ต้องการความแข็งแรงสูง คือหอชมวิวและส่วนที่โดนน้ำท่วมจากลำธาร Uruzú หอชมวิวสูงราว 25 เมตร มีลิฟต์ และมองเห็นได้ไกลราว 50–70 กิโลเมตรโดยรอบ โครงสร้างถูกปรับให้มั่นคงเพื่อลดการสั่นไหว รองรับการตั้งกล้องโทรทรรศน์ในอนาคต เพราะท้องฟ้าบริเวณนี้แทบไม่มีมลภาวะทางแสง แรงงานก่อสร้างมาจากชุมชน San Antonio, Wanda และ Comandante Andresito\n\nโครงการก่อสร้างในช่วงปี 2023–2024 มีพื้นที่สิ่งก่อสร้างราว 750 ตารางเมตร และเปิดใช้บางส่วนในวันพุธถึงวันอาทิตย์เป็นระยะนำร่อง โครงการได้รับรางวัลชนะเลิศสาขาย่อย A5 ภูมิสถาปัตยกรรม ในงาน Premio Bienal SCA–CPAU de Arquitectura Argentina ซึ่งมีผลงานส่งเข้าประกวดเป็นสถิติ 249 ชิ้น และได้รับคัดเลือกจาก 711 ผลงานเข้าร่วม XIV Bienal Iberoamericana de Arquitectura y Urbanismo (BIAU) ที่บราซิเลีย ภายใต้หัวข้อ 'Cuidar la Vida'",
+  "design_strategies": [
+   "วางสิ่งก่อสร้างเป็น 'อุปกรณ์' ขนาดเล็กกระจายตัว แทรกระหว่างต้นไม้เดิม ไม่ถางป่าเปิดพื้นที่ใหญ่ และรื้อถอนคืนสภาพได้",
+   "ใช้ไม้สนจากป่าปลูกในท้องถิ่นกับเทคนิคช่างชนบท และจ้างแรงงานจากชุมชนรอบอุทยาน",
+   "จำกัดคอนกรีตเสริมเหล็กไว้เฉพาะหอชมวิวและจุดที่โดนน้ำท่วมจากลำธาร",
+   "ใช้ลานหินบะซอลต์จัดระเบียบเส้นทางและเชื่อมอาคารเดิมกับสิ่งก่อสร้างใหม่",
+   "ออกแบบเพื่อการเข้าถึงของทุกคน: หอชมวิวมีลิฟต์ และมีทางเดินสำหรับทุกคนยาว 400 เมตร ให้ผู้ใช้วีลแชร์ ผู้สูงอายุ และเด็กเข้าถึงเรือนยอดป่าได้",
+   "สร้างมุมมองหลายระดับ ทั้งพื้นป่า ริมลำธาร ชานยกสูง จนถึงเหนือเรือนยอด และเผื่อการดูดาวจากท้องฟ้าที่ไม่มีมลภาวะทางแสง"
+  ],
+  "lessons_th": [
+   "อุทยานแห่งชาติและเขตรักษาพันธุ์สัตว์ป่าของไทย เช่น เขาใหญ่หรือแก่งกระจาน นำแนวทาง 'วางเบา รื้อคืนได้' ไปใช้กับหอดูนกและจุดชมวิวได้ แทนการสร้างอาคารคอนกรีตขนาดใหญ่",
+   "ใช้ไม้จากสวนป่าเศรษฐกิจของไทย (เช่น ยูคาลิปตัส ยางพารา สัก) ร่วมกับช่างท้องถิ่น จะช่วยลดคาร์บอนและสร้างรายได้ให้ชุมชนรอบพื้นที่อนุรักษ์",
+   "การมีลิฟต์และทางเดินสำหรับทุกคนในพื้นที่ธรรมชาติช่วยขยายกลุ่มผู้มาเยือนให้กว้างกว่านักนิยมธรรมชาติ ตอบโจทย์สังคมสูงวัยของไทย",
+   "ใช้วัสดุแข็งแรงเฉพาะส่วนที่ต้องรับน้ำท่วมหรือแรงสูง ส่วนอื่นใช้โครงสร้างเบา เหมาะกับพื้นที่ริมลำธารในเขตมรสุม"
+  ],
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6643/049e/2200/0108/3a6c/large_jpg/03.jpg",
+    "type": "photo",
+    "caption": "หอชมวิวโครงคอนกรีตเสริมเหล็กกรุไม้ ยอดสูงพ้นเรือนยอดป่าแอตแลนติกของอุทยาน Urugua-í",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6a77/080a/9a74/0ee7/8671/large_jpg/01-sitio-result-24.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณพื้นที่ใช้งานสาธารณะของ Puesto Uruzú แสดงพื้นที่ใช้งานเข้มข้น เส้นทางเดินศึกษาธรรมชาติ Luis Rolón และ Islas Malvinas ขอบเขตพื้นที่ใช้งานสาธารณะ ลำธาร Arroyo Uruzú และทางหลวงจังหวัดหมายเลข 19",
+    "credit": "ENNE Arquitectura / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/ccae/61da/0301/8961/9b78/large_jpg/03-axo-nueva-result-24.jpg",
+    "type": "diagram",
+    "caption": "ภาพไอโซเมตริกแสดงการวางโครงสร้างใหม่ (หอชมวิว ศาลา และจุดชมนก) แทรกตัวระหว่างต้นไม้เดิมในพื้นที่ใช้งาน",
+    "credit": "ENNE Arquitectura / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6a77/7d3e/955b/05f6/31d6/large_jpg/04-axo-constructiva-1-result-25.jpg",
+    "type": "diagram",
+    "caption": "ภาพไอโซเมตริกขยายรายละเอียดการก่อสร้างศาลาโครงไม้ยกพื้น แสดงชิ้นส่วนเสา คาน พื้น และหลังคา",
+    "credit": "ENNE Arquitectura / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6648/049e/2200/0108/3a85/large_jpg/00.Ubicacio_n.jpg",
+    "type": "diagram",
+    "caption": "แผนที่ที่ตั้งในจังหวัดมิซิโอเนส แสดงอุทยาน Urugua-í อุทยานแห่งชาติอีกวาซู และเขตสงวนชีวมณฑล Yabotí",
+    "credit": "ENNE Arquitectura / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6643/049e/2200/0108/3a6b/large_jpg/02.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงหอชมวิวตั้งอยู่กลางผืนป่ากว้างใหญ่ ท่ามกลางหมอกยามเช้า",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6643/049e/2200/0108/3a69/large_jpg/01.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงผืนป่าและทางหลวงจังหวัดหมายเลข 19 มองเห็นหอชมวิวแทรกอยู่ในเรือนยอดไม้",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6644/049e/2200/0108/3a70/large_jpg/07.jpg",
+    "type": "photo",
+    "caption": "ส่วนฐานของหอชมวิวกรุไม้ยกลอยจากพื้น พร้อมบันไดไม้ ท่ามกลางต้นไม้ใหญ่",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6648/049e/2200/0108/3a79/large_jpg/16.jpg",
+    "type": "photo",
+    "caption": "อาคารไม้ชั้นเดียวหลังคาแผ่นโลหะ โดยมีหอชมวิวโครงคอนกรีตอยู่ด้านหลัง",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6644/049e/2200/0108/3a6e/large_jpg/05.jpg",
+    "type": "photo",
+    "caption": "บันไดไม้และเสาคอนกรีตภายในหอชมวิว ราวกันตกกรุไม้",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6644/049e/2200/0108/3a6f/large_jpg/06.jpg",
+    "type": "photo",
+    "caption": "ชั้นชมวิวภายในหอ เสาคอนกรีตเปิดกรอบมุมมองสู่เรือนยอดป่า",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6647/049e/2200/0108/3a75/large_jpg/12.jpg",
+    "type": "photo",
+    "caption": "อาคารโครงไม้ยกพื้นหลังคาจั่ว ผนังมุ้งลวดโปร่ง ตั้งอยู่ใต้ร่มไม้",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6646/049e/2200/0108/3a74/large_jpg/11.jpg",
+    "type": "photo",
+    "caption": "มุมใกล้อาคารยกพื้นบนเสาไม้ ล้อมด้วยพืชพรรณป่าหนาแน่น",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6648/049e/2200/0108/3a7a/large_jpg/17.jpg",
+    "type": "photo",
+    "caption": "อาคารผนังมุ้งลวดชั้นเดียวบนลานปูหินบะซอลต์สีแดง พร้อมไม้พุ่มด้านหน้า",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6646/049e/2200/0108/3a73/large_jpg/10.jpg",
+    "type": "photo",
+    "caption": "อาคารไม้ยาวเปิดไฟยามพลบค่ำ บนหลังคามีแผงพลังงานแสงอาทิตย์",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6a11/7d3e/9547/3ea2/d6ed/large_jpg/parque-provincial-urugua-i-amplificadores-de-paisaje-enne-arquitectura_23.jpg",
+    "type": "photo",
+    "caption": "ชานชมวิวไม้ยกสูงขนาดเล็ก ผู้มาเยือนยืนมองเข้าไปในเรือนยอดป่า",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6645/049e/2200/0108/3a71/large_jpg/08.jpg",
+    "type": "photo",
+    "caption": "ทางเดินไม้ยกระดับนำไปสู่ซุ้มชมนกไม้และบันไดขึ้นชั้นบน",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6646/049e/2200/0108/3a72/large_jpg/09.jpg",
+    "type": "photo",
+    "caption": "ภายในซุ้มชมนกไม้ผนังมุ้งลวด มีม้านั่งจากไม้ท่อนสำหรับนั่งสังเกตสัตว์",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6648/049e/2200/0108/3a7d/large_jpg/20.jpg",
+    "type": "photo",
+    "caption": "ศาลาโครงไม้โปร่งพร้อมค้ำยันทแยง ตั้งอยู่บนพื้นป่าที่ปกคลุมด้วยใบไม้",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6648/049e/2200/0108/3a7e/large_jpg/21.jpg",
+    "type": "photo",
+    "caption": "ลานพื้นไม้ยกระดับใต้หลังคาระแนงไม้ แทรกตัวระหว่างต้นไม้และพืชพื้นถิ่น",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6648/049e/2200/0108/3a7f/large_jpg/22.jpg",
+    "type": "photo",
+    "caption": "ศาลาไม้เปิดโล่งค้ำยันทแยง พร้อมพื้นไม้ยกระดับกลางป่า",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6648/049e/2200/0108/3a80/large_jpg/23.jpg",
+    "type": "photo",
+    "caption": "มุมมองจากพื้นศาลาไม้ซึ่งมีม้านั่งไม้ท่อน มองออกไปยังป่าโดยรอบ",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6647/049e/2200/0108/3a76/large_jpg/13.jpg",
+    "type": "photo",
+    "caption": "ชานชมวิวไม้ยื่นออกเหนือลำธาร Arroyo Uruzú โดยมีสะพานถนนอยู่ด้านหลัง",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/692d/6647/049e/2200/0108/3a78/large_jpg/15.jpg",
+    "type": "photo",
+    "caption": "ลานชมวิวคอนกรีตริมลำธาร Arroyo Uruzú พร้อมม้านั่งไม้ท่อนและราวกันตกโลหะ",
+    "credit": "Leonardo Méndez (PESKAMBOI) / ArchDaily",
+    "source": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "ArchDaily — Urugua-í Provincial Park: Landscape Amplifiers / ENNE Arquitectura",
+    "url": "https://www.archdaily.com/1153599/urugua-i-provincial-park-landscape-amplifiers-enne-arquitectura"
+   },
+   {
+    "title": "ArchDaily en Español — Parque Provincial Urugua-í: Amplificadores de paisaje / ENNE Arquitectura",
+    "url": "https://www.archdaily.com/es/1036543/parque-provincial-urugua-i-amplificadores-de-paisaje-enne-arquitectura"
+   },
+   {
+    "title": "Economis — El Puesto Uruzú en Urugua-í recibió el máximo reconocimiento en el Premio Bienal SCA–CPAU",
+    "url": "https://economis.com.ar/?p=450815"
+   },
+   {
+    "title": "Economis — Passalacqua recorrió el Parque Urugua-í y destacó su valor ambiental y turístico para Misiones",
+    "url": "https://economis.com.ar/?p=444038"
+   },
+   {
+    "title": "Canal 12 Misiones — Mirador Urugua-í: arquitectura (BIAU / Bienal SCA-CPAU)",
+    "url": "https://www.canal12misiones.com/noticias-de-misiones/turismo/mirador-urugua-arquitectura"
+   },
+   {
+    "title": "Canal 12 Misiones — Puesto Uruzú, Parque Provincial Urugua-í",
+    "url": "https://www.canal12misiones.com/?p=791972"
+   },
+   {
+    "title": "OpenStreetMap — Puesto Uruzú (ranger station node)",
+    "url": "https://www.openstreetmap.org/node/8939689789"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-23",
+  "category": "recreation"
+ },
+ {
+  "id": "ueberlandpark-zurich-schwamendingen",
+  "name": "Ueberlandpark (Einhausung Schwamendingen)",
+  "designer": "Krebs und Herde Landschaftsarchitekten BSLA (Winterthur) ร่วมกับ Grün Stadt Zürich — สถาปัตยกรรมและผังเมือง agps architecture; วิศวกรรม Inge K12plus (Locher, Emch+Berger, Bänziger Partner); ความหลากหลายทางชีวภาพ bunterhund",
+  "client": "Bundesamt für Strassen ASTRA, Kanton Zürich, Stadt Zürich",
+  "city": "Zürich (Schwamendingen)",
+  "country": "Switzerland",
+  "lat": 47.4076,
+  "lng": 8.5665,
+  "year": 2025,
+  "area": "30,000 sq. m. (18.75 ไร่) — สวนยาวราว 950 ม. กว้างราว 30 ม. บนหลังคาอุโมงค์ทางด่วน A1",
+  "area_sqm": 30000,
+  "categories": [
+   "transport-corridors",
+   "public-parks",
+   "living-roofs",
+   "greenways"
+  ],
+  "tags": [
+   "highway cover",
+   "elevated park",
+   "biodiversity",
+   "ecological corridor",
+   "noise protection",
+   "vertical garden",
+   "dry meadow",
+   "shallow substrate",
+   "no irrigation",
+   "community-led",
+   "climate adaptation",
+   "infrastructure landscape"
+  ],
+  "awards": [
+   "Binding Preis für Biodiversität 2026",
+   "Hochparterre «Die Besten» 2025 — Hase in Silber (ภูมิสถาปัตยกรรม)"
+  ],
+  "summary_th": "สวนสาธารณะยกระดับยาวเกือบ 1 กิโลเมตรบนหลังคาคอนกรีตที่ครอบทางด่วน A1 ในย่าน Schwamendingen เมืองซูริก เปิดเมื่อพฤษภาคม 2025 เปลี่ยนโครงสร้างกันเสียงให้เป็นทางเชื่อมย่านและทางเดินนิเวศระหว่างเนิน Zürichberg กับหุบ Glatttal ด้วยพืชทนแล้งบนดินตื้นที่ไม่ใช้ระบบรดน้ำ",
+  "description_th": "ตั้งแต่ปี 1980 ทางด่วน A1 ช่วงระหว่างอุโมงค์ Schöneich กับทางแยก Zürich-Ost ผ่ากลางย่านพักอาศัยแบบเมืองสวน Schwamendingen ทำให้ชุมชนถูกแบ่งเป็นสองฝั่งและต้องอยู่กับเสียงและไอเสียจากรถราว 120,000 คันต่อวัน ชาวบ้านรวมตัวเป็นสมาคม Verein Einhausung Schwamendingen และยื่นข้อเสนอประชาชนตั้งแต่ปี 1999 ผ่านการศึกษาความเป็นไปได้และการลงประชามติด้านงบประมาณหลายครั้ง จนรัฐบาลกลาง รัฐซูริก และเมืองซูริกร่วมกันสร้าง 'Einhausung' — กล่องคอนกรีตยาวราว 1 กม. ครอบทางด่วน ใช้เวลาก่อสร้างห้าปีครึ่ง งบประมาณราว 450 ล้านฟรังก์\n\nKrebs und Herde ชนะการคัดเลือกผู้ออกแบบในปี 2007 และมองโครงสร้างนี้ว่าเป็นทั้งงานโครงสร้างพื้นฐานและ 'วัตถุภูมิทัศน์' แนวคิดหลักคือ 'ร่างกายและเสื้อผ้า' (Körper und Kleid): มวลคอนกรีตขนาดมหึมาต้องการ 'เสื้อพืชพรรณ' ที่ตัดเย็บเฉพาะ ผนังด้านข้างถูกห่มบางช่วงด้วยสวนแนวตั้ง ส่วนบนหลังคาเป็นสวนแนวทางเดินเล่น (promenade) แบบเปิดโล่งที่สร้าง 'เส้นขอบฟ้าใหม่ของเมือง' และทำหน้าที่เป็น 'สะพานภูมิทัศน์' เชื่อมระบบนิเวศระหว่างเนิน Zürichberg กับหุบ Glatttal\n\nโครงหลักของผังคือ 'partitur' เชิงเส้นที่กำหนดจังหวะทางเดิน แปลงพืช และเฟอร์นิเจอร์ตลอดความยาว ทางเดินกรวดคดเคี้ยวเชื่อมลานโล่งกับมุมพักเล็ก ๆ ที่มีร่มเงา บันไดและทางลาดหลายจุด (รวมถึงสไลเดอร์) เชื่อมสวนกับถนนในย่าน ตรงกลางมีศาลา-คาเฟ่และห้องน้ำ มีลานเด็กเล่นและน้ำพุ และปิดท้ายด้วย Belvedere เหนือปากอุโมงค์ด้านตะวันออกที่เป็นประตูเมืองใหม่ของซูริก ป้ายรถรางและทางขึ้นลงรถไฟใต้ดินตั้งอยู่ใต้สวน\n\nน้ำหนักบรรทุกของหลังคาจำกัดความหนาดิน บางช่วงลึกเพียงราว 32 ซม. และสวนไม่ใช้ระบบรดน้ำ ผู้ออกแบบจึงทำแปลงทดลองปลูกในสภาพสุดขั้วใกล้เคียงกันหลายปีเพื่อเลือกชนิดพืชและวัสดุปลูก ผลคือไม้ยืนต้นทนร้อนราว 400 ต้นซึ่งส่วนใหญ่เป็นพืชพื้นถิ่น (เช่นโอ๊ก Flaumeiche) ไม้พุ่มอย่าง sea buckthorn ทุ่งไม้ดอกและหญ้าแห้ง (Trockenwiesen) กองหินและกองไม้ตายเป็นแหล่งอาศัยของสัตว์เล็ก ส่วนช่วง Schörli ที่ดินบางที่สุดแทบไม่มีต้นไม้ให้ร่ม\n\nสวนเพิ่มพื้นที่สีเขียวราว 3 เฮกตาร์ให้ย่านที่หนาแน่น การติดตามสัตว์ช่วงแรกพบว่าสัตว์เข้ามาอาศัยเร็ว ตั้งแต่ผึ้ง (เช่นผึ้งช่างไม้ Xylocopa) กิ้งก่า ไปจนถึงค้างคาว โครงการได้รับรางวัล Binding Preis für Biodiversität 2026 (100,000 ฟรังก์) ในหัวข้อ 'ความหลากหลายทางชีวภาพกับโครงสร้างพื้นฐาน' และ 'Hase in Silber' จาก Hochparterre อย่างไรก็ดีนักวิจารณ์บางคนชี้ว่าสวนไม่ได้แก้ปัญหาจราจร และกำแพงสูงยังเป็นรอยแยกในผังเมือง",
+  "design_strategies": [
+   "ใช้โครงสร้างกันเสียงของทางด่วนเป็นฐานสร้างสวนยกระดับ เปลี่ยนรอยแผลของเมืองให้เป็นทางเชื่อมย่านและทางเดินนิเวศ",
+   "แนวคิด 'ร่างกายและเสื้อผ้า' — ห่มมวลคอนกรีตด้วยสวนแนวตั้งบนผนังและพืชพรรณบนหลังคาที่ออกแบบเฉพาะ",
+   "กำหนดจังหวะทางเดิน แปลงพืช และเฟอร์นิเจอร์ด้วย 'partitur' เชิงเส้น สลับลานโล่งกับมุมพักขนาดเล็ก",
+   "ทำแปลงทดลองปลูกล่วงหน้าเพื่อเลือกพืชและวัสดุปลูกที่อยู่รอดได้บนดินตื้นโดยไม่รดน้ำ",
+   "ใส่โครงสร้างจุลภาค (กองหิน กองไม้ตาย ทุ่งหญ้าแห้ง) เพื่อสร้างถิ่นอาศัยให้แมลง สัตว์เลื้อยคลาน และค้างคาว",
+   "เชื่อมสวนกับย่านด้วยบันได ทางลาด สไลเดอร์ ป้ายรถราง และศาลา-คาเฟ่กลางสวนที่เป็นจุดนัดพบของชุมชน"
+  ],
+  "lessons_th": [
+   "โครงการทางยกระดับหรือคลองระบายน้ำในกรุงเทพฯ ที่แบ่งชุมชนออกจากกัน อาจใช้แนวคิดครอบ/คลุมโครงสร้างแล้วสร้างสวนเชิงเส้นด้านบนเพื่อเชื่อมย่านกลับคืน",
+   "สวนบนหลังคาหรือบนโครงสร้างที่ดินตื้นควรทดลองปลูกจริงก่อนเลือกชนิดพืช และเลือกพืชทนแล้งที่ไม่ต้องรดน้ำมากเพื่อลดค่าบำรุงรักษา",
+   "ผนังคอนกรีตขนาดใหญ่ เช่น กำแพงกันเสียงหรือตอม่อ ใช้สวนแนวตั้งที่วางชั้นพืชตามความสูงช่วยลดความแข็งและเพิ่มที่อยู่อาศัยให้สัตว์",
+   "การผลักดันของภาคประชาชนอย่างต่อเนื่องหลายสิบปีทำให้โครงการใหญ่เกิดได้ — กระบวนการมีส่วนร่วมจึงเป็นส่วนหนึ่งของการออกแบบภูมิทัศน์เมือง"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       8.559988,
+       47.405092
+      ],
+      [
+       8.559991,
+       47.405048
+      ],
+      [
+       8.560238,
+       47.405025
+      ],
+      [
+       8.560297,
+       47.405016
+      ],
+      [
+       8.560332,
+       47.405009
+      ],
+      [
+       8.560369,
+       47.405002
+      ],
+      [
+       8.560405,
+       47.40499
+      ],
+      [
+       8.560442,
+       47.404976
+      ],
+      [
+       8.560477,
+       47.404959
+      ],
+      [
+       8.56056,
+       47.404907
+      ],
+      [
+       8.5606,
+       47.404907
+      ],
+      [
+       8.560758,
+       47.40473
+      ],
+      [
+       8.560884,
+       47.404781
+      ],
+      [
+       8.561426,
+       47.404952
+      ],
+      [
+       8.562314,
+       47.405149
+      ],
+      [
+       8.562926,
+       47.405331
+      ],
+      [
+       8.56331,
+       47.405478
+      ],
+      [
+       8.56368,
+       47.405648
+      ],
+      [
+       8.564051,
+       47.40585
+      ],
+      [
+       8.56503,
+       47.406455
+      ],
+      [
+       8.565173,
+       47.40654
+      ],
+      [
+       8.565802,
+       47.406895
+      ],
+      [
+       8.566077,
+       47.407083
+      ],
+      [
+       8.566418,
+       47.407321
+      ],
+      [
+       8.56703,
+       47.407802
+      ],
+      [
+       8.567633,
+       47.408318
+      ],
+      [
+       8.568249,
+       47.408848
+      ],
+      [
+       8.5686,
+       47.409115
+      ],
+      [
+       8.568774,
+       47.409247
+      ],
+      [
+       8.569052,
+       47.409442
+      ],
+      [
+       8.569214,
+       47.409552
+      ],
+      [
+       8.569596,
+       47.409781
+      ],
+      [
+       8.569811,
+       47.409894
+      ],
+      [
+       8.57008,
+       47.410018
+      ],
+      [
+       8.570247,
+       47.410076
+      ],
+      [
+       8.570531,
+       47.410146
+      ],
+      [
+       8.570854,
+       47.410181
+      ],
+      [
+       8.571279,
+       47.410218
+      ],
+      [
+       8.572005,
+       47.410269
+      ],
+      [
+       8.572006,
+       47.410297
+      ],
+      [
+       8.572007,
+       47.410325
+      ],
+      [
+       8.571306,
+       47.410305
+      ],
+      [
+       8.570587,
+       47.410276
+      ],
+      [
+       8.570268,
+       47.410266
+      ],
+      [
+       8.569627,
+       47.410248
+      ],
+      [
+       8.569332,
+       47.410061
+      ],
+      [
+       8.568963,
+       47.409814
+      ],
+      [
+       8.568679,
+       47.409608
+      ],
+      [
+       8.568357,
+       47.409349
+      ],
+      [
+       8.567822,
+       47.408903
+      ],
+      [
+       8.567279,
+       47.408436
+      ],
+      [
+       8.566887,
+       47.40809
+      ],
+      [
+       8.566324,
+       47.407634
+      ],
+      [
+       8.566095,
+       47.407471
+      ],
+      [
+       8.565802,
+       47.407272
+      ],
+      [
+       8.565126,
+       47.406854
+      ],
+      [
+       8.564844,
+       47.406685
+      ],
+      [
+       8.564367,
+       47.406402
+      ],
+      [
+       8.563759,
+       47.406049
+      ],
+      [
+       8.563531,
+       47.405918
+      ],
+      [
+       8.563243,
+       47.405771
+      ],
+      [
+       8.562945,
+       47.405637
+      ],
+      [
+       8.562687,
+       47.405547
+      ],
+      [
+       8.562442,
+       47.405469
+      ],
+      [
+       8.562159,
+       47.405398
+      ],
+      [
+       8.561898,
+       47.40534
+      ],
+      [
+       8.561262,
+       47.405214
+      ],
+      [
+       8.560786,
+       47.405138
+      ],
+      [
+       8.560532,
+       47.405106
+      ],
+      [
+       8.560467,
+       47.405098
+      ],
+      [
+       8.560154,
+       47.405082
+      ],
+      [
+       8.559988,
+       47.405092
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/1386852445"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://www.preis-biodiversitaet.ch/wp-content/uploads/2026/06/000059-scaled.jpg",
+    "type": "photo",
+    "caption": "สระน้ำตื้นยาวกลางสวนบนหลังคาอุโมงค์ ผู้คนปั่นจักรยานผ่านในแสงเย็น",
+    "credit": "Stefanie Würsch / Sophie und Karl Binding Stiftung",
+    "source": "https://www.preis-biodiversitaet.ch/preistraeger-2026/",
+    "year": 2026
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/Ueberlandpark_20250826_32.jpg",
+    "type": "photo",
+    "caption": "มุมสูงของสวนที่พาดยาวกลางย่านพักอาศัย Schwamendingen เชื่อมย่านสองฝั่งที่เคยถูกทางด่วนตัดขาด",
+    "credit": "Krebs und Herde",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2025
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/KusterFrey_KrebsundHerde_Ueberlandpark_250806_0640.jpg",
+    "type": "photo",
+    "caption": "ศาลาหลังคาโปร่งพร้อมม้านั่งยาวริมทางเดินหลัก มองเห็นเนิน Zürichberg ด้านหลัง",
+    "credit": "Kuster Frey / Krebs und Herde",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2025
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/KusterFrey_KrebsundHerde_Ueberlandpark_250806_0246.jpg",
+    "type": "photo",
+    "caption": "แท่นนั่งไม้ยาวท่ามกลางแปลงไม้ล้มลุกและหญ้าทนแล้งบนชั้นดินตื้น",
+    "credit": "Kuster Frey / Krebs und Herde",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2025
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/KusterFrey_KrebsundHerde_Ueberlandpark_250806_0387.jpg",
+    "type": "photo",
+    "caption": "ผู้คนนั่งพักริมแปลงไม้ดอกในช่องว่างเล็ก ๆ ที่โอบด้วยพืชพรรณ",
+    "credit": "Kuster Frey / Krebs und Herde",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2025
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/KusterFrey_KrebsundHerde_Ueberlandpark_250806_0128.jpg",
+    "type": "photo",
+    "caption": "ลานพักผ่อนแบบเปิดมีแท่นนั่งไม้และสนามหญ้า เรียงตามจังหวะเส้นตรงของ \"partitur\"",
+    "credit": "Kuster Frey / Krebs und Herde",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2025
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/KusterFrey_KrebsundHerde_Ueberlandpark_250806_0160.jpg",
+    "type": "photo",
+    "caption": "หญ้าประดับและไม้ล้มลุกริมทางเดินกรวด สลับกับทิวทัศน์เมืองจากที่สูง",
+    "credit": "Kuster Frey / Krebs und Herde",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2025
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/KusterFrey_KrebsundHerde_Ueberlandpark_250806_0080.jpg",
+    "type": "photo",
+    "caption": "ทางเดินกรวดคดเคี้ยวผ่านแปลงไม้พุ่ม ต้นไม้ปลูกใหม่ และกองไม้ตายที่เป็นที่อยู่ของสัตว์เล็ก",
+    "credit": "Kuster Frey / Krebs und Herde",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2025
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/KusterFrey_KrebsundHerde_Ueberlandpark_250806_0047.jpg",
+    "type": "photo",
+    "caption": "ลานเด็กเล่นบนหลังคาอุโมงค์ล้อมด้วยต้นไม้ปลูกใหม่",
+    "credit": "Kuster Frey / Krebs und Herde",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2025
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/KusterFrey_KrebsundHerde_Ueberlandpark_250806_0029.jpg",
+    "type": "photo",
+    "caption": "สไลเดอร์จากระดับสวนลงสู่ถนนด้านล่าง ข้างทุ่งหญ้าบนหลังคา",
+    "credit": "Kuster Frey / Krebs und Herde",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2025
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/KusterFrey_KrebsundHerde_Ueberlandpark_250806_0422.jpg",
+    "type": "photo",
+    "caption": "ไม้ล้มลุกทนแล้ง หญ้า และพืชใบเงินบนชั้นดินที่บางจุดลึกเพียงราว 32 ซม.",
+    "credit": "Kuster Frey / Krebs und Herde",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2025
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/KusterFrey_KrebsundHerde_Ueberlandpark_250806_0016.jpg",
+    "type": "photo",
+    "caption": "ไม้เลื้อยคลุมผนังคอนกรีตด้านข้างของอุโมงค์ (สวนแนวตั้ง)",
+    "credit": "Kuster Frey / Krebs und Herde",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2025
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/Ueberlandpark_Aug_25_0177-1.jpg",
+    "type": "photo",
+    "caption": "ผนังด้านข้างยาวที่ปลูกไม้เลื้อยบนโครงลวด ขนานกับทางเดิน-ทางจักรยานระดับถนน",
+    "credit": "Krebs und Herde",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2025
+   },
+   {
+    "url": "https://www.preis-biodiversitaet.ch/wp-content/uploads/2026/06/DJI_0154-scaled.jpg",
+    "type": "photo",
+    "caption": "มุมสูงของสวนบนหลังคาอุโมงค์กับอาคารพักอาศัยที่ตอนนี้หันหน้าสู่พื้นที่สีเขียว",
+    "credit": "Stefanie Würsch / Sophie und Karl Binding Stiftung",
+    "source": "https://www.preis-biodiversitaet.ch/preistraeger-2026/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.preis-biodiversitaet.ch/wp-content/uploads/2026/06/DSC00607-scaled.jpg",
+    "type": "photo",
+    "caption": "ผนังอุโมงค์ที่คลุมด้วยไม้เลื้อยหลายชนิด ช่วยลดความแข็งของมวลคอนกรีต",
+    "credit": "Stefanie Würsch / Sophie und Karl Binding Stiftung",
+    "source": "https://www.preis-biodiversitaet.ch/preistraeger-2026/",
+    "year": 2026
+   },
+   {
+    "url": "https://www.preis-biodiversitaet.ch/wp-content/uploads/2026/06/DSC00633-scaled.jpg",
+    "type": "photo",
+    "caption": "ทางเดินแผ่นหินแทรกกรวดและดอกป๊อปปี้ แสดงพื้นผิวซึมน้ำและพืชพื้นถิ่น",
+    "credit": "Stefanie Würsch / Sophie und Karl Binding Stiftung",
+    "source": "https://www.preis-biodiversitaet.ch/preistraeger-2026/",
+    "year": 2026
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/GAB202410071046-klein.jpg",
+    "type": "photo",
+    "caption": "มุมสูงตุลาคม 2024 แสดงอุโมงค์ยาวราว 1 กม. กับสวนบนหลังคาที่เพิ่งปลูก",
+    "credit": "Gaëtan Bally",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2024
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/DJI_20241220130317_0015_D-1.jpg",
+    "type": "photo",
+    "caption": "มุมสูงปากอุโมงค์ด้านตะวันออก (ธันวาคม 2024) ที่ซึ่งออกแบบ Belvedere เป็นจุดชมวิวปิดท้ายสวน",
+    "credit": "Krebs und Herde",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/",
+    "year": 2024
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/2755-05_Plan_Situation.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณ (Situationsplan) ของ Ueberlandpark ตลอดแนวอุโมงค์ พร้อมจุดขึ้นลงจากย่านโดยรอบ",
+    "credit": "Krebs und Herde Landschaftsarchitekten",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/"
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/2755-05_SA_Auflasten.jpg",
+    "type": "diagram",
+    "caption": "รูปตัดอุโมงค์สองช่องจราจรและชั้นดิน/พืชบนหลังคาที่จำกัดตามน้ำหนักบรรทุก",
+    "credit": "Krebs und Herde Landschaftsarchitekten",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/"
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/2755_Plan_Mauergarten_01.jpg",
+    "type": "diagram",
+    "caption": "ผังปลูกสวนแนวตั้งบนผนังข้าง แบ่งเป็นชั้นไม้เลื้อย-ไม้ห้อย-ไม้คลุมดินตามความสูง",
+    "credit": "Krebs und Herde Landschaftsarchitekten",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/"
+   },
+   {
+    "url": "https://krebsundherde.ch/wp-content/uploads/2024/04/2755-28_Skizze_MK_Vegetationspartitur-1.jpg",
+    "type": "diagram",
+    "caption": "สเก็ตช์ \"Vegetationspartitur\" — โน้ตพืชพรรณที่กำหนดจังหวะแปลงปลูกตามความยาวสวน",
+    "credit": "Krebs und Herde Landschaftsarchitekten",
+    "source": "https://krebsundherde.ch/projects/einhausung-schwamendingen/"
+   }
+  ],
+  "research": [
+   {
+    "title": "Natur am Laufmeter: der Ueberlandpark in Zürich Schwamendingen",
+    "authors": "Annemarie Bucher, Claudia Moll",
+    "year": 2026,
+    "journal": "E-Periodica",
+    "url": "https://doi.org/10.5169/seals-1109920",
+    "note_th": "บทความวิเคราะห์แนวคิดพืชพรรณเชิงเส้นและความเป็นธรรมชาติของ Ueberlandpark"
+   },
+   {
+    "title": "Versuchspflanzung Einhausung Schwamendingen: Bestandesaufnahme und Analyse verschiedener Vegetationssysteme",
+    "authors": "Cyrill Kuliew",
+    "year": 2019,
+    "journal": "ZHAW digitalcollection (วิทยานิพนธ์)",
+    "url": "https://doi.org/10.21256/zhaw-19273",
+    "note_th": "สำรวจและวิเคราะห์แปลงทดลองปลูกระบบพืชพรรณแบบต่าง ๆ สำหรับหลังคาอุโมงค์ Schwamendingen"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Instagram — @landschaftsarchitekturfotograf (Ueberlandpark, Binding Preis 2026)",
+    "url": "https://www.instagram.com/p/DhR1Jt4CDJS/"
+   },
+   {
+    "title": "Krebs und Herde — Einhausung und Ueberlandpark, Zürich Schwamendingen",
+    "url": "https://krebsundherde.ch/projects/einhausung-schwamendingen/"
+   },
+   {
+    "title": "Binding Preis für Biodiversität — Preisträger 2026: Ueberlandpark",
+    "url": "https://www.preis-biodiversitaet.ch/preistraeger-2026/"
+   },
+   {
+    "title": "ASTRA — Einhausung Schwamendingen und Ueberlandpark feierlich eingeweiht (9 Mai 2025)",
+    "url": "https://www.astra.admin.ch/de/einhausung-schwamendingen-und-ueberlandpark-feierlich-eingeweiht"
+   },
+   {
+    "title": "SRF — Einhausung Schwamendingen: Nun ist der Park über der A1 eröffnet",
+    "url": "https://www.srf.ch/news/schweiz/einhausung-schwamendingen-nun-ist-der-park-ueber-der-autobahn-a1-eroeffnet"
+   },
+   {
+    "title": "espazium — Semiotics of Substitution (Elisaveta Maria Kriman, 2026)",
+    "url": "https://www.espazium.ch/fr/node/44892"
+   },
+   {
+    "title": "immo!nvest — Schwamendingen gets its Ueberlandpark",
+    "url": "https://www.immo-invest.ch/en/schwamendingen-erhaelt-seinen-ueberlandpark/"
+   }
+  ],
+  "found_via": "user-link",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-24",
+  "category": "transport-corridors"
+ },
+ {
+  "id": "triangle-park-urban-forest-cambridge",
+  "name": "Triangle Park Urban Forest",
+  "designer": "Stoss Landscape Urbanism (Chris Reed และทีม) — วิศวกรรมโยธา Nitsch Engineering; โครงสร้าง Simpson Gumpertz & Heger; ที่ปรึกษาสิ่งแวดล้อม Kleinfelder; ดิน Pine & Swallow; แสง HLB Lighting; ก่อสร้าง Argus Construction",
+  "client": "City of Cambridge",
+  "city": "Cambridge, Massachusetts (East Cambridge)",
+  "country": "United States",
+  "lat": 42.365,
+  "lng": -71.0782,
+  "year": 2023,
+  "area": "4,047 sq. m. (2.53 ไร่) — ราว 1 เอเคอร์ (เมืองระบุว่าน้อยกว่า 1 เอเคอร์)",
+  "area_sqm": 4047,
+  "categories": [
+   "forestry",
+   "public-parks",
+   "derelict-land",
+   "flood-suds"
+  ],
+  "tags": [
+   "urban forest",
+   "micro-forest",
+   "bare-root planting",
+   "urban heat island",
+   "brownfield",
+   "traffic island",
+   "stormwater infiltration",
+   "tree canopy",
+   "biodiversity",
+   "pocket park",
+   "climate adaptation"
+  ],
+  "awards": [
+   "BSLA Honor Award 2024 (General Design)",
+   "LILA 2025 — ผลงานส่งประกวด (Built Landscapes)"
+  ],
+  "summary_th": "สวนป่าในเมืองขนาดราว 1 เอเคอร์บนเกาะกลางถนนรูปสามเหลี่ยมที่เคยเป็นปั๊มน้ำมันและลานเก็บของในย่าน East Cambridge ออกแบบโดย Stoss ปลูกต้นไม้ใหม่เกือบ 400 ต้นแบบป่าหนาแน่น แบ่งเป็นป่าที่สูง ลานป่าในเมือง และป่าที่ต่ำรับน้ำฝน เปิดใช้กันยายน 2023",
+  "description_th": "พื้นที่ที่ถนน Binney Street, First Street และ Edwin H. Land Boulevard ล้อมไว้สามด้านเคยเป็นทั้งหาดเลนน้ำขึ้นน้ำลง ปั๊มน้ำมัน ลานจอดรถ และที่ทิ้งของ ดินจึงปนเปื้อน เมือง Cambridge เรียกที่ดินแบบนี้ว่าพื้นที่ 'เหลือใช้' (leftover) และกำหนดให้เป็นหนึ่งในสวนขนาดเล็กสามแห่งของโครงการพื้นที่เปิดโล่งใหม่ย่าน Eastern Cambridge ซึ่งอยู่ระหว่างย่านธุรกิจที่โตเร็วกับชุมชนพักอาศัยรายได้น้อยที่หลากหลายเชื้อชาติ มีเรือนยอดไม้น้อยกว่าย่านอื่นของเมืองและร้อนสะสม\n\nแนวคิดของ Stoss ยึดแผนแม่บทป่าในเมือง (Urban Forest Master Plan) ของ Cambridge: ทำสวนเป็น 'โครงการสาธิตป่าในเมือง' ที่ให้ร่มเงา ความหลากหลายของพืช และที่พักผ่อนไปพร้อมกัน แทนการปลูกต้นไม้ห่าง ๆ แบบสวนทั่วไป ผู้ออกแบบปลูกต้นไม้เกือบ 400 ต้นแบบป่าหนาแน่น (micro-forest) โดยใช้กล้าไม้รากเปลือยจำนวนมากให้แข่งขันกันตามธรรมชาติ ต้นที่ปรับตัวได้ดีกับอากาศร้อนและพายุจะเติบโตแทนที่ต้นที่อ่อนแอ\n\nผังแบ่งเป็นถิ่นอาศัย 3 แบบ 'Upland Forest' คือเนินดินด้านตะวันออกปลูกไม้พื้นถิ่นที่ขึ้นบนที่สูง (shagbark hickory, black oak, hackberry) เป็นพุ่มหนา ทำหน้าที่กันเสียงและมลพิษจาก Land Boulevard และมีกำแพงนั่งคอนกรีตโค้งหลายโปรไฟล์รองรับ 'Urban Grove' ตรงกลางเป็นลานพื้นซึมน้ำได้ ต้นไม้ดอกขนาดเล็ก และที่นั่งจำนวนมาก เป็นหัวใจทางสังคม มีลานไม้อเนกประสงค์ที่ใช้เป็นเวทีเล็กได้ ส่วน 'Lowland Forest' ที่ปลายสามเหลี่ยมรับน้ำผิวดินไปยังป่าซึมน้ำที่ปลูกหนาแน่น\n\nดินเดิมที่ปนเปื้อนได้รับการบำบัดร่วมกับ Kleinfelder, Nitsch Engineering และเมือง ต้นไม้ใหม่ปลูกในดินสะอาด มีชนิดไม้ใหม่ราว 15 ชนิด (Stoss ระบุเกือบสองโหล) ที่ทนสภาพเมือง ร่วมกับต้นไม้เดิมที่เก็บไว้ (12 ต้นตาม LILA) ไม้คลุมดินเลือกให้เข้ากับชั้นเรือนยอด และเว้นเนินหญ้าบางส่วนให้คนนอนเล่น ระบบรับน้ำฝนในสวนส่งน้ำไปเลี้ยงพืชในส่วนที่ต่ำและให้การซึมน้ำเกินมาตรฐานที่กำหนด\n\nผลลัพธ์ที่รายงานคือเรือนยอดไม้เพิ่มขึ้นราว 400% บนพื้นที่ราว 1 เอเคอร์ เมืองรับภาระติดตามและดูแลระยะยาว โดยจะคัดต้นที่ไม่แข็งแรงออกเพื่อให้ได้ป่าที่ปรับตัวดีเมื่อโตเต็มที่ สวนเปิดใช้ในเดือนกันยายน 2023 และได้รับ BSLA Honor Award 2024 จึงกลายเป็นต้นแบบของนโยบายป่าในเมืองของ Cambridge",
+  "design_strategies": [
+   "เปลี่ยนเกาะกลางถนนและที่ดินปนเปื้อนที่ 'เหลือใช้' ให้เป็นป่าในเมืองขนาดเล็กที่ลดความร้อนสะสม",
+   "ปลูกหนาแน่นด้วยกล้าไม้รากเปลือยจำนวนมากให้แข่งขันกันตามธรรมชาติ แล้วค่อยคัดออกตามการติดตามระยะยาว",
+   "แบ่งสวนเป็นถิ่นอาศัย 3 แบบตามระดับดินและหน้าที่: เนินกันเสียง ลานสังคม และป่ารับน้ำฝน",
+   "ใช้เนินดินและกำแพงนั่งคอนกรีตโค้งเป็นทั้งตัวกันถนน ที่นั่ง และตัวกำหนดระดับ",
+   "ผสมชนิดไม้หลากหลาย (redundancy) เพื่อให้ป่าทนต่อโรค แมลง และสภาพอากาศที่เปลี่ยนไป"
+  ],
+  "lessons_th": [
+   "เกาะกลางถนนหรือที่ดินเศษเหลือจากการตัดถนนในเมืองไทยสามารถปลูกเป็นป่าในเมืองขนาดเล็ก (แบบ Miyawaki/micro-forest) เพื่อลดเกาะความร้อนได้",
+   "การปลูกหนาแน่นแล้วคัดออกภายหลังต้องมีแผนดูแลและงบประมาณระยะยาวจากหน่วยงานท้องถิ่นตั้งแต่เริ่มโครงการ",
+   "เนินดินปลูกต้นไม้หนาช่วยกันเสียงและฝุ่นจากถนนใหญ่ ขณะที่ลานตรงกลางยังเปิดโล่งให้คนใช้",
+   "จัดการน้ำฝนในสวนเล็กด้วยพื้นซึมน้ำและส่วนที่ต่ำรับน้ำ ช่วยลดน้ำท่วมขังและเลี้ยงต้นไม้ในฤดูแล้ง"
+  ],
+  "images": [
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/00-MAIN-IMAGE.jpg",
+    "type": "photo",
+    "caption": "ทางเดินโค้งผ่านเนินหญ้าและแนวกำแพงนั่งคอนกรีต โอบด้วยป่าเล็กที่ปลูกใหม่ใจกลาง East Cambridge",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/02-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "มุมสูงสวนรูปสามเหลี่ยมบนอดีตเกาะกลางถนน ระหว่างถนน Binney, First Street และ Edwin H. Land Boulevard",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/01-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "เนินหญ้าและกำแพงนั่งที่ผู้คนใช้นั่งพัก หลังแนวไม้พุ่มและหญ้าสูง",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/09-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "มุมสูง Urban Grove — ลานพื้นลายซิกแซกซึมน้ำได้กับต้นไม้ดอกขนาดเล็ก",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/10-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "โต๊ะเก้าอี้เคลื่อนย้ายได้ใต้ต้นไม้ดอกใน Urban Grove",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/04-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "ผู้คนนั่งคุยในลาน Urban Grove ซึ่งเป็นศูนย์กลางทางสังคมของสวน",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/05-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "ลานไม้อเนกประสงค์ (timber deck) ใช้นั่งเล่นและเป็นเวทีการแสดงขนาดเล็ก",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/03-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "เด็กและผู้ปกครองเดินบนกำแพงนั่งใต้ร่มไม้ที่เริ่มเปลี่ยนสีในฤดูใบไม้ร่วง",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/06-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "กำแพงนั่งขั้นบันไดรองรับเนินดิน (berm) ที่ปลูกกล้าไม้รากเปลือยหนาแน่น",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/12-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "ลานกลางและกำแพงนั่งโค้งระหว่างเนินป่าและลานกรวด",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/16-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "ผู้คนเดินผ่านขอบเนิน Upland Forest ที่ช่วยกันเสียงจากถนนสายหลัก",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/07-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "ป่าหลายชั้นริมถนน — ไม้ยืนต้นเรือนยอดสูงผสมกลุ่มไม้ชั้นล่าง",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/08-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "ต้นไม้เดิมที่เก็บรักษาไว้กับแนวต้นไม้ใหม่ริมทางจักรยาน",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/13-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "ทางเท้าและทางจักรยานริมสวนใต้ร่มไม้",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/14-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "ทางข้ามยกระดับและแนวต้นไม้ด้านหน้าอาคารพักอาศัย",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/15-photo_SaharCoston-Hardy.jpg",
+    "type": "photo",
+    "caption": "เด็กเล่นบนลานไม้ของสวน",
+    "credit": "Sahar Coston-Hardy / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/18-photo_William-Shivers.jpg",
+    "type": "photo",
+    "caption": "ม้านั่งหินท่ามกลางหญ้าและไม้คลุมดิน",
+    "credit": "William Shivers / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/11-photo_William-Shivers.jpg",
+    "type": "photo",
+    "caption": "ใบไม้เปลี่ยนสีเหลืองของต้นไม้ชนิดใหม่ในสวน (ภาพระยะใกล้)",
+    "credit": "William Shivers / Stoss",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/zz-23-plan_drawing_experience.jpg",
+    "type": "plan",
+    "caption": "ผังประสบการณ์ (Experiences plan) แสดง Upland Forest, Urban Grove, Lowland Forest, ลานไม้ และสนามหญ้า",
+    "credit": "Stoss Landscape Urbanism",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/22-planting_concept_drawing.jpg",
+    "type": "diagram",
+    "caption": "แนวคิดชุมชนพืช 3 แบบ: ป่าที่สูง (กล้าไม้รากเปลือยหนาแน่นบนเนิน), ป่าในเมือง (ไม้ดอก/ไม้ผล), ป่าที่ต่ำ (ไม้ทนน้ำขัง)",
+    "credit": "Stoss Landscape Urbanism",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/20-section_drawing_drainage.jpg",
+    "type": "diagram",
+    "caption": "รูปตัดแสดงความพรุนของพื้นผิวและการระบายน้ำผิวดินของสวน",
+    "credit": "Stoss Landscape Urbanism",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "url": "https://landezine-award.com/wp-content/uploads/2025/05/21-section_drawing_infiltration.jpg",
+    "type": "diagram",
+    "caption": "รูปตัดระบบซึมน้ำใน Lowland Forest ที่ปลายสามเหลี่ยม",
+    "credit": "Stoss Landscape Urbanism",
+    "source": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "Instagram — @landscape.first (repost @chrisreedstoss): Triangle Park Urban Forest",
+    "url": "https://www.instagram.com/p/DhS8pBuEYEx/"
+   },
+   {
+    "title": "Stoss — Triangle Park Urban Forest",
+    "url": "https://stoss.net/projects/downtown-plazas/triangle-park"
+   },
+   {
+    "title": "LILA 2025 — Triangle Park Urban Forest by Stoss Landscape Urbanism",
+    "url": "https://landezine-award.com/triangle-park-urban-forest-by-stoss-lanscape-urbanism/"
+   },
+   {
+    "title": "City of Cambridge CDD — Triangle Park",
+    "url": "https://www.cambridgema.gov/CDD/Projects/Parks/trianglepark"
+   }
+  ],
+  "found_via": "user-link",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-24",
+  "category": "forestry"
+ },
+ {
+  "id": "rock-garden-chandigarh",
+  "name": "Rock Garden of Chandigarh (Nek Chand Saini's Rock Garden)",
+  "designer": "Nek Chand Saini (ศิลปิน/ผู้สร้าง เริ่มอย่างลับ ๆ ปี 1957) — ต่อมาบริหารโดยฝ่ายปกครองเมือง Chandigarh และ Rock Garden Society",
+  "client": "Chandigarh Administration (หลังการค้นพบปี 1975)",
+  "city": "Chandigarh (Sector 1 ใกล้ทะเลสาบ Sukhna)",
+  "country": "India",
+  "lat": 30.7532,
+  "lng": 76.8066,
+  "year": 1976,
+  "area": "161,900 sq. m. (≈101 ไร่) — ราว 40 เอเคอร์ (16 เฮกตาร์) ตาม Wikipedia; ขอบเขตใน OSM ราว 10 เฮกตาร์",
+  "area_sqm": 161900,
+  "categories": [
+   "land-art",
+   "historic",
+   "recreation"
+  ],
+  "tags": [
+   "outsider art",
+   "recycled materials",
+   "waste to art",
+   "sculpture garden",
+   "vernacular landscape",
+   "informal construction",
+   "modernist city",
+   "sequence of spaces",
+   "waterfalls",
+   "cultural tourism"
+  ],
+  "awards": [
+   "แสตมป์ที่ระลึกของ India Post (1983)"
+  ],
+  "wikipedia": "Rock_Garden_of_Chandigarh",
+  "summary_th": "สวนประติมากรรมขนาดราว 40 เอเคอร์ที่ Nek Chand Saini เจ้าหน้าที่กรมโยธาฯ เริ่มสร้างอย่างลับ ๆ ในป่ากันชนใกล้ทะเลสาบ Sukhna ตั้งแต่ปี 1957 จากเศษวัสดุก่อสร้างและขยะที่เก็บจากการรื้อหมู่บ้านเพื่อสร้างเมืองใหม่ Chandigarh ของ Le Corbusier เมื่อถูกค้นพบในปี 1975 เมืองตัดสินใจเก็บไว้และเปิดเป็นพื้นที่สาธารณะ",
+  "description_th": "Chandigarh เป็นเมืองหลวงใหม่ของรัฐปัญจาบหลังการแบ่งแยกอินเดีย วางผังแบบกริดสมัยใหม่โดย Le Corbusier การก่อสร้างเมืองต้องรื้อหมู่บ้านเดิมหลายสิบแห่ง ทิ้งเศษวัสดุไว้จำนวนมาก Nek Chand Saini ผู้ตรวจงานโยธา เริ่มเก็บเศษวัสดุจากที่รื้อถอนมาตั้งแต่ปี 1957 แล้วนำไปสร้าง 'อาณาจักรเทพแห่ง Sukrani' ในร่องหุบป่าใกล้ทะเลสาบ Sukhna ซึ่งเป็นเขตป่ากันชนที่ห้ามก่อสร้างมาตั้งแต่ปี 1902 งานจึงผิดกฎหมายและซ่อนอยู่ได้ 18 ปีก่อนเจ้าหน้าที่พบในปี 1975\n\nแนวคิดของสวนคือการเปลี่ยน 'ของเหลือ' ของการพัฒนาเมืองสมัยใหม่ให้เป็นโลกจินตนาการที่ทำมือ ตรงข้ามกับความเป็นระเบียบและความยิ่งใหญ่ของ Capitol Complex ใกล้เคียง วัสดุทั้งหมดเป็นของเหลือใช้ เช่น ขวด แก้ว กำไลแก้ว กระเบื้อง หม้อดินเผา สุขภัณฑ์ ขยะไฟฟ้า ท่อแตก และหินจากแม่น้ำ ประกอบกับโครงคอนกรีตหุ้มเศษเซรามิก\n\nสวนจัดเป็นลำดับของลานและห้องกลางแจ้งที่เชื่อมกันด้วยทางเดินกำแพงสูง ประตูเตี้ย และซอกแคบที่บีบให้ผู้เดินก้ม แล้วเปิดออกสู่ลานกว้างที่มีประติมากรรมรูปคน นักดนตรี นักเต้น และสัตว์นับร้อยเรียงเป็นแถว เมื่อถูกค้นพบ สวนมีพื้นที่ราว 12 เอเคอร์ ต่อมาขยายเป็นราว 40 เอเคอร์ เพิ่มส่วนต่อขยายที่มีน้ำตกเทียมเชื่อมกัน อัฒจันทร์กลางแจ้ง ศาลา ซุ้มโค้งรอบสนามหญ้า และพิพิธภัณฑ์ตุ๊กตาผ้าที่ Nek Chand ทำในทศวรรษ 1970\n\nรายละเอียดเด่นคือการใช้วัสดุซ้ำเป็นผิวสัมผัสของสถาปัตยกรรมภูมิทัศน์ เช่น กำแพงก่อจากหม้อดินเผา ขอบบ่อน้ำจากหมอนรถไฟ ผนังฝังปลั๊กและสวิตช์ไฟ นกยูงจากเศษกำไลแก้ว และประติมากรรมกว่า 5,000 ชิ้น พืชพรรณเดิมของหุบป่าถูกเก็บไว้เป็นร่มเงาและฉากหลัง\n\nหลังการค้นพบ เมืองตัดสินใจสนับสนุนและเปิดสวนเป็นพื้นที่สาธารณะ แต่ในปี 1990 ระหว่างที่ Nek Chand เดินทางไปบรรยายต่างประเทศ เมืองตัดงบประมาณและสวนถูกทำลาย จึงตั้ง Rock Garden Society ขึ้นดูแล ปัจจุบันมีผู้เข้าชมวันละ 3,000–4,000 คน และกลายเป็นตัวอย่างสำคัญของศิลปะจากวัสดุรีไซเคิล อย่างไรก็ดีวัสดุเหลือใช้เสื่อมเร็วในภูมิอากาศร้อนจัด และในปี 2025 กำแพงด้านนอกบางส่วนถูกรื้อเพื่อทำถนนและที่จอดรถ ทำให้เกิดการประท้วงของประชาชน",
+  "design_strategies": [
+   "นำเศษวัสดุจากการรื้อถอนและขยะเมืองกลับมาใช้เป็นวัสดุหลักของกำแพง ทางเดิน และประติมากรรม",
+   "จัดลำดับพื้นที่แบบบีบ-คลาย: ซอกแคบ ประตูเตี้ย และทางเดินกำแพงสูง สลับกับลานกว้างที่เปิดโล่ง",
+   "ใช้ประติมากรรมจำนวนมากเรียงซ้ำเป็นแถวเพื่อสร้างภาพจำและความรู้สึกถึง 'อาณาจักร'",
+   "เก็บพืชพรรณเดิมของหุบป่าเป็นร่มเงาและฉากหลัง แล้วเติมน้ำตกเทียมและลำธารเชื่อมส่วนต่าง ๆ",
+   "ขยายสวนเป็นระยะตามทรัพยากรและแรงงานที่มี โดยรักษาภาษาการออกแบบเดียวกัน"
+  ],
+  "lessons_th": [
+   "เศษวัสดุจากการรื้อถอนอาคารในไทย เช่น กระเบื้อง อิฐ เครื่องปั้นดินเผา สามารถนำมาใช้เป็นผิวสัมผัสของกำแพงและพื้นในสวนสาธารณะ ช่วยลดขยะก่อสร้าง",
+   "การจัดลำดับพื้นที่แบบแคบ-กว้างสร้างประสบการณ์และความตื่นเต้นในการเดินได้แม้ในพื้นที่ไม่ใหญ่",
+   "งานที่สร้างจากวัสดุเหลือใช้ต้องมีแผนดูแลรักษาและหน่วยงานรับผิดชอบระยะยาว มิฉะนั้นจะเสื่อมหรือถูกรื้อ",
+   "ศิลปะพื้นถิ่นที่สร้างโดยคนในชุมชนสามารถกลายเป็นสวนสาธารณะและแหล่งท่องเที่ยวสำคัญของเมือง หากหน่วยงานรัฐเปิดใจรับรอง"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       76.803684,
+       30.752417
+      ],
+      [
+       76.804545,
+       30.751828
+      ],
+      [
+       76.805108,
+       30.75162
+      ],
+      [
+       76.80587,
+       30.751883
+      ],
+      [
+       76.80594,
+       30.75145
+      ],
+      [
+       76.806549,
+       30.751304
+      ],
+      [
+       76.806841,
+       30.751643
+      ],
+      [
+       76.807206,
+       30.751468
+      ],
+      [
+       76.807517,
+       30.751828
+      ],
+      [
+       76.808279,
+       30.751929
+      ],
+      [
+       76.808622,
+       30.752556
+      ],
+      [
+       76.808225,
+       30.753506
+      ],
+      [
+       76.807646,
+       30.753358
+      ],
+      [
+       76.807517,
+       30.754068
+      ],
+      [
+       76.807308,
+       30.754474
+      ],
+      [
+       76.806702,
+       30.754981
+      ],
+      [
+       76.80647,
+       30.755014
+      ],
+      [
+       76.806213,
+       30.754976
+      ],
+      [
+       76.806021,
+       30.754812
+      ],
+      [
+       76.805846,
+       30.754465
+      ],
+      [
+       76.805814,
+       30.754082
+      ],
+      [
+       76.805125,
+       30.753342
+      ],
+      [
+       76.803684,
+       30.752417
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/225022775"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Chandigarh_Rock_Garden_65.jpg/1280px-Chandigarh_Rock_Garden_65.jpg",
+    "type": "photo",
+    "caption": "กองทัพประติมากรรมรูปคนประดับเศษกระเบื้องและเซรามิกแตก ยืนเรียงเป็นแถวบนลานทราย — ภาพจำของสวน",
+    "credit": "Ijon (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Chandigarh_Rock_Garden_65.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Chandigarh_Rock_Garden_67.jpg/1280px-Chandigarh_Rock_Garden_67.jpg",
+    "type": "photo",
+    "caption": "ประติมากรรมรูปคนจากคอนกรีตหุ้มเศษกระเบื้องเรียงรายในลานเปิด",
+    "credit": "Ijon (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Chandigarh_Rock_Garden_67.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/A_bridge_embellished_with_broken_ceramic_tiles_%2844223568502%29.jpg/1280px-A_bridge_embellished_with_broken_ceramic_tiles_%2844223568502%29.jpg",
+    "type": "photo",
+    "caption": "สะพานประดับเศษกระเบื้องเซรามิกข้ามสระน้ำและน้ำตกเทียม",
+    "credit": "shankar s. (Flickr) (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:A_bridge_embellished_with_broken_ceramic_tiles_(44223568502).jpg",
+    "year": 2017
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/An_amphitheatre_decorated_with_broken_ceramic_tiles_%2843366205205%29.jpg/1280px-An_amphitheatre_decorated_with_broken_ceramic_tiles_%2843366205205%29.jpg",
+    "type": "photo",
+    "caption": "อัฒจันทร์ที่ประดับผนังด้วยเศษกระเบื้องเซรามิกแตก",
+    "credit": "shankar s. (Flickr) (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:An_amphitheatre_decorated_with_broken_ceramic_tiles_(43366205205).jpg",
+    "year": 2017
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Rock_Garden_By_Nek_Chand.jpg/1280px-Rock_Garden_By_Nek_Chand.jpg",
+    "type": "photo",
+    "caption": "น้ำตกเทียมที่ไหลผ่านแนวหินในหุบภายในสวน",
+    "credit": "Ayush R (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Rock_Garden_By_Nek_Chand.jpg",
+    "year": 2017
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/A_narrow_passage_through_the_rocks_%2843366218215%29.jpg/1280px-A_narrow_passage_through_the_rocks_%2843366218215%29.jpg",
+    "type": "photo",
+    "caption": "ทางเดินแคบลอดซอกกำแพงหิน สร้างการเปลี่ยนจังหวะจากแคบสู่กว้าง",
+    "credit": "shankar s. (Flickr) (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:A_narrow_passage_through_the_rocks_(43366218215).jpg",
+    "year": 2017
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Another_look_at_the_peacocks_made_from_broken_glass_bangles_%28bracelets%29_%2843366154345%29.jpg/1280px-Another_look_at_the_peacocks_made_from_broken_glass_bangles_%28bracelets%29_%2843366154345%29.jpg",
+    "type": "photo",
+    "caption": "นกยูงที่ทำจากเศษกำไลแก้ว",
+    "credit": "shankar s. (Flickr) (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Another_look_at_the_peacocks_made_from_broken_glass_bangles_(bracelets)_(43366154345).jpg",
+    "year": 2017
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Brick_wall%3F_How_about_a_wall_made_from_earthen_pots%3F_%2843555029744%29.jpg/1280px-Brick_wall%3F_How_about_a_wall_made_from_earthen_pots%3F_%2843555029744%29.jpg",
+    "type": "photo",
+    "caption": "กำแพงที่ก่อด้วยหม้อดินเผาแทนอิฐ ให้บรรยากาศชนบท",
+    "credit": "shankar s. (Flickr) (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Brick_wall%3F_How_about_a_wall_made_from_earthen_pots%3F_(43555029744).jpg",
+    "year": 2017
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Chandigarh_Rock_Garden_15.jpg/1280px-Chandigarh_Rock_Garden_15.jpg",
+    "type": "photo",
+    "caption": "ซุ้มโค้งและลานสนามหญ้าในส่วนต่อขยายของสวน",
+    "credit": "Ijon (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Chandigarh_Rock_Garden_15.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Chandigarh_Rock_Garden_16.jpg/1280px-Chandigarh_Rock_Garden_16.jpg",
+    "type": "photo",
+    "caption": "แนวซุ้มโค้งโอบลานสนามหญ้าและทางเดินโค้ง",
+    "credit": "Ijon (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Chandigarh_Rock_Garden_16.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Detail_of_Nek_Chand_Fantasy_Rock_Garden_-_Chandigarh_U.T._-_India_-_01_%2826504606715%29.jpg/1280px-Detail_of_Nek_Chand_Fantasy_Rock_Garden_-_Chandigarh_U.T._-_India_-_01_%2826504606715%29.jpg",
+    "type": "photo",
+    "caption": "ทางเดินโค้งเลียบกำแพงประติมากรรมในส่วนลานเปิด",
+    "credit": "Adam Jones (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Detail_of_Nek_Chand_Fantasy_Rock_Garden_-_Chandigarh_U.T._-_India_-_01_(26504606715).jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Horses_and_buffaloes_from_broken_ceramic_tiles_%2843366167945%29.jpg/1280px-Horses_and_buffaloes_from_broken_ceramic_tiles_%2843366167945%29.jpg",
+    "type": "photo",
+    "caption": "ม้าและควายจากเศษกระเบื้องเซรามิก",
+    "credit": "shankar s. (Flickr) (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Horses_and_buffaloes_from_broken_ceramic_tiles_(43366167945).jpg",
+    "year": 2017
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Nek_Chand_Garden_%286175284222%29.jpg/1280px-Nek_Chand_Garden_%286175284222%29.jpg",
+    "type": "photo",
+    "caption": "ประติมากรรมรูปคนบนลานและกำแพงลายโมเสก",
+    "credit": "Rod Waddington (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Nek_Chand_Garden_(6175284222).jpg",
+    "year": 2011
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Chandigarh_Rock_Garden_63.jpg/1280px-Chandigarh_Rock_Garden_63.jpg",
+    "type": "photo",
+    "caption": "ฝูงประติมากรรมเรียงบนลานลาด เบื้องหลังเป็นกำแพงประดับ",
+    "credit": "Ijon (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Chandigarh_Rock_Garden_63.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Amazingly_spacious%2C_and_most_of_this_is_created_out_of_junk_%2829336035577%29.jpg/1280px-Amazingly_spacious%2C_and_most_of_this_is_created_out_of_junk_%2829336035577%29.jpg",
+    "type": "photo",
+    "caption": "ลานขั้นบันไดกว้างที่สร้างจากวัสดุเหลือใช้",
+    "credit": "shankar s. (Flickr) (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazingly_spacious,_and_most_of_this_is_created_out_of_junk_(29336035577).jpg",
+    "year": 2017
+   }
+  ],
+  "research": [
+   {
+    "title": "Intimacy and Monumentality in Chandigarh, North India: Le Corbusier's Capitol Complex and Nek Chand Saini's Rock Garden",
+    "authors": "Sharon Irish, Vikramaditya Prakash",
+    "year": 2004,
+    "journal": "Journal of Aesthetic Education 38(2)",
+    "url": "https://doi.org/10.2307/3527321",
+    "note_th": "เปรียบเทียบความยิ่งใหญ่ของ Capitol Complex กับความใกล้ชิดเชิงพื้นที่ของ Rock Garden"
+   },
+   {
+    "title": "Environmental education using Nek Chand's Rock Garden in the City of Chandigarh",
+    "authors": "Pradeep Chaudhry, Vindhya P. Tewari",
+    "year": 2010,
+    "journal": "International Journal of Environment and Sustainable Development",
+    "url": "https://doi.org/10.1504/ijesd.2010.029961",
+    "note_th": "ใช้ Rock Garden เป็นกรณีศึกษาการศึกษาสิ่งแวดล้อมและการใช้วัสดุเหลือใช้"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia — Rock Garden of Chandigarh",
+    "url": "https://en.wikipedia.org/wiki/Rock_Garden_of_Chandigarh"
+   },
+   {
+    "title": "Wikimedia Commons — Category:Rock Garden, Chandigarh",
+    "url": "https://commons.wikimedia.org/wiki/Category:Rock_Garden,_Chandigarh"
+   },
+   {
+    "title": "OpenStreetMap — Rock Garden (way 225022775)",
+    "url": "https://www.openstreetmap.org/way/225022775"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-24",
+  "category": "land-art"
+ },
+ {
+  "id": "revitalisation-of-historic-esna",
+  "name": "Revitalisation of Historic Esna",
+  "designer": "Takween Integrated Community Development (Kareem Ibrahim), ไคโร",
+  "client": "Ministry of Tourism and Antiquities, Luxor Governorate, USAID/Egypt",
+  "city": "Esna (Luxor Governorate)",
+  "country": "Egypt",
+  "lat": 25.2935,
+  "lng": 32.5562,
+  "year": "2016–ต่อเนื่อง (รางวัล 2025)",
+  "categories": [
+   "historic",
+   "urban-design",
+   "masterplanning"
+  ],
+  "tags": [
+   "heritage-led regeneration",
+   "adaptive reuse",
+   "community participation",
+   "cultural tourism",
+   "market revitalisation",
+   "shading canopy",
+   "local materials",
+   "mud brick",
+   "women-led enterprise",
+   "Nile city",
+   "Aga Khan Award"
+  ],
+  "awards": [
+   "Aga Khan Award for Architecture 2025 (รอบ 2023–2025)"
+  ],
+  "summary_th": "โครงการฟื้นฟูใจกลางเมืองเก่า Esna ริมแม่น้ำไนล์ ทางใต้ของลักซอร์ราว 60 กม. นำโดย Takween ตั้งแต่ปี 2016 ใช้มรดกวัฒนธรรมเป็นตัวขับเคลื่อนเมือง — บูรณะตลาด Qisariyya ถนนตลาดท่องเที่ยว คาราวานเซราย Wakalat al-Geddawi และอาคารสำคัญ 15 แห่ง ร่วมกับฝึกอาชีพชาวบ้าน ได้รับรางวัล Aga Khan Award for Architecture 2025",
+  "description_th": "Esna เคยเป็นเมืองค้าขายสำคัญริมแม่น้ำไนล์ทางตอนใต้ของอียิปต์ แต่เมื่อเส้นทางเรือสำราญล่องแม่น้ำไนล์เปลี่ยนไปในปลายศตวรรษที่ 20 เมืองก็ซบเซา ตลาด มัสยิด และบ้านพ่อค้าเก่าทรุดโทรม นักท่องเที่ยวแวะเพียงสั้น ๆ ที่วิหาร Khnum ซึ่งตั้งอยู่ต่ำกว่าระดับถนนกลางเมือง โดยแทบไม่ได้สัมผัสเมืองรอบข้าง ทั้งที่ย่านเก่ามีศักยภาพเป็นตัวขับเคลื่อนการพัฒนา\n\nโครงการเริ่มปี 2016 ไม่ได้มองเพียงการซ่อมอาคารที่ทรุดโทรม แต่เป็นการแทรกแซงเชิงกลยุทธ์เพื่อวาง Esna เป็นต้นแบบ 'การฟื้นฟูเมืองโดยใช้มรดกเป็นฐาน' สำหรับเมืองขนาดกลางของอียิปต์ แนวทางคือการมีส่วนร่วมสูงของชาวเมือง ผสานงานกายภาพเข้ากับโครงการเศรษฐกิจ-สังคม และกลยุทธ์บริหารเมืองแบบใหม่\n\nงานกายภาพกระจายเป็นเครือข่ายรอบวิหาร Khnum: อนุรักษ์และปรับใช้คาราวานเซราย Wakalat al-Geddawi (ศตวรรษที่ 18 ปิดตั้งแต่ปี 1951) เป็นศูนย์หัตถกรรมและวัฒนธรรม ปรับปรุงตลาด Qisariyya และถนนตลาดท่องเที่ยว (Bazaar Street) ด้วยหลังคาไม้บังแดดที่ทำให้เดินได้สบายในอากาศร้อน บูรณะเรือนรับรองหลวงศตวรรษที่ 19 ประตู Al-Mijahidiyya หออะซาน Al-ʿAmriyya (ค.ศ. 1087) และอาคารสำคัญอีก 15 แห่ง ช่วยให้วิหารเชื่อมต่อกับเนื้อเมืองทั้งการเข้าถึงและทางสายตา\n\nวัสดุเน้นของท้องถิ่น เช่น อิฐดินและไม้ นำวัสดุเดิมกลับมาใช้ใหม่จำนวนมาก และฟื้นเทคนิคช่างดั้งเดิมโดยฝึกช่างฝีมือท้องถิ่นให้ทำงานอนุรักษ์ หน้าร้านค้าถูกปรับปรุงให้กลับมามีชีวิต การค้าขยายจากชั้นล่างขึ้นสู่ชั้นบนของอาคารเก่า\n\nผลลัพธ์ที่รายงาน: ฝึกทักษะธุรกิจให้ชาวบ้านกว่า 430 คนและวิสาหกิจขนาดย่อม 18 ราย ตั้งวิสาหกิจที่นำโดยผู้หญิง (Okra Women's Kitchen และโรงงานไม้ของผู้หญิง) จำนวนนักท่องเที่ยวเพิ่มขึ้นมาก เกิดงานหลายร้อยตำแหน่ง แผนรื้อถอนอาคารเก่าถูกยกเลิก และวิธีบริหารเมืองเปลี่ยนไป คณะกรรมการ Aga Khan Award ชื่นชม 'แนวทางที่มีส่วนร่วมสูงต่อการอนุรักษ์มรดกเมือง' และมอบรางวัลในปี 2025",
+  "design_strategies": [
+   "ใช้มรดกวัฒนธรรมเป็นตัวขับเคลื่อนเศรษฐกิจเมือง โดยผูกงานบูรณะเข้ากับการฝึกอาชีพและสนับสนุนธุรกิจท้องถิ่น",
+   "กระจายการแทรกแซงเป็นเครือข่ายจุดเล็ก ๆ รอบโบราณสถานหลัก เชื่อมวิหารเข้ากับตลาดและตรอกในเมือง",
+   "ติดตั้งหลังคาไม้บังแดดเหนือถนนตลาดเพื่อสร้างสภาพอากาศเย็นสบายสำหรับคนเดินในภูมิอากาศร้อนแห้ง",
+   "ปรับใช้อาคารประวัติศาสตร์ที่ถูกทิ้งร้างเป็นศูนย์หัตถกรรม ร้านอาหาร และพื้นที่ชุมชน",
+   "ใช้วัสดุท้องถิ่นและวัสดุเดิมที่นำกลับมาใช้ใหม่ พร้อมฟื้นฟูเทคนิคช่างดั้งเดิมผ่านการฝึกช่างในพื้นที่"
+  ],
+  "lessons_th": [
+   "เมืองเก่าริมน้ำของไทย เช่น ตลาดเก่าริมแม่น้ำ สามารถใช้แนวทางฟื้นฟูแบบกระจายจุดเล็กที่เชื่อมกันรอบวัดหรือโบราณสถานสำคัญ แทนการรื้อสร้างใหม่ทั้งย่าน",
+   "หลังคาบังแดดเบาเหนือถนนคนเดินเป็นวิธีต้นทุนต่ำที่ช่วยให้ตลาดเก่าใช้ได้ในอากาศร้อน",
+   "โครงการภูมิทัศน์มรดกควรมีแผนเศรษฐกิจ-สังคมควบคู่ (ฝึกอาชีพ วิสาหกิจชุมชน วิสาหกิจของผู้หญิง) เพื่อให้คนในพื้นที่ได้ประโยชน์จริง",
+   "การฝึกช่างท้องถิ่นในเทคนิคอนุรักษ์ช่วยให้การดูแลรักษาต่อเนื่องหลังโครงการจบ"
+  ],
+  "images": [
+   {
+    "url": "https://static.the.akdn/53832/1759484454-13_revitalisation-of-historic-esna_204485.jpg",
+    "type": "photo",
+    "caption": "มุมสูงถนนตลาดท่องเที่ยว (Tourist Bazaar Street) หลังติดตั้งหลังคาไม้บังแดด มองเห็นแม่น้ำไนล์และหออะซาน",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748951733-revitalisation-of-historic-esna_203953.jpg",
+    "type": "photo",
+    "caption": "ประตูทางเข้าอาคารประวัติศาสตร์ที่บูรณะแล้ว ตกแต่งลายก่ออิฐ เปิดสู่ตรอกในเมืองเก่า",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748952003-revitalisation-of-historic-esna_204480.jpg",
+    "type": "photo",
+    "caption": "มุมสูงเมือง Esna โดยมีวิหาร Khnum เป็นศูนย์กลาง โครงการช่วยให้วิหารเชื่อมกับเนื้อเมืองได้ดีขึ้น",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748951644-revitalisation-of-historic-esna_203936.jpg",
+    "type": "photo",
+    "caption": "ตลาด Qisariyya ที่ฟื้นฟูแล้ว พร้อมหลังคาบังแดดที่บูรณะ ร้านค้าช่างฝีมือกลับมาเปิดใช้",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748952360-revitalisation-of-historic-esna_204549.jpg",
+    "type": "photo",
+    "caption": "อาคารสำคัญริมตลาด al-Qisariyya หลังบูรณะ (2021)",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748951937-revitalisation-of-historic-esna_204064.jpg",
+    "type": "photo",
+    "caption": "ด้านหน้าอาคาร Younan Megalaa หลังบูรณะและปรับใช้เป็นร้านอาหารของกลุ่มสตรี Okra Women's Kitchen",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1759484453-8_revitalisation-of-historic-esna_204574.jpg",
+    "type": "photo",
+    "caption": "ด้านหน้า Wakalat al-Geddawi หลังบูรณะและอนุรักษ์",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748951807-revitalisation-of-historic-esna_203967.jpg",
+    "type": "photo",
+    "caption": "ลานกลางและระเบียงโค้งชั้นบนของ Wakalat al-Geddawi คาราวานเซรายสมัยมัมลูกปลายศตวรรษที่ 18 ที่ปรับใช้เป็นศูนย์หัตถกรรมและวัฒนธรรม",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1759484453-14_revitalisation-of-historic-esna_203907.jpg",
+    "type": "photo",
+    "caption": "ตลาดท่องเที่ยวใต้หลังคาไม้บังแดดที่สร้างใหม่",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1759484453-15_revitalisation-of-historic-esna_204031.jpg",
+    "type": "photo",
+    "caption": "ร้านค้าที่ปรับปรุงหน้าร้านแล้ว การฟื้นฟูตลาดช่วยเพิ่มคนเดินและกระตุ้นผู้ประกอบการ",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1759484454-16-revitalisation-of-historic-esna_203931.jpg",
+    "type": "photo",
+    "caption": "หออะซาน Al-ʿAmriyya สมัยฟาฏิมียะห์ (ค.ศ. 1087) ที่ได้รับการอนุรักษ์และบันทึกข้อมูล",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1759484453-17_revitalisation-of-historic-esna_203922.jpg",
+    "type": "photo",
+    "caption": "ประตู Al-Mijahidiyya หลังบูรณะ",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748951874-revitalisation-of-historic-esna_204058.jpg",
+    "type": "photo",
+    "caption": "ภายในครัว Okra Women's Kitchen — วิสาหกิจที่นำโดยผู้หญิงในอาคารประวัติศาสตร์",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1759484453-19_revitalisation-of-historic-esna_204087.jpg",
+    "type": "photo",
+    "caption": "ช่างฝีมือท้องถิ่นที่ได้รับการฝึกเทคนิคการอนุรักษ์ระหว่างโครงการ",
+    "credit": "AKTC / Ahmed Mostafa",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1748952785-revitalisation-of-historic-esna_204757.jpg",
+    "type": "plan",
+    "caption": "แผนที่ใจกลางเมืองเก่า Esna แสดงตำแหน่งอาคารที่บูรณะ ตลาด พื้นที่เปิดโล่ง และโครงการย่อยรอบวิหาร Khnum (ใช้สีแยกประเภทการแทรกแซง)",
+    "credit": "Takween Integrated Community Development",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   }
+  ],
+  "research": [
+   {
+    "title": "Revitalisation of Historic Esna",
+    "authors": "(บทในหนังสือรางวัล Aga Khan Award for Architecture 2025)",
+    "year": 2025,
+    "journal": "Optimism and Architecture",
+    "url": "https://doi.org/10.2307/jj.43553404.15",
+    "note_th": "บทที่บรรยายโครงการในหนังสือรวมผลงานรางวัล Aga Khan Award for Architecture รอบ 2025"
+   }
+  ],
+  "sources": [
+   {
+    "title": "AKDN — Revitalisation of Historic Esna (Aga Khan Award for Architecture 2025)",
+    "url": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/revitalisation-of-historic-esna"
+   },
+   {
+    "title": "OpenStreetMap — Temple of Khnum, Esna (way 133868409)",
+    "url": "https://www.openstreetmap.org/way/133868409"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-24",
+  "category": "historic"
+ },
+ {
+  "id": "prague-riverfront-revitalisation-naplavky",
+  "name": "Revitalisation of Prague Riverfront (Náplavky — Rašínovo & Hořejší nábřeží)",
+  "name_local": "Revitalizace pražských náplavek",
+  "designer": "petrjanda/brainwork (Petr Janda, Anna Podroužková, Maty Donátová, Bára Simajchlová)",
+  "client": "City of Prague (Hlavní město Praha)",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.0747,
+  "lng": 14.4138,
+  "year": 2019,
+  "categories": [
+   "urban-design",
+   "historic",
+   "flood-suds"
+  ],
+  "tags": [
+   "riverfront",
+   "adaptive reuse",
+   "embankment vaults",
+   "flood protection",
+   "public space",
+   "nightlife",
+   "Vltava",
+   "historic waterfront",
+   "pivot windows",
+   "cultural programme"
+  ],
+  "awards": [
+   "EU Mies Award (Mies van der Rohe Award) 2022 — 1 ใน 40 ผลงานรอบคัดเลือก (shortlist)"
+  ],
+  "summary_th": "การฟื้นฟูริมฝั่งแม่น้ำ Vltava กลางกรุงปรากยาวเกือบ 4 กม. (ฝั่ง Rašínovo, Hořejší และ Dvořákovo nábřeží) โดย petrjanda/brainwork ระยะแรกเปิดห้องใต้กำแพงกันน้ำ (kobky) ที่เคยเป็นห้องเก็บน้ำแข็ง 20 ห้อง ให้เป็นคาเฟ่ แกลเลอรี สตูดิโอ ห้องสมุด และห้องน้ำสาธารณะ ด้วยหน้าต่างวงรีหมุนได้ขนาดใหญ่ และระบบกันน้ำท่วมที่ซ่อนอยู่",
+  "description_th": "ริมฝั่งต่ำ (náplavka) ของแม่น้ำ Vltava ใต้กำแพงกันน้ำสมัยศตวรรษที่ 19–20 เป็นพื้นที่สาธารณะระดับเมืองของปราก แต่หลังน้ำท่วมใหญ่ปี 2002 ห้องโค้งในกำแพงซึ่งเดิมใช้เก็บน้ำแข็งถูกทิ้งร้าง และพื้นที่ริมน้ำถูกใช้เป็นที่จอดรถ เมืองจึงมอบหมายให้ petrjanda/brainwork ออกแบบฟื้นฟูริมฝั่ง 3 แห่งความยาวรวมเกือบ 4 กม. ใช้เวลาออกแบบและก่อสร้างราว 10 ปี (2009–2019) งบประมาณราว 6.5 ล้านยูโร\n\nผู้ออกแบบเปรียบริมฝั่งเป็น 'กระดูกสันหลัง' ของเมืองที่ต้องยืดหยุ่นและมีชีวิต ไม่ใช่โบราณสถานที่แข็งทื่อ แนวคิดคือสร้างแรงตึงระหว่างการเปิดห้องโค้งกับสิ่งที่อยู่ภายใน และระหว่างความสัมพันธ์ใกล้ชิดกับแม่น้ำกับการเชื่อมสู่เมืองจากระดับถนนด้านบน การแทรกแซงเป็น 'ชิ้นส่วนเชิงประสาทสัมผัส' ที่ตัดกันแต่เติมเต็มภาพรวม เหมือนดวงตาที่เป็นทั้งอวัยวะรับรู้และส่วนหนึ่งของใบหน้า\n\nระยะแรกปรับปรุงห้องโค้ง 20 ห้อง (6 ห้องที่ Rašínovo และ 14 ห้องที่ Hořejší) ให้เป็นคาเฟ่ คลับ สตูดิโอ เวิร์กช็อป แกลเลอรี ห้องสมุดสาขา ห้องประชุมชุมชน และห้องน้ำสาธารณะ เปิดสู่ทางเดินริมน้ำกว้างที่ใช้จัดตลาดและกิจกรรม ระยะต่อมาเพิ่มเฟอร์นิเจอร์ริมทาง ห้องน้ำ สระว่ายน้ำลอยน้ำ ท่าเรือสำราญลอยน้ำ และระบบไฟส่องสว่าง\n\nรายละเอียดเด่นคือหน้าต่างวงรีหมุนได้จากกระจกอะคริลิกหนา 7 ซม. เส้นผ่านศูนย์กลาง 5.5 ม. หนักราว 2.5 ตัน ที่ผู้ออกแบบเรียกว่าอาจเป็นหน้าต่างบานหมุนใหญ่ที่สุดในโลก และกรอบเหล็กประตูกระจกวงรีหนัก 1–1.5 ตัน ภายในใช้คอนกรีตพ่นทราย พื้นคอนกรีตหล่อ เหล็กสเตนเลสเคลือบไทเทเนียมดำ มีระบบทำความร้อนใต้พื้น ระบายอากาศพร้อมระบบคืนความร้อน และฮีตเตอร์อินฟราเรดเพื่อใช้ได้ทั้งปี\n\nเพราะริมฝั่งท่วมเป็นประจำ ห้องโค้งจึงมีพื้นคอนกรีตเสริมเหล็กพร้อมบ่อสูบน้ำ ซ่อมการรั่วซึม ซ่อนอุปกรณ์กันน้ำท่วมในช่องประตู มีแผงกั้นน้ำแบบถอดได้และระบบสูบน้ำเสียแรงดัน ทำให้พื้นที่ที่เคยร้างหลังน้ำท่วมปี 2002 กลับมาเป็นพื้นที่สาธารณะยอดนิยมของปราก โครงการเป็น 1 ใน 40 ผลงานรอบคัดเลือกของรางวัล EU Mies Award 2022 ซึ่งเป็นครั้งแรกที่งานของเช็กไปได้ไกลขนาดนี้",
+  "design_strategies": [
+   "ปรับใช้ห้องโค้งเก็บน้ำแข็งในกำแพงกันน้ำที่ถูกทิ้งร้าง ให้เป็นพื้นที่วัฒนธรรมและบริการสาธารณะที่หันหน้าสู่แม่น้ำ",
+   "ใช้ชิ้นงานร่วมสมัยที่โดดเด่นแต่จำนวนน้อย (หน้าต่างวงรีหมุนได้) เติมเข้าไปในกำแพงหินประวัติศาสตร์โดยไม่เปลี่ยนภาพรวม",
+   "ออกแบบให้น้ำท่วมได้ — ซ่อนระบบกันน้ำในช่องประตู พื้นเสริมเหล็ก บ่อสูบ และแผงกั้นถอดได้",
+   "ย้ายที่จอดรถออกและคืนทางเดินริมน้ำให้คนเดิน ตลาด และกิจกรรมทางวัฒนธรรม",
+   "พัฒนาเป็นระยะ: ระยะแรกห้องโค้ง 20 ห้อง ระยะต่อไปเฟอร์นิเจอร์ ห้องน้ำ สระลอยน้ำ และระบบไฟ"
+  ],
+  "lessons_th": [
+   "เขื่อนและกำแพงกันน้ำริมแม่น้ำเจ้าพระยาหรือคลองในเมืองสามารถเปิดพื้นที่ใต้/ในโครงสร้างเป็นพื้นที่สาธารณะ ร้านค้า หรือห้องน้ำ ช่วยให้ริมน้ำมีชีวิตแทนกำแพงตัน",
+   "พื้นที่ริมน้ำที่ท่วมเป็นประจำออกแบบให้ใช้งานได้ปกติและรับน้ำท่วมได้ ด้วยวัสดุทนน้ำและอุปกรณ์กันน้ำแบบถอดได้",
+   "การคืนพื้นที่ที่จอดรถริมน้ำให้คนเดินและกิจกรรม เช่น ตลาดนัด ช่วยฟื้นความสัมพันธ์ระหว่างเมืองกับแม่น้ำ",
+   "ในย่านประวัติศาสตร์ การแทรกงานร่วมสมัยที่ชัดเจนแต่น้อยชิ้นเคารพบริบทได้ดีกว่าการลอกเลียนแบบของเก่า"
+  ],
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/0fb8/b357/658c/7f00/037c/large_jpg/18_Petr_Janda_Brainwork_Prague_riverfront_Rasin_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "หน้าต่างวงรีหมุนได้ในช่องโค้งของกำแพงริมฝั่ง Rašínovo nábřeží โดยมี Dancing House อยู่ด้านหลัง",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/0fdf/b357/6529/f500/01f4/large_jpg/17_Petr_Janda_Brainwork_Prague_riverfront_Rasin_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "ห้องใต้กำแพงริมน้ำข้างสะพาน เปิดหน้าต่างวงรีออกสู่ทางเดินริมแม่น้ำ",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/0f75/b357/6529/f500/01f3/large_jpg/20_Petr_Janda_Brainwork_Prague_riverfront_Rasin_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "ห้องโค้งที่เปิดไฟสว่างยามเย็น ผ่านหน้าต่างกระจกวงรีบนกำแพงหินเก่า",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/0f59/b357/6529/f500/01f2/large_jpg/21_Petr_Janda_Brainwork_Prague_riverfront_Rasin_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "ทางเดินริมน้ำยามพลบค่ำ แนวหน้าต่างวงรีเรียงตามกำแพงและสะพานด้านหลัง",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/0f3e/b357/658c/7f00/037a/large_jpg/25_Petr_Janda_Brainwork_Prague_riverfront_Rasin_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "ภาพกลางคืนริมแม่น้ำ Vltava หน้าต่างวงกลมส่องแสงใต้แนวอาคารเมืองเก่า",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/11ef/b357/6529/f500/01ff/large_jpg/01_Petr_Janda_Brainwork_Prague_riverfront_Rasin_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "ทัศนียภาพริมน้ำยามค่ำ มองเห็นปราสาทปรากและเรือที่จอดริมฝั่ง",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/11da/b357/6529/f500/01fe/large_jpg/02_Petr_Janda_Brainwork_Prague_riverfront_Rasin_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "ริมฝั่งยามค่ำ แสงจากห้องใต้กำแพงสะท้อนผิวน้ำ",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/1111/b357/658c/7f00/0386/large_jpg/07_Petr_Janda_Brainwork_Prague_riverfront_Rasin_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "หน้าต่างวงรีบนกำแพงหินริมน้ำในฤดูหนาว มีหงส์ว่ายผ่าน",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/10b7/b357/6529/f500/01f9/large_jpg/09_Petr_Janda_Brainwork_Prague_riverfront_Rasin_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "มองจากภายในห้องโค้งผ่านหน้าต่างวงกลมขนาดใหญ่ออกสู่แม่น้ำ",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/109d/b357/6529/f500/01f8/large_jpg/10_Petr_Janda_Brainwork_Prague_riverfront_Rasin_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "หน้าต่างกระจกเปิดออกสู่ทางเดินริมน้ำ ภายในเป็นพื้นที่บาร์-คาเฟ่",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/0d1c/b357/658c/7f00/036b/large_jpg/24_Petr_Janda_Brainwork_Prague_riverfront_Rasin_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "หน้าต่างหมุนเปิดครึ่งหนึ่งยามค่ำ แสดงกลไกบานหมุนขนาดราว 2.5 ตัน",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/0ee7/b357/6529/f500/01ef/large_jpg/27_Petr_Janda_Brainwork_Prague_riverfront_Horejsi_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "ริมฝั่ง Hořejší nábřeží กับทิวทัศน์ Vyšehrad และสะพานรถไฟ",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/0eff/b357/6529/f500/01f0/large_jpg/26_Petr_Janda_Brainwork_Prague_riverfront_Horejsi_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "ริมน้ำและห้องใต้กำแพงในวันหมอกลง",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/0e95/b357/6529/f500/01ed/large_jpg/31_Petr_Janda_Brainwork_Prague_riverfront_Horejsi_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "ภายในห้องโค้งที่ปรับเป็นพื้นที่อเนกประสงค์ ผนังคอนกรีตพ่นทราย",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/0dc7/b357/6529/f500/01eb/large_jpg/37_Petr_Janda_Brainwork_Prague_riverfront_Horejsi_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "ภายในห้องโค้งเปิดประตูกว้างออกสู่ทางเดินริมแม่น้ำ",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/104b/b357/6529/f500/01f6/large_jpg/11_Petr_Janda_Brainwork_Prague_riverfront_Rasin_embankment_BoysPlayNice.jpg",
+    "type": "photo",
+    "caption": "เคาน์เตอร์บาร์สเตนเลสเคลือบไทเทเนียมสีดำในห้องโค้ง (ย้ายตำแหน่งได้)",
+    "credit": "BoysPlayNice",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/141b/b357/6529/f500/020b/large_jpg/0001_rasin_situation.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณริมฝั่ง Rašínovo nábřeží แสดงตำแหน่งห้องใต้กำแพง (kobky) และหน้าที่ใช้งาน",
+    "credit": "petrjanda/brainwork",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/12ce/b357/6529/f500/0205/large_jpg/0014_horejsi_situation.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณริมฝั่ง Hořejší nábřeží (ฝั่ง Smíchov) แสดงห้องใต้กำแพงที่ปรับปรุง",
+    "credit": "petrjanda/brainwork",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/13ac/b357/658c/7f00/0398/large_jpg/0003_rasin_section_A.jpg",
+    "type": "diagram",
+    "caption": "รูปตัด A ของห้องโค้งริมฝั่ง Rašínovo nábřeží กับหน้าต่างวงรี",
+    "credit": "petrjanda/brainwork",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5ef1/134a/b357/658c/7f00/0394/large_jpg/0008_floodcontrol.jpg",
+    "type": "diagram",
+    "caption": "แผนภาพระบบป้องกันน้ำท่วมที่ซ่อนในช่องเปิดของห้องโค้ง",
+    "credit": "petrjanda/brainwork",
+    "source": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "ArchDaily — Revitalization of Prague's Riverfront / petrjanda/brainwork",
+    "url": "https://www.archdaily.com/942192/revitalization-of-pragues-riverfront-petrjanda-brainwork"
+   },
+   {
+    "title": "ArchEyes — Revitalization of Prague Riverfront Area / petrjanda/brainwork",
+    "url": "https://archeyes.com/revitalization-of-prague-riverfront-area-petrjanda-brainwork/"
+   },
+   {
+    "title": "CzechCrunch — Pražské náplavky si zamilovala i Evropa (19 ม.ค. 2022)",
+    "url": "https://cc.cz/prazske-naplavky-si-zamilovala-i-evropa-ziskaly-nominaci-na-prestizni-architektonickou-cenu/"
+   },
+   {
+    "title": "OpenStreetMap — Rašínovo nábřeží (way 476039111)",
+    "url": "https://www.openstreetmap.org/way/476039111"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-24",
+  "category": "urban-design"
+ },
+ {
+  "id": "mao-khe-mining-park-revitalization",
+  "name": "Revitalizing Mao Khe Mining Park",
+  "name_local": "Công viên Mỏ Mạo Khê",
+  "designer": "H&P Architects (Hà Nội) — ทีมออกแบบ Đoàn Thanh Hà, Trần Ngọc Phương, Nguyễn Mạnh Hùng, Trần Văn Dương, Đặng Xuân Hòa, Lương Thị Ngọc Lan, Nguyễn Hải Huệ",
+  "city": "Mạo Khê, Đông Triều (Quảng Ninh)",
+  "country": "Vietnam",
+  "lat": 21.0687,
+  "lng": 106.6017,
+  "year": 2019,
+  "area": "33,000 sq. m. (20.6 ไร่) — สนามหญ้าใหม่ 1.6 เฮกตาร์ และลานปูหินแกรนิต 1.4 เฮกตาร์",
+  "area_sqm": 33000,
+  "categories": [
+   "derelict-land",
+   "public-parks",
+   "urban-squares"
+  ],
+  "tags": [
+   "park revitalization",
+   "mining town",
+   "adaptive reuse",
+   "reclaimed materials",
+   "salvaged steel",
+   "community space",
+   "open-air theatre",
+   "public toilet design",
+   "accessibility ramps",
+   "low-cost",
+   "Southeast Asia"
+  ],
+  "awards": [
+   "Turgut Cansever Architecture Award 2020 — สาขานานาชาติ (มอบให้ชุดผลงาน 5 โครงการ 'พื้นที่เป็นมิตรในเมืองที่อึดอัด' ของ Đoàn Thanh Hà ซึ่งรวมโครงการนี้)"
+  ],
+  "summary_th": "การฟื้นฟูสวนสาธารณะเก่าของเมืองเหมืองถ่านหิน Mạo Khê ที่ถูกทิ้งร้างกว่า 20 ปี ให้กลับเป็นพื้นที่สาธารณะของชุมชน โดยรื้อรั้วและอาคารทรุดโทรมแล้วนำเหล็ก รั้ว และหลังคาเก่ากลับมาประกอบเป็นศาลาใหม่ ลานเทศกาล และห้องน้ำสาธารณะ เสร็จในปี 2019",
+  "description_th": "สวนเหมือง Mạo Khê ตั้งอยู่กลางเมือง Mạo Khê อำเภอ Đông Triều จังหวัด Quảng Ninh ซึ่งเป็นเมืองเหมืองถ่านหินเก่าแก่ของเวียดนาม สวนขนาด 3.3 เฮกตาร์นี้สร้างในทศวรรษ 1990 เพื่อเป็นที่พักผ่อนของคนงานเหมือง แต่ต่อมาทรุดโทรมอย่างหนักและแทบถูกปิดทิ้งร้างนานหลายปี ภายในเต็มไปด้วยรั้วกั้น ชิงช้าสวรรค์ โรงภาพยนตร์ สระว่ายน้ำ และอาคารที่ชำรุด ขณะที่ชาวเมืองขาดพื้นที่สาธารณะ ผู้ออกแบบชี้ว่าในเวียดนามพื้นที่ลานเมืองมีเพียงราว 0.004% ของพื้นที่เมือง หรือราว 0.02 ตร.ม. ต่อคน\n\nH&P Architects ได้แรงบันดาลใจจากสัญลักษณ์ห้าห่วงโอลิมปิกซึ่งสื่อถึงการรวมกันของมนุษย์ เพื่อผสานกีฬา วัฒนธรรม และการเรียนรู้เข้าด้วยกัน ภายใต้แนวคิด 'เปลี่ยนสิ่งกีดขวางให้เป็นสะพาน' — รั้วยาวและสิ่งปลูกสร้างที่ไม่ปลอดภัยถูกรื้อออก แล้วนำชิ้นส่วนเหล่านั้นกลับมาประกอบเป็นพื้นที่สถาปัตยกรรมใหม่ เป้าหมายคือคืนพื้นที่สาธารณะสำหรับชีวิตประจำวัน ยกคุณภาพชีวิต และชดเชยความเสียเปรียบทางเศรษฐกิจ วัฒนธรรม และสังคมที่ชาวเมืองเหมืองต้องเผชิญ\n\nช่องว่างที่เกิดจากการรื้อถอนกลายเป็นลานเทศกาลกลางสวนที่เชื่อมกับลานย่อยโดยรอบ และทำหน้าที่เป็นโรงละครกลางแจ้งเมื่อมีงาน ทางเดินโค้งร้อยเรียงอาคารและประติมากรรมเข้ากับภูมิทัศน์ทั้งสวน เปิดสวนสู่ถนนหลายด้าน มีลานอนุสาวรีย์คนงานเหมือง ลานกีฬาและเครื่องออกกำลังกาย ที่นั่งพัก และน้ำพุ พื้นที่สวนมีระดับต่างกันราว 2–5 เมตร จึงทำทางลาดตามภูมิประเทศใหม่ให้ผู้พิการและจักรยานเข้าถึงได้ พร้อมเชื่อมย่านด้านหน้าผ่านสวนไปยังย่านด้านหลัง\n\nอาคารหลักสี่หลังสร้างจากวัสดุเหลือใช้ในพื้นที่ 'Big Laurel Wreath' เป็นวงแหวนเหล็กเยื้องศูนย์สามวง ด้านบนเรียงรั้วเหล็กดัดเก่าเหมือนใบช่อมะกอก ล้อมแปลงไม้ดอกตรงกลาง 'Memory Kite' ใช้โครงถักและแผ่นหลังคาโลหะอายุเกือบ 30 ปีจากโรงภาพยนตร์ที่ชำรุด กางเป็นหลังคาว่าวยักษ์ที่ยึดพื้นเพียงห้าจุด ให้ลานโล่งสำหรับนิทรรศการ การแสดง และการประชุม 'Toigetation 3' คือห้องน้ำสาธารณะก้อนอิฐสามหลังขนาดต่างกันวางกระจายใต้ร่มไม้และโครงจากแผงรั้วและท่อเหล็กเก่า ให้ความเป็นส่วนตัวโดยไม่ต้องมีผนังบังเพิ่ม ส่วนอาคาร 'Zigzag Roof' เดิมถูกรื้อส่วนต่อเติมออกและคืนเป็นพื้นที่กิจกรรมกลางลาน\n\nผลลัพธ์คือสวนที่เขียวขึ้นด้วยสนามหญ้า 1.6 เฮกตาร์ ไม้ให้ร่มเพิ่มขึ้นเป็นสองเท่าด้วยการปลูกใหม่ 200 ต้น และลานปูหินแกรนิตรวม 1.4 เฮกตาร์ สำหรับทางเดิน ลานกีฬา และลานเทศกาล สวนเปิดให้ชาวเมืองใช้จัดงาน เล่นกีฬา ออกกำลังกาย และพักผ่อนอีกครั้ง โครงการนี้เป็นงานที่ใหญ่ที่สุดในชุดผลงาน 5 โครงการ 'พื้นที่เป็นมิตรในเมืองที่อึดอัด' ของ Đoàn Thanh Hà ซึ่งได้รับรางวัล Turgut Cansever สาขานานาชาติในปี 2020 และผู้ออกแบบเสนอว่าลาน-โรงละครกลางแจ้งแบบนี้เป็นแนวทางที่ขยายผลได้เพื่อแก้ปัญหาการขาดลานเมืองในเวียดนาม",
+  "design_strategies": [
+   "รื้อรั้วและสิ่งปลูกสร้างที่ทรุดโทรมเพื่อเปิดสวนสู่ถนนและย่านโดยรอบ ใช้ช่องว่างที่ได้สร้างลานเทศกาลกลางสวน",
+   "นำวัสดุจากการรื้อถอน (โครงถัก แผ่นหลังคาโลหะ รั้วเหล็กดัด ท่อเหล็ก อิฐ) กลับมาประกอบเป็นศาลาและห้องน้ำใหม่ ลดต้นทุนและเก็บความทรงจำของเมืองเหมือง",
+   "ออกแบบลานกลางให้เป็นทั้งลานเมืองและโรงละครกลางแจ้งที่รองรับเทศกาลและกิจกรรมชุมชน",
+   "ร้อยอาคารและประติมากรรมด้วยทางเดินโค้ง และทำทางลาดตามระดับพื้นที่ 2–5 ม. ให้ผู้พิการและจักรยานเข้าถึงและเดินทะลุระหว่างย่านได้",
+   "เก็บต้นไม้เดิมไว้และเพิ่มไม้ให้ร่ม 200 ต้น พร้อมสนามหญ้า 1.6 เฮกตาร์ เพื่อให้สวนร่มรื่นในภูมิอากาศร้อนชื้น",
+   "วางห้องน้ำสาธารณะเป็นก้อนอิฐขนาดเล็กใต้ร่มไม้และโครงตะแกรง ให้ส่วนตัวโดยไม่ต้องมีผนังบังเพิ่ม"
+  ],
+  "lessons_th": [
+   "สวนสาธารณะเก่าหรือสวนสวัสดิการของหน่วยงาน/โรงงานในไทยที่ถูกทิ้งร้าง ฟื้นฟูได้ด้วยงบประมาณจำกัดโดยรื้อรั้วเปิดสู่ชุมชนและนำวัสดุเดิมกลับมาใช้แทนการสร้างใหม่ทั้งหมด",
+   "โครงสร้างเหล็กและหลังคาจากอาคารที่รื้อถอนสามารถกลายเป็นศาลาหลังคาโปร่งที่ให้ร่มเงาและลมผ่านได้ดีในภูมิอากาศร้อนชื้นแบบไทย",
+   "ลานกลางสวนที่ออกแบบให้เป็นเวทีกลางแจ้งได้ ช่วยให้ชุมชนในเมืองเล็กมีที่จัดงานประเพณีและกิจกรรมโดยไม่ต้องสร้างหอประชุม",
+   "ห้องน้ำสาธารณะในสวนออกแบบให้กลืนกับภูมิทัศน์และร่มไม้ได้ ทำให้สวนใช้งานได้ทั้งวันโดยไม่เป็นจุดอับสายตา"
+  ],
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/5f63/377f/9511/fa5c/ba51/large_jpg/c-le-minh-hoang-2.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงของสวนสาธารณะกลางเมืองเหมือง Mạo Khê ทางเดินโค้งเชื่อมลานต่าง ๆ บ่อน้ำพุ และอาคารหลังคาซิกแซก ท่ามกลางร่มไม้เดิม",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/609b/f758/6e7f/c904/5be6/large_jpg/c-le-minh-hoang-10.jpg",
+    "type": "photo",
+    "caption": "มุมสูงของลานเทศกาลปูหินแกรนิตที่ใช้เป็นโรงละครกลางแจ้ง ล้อมด้วยสนามหญ้าและทางเดินโค้งเชื่อมถนนด้านหน้า",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/5f5f/377f/9511/fa5c/ba4f/large_jpg/c-le-minh-hoang-6.jpg",
+    "type": "photo",
+    "caption": "สวนทอดตัวยาวกลางย่านพักอาศัยของเมือง Mạo Khê โดยมีแนวเขาและพื้นที่เหมืองถ่านหินเป็นฉากหลัง",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/6098/f758/6e7f/c904/5be5/large_jpg/c-le-minh-hoang-11.jpg",
+    "type": "photo",
+    "caption": "ภาพมองจากบนลงล่างของหลังคา 'Memory Kite' สีสนิมกลางลานโล่ง ล้อมด้วยเรือนยอดไม้ใหญ่",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/5f68/377f/9511/fa5c/ba52/large_jpg/c-le-minh-hoang-4.jpg",
+    "type": "photo",
+    "caption": "มุมสูงของ 'Big Laurel Wreath' วงแหวนเหล็กสามวงล้อมแปลงไม้ดอก และทางเดินโค้งตัดผ่านสนามหญ้า",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/62df/f758/6e7f/c904/5bed/large_jpg/c-le-minh-hoang-19.jpg",
+    "type": "photo",
+    "caption": "'Memory Kite' หลังคาเหล็กลูกฟูกเก่าจากโรงภาพยนตร์ที่ชำรุด กางเหมือนว่าวยักษ์เหนือลานอเนกประสงค์",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/65a0/377f/9511/fa5c/ba69/large_jpg/c-le-minh-hoang-52.jpg",
+    "type": "photo",
+    "caption": "Memory Kite ยามค่ำ เวทีและลานใต้หลังคาว่าวที่ยึดพื้นเพียงห้าจุดเปิดไฟสำหรับการแสดงและงานชุมชน",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/647e/f758/6e7f/c904/5bf4/large_jpg/c-le-minh-hoang-42.jpg",
+    "type": "photo",
+    "caption": "เด็ก ๆ วิ่งเล่นใต้โครงถักเหล็กเก่าอายุราว 30 ปีที่นำกลับมาใช้เป็นหลังคา Memory Kite",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/6483/f758/6e7f/c904/5bf6/large_jpg/c-le-minh-hoang-36.jpg",
+    "type": "photo",
+    "caption": "ใต้โครง Big Laurel Wreath — รั้วเหล็กดัดเก่าถูกดัดเรียงเป็นใบช่อมะกอกเหนือแปลงไม้ดอกตรงกลาง",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/63ca/377f/9511/fa5c/ba5b/large_jpg/c-le-minh-hoang-32.jpg",
+    "type": "photo",
+    "caption": "ห้องน้ำสาธารณะ 'Toigetation 3' ก้อนอิฐสามหลังซ่อนใต้โครงตะแกรงจากแผงรั้วและท่อเหล็กเก่า",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/60a3/377f/9511/fa5c/ba53/large_jpg/c-le-minh-hoang-15.jpg",
+    "type": "photo",
+    "caption": "อาคาร 'Zigzag Roof' เดิมที่รื้อส่วนต่อเติมออก คืนเป็นจุดหมายตาและพื้นที่กิจกรรมวัฒนธรรมกลางลาน",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/63cb/377f/9511/fa5c/ba5c/large_jpg/c-le-minh-hoang-25.jpg",
+    "type": "photo",
+    "caption": "โครงวงแหวน Big Laurel Wreath โค้งเหนือแปลงไม้ดอกสีส้ม มองเห็นลานกว้างและสนามหญ้าด้านหลัง",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/647e/f758/6e7f/c904/5bf5/large_jpg/c-le-minh-hoang-34.jpg",
+    "type": "photo",
+    "caption": "ทางเดินปูหินลอดใต้วงแหวนเหล็กที่มีเฟื่องฟ้าเลื้อยคลุม เชื่อมสนามหญ้ากับลานรอบสวน",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/658d/377f/9511/fa5c/ba64/large_jpg/c-le-minh-hoang-56.jpg",
+    "type": "photo",
+    "caption": "ใต้ Big Laurel Wreath ยามค่ำ ไฟส่องแปลงไม้ดอกและลวดลายรั้วเหล็กเก่าที่กลายเป็นหลังคาโปร่ง",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/6593/377f/9511/fa5c/ba65/large_jpg/c-le-minh-hoang-57.jpg",
+    "type": "photo",
+    "caption": "Big Laurel Wreath ยามพลบค่ำ ส่องไฟจากด้านในท่ามกลางต้นมะพร้าวและไม้ยืนต้นเดิมของสวน",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/6478/f758/6e7f/c904/5bf3/large_jpg/c-le-minh-hoang-40.jpg",
+    "type": "photo",
+    "caption": "หลังคาว่าว Memory Kite ข้างห้องเก็บของก่ออิฐโปร่ง วางตัวในร่มเงาไม้ใหญ่ของสวน",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/6599/377f/9511/fa5c/ba67/large_jpg/c-le-minh-hoang-53.jpg",
+    "type": "photo",
+    "caption": "มุมตรงของ Memory Kite ยามโพล้เพล้ ทางเดินและแปลงพืชเตี้ยนำสายตาเข้าสู่ลานใต้หลังคา",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/62f6/f758/6e7f/c904/5bf1/large_jpg/c-le-minh-hoang-24.jpg",
+    "type": "photo",
+    "caption": "สนามหญ้าและไม้ยืนต้นที่ปลูกเพิ่ม ล้อมโครง Big Laurel Wreath ซึ่งเป็นจุดพักร่มรื่นของสวน",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/63c8/f758/6e7f/c904/5bf2/large_jpg/c-le-minh-hoang-33.jpg",
+    "type": "photo",
+    "caption": "ก้อนห้องน้ำอิฐของ Toigetation 3 กลมกลืนกับต้นไม้เดิม โดยไม่ต้องใช้ผนังบังสายตาเพิ่ม",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/6597/377f/9511/fa5c/ba66/large_jpg/c-le-minh-hoang-46.jpg",
+    "type": "photo",
+    "caption": "รายละเอียดรั้วเหล็กดัดลวดลายเก่าที่นำมาเรียงเป็น 'ใบไม้' บนโครงวงแหวน Big Laurel Wreath",
+    "credit": "Le Minh Hoang / H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/6748/377f/9511/fa5c/ba74/large_jpg/eng-mb-tong-the-cong-vien-copy.jpg",
+    "type": "plan",
+    "caption": "ผังแม่บทสวน: 1 Big Laurel Wreath, 2 Memory Kite, 3 Toigetation 3, 4 Zigzag Roof, 5 ลานเทศกาล/โรงละครกลางแจ้ง, 6 ลานอนุสาวรีย์คนงานเหมือง และลานกีฬา",
+    "credit": "H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/6745/377f/9511/fa5c/ba71/large_jpg/eng-diagram-quan-diem-de-xuat-copy.jpg",
+    "type": "diagram",
+    "caption": "แผนภาพแนวคิด 'เปลี่ยนสิ่งกีดขวางเป็นสะพาน' — รื้อรั้วและสิ่งปลูกสร้างไม่ปลอดภัย นำชิ้นส่วนมาประกอบเป็นพื้นที่ใหม่ ปลูกไม้ให้ร่มเพิ่ม 200 ต้น และสนามหญ้า 1.6 เฮกตาร์",
+    "credit": "H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/6751/377f/9511/fa5c/ba76/large_jpg/eng-3-cong-trinh-copy.jpg",
+    "type": "diagram",
+    "caption": "แผนภาพไอโซเมตริกของวัสดุเก่าที่นำกลับมาใช้ (ท่อเหล็ก รั้ว โครงถักหลังคา แผ่นหลังคาโลหะ ชิ้นเหล็กดัด) ในสามอาคารหลัก",
+    "credit": "H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/60e8/6744/377f/9511/fa5c/ba70/large_jpg/eng-diagram-hien-trang-copy.jpg",
+    "type": "diagram",
+    "caption": "สภาพเดิมก่อนปรับปรุง: ชิงช้าสวรรค์ โรงภาพยนตร์ สระว่ายน้ำ อาคารและรั้วที่ทรุดโทรมซึ่งถูกรื้อหรือปรับปรุง",
+    "credit": "H&P Architects",
+    "source": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "ArchDaily — Revitalizing Mao Khe Mining Park / H&P Architects",
+    "url": "https://www.archdaily.com/964859/revitalizing-mao-khe-mining-park-h-and-p-architects"
+   },
+   {
+    "title": "jidipi — Revitalizing Mao Khe Mining Park (ข้อความเต็มจากสถาปนิก)",
+    "url": "https://architectures.jidipi.com/j00051491/en/revitalizing-mao-khe-mining-park"
+   },
+   {
+    "title": "designboom — H&P architects revitalizes park in vietnam drawing from olympic's five-ringed symbol (2021)",
+    "url": "https://www.designboom.com/architecture/hp-architects-mao-khe-mining-park-vietnam-olympic-five-ringed-symbol-07-12-2021/"
+   },
+   {
+    "title": "Báo Hà Tĩnh — Giấc mơ thoát khỏi những “đô thị ngột ngạt” (2020)",
+    "url": "https://baohatinh.vn/giac-mo-thoat-khoi-nhung-do-thi-ngot-ngat-post190246.html"
+   },
+   {
+    "title": "OpenStreetMap — Công viên Mỏ Mạo Khê",
+    "url": "https://www.openstreetmap.org/way/501302342"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-25",
+  "category": "derelict-land"
+ },
+ {
+  "id": "ben-msik-gardens-casablanca",
+  "name": "BEN MSIK Gardens",
+  "name_local": "Jardins Ben M'sik / حدائق بن مسيك",
+  "designer": "Tarik Zoubdi Architecte (ผู้จัดการโครงการ Tarik Zoubdi; สถาปนิก Marouane Chibraoui; ช่างเทคนิคอาคาร Mehdi Zoubdi, Zahra Belquas)",
+  "city": "Casablanca (Ben M'sik)",
+  "country": "Morocco",
+  "lat": 33.5545,
+  "lng": -7.5822,
+  "year": 2022,
+  "categories": [
+   "housing",
+   "urban-design"
+  ],
+  "tags": [
+   "social housing",
+   "slum resettlement",
+   "Cities Without Slums",
+   "courtyard housing",
+   "green courtyards",
+   "commercial walkway",
+   "park edge",
+   "covered walkway",
+   "North Africa",
+   "semi-arid climate"
+  ],
+  "awards": [],
+  "summary_th": "โครงการเคหะสังคมสำหรับ 240 ครอบครัวที่ย้ายจากชุมชนแออัด Douar Khlifa ในย่าน Ben M'sik เมืองคาซาบลังกา ภายใต้โครงการ 'เมืองไร้สลัม' (Villes sans bidonvilles) ออกแบบโดย Tarik Zoubdi Architecte แล้วเสร็จปี 2022 จัดอาคารเป็นกลุ่มล้อมคอร์ตสีเขียว พร้อมทางเดินพาณิชย์เลียบสวน Ben Msik Park",
+  "description_th": "เหตุระเบิดที่คาซาบลังกาในปี 2003 คร่าชีวิตผู้คน 41 คน และผู้ก่อเหตุทั้งหมดมาจากย่าน Sidi Moumen ซึ่งเป็นชุมชนยากจนทางตะวันออกของเมือง สถาปนิกชี้ว่าย่านลักษณะนี้มักเผชิญอาชญากรรม การว่างงาน และแนวคิดสุดโต่ง การเข้าถึงที่อยู่อาศัยที่มีคุณภาพ การศึกษา และบริการสาธารณะจึงเป็นทางออกสำคัญในการคืน 'ความยุติธรรมทางสังคม' โครงการ BEN MSIK Gardens เกิดขึ้นในกรอบโครงการระดับชาติ 'เมืองไร้สลัม' (Cities Without Slums) เพื่อรองรับ 240 ครอบครัวจากชุมชนแออัด Douar Khlifa ที่อยู่ไม่ไกลจากที่ตั้ง\n\nแนวคิดหลักคือไม่ทำเป็นอาคารแท่งเดียวเรียงซ้อนครอบครัว แต่จัดอาคารพักอาศัยเป็น 'ย่าน' ขนาดเล็กที่มีคอร์ตสีเขียวเป็นหัวใจ คอร์ตทำหน้าที่เป็นพื้นที่กึ่งส่วนตัวระหว่างทางเดินสาธารณะกับหน้าบ้านของแต่ละครอบครัว และให้เด็กมีที่เล่นในระยะสายตาของบ้าน (ตามบทวิเคราะห์ของ UNI Editorial) ตามแบบแผนบ้านคอร์ตแบบแอฟริกาเหนือที่ปรับให้เรียบง่าย\n\nผังบริเวณที่ตั้งอยู่บนที่ดินรูปเกือบสามเหลี่ยมติดสวน Ben Msik Park ประกอบด้วยอาคาร 18 หลัง (B1–B18) จัดเป็นกลุ่มรูปตัว U สามกลุ่มและแขนอาคารยาวอีกหนึ่งแนว ล้อมคอร์ตปลูกต้นไม้หลายคอร์ต ทางเดินมีหลังคา (covered walkway) ลอดใต้อาคารเชื่อมคอร์ตกับ 'ทางเดินพาณิชย์' (Commercial Walkway) ที่ทอดยาวตลอดแนวรอยต่อกับสวน ชั้นล่างด้านนี้เป็นร้านค้า ส่วนทางเข้าห้องพักหันเข้าคอร์ต ลานจอดรถถูกจัดไว้ริมขอบด้านข้างของที่ดิน และโครงการเชื่อมต่อกับชุมชนรอบข้าง ได้แก่ มัสยิด Al Ikhlass โรงเรียนโอกาสที่สอง (Second Chance School) โรงเรียนมัธยม ศูนย์สุขภาพ และลานสาธารณะ\n\nเปลือกอาคารใช้แผงผนังอิฐโทนดินเผาสลับแผงสีครีมและเทาเป็นจังหวะ ด้านคอร์ตมีบันไดเวียนเหล็กเปิดโล่งที่รับลมและแสงธรรมชาติ ผู้ผลิตวัสดุที่ระบุมีทั้งผู้ผลิตในโมร็อกโก เช่น Aluminium du Maroc และ Sahara Marbre รวมถึง Weber และ Roca งานภูมิทัศน์ในคอร์ตเป็นสนามหญ้า หญ้าประดับ และต้นไม้ปลูกใหม่ ส่วนแนวขอบทางเท้าใช้ต้นปาล์มและแปลงปลูกลาดตามระดับดิน ขณะที่ด้านสวนยังคงมีแนวต้นไม้ใหญ่เดิมเป็นฉากหน้า\n\nโครงการแล้วเสร็จในปี 2022 บนพื้นที่ 19,189 ตารางเมตรตามที่ ArchDaily ระบุ และรองรับครอบครัวที่ย้ายจากชุมชนแออัดได้ 240 ครอบครัว ยังไม่มีการเผยแพร่ข้อมูลการประเมินหลังเข้าอยู่หรือตัวเลขด้านพื้นที่สีเขียว แต่โครงการถูกยกเป็นตัวอย่างว่าเคหะสังคมขนาดใหญ่ไม่จำเป็นต้องเป็นทางเลือกที่ถูกและจืดชืดที่สุด หากมีคอร์ตสีเขียว ชั้นล่างที่รองรับเศรษฐกิจชุมชน และการเชื่อมกับสวนสาธารณะ",
+  "design_strategies": [
+   "จัดอาคารเคหะสังคมเป็นกลุ่มรูปตัว U ล้อมคอร์ตสีเขียว ให้คอร์ตเป็นพื้นที่กึ่งส่วนตัวของแต่ละกลุ่มบ้าน",
+   "วางทางเดินพาณิชย์พร้อมร้านค้าชั้นล่างเลียบขอบสวนสาธารณะ ให้ชุมชนที่ย้ายมามีที่ทำมาหากินและเชื่อมกับย่าน",
+   "ใช้ทางเดินมีหลังคาลอดใต้อาคารเชื่อมคอร์ตกับพื้นที่สาธารณะ และให้ร่มเงาในภูมิอากาศกึ่งแห้งแล้ง",
+   "ใช้บันไดเวียนเปิดโล่งและแท่งอาคารแคบเพื่อระบายอากาศและรับแสงธรรมชาติ",
+   "เก็บแนวต้นไม้ใหญ่เดิมด้านสวนและปลูกต้นไม้ใหม่ในคอร์ต ให้โครงการกลมกลืนกับภูมิทัศน์เดิม"
+  ],
+  "lessons_th": [
+   "โครงการบ้านมั่นคงหรือการย้ายชุมชนริมคลองในไทยสามารถจัดอาคารล้อมคอร์ตสีเขียวขนาดพอดี ให้เป็นพื้นที่เล่นของเด็กและพื้นที่พบปะของเพื่อนบ้าน",
+   "ควรวางชั้นล่างให้มีพื้นที่ค้าขายติดทางเดินสาธารณะ เพื่อรองรับเศรษฐกิจนอกระบบของครอบครัวที่ถูกย้าย",
+   "การวางเคหะสังคมติดสวนสาธารณะและบริการชุมชน (โรงเรียน ศูนย์สุขภาพ มัสยิด/วัด) ช่วยให้ผู้อยู่อาศัยใหม่เข้าถึงบริการได้ทันที",
+   "ทางเดินมีหลังคาและแนวต้นไม้ให้ร่มเงาเป็นองค์ประกอบราคาไม่สูงที่ช่วยให้พื้นที่ภายนอกใช้งานได้จริงในเมืองร้อน"
+  ],
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/6386/a363/a885/b201/8870/4dca/large_jpg/ben-msik-gardens-tarik-zoubdi-architecte_10.jpg?1669768096",
+    "type": "photo",
+    "caption": "หัวมุมโครงการด้านทางเดินพาณิชย์: ผนังอิฐโทนดินเผาสลับแผงสีครีม ร้านค้าชั้นล่าง บันไดและแปลงปลูกลาดตามระดับ พร้อมต้นปาล์มริมทางเท้า",
+    "credit": "Alessio Mei / ArchDaily",
+    "source": "https://www.archdaily.com/992983/ben-msik-gardens-tarik-zoubdi-architecte/6386a363a885b20188704dca-ben-msik-gardens-tarik-zoubdi-architecte-photo"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6386/a364/a885/b201/8870/4dcb/large_jpg/site-plan-4.jpg?1669768108",
+    "type": "plan",
+    "caption": "ผังบริเวณ: อาคาร 18 หลัง (B1–B18) จัดเป็นกลุ่มรูปตัว U ล้อมคอร์ตสีเขียว มีทางเดินมีหลังคาเชื่อมแต่ละกลุ่ม และทางเดินพาณิชย์ (Commercial Walkway) เลียบสวน Ben Msik Park ข้างเคียงมัสยิด Al Ikhlass โรงเรียน และศูนย์สุขภาพ",
+    "credit": "Tarik Zoubdi Architecte / ArchDaily",
+    "source": "https://www.archdaily.com/992983/ben-msik-gardens-tarik-zoubdi-architecte/6386a364a885b20188704dcb-ben-msik-gardens-tarik-zoubdi-architecte-plan-site"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6386/a365/ef33/3975/51b2/3fb0/large_jpg/ground-floor-plan-3.jpg?1669768130",
+    "type": "plan",
+    "caption": "ผังชั้นล่าง: ร้านค้าเปิดหน้าสู่ทางเดินพาณิชย์ด้านสวน ส่วนห้องพักและทางเข้าอาคารหันเข้าคอร์ตด้านใน พร้อมลานจอดรถด้านข้าง",
+    "credit": "Tarik Zoubdi Architecte / ArchDaily",
+    "source": "https://www.archdaily.com/992983/ben-msik-gardens-tarik-zoubdi-architecte/6386a365ef33397551b23fb0-ben-msik-gardens-tarik-zoubdi-architecte-plan-ground-floor"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6386/a364/ef33/3970/5a71/9c38/large_jpg/typical-floor-plan-5.jpg?1669768067",
+    "type": "plan",
+    "caption": "ผังพื้นชั้นทั่วไป: แท่งอาคารพักอาศัยจัดเรียงล้อมคอร์ตกลาง ทุกยูนิตได้แสงและลมจากสองด้าน",
+    "credit": "Tarik Zoubdi Architecte / ArchDaily",
+    "source": "https://www.archdaily.com/992983/ben-msik-gardens-tarik-zoubdi-architecte/6386a364ef3339705a719c38-ben-msik-gardens-tarik-zoubdi-architecte-plan-type"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6386/a365/a885/b223/d6fa/5897/large_jpg/elevations-2-1.jpg?1669768138",
+    "type": "section",
+    "caption": "รูปด้านทิศตะวันตก–ตะวันออก และรูปตัด A-A แสดงอาคารชุดสูงปานกลางที่วางตามระดับดินลาด และทางเดินมีหลังคา (covered walkway) ที่ชั้นล่างระหว่างกลุ่มอาคาร",
+    "credit": "Tarik Zoubdi Architecte / ArchDaily",
+    "source": "https://www.archdaily.com/992983/ben-msik-gardens-tarik-zoubdi-architecte/6386a365a885b223d6fa5897-ben-msik-gardens-tarik-zoubdi-architecte-elevation"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6386/a363/a885/b223/d6fa/5896/large_jpg/ben-msik-gardens-tarik-zoubdi-architecte_11.jpg?1669768103",
+    "type": "photo",
+    "caption": "สนามเด็กเล่นท่ามกลางไม้พุ่มและต้นไม้ในพื้นที่สีเขียวหน้าโครงการ มีผู้ใหญ่นั่งดูเด็กเล่น และกลุ่มอาคารพักอาศัยเป็นฉากหลัง",
+    "credit": "Alessio Mei / ArchDaily",
+    "source": "https://www.archdaily.com/992983/ben-msik-gardens-tarik-zoubdi-architecte/6386a363a885b223d6fa5896-ben-msik-gardens-tarik-zoubdi-architecte-photo"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6386/a363/ef33/3970/5a71/9c36/large_jpg/ben-msik-gardens-tarik-zoubdi-architecte_8.jpg?1669768130",
+    "type": "photo",
+    "caption": "คอร์ตภายในกลุ่มอาคาร: สนามหญ้า ต้นไม้ที่เพิ่งปลูก และหญ้าประดับ ล้อมด้วยผนังอาคารที่มีบันไดเวียนเหล็กเปิดโล่งทั้งสองข้าง",
+    "credit": "Alessio Mei / ArchDaily",
+    "source": "https://www.archdaily.com/992983/ben-msik-gardens-tarik-zoubdi-architecte/6386a363ef3339705a719c36-ben-msik-gardens-tarik-zoubdi-architecte-photo"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6386/a360/a885/b201/8870/4dc9/large_jpg/ben-msik-gardens-tarik-zoubdi-architecte_5.jpg?1669768110",
+    "type": "photo",
+    "caption": "ช่องทางเดินลอดใต้อาคาร (covered walkway) เชื่อมทางเดินพาณิชย์เข้าสู่คอร์ตสนามหญ้า ข้างบันไดเวียนและผนังแผงอิฐหลายโทน",
+    "credit": "Alessio Mei / ArchDaily",
+    "source": "https://www.archdaily.com/992983/ben-msik-gardens-tarik-zoubdi-architecte/6386a360a885b20188704dc9-ben-msik-gardens-tarik-zoubdi-architecte-photo"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6386/a35e/ef33/3970/5a71/9c34/large_jpg/ben-msik-gardens-tarik-zoubdi-architecte_3.jpg?1669768076",
+    "type": "photo",
+    "caption": "อาคารพักอาศัยมองผ่านแนวต้นไม้ใหญ่เดิม ไม้พุ่ม และอากาเว่ จากฝั่งพื้นที่สีเขียว",
+    "credit": "Alessio Mei / ArchDaily",
+    "source": "https://www.archdaily.com/992983/ben-msik-gardens-tarik-zoubdi-architecte/6386a35eef3339705a719c34-ben-msik-gardens-tarik-zoubdi-architecte-photo"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/6386/a363/ef33/3970/5a71/9c37/large_jpg/ben-msik-gardens-tarik-zoubdi-architecte_9.jpg?1669768259",
+    "type": "photo",
+    "caption": "ปลายแท่งอาคารกับทางเดินปูพื้น สนามหญ้า และต้นไม้ปลูกใหม่ในพื้นที่ระหว่างอาคาร",
+    "credit": "Alessio Mei / ArchDaily",
+    "source": "https://www.archdaily.com/992983/ben-msik-gardens-tarik-zoubdi-architecte/6386a363ef3339705a719c37-ben-msik-gardens-tarik-zoubdi-architecte-photo"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "ArchDaily — BEN MSIK Gardens / Tarik Zoubdi Architecte",
+    "url": "https://www.archdaily.com/992983/ben-msik-gardens-tarik-zoubdi-architecte"
+   },
+   {
+    "title": "ArchDaily Brasil — Habitação Social BEN MSIK Gardens / Tarik Zoubdi Architecte",
+    "url": "https://www.archdaily.com/pt/993172/habitacao-social-ben-msik-gardens-tarik-zoubdi-architecte"
+   },
+   {
+    "title": "ArchDaily 中文版 — BEN MSIK 花园 / Tarik Zoubdi Architecte",
+    "url": "https://www.archdaily.cn/cn/994923/ben-msik-hua-yuan-tarik-zoubdi-architecte"
+   },
+   {
+    "title": "UNI Editorial (uni.xyz) — Tarik Zoubdi Architecte Houses 240 Families in Casablanca's Ben M'sik with Courtyard-Centered Social Housing",
+    "url": "https://uni.xyz/journals/tarik-zoubdi-architecte-houses-240-famil"
+   },
+   {
+    "title": "OpenStreetMap — Jardins Ben M'sik (residential area)",
+    "url": "https://www.openstreetmap.org/way/1415166269"
+   },
+   {
+    "title": "OpenStreetMap — مسجد الإخلاص (Al Ikhlass Mosque)",
+    "url": "https://www.openstreetmap.org/way/587066362"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-25",
+  "category": "housing"
+ },
+ {
+  "id": "lukiskes-square-vilnius",
+  "name": "Lukiškės Square reconstruction",
+  "name_local": "Lukiškių aikštė",
+  "designer": "Architektūros linija — Gintaras Čaikauskas, Linas Naujokaitis, Kęstutis Akelaitis, Virginija Venckūnienė, Alicija Grigūnienė, Vytenis Raugala, Faustas Lasys",
+  "client": "Vilniaus miesto savivaldybė (เทศบาลนครวิลนีอุส) — งบประมาณจากรัฐบาลลิทัวเนียในโครงการฉลองครบรอบ 100 ปีการฟื้นฟูรัฐ",
+  "city": "Vilnius",
+  "country": "Lithuania",
+  "lat": 54.6892,
+  "lng": 25.2708,
+  "year": 2018,
+  "area": "40,000 sq. m. (25 ไร่) — โดยประมาณ (ราว 4 เฮกตาร์ จัตุรัสที่ใหญ่ที่สุดของวิลนีอุส)",
+  "area_sqm": 40000,
+  "categories": [
+   "urban-squares",
+   "historic",
+   "monuments"
+  ],
+  "tags": [
+   "civic square",
+   "post-Soviet",
+   "memory landscape",
+   "representative space",
+   "interactive fountain",
+   "lighting design",
+   "tree of life paths",
+   "democratic space",
+   "events",
+   "Baltic"
+  ],
+  "awards": [],
+  "wikipedia": "Lukiškės_Square",
+  "summary_th": "การปรับปรุงจัตุรัสที่ใหญ่ที่สุดของวิลนีอุส (ราว 4 เฮกตาร์) ซึ่งเคยเป็นที่ตั้งอนุสาวรีย์เลนินในยุคโซเวียต ให้เป็นพื้นที่สาธารณะ 'ประชาธิปไตย' ที่แบ่งเป็นลานพิธีการพื้นแข็งกับพื้นที่สีเขียวที่มีทางเดินแตกกิ่งแบบ 'ต้นไม้แห่งชีวิต' ออกแบบโดย Architektūros linija ก่อสร้างปี 2016–2017 และเปิดอย่างเป็นทางการในเดือนมิถุนายน 2018",
+  "description_th": "ลานลูกิชเกส (Lukiškių aikštė) ตั้งอยู่ริมถนน Gedimino ใจกลางวิลนีอุส ล้อมด้วยอาคารสาธารณะสำคัญ เช่น กระทรวงการคลัง กระทรวงการต่างประเทศ ศาลอุทธรณ์ สถาบันดนตรีและการละคร และโบสถ์บาโรก Saints Philip and James พื้นที่นี้มีประวัติศาสตร์ซ้อนทับหลายชั้น ตั้งแต่ชานเมืองที่มีมัสยิดและสุสานของชาวตาตาร์ ตลาดและงาน Kaziukas Fair ลานประหารผู้ก่อการลุกฮือปี 1863 ไปจนถึงอาคาร NKVD/KGB ที่หันหน้าเข้าหาลาน ในยุคโซเวียตลานถูกปรับปรุงตามแบบของ V. Mikučianis (1949–1952) และตั้งอนุสาวรีย์เลนินกลางลานตั้งแต่ปี 1952 จนถูกรื้อในปี 1991 หลังได้เอกราช ลานจึงกลายเป็นพื้นที่ว่างที่สังคมถกเถียงยาวนานว่าควรเป็นพื้นที่อนุสรณ์ พิธีการ หรือพื้นที่นันทนาการของคนเมือง\n\nรัฐสภาลิทัวเนียมีมติในปี 1999 กำหนดให้ลานมีหน้าที่ทั้งเชิงอนุสรณ์และเชิงพิธีการ เทศบาลจัดเวิร์กช็อปในปี 2007 และการประกวดแบบ 'การวางผังลานและสัญลักษณ์ Laisvė (เสรีภาพ)' ในปี 2008 แต่การประกวดสะดุดในปี 2009 เพราะความเห็นของสังคมแตกเป็นสองฝ่าย ในที่สุดการปรับปรุงพื้นที่จึงดำเนินการแยกจากประเด็นอนุสาวรีย์ โดยทีม Architektūros linija นำโดย Gintaras Čaikauskas ตั้งโจทย์ให้ลานสะท้อนความคาดหวังของทุกกลุ่มสังคม รักษาลักษณะ 'สีเขียว' ที่โดดเด่นของลานไว้ แต่จัดโซนการใช้งานให้ชัดเจนและสะท้อนชั้นประวัติศาสตร์ของแต่ละยุค เพื่อให้ลานกลายเป็นสัญลักษณ์ของเสรีภาพและประชาธิปไตยอย่างเป็นธรรมชาติ\n\nหลักการสำคัญคือ 'ประนีประนอมหน้าที่เชิงพิธีการกับนันทนาการ' โดยแยกโซนพิธีการ อนุสรณ์ สังคม และนันทนาการออกจากกันก่อน แล้วเชื่อมเข้าเป็นองค์ประกอบเดียว ผังถูกแบ่งด้วย 'เส้นแห่งแรงตึงทางศิลปะ' ซึ่งเป็นเส้นแบ่งเชิงสัญลักษณ์ระหว่างยุคถูกยึดครองกับเสรีภาพ ด้านหนึ่งเป็นลานพื้นแข็งขนาดใหญ่สำหรับพิธีการ งานเฉลิมฉลองของเมือง และตลาดนัด อีกด้านเป็น 'โซนประชาธิปไตย' สีเขียว สำหรับปิกนิก คาเฟ่กลางแจ้ง ลานเด็กเล่น ทางเดินเล่น และทางจักรยาน ระบบทางเดินในพื้นที่สีเขียวออกแบบเป็น 'ต้นไม้แห่งชีวิต' — ทางเดินหลักเปรียบเป็นลำต้นที่แตกเป็นกิ่งย่อยและเชื่อมต่อกับพื้นที่เมืองโดยรอบทันที\n\nภาพถ่ายของโครงการแสดงสนามหญ้าเปิดโล่งที่ถูกตัดด้วยทางเดินคอนกรีตสีอ่อนแนวเฉียง แถวต้นไม้ปลูกใหม่ทรงตัดแต่งที่สร้างแนวถนนต้นไม้ (allée) ร่วมกับแนวต้นไม้ใหญ่เดิมรอบขอบลาน ลานพื้นแข็งปูด้วยแผ่นหินขนาดใหญ่พร้อมเสาธงและน้ำพุฝังพื้น มีการติดตั้งดวงโคมและองค์ประกอบสถาปัตยกรรมขนาดเล็กชุดใหม่ ทั้งไฟเสาเตี้ยริมทางและดวงไฟฝังพื้นที่ทำให้ผังทางเดินอ่านได้ชัดในยามค่ำคืน น้ำพุแบบโต้ตอบซึ่งสื่อท้องถิ่นระบุว่าไม่มีที่ใดเหมือนในกลุ่มประเทศบอลติก สามารถเปลี่ยนรูปร่างและความสูงของสายน้ำตามการเคลื่อนไหวของนักเต้นแบบเรียลไทม์\n\nลานถูกปิดล้อมเพื่อปรับปรุงในเดือนกรกฎาคม 2016 เริ่มจากการขุดค้นทางโบราณคดีและวางสายไฟใต้ดิน รัฐจัดสรรงบประมาณรวม 2 ล้านยูโรในฐานะโครงการฉลองครบรอบ 100 ปีการฟื้นฟูรัฐลิทัวเนีย ลานเปิดให้ประชาชนใช้อีกครั้งเมื่อ 2 พฤศจิกายน 2017 หลังก่อสร้างราวหนึ่งปีครึ่ง และมีพิธีเปิดอย่างเป็นทางการเมื่อ 9 มิถุนายน 2018 ซึ่งนายกเทศมนตรีกล่าวว่าลานได้ 'คืนสู่ชาวเมือง' หลังหลายทศวรรษ ปัจจุบันลานรองรับทั้งการปิกนิกในชีวิตประจำวัน งานเทศกาล และการชุมนุมขนาดใหญ่ ขณะที่การถกเถียงเรื่องอนุสาวรีย์แห่งชาติบนลานยังคงดำเนินต่อไปและไม่ได้ข้อยุติ",
+  "design_strategies": [
+   "แยกโซนพิธีการ อนุสรณ์ สังคม และนันทนาการออกจากกันให้ชัด แล้วเชื่อมเข้าด้วยกันเป็นองค์ประกอบเดียว",
+   "ใช้ 'เส้นแห่งแรงตึงทางศิลปะ' แบ่งลานพื้นแข็งสำหรับพิธีการ/เทศกาลออกจาก 'โซนประชาธิปไตย' สีเขียวสำหรับชีวิตประจำวัน",
+   "ออกแบบทางเดินแบบ 'ต้นไม้แห่งชีวิต' — ทางหลักแตกกิ่งย่อยเชื่อมกับถนนและพื้นที่เมืองรอบด้าน",
+   "รักษาแนวต้นไม้ใหญ่และลักษณะสีเขียวเดิมของลาน แล้วเสริมด้วยแถวต้นไม้ปลูกใหม่ สนามหญ้า และทางจักรยาน",
+   "ใช้น้ำพุฝังพื้นแบบโต้ตอบและระบบไฟฝังพื้น/ไฟเสาเตี้ยให้ลานพื้นแข็งมีชีวิตแม้ไม่มีงานพิธี"
+  ],
+  "lessons_th": [
+   "ลานพิธีการของรัฐในไทย เช่น ลานพระราชวังดุสิตหรือสนามหลวง อาจแบ่งเป็นส่วนพื้นแข็งสำหรับงานพิธีและส่วนสีเขียวสำหรับการใช้งานประจำวัน เพื่อไม่ให้ลานว่างเปล่าเมื่อไม่มีงาน",
+   "เมื่อการตัดสินใจเรื่องอนุสาวรีย์หรือสัญลักษณ์ยังไม่ได้ข้อยุติ ควรออกแบบผังให้รองรับการใช้งานได้ก่อน และเว้นพื้นที่ยืดหยุ่นไว้สำหรับการตัดสินใจในอนาคต",
+   "น้ำพุฝังพื้นบนลานพื้นแข็งช่วยดึงคนเข้ามาใช้พื้นที่และคลายร้อน แต่ต้องวางระบบบำบัดและตรวจคุณภาพน้ำอย่างสม่ำเสมอ",
+   "ทางเดินแตกกิ่งที่ต่อเนื่องกับทางเท้ารอบข้างทำให้ลานกลางเมืองกลายเป็นทางลัดในชีวิตประจำวัน ไม่ใช่เกาะโดดเดี่ยว"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       25.268849,
+       54.689038
+      ],
+      [
+       25.272092,
+       54.688485
+      ],
+      [
+       25.272757,
+       54.690212
+      ],
+      [
+       25.271363,
+       54.690351
+      ],
+      [
+       25.270994,
+       54.690509
+      ],
+      [
+       25.2704,
+       54.691
+      ],
+      [
+       25.270241,
+       54.691004
+      ],
+      [
+       25.268849,
+       54.689038
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/relation/1469436"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://www.architekturoslinija.lt/resize.php?name=L3VwbG9hZHMvNzI5LzViODQwOTg2MzA4OGFBcmNoaXRla3R1cm9zIGxpbmlqYV9MdWtpc2tpdSBhaWtzdGVfREpJXzAxMTYuanBn&w=1600&h=1200&noconstrain=3",
+    "type": "photo",
+    "caption": "ภาพมุมสูงของลานลูกิชเกสหลังปรับปรุง: ลานพื้นแข็งสำหรับพิธีการด้านหนึ่ง และสนามหญ้าที่ถูกแบ่งด้วยทางเดินแตกกิ่งแบบ 'ต้นไม้แห่งชีวิต' ล้อมด้วยแนวต้นไม้และอาคารราชการ",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Lukiskiu_2023_by_Augustas_Didzgalvis.jpg/1280px-Lukiskiu_2023_by_Augustas_Didzgalvis.jpg",
+    "type": "photo",
+    "caption": "มุมสูงในฤดูใบไม้ร่วง 2023 เห็นทางเดินเฉียงตัดผ่านสนามหญ้า แนวต้นไม้ใหญ่โดยรอบ และย่านศูนย์กลางธุรกิจของวิลนีอุสด้านหลัง",
+    "credit": "Augustas Didžgalvis (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lukiskiu_2023_by_Augustas_Didzgalvis.jpg",
+    "year": 2023
+   },
+   {
+    "url": "https://www.architekturoslinija.lt/resize.php?name=L3VwbG9hZHMvNzI5LzViN2QxNjI4NGU0N2IzLmpwZw==&w=1600&h=1200&noconstrain=3",
+    "type": "photo",
+    "caption": "ภาพถ่ายดิ่งจากโดรน แสดงผังทั้งหมด: ลานปูหินขนาดใหญ่ (ส่วนพิธีการ) กับพื้นที่สีเขียวที่มีทางเดินหลักแยกเป็นกิ่งก้านเชื่อมไปยังถนนและพื้นที่เมืองรอบข้าง",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://www.architekturoslinija.lt/resize.php?name=L3VwbG9hZHMvNzI5LzViODQwOWI1NGEwNDFBcmNoaXRla3R1cm9zIGxpbmlqYV9MdWtpc2tpdSBhaWtzdGVfREpJXzAxMjYuanBn&w=1600&h=1200&noconstrain=3",
+    "type": "photo",
+    "caption": "มุมสูงเฉียงจากด้านโบสถ์ Saints Philip and James เห็นลานสีเขียวเปิดโล่งกลางเมือง กับหลังคาเมืองเก่าวิลนีอุสด้านหลัง",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://www.architekturoslinija.lt/resize.php?name=L3VwbG9hZHMvNzI5LzViN2QxNWMyMGZmOTUxLmpwZw==&w=1600&h=1200&noconstrain=3",
+    "type": "photo",
+    "caption": "มุมสูงจากด้านหลังโบสถ์ Saints Philip and James มองลงลาน เห็นแนวต้นไม้ใหญ่เดิมที่ถูกเก็บรักษาไว้โอบรอบสนามหญ้าและทางเดิน",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Lukiskiu_aikste_by_Augustas_Didzgalvis.jpg/1280px-Lukiskiu_aikste_by_Augustas_Didzgalvis.jpg",
+    "type": "photo",
+    "caption": "ลานพื้นแข็งสำหรับงานพิธีและงานเทศกาลพร้อมแนวเสาธง ต่อเนื่องกับสนามหญ้าและทางเดินเฉียงในฤดูใบไม้ร่วง 2021",
+    "credit": "Augustas Didžgalvis (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lukiskiu_aikste_by_Augustas_Didzgalvis.jpg",
+    "year": 2021
+   },
+   {
+    "url": "https://www.architekturoslinija.lt/uploads/729/5b7d164f7b9616234718.jpg",
+    "type": "photo",
+    "caption": "ทางเดินคอนกรีตสีอ่อนโค้งผ่านสนามหญ้า เรียงด้วยไฟเสาเตี้ย (bollard) และต้นไม้ปลูกใหม่ทรงตัดแต่งเป็นแถว",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://www.architekturoslinija.lt/uploads/729/5b7d164f4737b99.jpg",
+    "type": "photo",
+    "caption": "ผู้คนปิกนิกและพักผ่อนบนสนามหญ้าระหว่างแถวต้นไม้ปลูกใหม่ — ส่วน 'โซนประชาธิปไตย' สีเขียวของลาน",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://www.architekturoslinija.lt/uploads/729/5b8408f15b38bArchitekturos%20linija_Lukiskiu%20aikste_IMG_7608.jpg",
+    "type": "photo",
+    "caption": "แนวถนนต้นไม้ (allée) ของต้นไม้ปลูกใหม่ เปิดมุมมองตรงไปยังอาคารคลาสสิกริมลาน",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://www.architekturoslinija.lt/uploads/729/5b7d164fb1838lukiskiu_aikste_k_kajeno_nuotr_3.jpg",
+    "type": "photo",
+    "caption": "คนปั่นจักรยานและสกู๊ตเตอร์บนทางเดินกว้าง เสาธงสูงชักธงประวัติศาสตร์ลิทัวเนีย (Vytis) และอาคารราชการริมลานด้านหลัง",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://www.architekturoslinija.lt/uploads/729/5b8408f1948ecArchitekturos%20linija_Lukiskiu%20aikste_IMG_8403.jpg",
+    "type": "photo",
+    "caption": "ยามพลบค่ำ ผู้คนเดินผ่านลานปูหินและสนามหญ้าที่มีไฟส่องทางใหม่ ธง Vytis และอาคารรอบลานเปิดไฟ",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://www.architekturoslinija.lt/uploads/729/5b7d16500df6cVMS_4002-1.jpg",
+    "type": "photo",
+    "caption": "น้ำพุแบบโต้ตอบ (interactive) ฝังพื้นลานปูหิน เปิดไฟสีม่วงยามโพล้เพล้ โดยมีหอคอยโบสถ์ Saints Philip and James อยู่ด้านหลัง",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://www.architekturoslinija.lt/uploads/729/5b8408f1dce2bArchitekturos%20linija_Lukiskiu%20aikste_IMG_8446.jpg",
+    "type": "photo",
+    "caption": "ค่ำคืนฤดูใบไม้ร่วง ผู้คนนั่งเล่นรอบน้ำพุฝังพื้นบนลานพื้นแข็ง โบสถ์บาโรกส่องไฟอยู่ปลายลาน",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://www.architekturoslinija.lt/uploads/729/5b8408f0c9961Architekturos%20linija_Lukiskiu%20aikste_DJI_0219.jpg",
+    "type": "photo",
+    "caption": "ภาพถ่ายดิ่งระยะใกล้ที่รอยต่อระหว่างสนามหญ้ากับลานปูหิน เห็นวงกลมบนแกนกลาง ทางเดินแตกกิ่ง และจังหวะแผ่นปูพื้นที่ฝังดวงไฟ",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lukiskiu_aikste_view_to_the_Occupation_museum.jpg/1280px-Lukiskiu_aikste_view_to_the_Occupation_museum.jpg",
+    "type": "photo",
+    "caption": "ลานปูหินฝั่งถนน Gedimino มองไปยังพิพิธภัณฑ์การยึดครองและการต่อสู้เพื่ออิสรภาพ (อดีตอาคาร NKVD/KGB) มีหัวน้ำพุฝังพื้นและต้นไม้ริมลาน",
+    "credit": "Ypsilon from Finland (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lukiskiu_aikste_view_to_the_Occupation_museum.jpg",
+    "year": 2022
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Vilnius%2C_Luki%C5%A1ki%C5%B3_aik%C5%A1t%C4%97.jpg/1280px-Vilnius%2C_Luki%C5%A1ki%C5%B3_aik%C5%A1t%C4%97.jpg",
+    "type": "photo",
+    "caption": "ลานพิธีการกว้างที่มีน้ำพุฝังพื้น ป้ายตัวอักษร และแนวต้นไม้หนาทึบรอบลาน มองไปทางโบสถ์ Saints Philip and James ในฤดูร้อน 2024",
+    "credit": "Terminator216 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vilnius%2C_Luki%C5%A1ki%C5%B3_aik%C5%A1t%C4%97.jpg",
+    "year": 2024
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Lukiskiu_aikste_2_by_Augustas_Didzgalvis.jpg/1280px-Lukiskiu_aikste_2_by_Augustas_Didzgalvis.jpg",
+    "type": "photo",
+    "caption": "มุมสูงระหว่างงานกิจกรรมกลางแจ้งเดือนกันยายน 2022 เต็นท์และเวทีกระจายตัวทั้งบนลานพื้นแข็งและสนามหญ้า แสดงความยืดหยุ่นในการใช้งาน",
+    "credit": "Augustas Didžgalvis (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lukiskiu_aikste_2_by_Augustas_Didzgalvis.jpg",
+    "year": 2022
+   },
+   {
+    "url": "https://www.architekturoslinija.lt/uploads/729/5b7d1c26afb79Naktin%C4%97%20%C5%BEiem%C4%85.JPG",
+    "type": "photo",
+    "caption": "ภาพมุมสูงยามค่ำคืนในฤดูหนาว ลานที่ปกคลุมด้วยหิมะสว่างด้วยดวงไฟฝังพื้นและไฟส่องทาง ท่ามกลางแสงไฟของเมือง",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://www.architekturoslinija.lt/uploads/729/5b7d1c388f7d7Naktin%C4%97%20%C5%BEiem%C4%852.JPG",
+    "type": "photo",
+    "caption": "ภาพดิ่งยามค่ำคืนในฤดูหนาว เห็นจุดไฟเรียงเป็นแนวบนลานและทางเดินแตกกิ่ง ขนาบด้วยถนน Gedimino และย่านโดยรอบ",
+    "credit": "Architektūros linija",
+    "source": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Luki%C5%A1k%C4%97s_Square%2C_Vilnius_-_52576835613.jpg/1280px-Luki%C5%A1k%C4%97s_Square%2C_Vilnius_-_52576835613.jpg",
+    "type": "photo",
+    "caption": "ลานในเดือนธันวาคม 2022 ปกคลุมด้วยหิมะ มีประติมากรรมแสงรูปต้นสนและไฟเสาเตี้ยนำทาง พร้อมเสาธงและอาคารราชการด้านหลัง",
+    "credit": "Felix Winkelnkemper (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Luki%C5%A1k%C4%97s_Square%2C_Vilnius_-_52576835613.jpg",
+    "year": 2022
+   }
+  ],
+  "research": [
+   {
+    "title": "Lukiškių aikštė – socialinio užsakymo evoliucija. Paminklas laisvės kovų dalyviams ar simbolis „Laisvė“? / Lukiškės Square – evolution of a social order. A monument to fighters for freedom or a symbol „Freedom“?",
+    "authors": "Algis Vyšniūnas",
+    "year": 2008,
+    "journal": "Journal of Architecture and Urbanism (Town Planning and Architecture) 32(4)",
+    "url": "https://doi.org/10.3846/13921630.2008.32.201-220",
+    "note_th": "วิเคราะห์ความต้องการของสังคมต่อลานและระบบสัญลักษณ์/อนุสาวรีย์ในช่วงการประกวดแบบปี 2008 ชี้ว่าแนวคิดพื้นที่สาธารณะยังไม่ชัดและหน้าที่พิธีการกับการใช้งานทั่วไปปะปนกัน"
+   },
+   {
+    "title": "Investigation of representative characteristics of Lukiškių square in Vilnius / Lukiškių aikštės Vilniuje reprezentacinių savybių tyrimas",
+    "authors": "Gintautas Tiškus",
+    "year": 2018,
+    "journal": "Mokslas – Lietuvos ateitis / Science – Future of Lithuania",
+    "url": "https://doi.org/10.3846/mla.2018.1314",
+    "note_th": "เสนอวิธีประเมิน 'ระดับความเป็นลานพิธีการ' ด้วยเมทริกซ์ของเครื่องหมาย ชื่อ และความสัมพันธ์กับบริบท โดยใช้ลานลูกิชเกสเป็นกรณีศึกษา"
+   },
+   {
+    "title": "Heterotopia afektywna jako narzędzie w badaniach nad pamięcią miasta (na przykładzie placu Łukiskiego w Wilnie)",
+    "authors": "Małgorzata Kasner",
+    "year": 2025,
+    "journal": "Slavistica Vilnensis",
+    "url": "https://doi.org/10.15388/slavviln.2025.70(2).9",
+    "note_th": "ใช้แนวคิด 'heterotopia เชิงอารมณ์' ศึกษาความทรงจำของเมืองวิลนีอุสผ่านชั้นประวัติศาสตร์และการใช้งานของลานลูกิชเกส"
+   },
+   {
+    "title": "Mission [im]possible: In search of Lithuania’s new national monument",
+    "authors": "Dzmitry Suslaŭ",
+    "year": 2025,
+    "journal": "Memory Studies",
+    "url": "https://doi.org/10.1177/17506980251397855",
+    "note_th": "วิเคราะห์ความพยายามสร้างอนุสาวรีย์แห่งชาติบนลานลูกิชเกสที่ยังไม่สำเร็จมากว่า 30 ปี และเสนอให้มองลานเป็น 'memoryscape' หลักของลิทัวเนียที่ความทรงจำหลายชุดแข่งขันกัน"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Architektūros linija — Lukiškių square (project page)",
+    "url": "https://www.architekturoslinija.lt/index.php?pid=729"
+   },
+   {
+    "title": "Wikipedia — Lukiškės Square",
+    "url": "https://en.wikipedia.org/wiki/Luki%C5%A1k%C4%97s_Square"
+   },
+   {
+    "title": "Vikipedija — Lukiškių aikštė",
+    "url": "https://lt.wikipedia.org/wiki/Luki%C5%A1ki%C5%B3_aik%C5%A1t%C4%97"
+   },
+   {
+    "title": "The Baltic Times — Vilnius’ Lukiskes Square closed off for reconstruction (2016-07-13)",
+    "url": "https://www.baltictimes.com/vilnius____lukiskes_square_closed_off_for_reconstruction"
+   },
+   {
+    "title": "tv3.lt — Lukiškių aikštėje – ypatinga diena (2018-06-08)",
+    "url": "https://www.tv3.lt/naujiena/lietuva/lukiskiu-aiksteje-ypatinga-diena-n962505"
+   },
+   {
+    "title": "Wikimedia Commons — Category:Lukiškės Square",
+    "url": "https://commons.wikimedia.org/wiki/Category:Luki%C5%A1k%C4%97s_Square"
+   },
+   {
+    "title": "OpenStreetMap — Lukiškių aikštė (relation 1469436)",
+    "url": "https://www.openstreetmap.org/relation/1469436"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-25",
+  "category": "urban-squares"
+ },
+ {
+  "id": "parque-de-la-muralla-lima",
+  "name": "Parque de la Muralla",
+  "name_local": "Parque de La Muralla",
+  "designer": "Municipalidad Metropolitana de Lima (ไม่พบการเผยแพร่ชื่อสถาปนิกหรือภูมิสถาปนิกผู้ออกแบบ)",
+  "client": "Municipalidad Metropolitana de Lima",
+  "city": "Lima (Cercado de Lima)",
+  "country": "Peru",
+  "lat": -12.0446,
+  "lng": -77.0264,
+  "year": 2004,
+  "area": "25,000 sq. m. (15.63 ไร่) — สำนักข่าว Andina ระบุว่ามากกว่า 25,000 ตร.ม. หลังการปรับปรุงปี 2017",
+  "area_sqm": 25000,
+  "categories": [
+   "historic",
+   "public-parks",
+   "recreation"
+  ],
+  "tags": [
+   "colonial heritage",
+   "archaeological remains",
+   "riverfront",
+   "Rímac river",
+   "site museum",
+   "historic centre",
+   "tajamar",
+   "urban regeneration",
+   "pergola"
+  ],
+  "awards": [],
+  "wikipedia": "es:Parque_de_La_Muralla",
+  "summary_th": "สวนสาธารณะริมแม่น้ำ Rímac หลังโบสถ์ซานฟรานซิสโกในเขตประวัติศาสตร์ลิมา เปิดเมื่อปี 2004 โดยเทศบาลนครลิมา ขุดค้นและเปิดโชว์ซากกำแพงริมน้ำสมัยอาณานิคมให้เป็นแกนของสวน พร้อมพิพิธภัณฑ์ ณ ที่ตั้ง ลานกิจกรรม และทางเดินเลียบแม่น้ำ",
+  "description_th": "ลิมาเคยถูกล้อมด้วยกำแพงเมืองที่สร้างในสมัยอุปราช Duque de la Palata ราวปี 1684–1687 สูง 5–6 เมตร มีป้อม 34 แห่ง และถูกรื้อลงราวปี 1868–1872 เพื่อขยายเมือง แนวด้านเหนือติดแม่น้ำ Rímac ไม่มีกำแพงป้องกันแบบเดียวกัน แต่มีกำแพงกันตลิ่ง (tajamar) ซึ่งบางส่วนสร้างโดยคณะฟรานซิสกันในปี 1610 ต่อมาพื้นที่ริมน้ำหลังโบสถ์ซานฟรานซิสโกระหว่าง Jirón Amazonas กับ Avenida Abancay กลายเป็นที่รกร้าง จนเทศบาลนครลิมาในสมัยนายกเทศมนตรี Luis Castañeda Lossio เข้าฟื้นฟูตลิ่งแม่น้ำและพบซากโครงสร้างสมัยอาณานิคมระหว่างงานขุด\n\nแนวคิดหลักคือใช้ซากโบราณที่ขุดพบเป็นแกนกลางของสวน แทนที่จะกลบทิ้ง เทศบาลเปิดซากกำแพงอิฐดินดิบและหินให้เห็นในหลุมขุดค้นแบบเปิด ล้อมด้วยราวกั้นและสะพานเดินข้าม แล้วจัดสวนสาธารณะรอบ ๆ ให้เป็นทั้งพื้นที่พักผ่อนของย่านเมืองเก่าที่หนาแน่นและแหล่งเรียนรู้ประวัติศาสตร์ สวนเปิดใช้ในปี 2004 และกลายเป็นหนึ่งในจุดท่องเที่ยวหลักของเขตประวัติศาสตร์ลิมา\n\nสวนทอดยาวขนานแม่น้ำบนพื้นสองระดับ มีลานกว้าง (esplanade) และทางเดินเลียบกำแพงริมน้ำ (malecón) ที่มองเห็นสะพานหิน Puente de Piedra และเนิน Cerro San Cristóbal ฝั่งตรงข้าม แนวซากกำแพงที่ขุดค้นวิ่งเป็นร่องยาวกลางสวน ขนาบด้วยลานปูอิฐ ซุ้มเพอร์โกลา ม้านั่ง และน้ำพุ ภายในมีพิพิธภัณฑ์ ณ ที่ตั้งที่จัดแสดงโบราณวัตถุจากการขุด เช่น กระเบื้อง ไห และจานเคลือบ เครื่องปั้นดินเผาอังกฤษศตวรรษที่ 19 กล้องยาสูบ และชิ้นส่วนกำแพง tajamar รวมถึงร้านอาหาร ร้านหัตถกรรม และรูปปั้นทรงม้าของ Francisco Pizarro ซึ่งตั้งอยู่ในสวนระหว่างปี 2003–2025\n\nงานภูมิทัศน์เน้นวัสดุเรียบง่ายที่ทนทานต่อภูมิอากาศแห้งแล้งของลิมา ลานปูอิฐและทางเดินหินกรวด ซุ้มเพอร์โกลาไม้คลุมด้วยเฟื่องฟ้าให้ร่มเงา สนามหญ้า ต้นปาล์ม และแปลงไม้พุ่ม ต่อมามีสวนแนวตั้ง ไม้ดัดรูปหญิง 'ตาปาดา' และรถม้า ทะเลสาบหงส์ที่มีระบบระบายและเติมออกซิเจน ไฟ LED และสะพานไม้ เทศบาลปรับปรุงสวนครั้งใหญ่และเปิดใหม่ในเดือนกุมภาพันธ์ 2017 โดยซ่อมลาน เพอร์โกลา ม้านั่ง ทางน้ำพุ และไฟประดับทั้งสองระดับ พร้อมเพิ่มคอกสัตว์ตระกูลอูฐแอนดีส กรงนก ยิม ห้องสมุดเด็ก และโรงเรียนคอมพิวเตอร์\n\nหลังปรับปรุง สวนมีพื้นที่มากกว่า 25,000 ตร.ม. และหนังสือพิมพ์ El Peruano รายงานผู้มาเยือนราว 102,650 คนต่อเดือน เข้าชมฟรีทุกวัน 10:00–20:00 น. และใช้จัดงานวัฒนธรรมและคอนเสิร์ตเป็นประจำ รวมถึงเป็นปลายทางของขบวนรถไฟ Lima–Chosica ที่เปิดตัวในเดือนกรกฎาคม 2025 อย่างไรก็ดี งานวิจัยในวารสาร Built Heritage (2026) ที่ใช้แผนที่ประวัติศาสตร์และ GIS ชี้ว่าซากที่จัดแสดงคือกำแพงกันตลิ่ง (tajamar) ไม่ใช่ส่วนหนึ่งของกำแพงป้องกันเมือง และเตือนถึงความเสี่ยงของการสร้างเรื่องเล่ามรดกจากภาพประกอบเชิงฉากโดยไม่ตรวจสอบ",
+  "design_strategies": [
+   "เปิดโชว์ซากโบราณที่ขุดพบระหว่างงานฟื้นฟูตลิ่งให้เป็นแกนกลางของสวน แทนการกลบทิ้ง",
+   "ใช้หลุมขุดค้นแบบเปิด ราวกั้น และสะพานเดินข้าม ให้คนเข้าใกล้ซากได้โดยไม่สัมผัสโดยตรง",
+   "จัดสวนสองระดับเชื่อมเมืองเก่ากับทางเดินริมแม่น้ำ เปิดมุมมองสู่สะพานหินและเนินเขาฝั่งตรงข้าม",
+   "ใช้ซุ้มเพอร์โกลาคลุมไม้เลื้อยให้ร่มเงาในภูมิอากาศแห้งแล้งที่แทบไม่มีฝน",
+   "ผนวกพิพิธภัณฑ์ ณ ที่ตั้ง ร้านอาหาร และกิจกรรมวัฒนธรรมเข้ากับสวน เพื่อดึงคนมาใช้ต่อเนื่อง"
+  ],
+  "lessons_th": [
+   "งานขุดลอกหรือปรับปรุงเขื่อนริมแม่น้ำเจ้าพระยาและคลองเก่าในกรุงเทพฯ ที่พบฐานป้อมหรือกำแพงเมือง อาจเปิดโชว์ซากเป็นส่วนหนึ่งของสวนริมน้ำแทนการกลบ",
+   "สวนที่มีซากโบราณควรมีพิพิธภัณฑ์ ณ ที่ตั้งหรือป้ายสื่อความหมายที่อิงงานวิจัย เพื่อเล่าเรื่องได้ถูกต้องและปรับแก้ได้เมื่อมีหลักฐานใหม่",
+   "สวนในเขตเมืองเก่าที่หนาแน่นควรผสมพื้นที่ร่มเงา ลานกิจกรรม และบริการสาธารณะ เพื่อให้คนในพื้นที่ใช้จริงไม่ใช่เป็นเพียงแหล่งท่องเที่ยว",
+   "การเพิ่มสิ่งอำนวยความสะดวกจำนวนมาก (สวนสัตว์เล็ก ยิม รถไฟ) ควรระวังไม่ให้บดบังคุณค่าทางประวัติศาสตร์ซึ่งเป็นหัวใจของพื้นที่"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.027399,
+       -12.044439
+      ],
+      [
+       -77.027317,
+       -12.044611
+      ],
+      [
+       -77.027177,
+       -12.044693
+      ],
+      [
+       -77.026078,
+       -12.044824
+      ],
+      [
+       -77.025836,
+       -12.044781
+      ],
+      [
+       -77.025747,
+       -12.044872
+      ],
+      [
+       -77.025477,
+       -12.044872
+      ],
+      [
+       -77.025236,
+       -12.044726
+      ],
+      [
+       -77.025108,
+       -12.04447
+      ],
+      [
+       -77.023304,
+       -12.044246
+      ],
+      [
+       -77.027253,
+       -12.044168
+      ],
+      [
+       -77.027399,
+       -12.044439
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/44364384"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14100944037.jpg/1280px-%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14100944037.jpg",
+    "type": "photo",
+    "caption": "ซากกำแพงอิฐดินดิบ (adobe) สมัยอาณานิคมที่ขุดค้นและเปิดโชว์ในหลุมกลางสวน มีราวกั้นและโดมโบสถ์ในย่านเมืองเก่าเป็นฉากหลัง",
+    "credit": "Thomas Flores (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Parque_de_la_Muralla%22_Lima,_Per%C3%BA_-_14100944037.jpg",
+    "year": 2014
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14287557865.jpg/1280px-%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14287557865.jpg",
+    "type": "photo",
+    "caption": "ลานทางเดินปูอิฐเลียบแนวซากกำแพงที่ขุดค้น มีราวเหล็กกั้นและสะพานไม้เดินข้ามหลุมโบราณคดี",
+    "credit": "Thomas Flores (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Parque_de_la_Muralla%22_Lima,_Per%C3%BA_-_14287557865.jpg",
+    "year": 2014
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14285581292.jpg/1280px-%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14285581292.jpg",
+    "type": "photo",
+    "caption": "ร่องขุดค้นแนวกำแพงทอดยาวขนานลานทางเดิน แทรกด้วยแปลงไม้พุ่ม ต้นปาล์ม และเสาไฟ",
+    "credit": "Thomas Flores (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Parque_de_la_Muralla%22_Lima,_Per%C3%BA_-_14285581292.jpg",
+    "year": 2014
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Parque_de_la_Muraya.jpg/1280px-Parque_de_la_Muraya.jpg",
+    "type": "photo",
+    "caption": "ยามเย็นเหนือสวนและแนวกำแพงที่ขุดค้น ไฟทางเดินเริ่มสว่าง มีโดมโบสถ์ในเขตประวัติศาสตร์เป็นฉากหลัง",
+    "credit": "Smarthar22 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Parque_de_la_Muraya.jpg",
+    "year": 2018
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14284137811.jpg/1280px-%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14284137811.jpg",
+    "type": "photo",
+    "caption": "ซุ้มเพอร์โกลาไม้ยาวคลุมด้วยดอกเฟื่องฟ้าสีแดงริมลานทางเดินปูอิฐ",
+    "credit": "Thomas Flores (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Parque_de_la_Muralla%22_Lima,_Per%C3%BA_-_14284137811.jpg",
+    "year": 2014
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14100828839.jpg/1280px-%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14100828839.jpg",
+    "type": "photo",
+    "caption": "ทางเดินใต้ซุ้มเพอร์โกลาไม้ที่มีเฟื่องฟ้าคลุมหลังคา ให้ร่มเงาในเมืองที่แทบไม่มีฝน",
+    "credit": "Thomas Flores (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Parque_de_la_Muralla%22_Lima,_Per%C3%BA_-_14100828839.jpg",
+    "year": 2014
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14264283076.jpg/1280px-%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14264283076.jpg",
+    "type": "photo",
+    "caption": "พุ่มเฟื่องฟ้าสีชมพู ต้นปาล์ม และหอไม้ในสวน มีเนินเขารอบลิมาเป็นฉากหลัง",
+    "credit": "Thomas Flores (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Parque_de_la_Muralla%22_Lima,_Per%C3%BA_-_14264283076.jpg",
+    "year": 2014
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14286917794.jpg/1280px-%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14286917794.jpg",
+    "type": "photo",
+    "caption": "ทางเดินหินกรวดยกระดับเลียบราวกันตก ข้างสนามหญ้า ม้านั่ง แนวไม้พุ่ม และต้นปาล์ม",
+    "credit": "Thomas Flores (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Parque_de_la_Muralla%22_Lima,_Per%C3%BA_-_14286917794.jpg",
+    "year": 2014
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA.jpg/1280px-%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA.jpg",
+    "type": "photo",
+    "caption": "ลานกลางสวนที่มีแท่งหินตั้งและซุ้มโค้งไม้ พร้อมป้ายข้อมูลสำหรับผู้มาเยือน",
+    "credit": "Thomas Flores (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Parque_de_la_Muralla%22_Lima,_Per%C3%BA.jpg",
+    "year": 2014
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14100873898.jpg/1280px-%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14100873898.jpg",
+    "type": "photo",
+    "caption": "แท่งหินตั้งและซุ้มในสวนริมแม่น้ำ หันหน้าสู่เนิน Cerro San Cristóbal ฝั่งเขต Rímac",
+    "credit": "Thomas Flores (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Parque_de_la_Muralla%22_Lima,_Per%C3%BA_-_14100873898.jpg",
+    "year": 2014
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14100837298.jpg/1920px-%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14100837298.jpg",
+    "type": "photo",
+    "caption": "ภาพพาโนรามาของแนวซากกำแพง ลานกิจกรรม และสวนต้นปาล์มที่ทอดตัวตามแนวแม่น้ำ",
+    "credit": "Thomas Flores (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Parque_de_la_Muralla%22_Lima,_Per%C3%BA_-_14100837298.jpg",
+    "year": 2014
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14287481845.jpg/1280px-%22Parque_de_la_Muralla%22_Lima%2C_Per%C3%BA_-_14287481845.jpg",
+    "type": "photo",
+    "caption": "ภาพพาโนรามาลานกลมและแปลงสวนริมแม่น้ำ มองข้ามไปเห็นหลังคาผ้าใบและเนินเขาฝั่งตรงข้าม",
+    "credit": "Thomas Flores (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Parque_de_la_Muralla%22_Lima,_Per%C3%BA_-_14287481845.jpg",
+    "year": 2014
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/PizarroLimaWalls.JPG/1280px-PizarroLimaWalls.JPG",
+    "type": "photo",
+    "caption": "รูปปั้นทรงม้าของ Francisco Pizarro บนลานหญ้าของสวน (ตั้งอยู่ที่นี่ระหว่างปี 2003–2025) ผู้คนเดินเล่นบนลานด้านล่าง",
+    "credit": "Wikimedia Commons user (Public domain)",
+    "source": "https://commons.wikimedia.org/wiki/File:PizarroLimaWalls.JPG"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Puente_de_Piedra_desde_el_Parque_de_la_Muralla_2026_i.jpg/1280px-Puente_de_Piedra_desde_el_Parque_de_la_Muralla_2026_i.jpg",
+    "type": "photo",
+    "caption": "ทางเดินเลียบกำแพงกันตลิ่งริมแม่น้ำ Rímac มองเห็นสะพานหิน Puente de Piedra",
+    "credit": "Dryptoi (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Puente_de_Piedra_desde_el_Parque_de_la_Muralla_2026_i.jpg",
+    "year": 2026
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Puente_de_Piedra_desde_el_Parque_de_la_Muralla_2026_iii.jpg/1280px-Puente_de_Piedra_desde_el_Parque_de_la_Muralla_2026_iii.jpg",
+    "type": "photo",
+    "caption": "สะพานหิน Puente de Piedra สมัยอาณานิคมเมื่อมองจากกำแพงริมน้ำของสวน",
+    "credit": "Dryptoi (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Puente_de_Piedra_desde_el_Parque_de_la_Muralla_2026_iii.jpg",
+    "year": 2026
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Lima_-_panoramio_%284%29.jpg/1280px-Lima_-_panoramio_%284%29.jpg",
+    "type": "photo",
+    "caption": "แนวสวนเลียบตลิ่งแม่น้ำ Rímac ข้างอาคารสถานีรถไฟ Desamparados",
+    "credit": "eurimaco (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lima_-_panoramio_(4).jpg"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Llegada_del_Tren_Lima-Chosica_al_Parque_de_la_Muralla_%282%29.jpg/1280px-Llegada_del_Tren_Lima-Chosica_al_Parque_de_la_Muralla_%282%29.jpg",
+    "type": "photo",
+    "caption": "ฝูงชนร่วมงานเปิดตัวขบวนรถไฟ Lima–Chosica ที่มาถึงสวน (กรกฎาคม 2025)",
+    "credit": "Mayimbú (CC BY 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Llegada_del_Tren_Lima-Chosica_al_Parque_de_la_Muralla_(2).jpg",
+    "year": 2025
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Lima_Peru_%284870106498%29.jpg/1280px-Lima_Peru_%284870106498%29.jpg",
+    "type": "photo",
+    "caption": "ลามาและอัลปากาในคอกสัตว์ตระกูลอูฐแอนดีสภายในสวน",
+    "credit": "David Berkowitz from New York, NY, USA (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lima_Peru_(4870106498).jpg",
+    "year": 2010
+   }
+  ],
+  "research": [
+   {
+    "title": "Fluvial edge of viceregal Lima: historical cartography, GIS-based georeferencing and the reinterpretation of urban defensive heritage",
+    "authors": "Diego Javier Celis Estrada, Pablo Rodríguez Navarro, Teresa Gil Piqueras",
+    "year": 2026,
+    "journal": "Built Heritage",
+    "url": "https://doi.org/10.1186/s43238-026-00307-2",
+    "note_th": "ใช้แผนที่ประวัติศาสตร์และ GIS ตรวจสอบซากใน Parque de la Muralla และสรุปว่าเป็นกำแพงกันตลิ่ง (tajamar) ไม่ใช่กำแพงป้องกันเมือง"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia (es) — Parque de La Muralla",
+    "url": "https://es.wikipedia.org/wiki/Parque_de_La_Muralla"
+   },
+   {
+    "title": "Wikipedia (en) — Parque de la Muralla",
+    "url": "https://en.wikipedia.org/wiki/Parque_de_la_Muralla"
+   },
+   {
+    "title": "Andina — Parque de la Muralla será centro de esparcimiento más grande del Centro Histórico (14 ene 2017)",
+    "url": "https://andina.pe/agencia/noticia-parque-de-muralla-sera-centro-esparcimiento-mas-grande-del-centro-historico-649430.aspx"
+   },
+   {
+    "title": "Andina — Presentan renovado parque de la Muralla para el deleite del público (14 feb 2017)",
+    "url": "https://andina.pe/agencia/noticia-presentan-renovado-parque-de-muralla-para-deleite-del-publico-653888.aspx"
+   },
+   {
+    "title": "El Peruano (Lo Nuestro) — Parque de la Muralla",
+    "url": "https://elperuano.pe/suplementosflipping/lonuestro/267/web/pagina03.html"
+   },
+   {
+    "title": "El Comercio, Lima Antigua — La muralla de Lima (2021)",
+    "url": "https://elcomercio.pe/blog/limaantigua/2021/01/la-muralla-de-lima/"
+   },
+   {
+    "title": "OpenStreetMap — Parque de La Muralla (way 44364384)",
+    "url": "https://www.openstreetmap.org/way/44364384"
+   },
+   {
+    "title": "Wikimedia Commons — Category:Parque de la Muralla",
+    "url": "https://commons.wikimedia.org/wiki/Category:Parque_de_la_Muralla"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-25",
+  "category": "historic"
+ },
+ {
+  "id": "indianapolis-cultural-trail",
+  "name": "Indianapolis Cultural Trail: A Legacy of Gene & Marilyn Glick",
+  "designer": "Rundell Ernstberger Associates (Kevin Osburn และทีม) — ร่วมกับ United Engineering; บริหารการก่อสร้าง R.W. Armstrong",
+  "client": "Central Indiana Community Foundation, City of Indianapolis; บริหารจัดการโดย Indianapolis Cultural Trail, Inc.",
+  "city": "Indianapolis, Indiana",
+  "country": "United States",
+  "lat": 39.7672,
+  "lng": -86.1618,
+  "year": 2013,
+  "categories": [
+   "cycleways",
+   "green-streets",
+   "greenways",
+   "transport-corridors"
+  ],
+  "tags": [
+   "urban trail",
+   "linear park",
+   "complete streets",
+   "road diet",
+   "stormwater planters",
+   "bioretention",
+   "public art",
+   "bike share",
+   "public-private partnership",
+   "economic revitalization",
+   "cultural districts",
+   "context sensitive design"
+  ],
+  "awards": [
+   "International Downtown Association — Downtown Pinnacle Award 2013"
+  ],
+  "wikipedia": "Indianapolis_Cultural_Trail",
+  "summary_th": "เส้นทางจักรยานและทางเดินเท้ายาว 8 ไมล์ (ราว 13 กม.) ที่เปลี่ยนช่องจราจรรถยนต์กลางเมืองอินเดียแนโพลิสให้เป็นสวนเชิงเส้น เชื่อมหกย่านวัฒนธรรมและเครือข่ายกรีนเวย์ของภูมิภาค ด้วยบล็อกปูพื้นลายหกเหลี่ยม แปลงพืชรับน้ำฝน และงานศิลปะสาธารณะ เปิดครบในปี 2013 และช่วยเพิ่มมูลค่าทรัพย์สินริมทางราว 1,000 ล้านดอลลาร์",
+  "description_th": "ในปี 1999 เมืองอินเดียแนโพลิสประกาศให้หกย่านรอบใจกลางเมือง ได้แก่ Massachusetts Avenue, Fountain Square, The Canal & White River State Park, Indiana Avenue, Wholesale District และ Broad Ripple เป็นย่านวัฒนธรรม แต่ย่านเหล่านี้กระจัดกระจายและเชื่อมกันด้วยถนนที่ออกแบบเพื่อรถยนต์ Brian Payne ประธาน Central Indiana Community Foundation จึงเสนอให้สร้างเส้นทางจักรยานและทางเดินแบบ 'Monon Trail ในเมือง' เพื่อร้อยย่านทั้งหมดเข้าด้วยกัน ช่วงปี 2001–2003 ระดมทุนได้ 4 ล้านดอลลาร์สำหรับศึกษาแนวคิด ปี 2004 เมืองอนุญาตให้ใช้เขตทางถนน และหลังการประกวดคัดเลือกนานาชาติในปี 2005 บริษัทท้องถิ่น Rundell Ernstberger Associates (ทีมของ Kevin Osburn) ได้รับเลือกเป็นผู้ออกแบบหลัก\n\nแนวคิดของ REA คือ 'ทวงคืน' พื้นที่ถนนที่เคยเป็นของรถยนต์ให้เป็นสวนเชิงเส้น (linear park) ยาว 8 ไมล์ (ราว 13 กม.) สำหรับคนเดินและจักรยานโดยเฉพาะ ปลอดภัยสำหรับผู้ใช้ 'ตั้งแต่อายุ 8 ถึง 80 ปี' เข้าถึงได้อย่างทั่วถึง และเป็นทั้งโครงข่ายคมนาคม พื้นที่สีเขียว ระบบจัดการน้ำฝน และตัวเร่งการฟื้นฟูเมืองไปพร้อมกัน โครงการมีงบรวม 63 ล้านดอลลาร์ จากเงินบริจาคเอกชน 27.5 ล้าน (รวมเงินตั้งต้น 15 ล้านจาก Gene และ Marilyn Glick) และทุนคมนาคมของรัฐบาลกลาง 35.5 ล้าน (รวมทุน TIGER 20.5 ล้านในปี 2010) เริ่มก่อสร้างปี 2007 ที่หัวมุมถนน Alabama กับ North และเปิดครบทั้ง 8 ไมล์อย่างเป็นทางการในเดือนพฤษภาคม 2013\n\nเส้นทางประกอบด้วยวงรอบกลางเมืองกับแนวแยกออกไป เช่น ตาม Massachusetts Avenue ไปเชื่อม Monon Trail และตาม Virginia Avenue ไปยัง Fountain Square ผ่านหกย่านวัฒนธรรมและเชื่อมกับ Canal Walk, Pleasant Run Greenway และเครือข่ายกรีนเวย์ของภูมิภาค จนเป็น 'ศูนย์กลาง' ของระบบกรีนเวย์ เมืองยกช่องจราจรหนึ่งช่องกว้าง 4–12 ฟุตให้โครงการ ครึ่งหนึ่งของความยาวเป็นทางร่วมคนเดิน-จักรยานกว้าง 12 ฟุต อีกครึ่งแยกเป็นทางเท้ากับทางจักรยานกว้าง 8 ฟุตที่มีแปลงปลูกพืชเป็นแนวกันชนจากถนน สถานี Pacers Bikeshare ทั้ง 50 สถานีตั้งอยู่บนหรือใกล้เส้นทาง\n\nเอกลักษณ์ของเส้นทางคือบล็อกคอนกรีตปูพื้นลายหกเหลี่ยมที่ต่อเนื่องตลอดแนว ร่วมกับเฟอร์นิเจอร์ ถังขยะ ป้าย และไฟส่องสว่างชุดเดียวกัน โครงการแทนที่ผิวทึบน้ำด้วยพื้นที่สีเขียวใหม่กว่า 5 เอเคอร์ (ราว 20,000 ตร.ม.) ปลูกพืชพื้นถิ่นและพืชทนแล้ง และเป็นโครงการแรกของอินเดียแนโพลิสที่ใช้กระบะปลูกพืชรับน้ำฝน (stormwater planters) รวมกว่า 25,000 ตร.ฟุต (ราว 2,300 ตร.ม.) เพื่อดักและกรองน้ำฝนหลายล้านแกลลอนต่อปีไม่ให้ไหลลงระบบท่อรวมที่รับภาระเกิน และช่วยเติมน้ำใต้ดิน นอกจากนี้ยังมีงบงานศิลปะเฉพาะที่ 4 ล้านดอลลาร์ ติดตั้งงานศิลปะ 10 ชิ้น เช่น ป้ายไฟ 'Care/Don't Care' และช่วง Glick Peace Walk บนถนน Walnut\n\nผลลัพธ์ชัดเจนทั้งด้านเศรษฐกิจและสังคม รายงานของ Indiana University Public Policy Institute (2015) พบว่ามูลค่าประเมินของทรัพย์สินในระยะ 500 ฟุตจากเส้นทางเพิ่มขึ้นราว 1,000 ล้านดอลลาร์ระหว่างปี 2008–2014 FHWA รายงานว่าเส้นทางกระตุ้นการก่อสร้างโครงการใหม่ราว 300 ล้านดอลลาร์ (2008–2015) ธุรกิจริมทางจ้างงานเต็มเวลาเพิ่ม 40–50 ตำแหน่ง และดึงเงินลงทุนกรีนเวย์ที่เชื่อมต่อได้อีก 120 ล้านดอลลาร์ มีผู้ใช้กว่า 1 ล้านคนต่อปี อาสาสมัครกว่า 1,000 คนร่วมดูแลราว 5,000 ชั่วโมงต่อปี โครงการได้รับรางวัล Downtown Pinnacle Award จาก International Downtown Association (2013) และกำลังขยายเพิ่มราว 2 ไมล์ไปยัง Indiana Avenue และ South Street ด้วยไม้ยืนต้น 124 ต้นและไม้ล้มลุก 14,500 ต้น อย่างไรก็ดี FHWA ชี้ว่ายังขาดระบบนับผู้ใช้ถาวร และการดูแลรักษาต้องอาศัยกองทุนถาวร (endowment) ร่วมกับหน่วยบำรุงรักษาของเมือง",
+  "design_strategies": [
+   "ทวงคืนช่องจราจรรถยนต์หนึ่งช่องมาเป็นทางจักรยานและทางเดินที่แยกจากถนนทางกายภาพ ปลอดภัยสำหรับผู้ใช้ทุกวัยตั้งแต่ 8 ถึง 80 ปี",
+   "ใช้ภาษาออกแบบเดียวกันตลอดแนว ทั้งบล็อกปูพื้นลายหกเหลี่ยม เฟอร์นิเจอร์ ป้าย และไฟ เพื่อสร้างอัตลักษณ์และการรับรู้เส้นทางที่ต่อเนื่อง",
+   "ใช้แปลงปลูกพืชเป็นทั้งแนวกันชนจากรถยนต์และกระบะรับน้ำฝน (กว่า 25,000 ตร.ฟุต) ลดน้ำไหลลงระบบท่อรวม",
+   "วางเส้นทางเป็นวงรอบกลางเมืองพร้อมแนวแยกที่เชื่อมย่านวัฒนธรรม กรีนเวย์ และสถานีจักรยานให้เช่า จนเป็นศูนย์กลางของเครือข่าย",
+   "ผสานงานศิลปะสาธารณะเฉพาะที่และการเล่าเรื่องประวัติศาสตร์ย่านเข้ากับการออกแบบ ทำให้การสัญจรกลายเป็นประสบการณ์ทางวัฒนธรรม",
+   "ใช้โมเดลหุ้นส่วนรัฐ-เอกชน: องค์กรไม่แสวงกำไรระดมทุนและดูแลเส้นทาง ส่วนเมืองให้เขตทางและสนับสนุนด้านเทคนิค"
+  ],
+  "lessons_th": [
+   "ถนนสายหลักในเมืองไทยที่มีช่องจราจรเกินความจำเป็น อาจลดช่องรถหนึ่งช่องมาทำทางจักรยานและทางเดินร่มรื่นที่แยกจากรถยนต์ด้วยแปลงปลูกพืช แทนการตีเส้นสีบนผิวถนนเพียงอย่างเดียว",
+   "แปลงปลูกพืชริมถนนควรออกแบบให้เป็นกระบะรับและกรองน้ำฝนไปพร้อมกัน ช่วยลดภาระท่อระบายน้ำในเมืองที่น้ำท่วมขังบ่อยอย่างกรุงเทพฯ",
+   "การใช้วัสดุปูพื้นและเฟอร์นิเจอร์ที่เป็นเอกลักษณ์ต่อเนื่องช่วยให้เส้นทางยาวหลายกิโลเมตรอ่านง่ายและกลายเป็นแบรนด์ของเมือง เหมาะกับการเชื่อมย่านเก่าและแหล่งวัฒนธรรม",
+   "ควรวางกลไกงบประมาณดูแลรักษาระยะยาว (เช่น กองทุนถาวรและองค์กรผู้ดูแล) ตั้งแต่ต้นโครงการ และติดตั้งระบบนับผู้ใช้เพื่อวัดผลอย่างต่อเนื่อง"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       -86.156122,
+       39.767105
+      ],
+      [
+       -86.156143,
+       39.766667
+      ],
+      [
+       -86.156003,
+       39.766667
+      ],
+      [
+       -86.15475,
+       39.765648
+      ],
+      [
+       -86.154755,
+       39.765466
+      ],
+      [
+       -86.154662,
+       39.76544
+      ],
+      [
+       -86.154666,
+       39.765374
+      ],
+      [
+       -86.154414,
+       39.765366
+      ],
+      [
+       -86.154382,
+       39.765304
+      ]
+     ],
+     [
+      [
+       -86.154353,
+       39.765251
+      ],
+      [
+       -86.150909,
+       39.762438
+      ],
+      [
+       -86.150941,
+       39.761375
+      ],
+      [
+       -86.150828,
+       39.761373
+      ],
+      [
+       -86.150841,
+       39.761159
+      ],
+      [
+       -86.149574,
+       39.761129
+      ],
+      [
+       -86.149458,
+       39.761057
+      ],
+      [
+       -86.149449,
+       39.760882
+      ],
+      [
+       -86.149168,
+       39.760877
+      ],
+      [
+       -86.149091,
+       39.760928
+      ],
+      [
+       -86.141224,
+       39.753254
+      ],
+      [
+       -86.140106,
+       39.752223
+      ]
+     ],
+     [
+      [
+       -86.14213,
+       39.781385
+      ],
+      [
+       -86.142124,
+       39.78116
+      ],
+      [
+       -86.142033,
+       39.781056
+      ],
+      [
+       -86.14214,
+       39.780896
+      ],
+      [
+       -86.14214,
+       39.779739
+      ],
+      [
+       -86.14218,
+       39.779634
+      ],
+      [
+       -86.145319,
+       39.777462
+      ],
+      [
+       -86.145365,
+       39.776473
+      ],
+      [
+       -86.14649,
+       39.776493
+      ],
+      [
+       -86.14662,
+       39.776614
+      ],
+      [
+       -86.146898,
+       39.776422
+      ],
+      [
+       -86.147209,
+       39.776593
+      ],
+      [
+       -86.15036,
+       39.776678
+      ],
+      [
+       -86.150378,
+       39.776501
+      ],
+      [
+       -86.150577,
+       39.776497
+      ],
+      [
+       -86.150598,
+       39.775482
+      ],
+      [
+       -86.150661,
+       39.775429
+      ],
+      [
+       -86.153007,
+       39.775452
+      ],
+      [
+       -86.156518,
+       39.775601
+      ],
+      [
+       -86.156429,
+       39.777554
+      ],
+      [
+       -86.156781,
+       39.777556
+      ],
+      [
+       -86.156775,
+       39.777851
+      ],
+      [
+       -86.157819,
+       39.777872
+      ],
+      [
+       -86.157855,
+       39.776782
+      ],
+      [
+       -86.16538,
+       39.776961
+      ],
+      [
+       -86.165438,
+       39.777008
+      ],
+      [
+       -86.165396,
+       39.777438
+      ],
+      [
+       -86.16551,
+       39.777686
+      ],
+      [
+       -86.165381,
+       39.778049
+      ],
+      [
+       -86.165464,
+       39.778113
+      ],
+      [
+       -86.167059,
+       39.778193
+      ],
+      [
+       -86.167266,
+       39.778189
+      ],
+      [
+       -86.167315,
+       39.778139
+      ],
+      [
+       -86.167638,
+       39.778154
+      ],
+      [
+       -86.167847,
+       39.778235
+      ],
+      [
+       -86.168158,
+       39.77826
+      ],
+      [
+       -86.1709,
+       39.778302
+      ],
+      [
+       -86.170915,
+       39.778243
+      ],
+      [
+       -86.169621,
+       39.777473
+      ],
+      [
+       -86.169756,
+       39.777344
+      ],
+      [
+       -86.169675,
+       39.777187
+      ],
+      [
+       -86.169793,
+       39.777008
+      ],
+      [
+       -86.169926,
+       39.773045
+      ],
+      [
+       -86.169992,
+       39.771658
+      ],
+      [
+       -86.170006,
+       39.771518
+      ],
+      [
+       -86.170063,
+       39.771484
+      ],
+      [
+       -86.170134,
+       39.76923
+      ],
+      [
+       -86.170184,
+       39.769013
+      ],
+      [
+       -86.170214,
+       39.768189
+      ],
+      [
+       -86.170124,
+       39.767619
+      ]
+     ],
+     [
+      [
+       -86.152229,
+       39.775461
+      ],
+      [
+       -86.152353,
+       39.772849
+      ],
+      [
+       -86.152201,
+       39.772658
+      ],
+      [
+       -86.152357,
+       39.772527
+      ],
+      [
+       -86.152374,
+       39.772458
+      ],
+      [
+       -86.152555,
+       39.767267
+      ],
+      [
+       -86.152592,
+       39.767106
+      ],
+      [
+       -86.152948,
+       39.767066
+      ],
+      [
+       -86.154825,
+       39.767082
+      ],
+      [
+       -86.161931,
+       39.767236
+      ],
+      [
+       -86.165802,
+       39.767359
+      ],
+      [
+       -86.166094,
+       39.767421
+      ],
+      [
+       -86.167439,
+       39.767431
+      ],
+      [
+       -86.16799,
+       39.767491
+      ],
+      [
+       -86.169044,
+       39.767426
+      ],
+      [
+       -86.170246,
+       39.767639
+      ]
+     ],
+     [
+      [
+       -86.161842,
+       39.767237
+      ],
+      [
+       -86.161948,
+       39.763236
+      ],
+      [
+       -86.162049,
+       39.76194
+      ],
+      [
+       -86.162145,
+       39.761661
+      ],
+      [
+       -86.162158,
+       39.761439
+      ],
+      [
+       -86.162061,
+       39.761398
+      ],
+      [
+       -86.161632,
+       39.761435
+      ],
+      [
+       -86.150839,
+       39.761184
+      ]
+     ],
+     [
+      [
+       -86.169621,
+       39.777473
+      ],
+      [
+       -86.167018,
+       39.775861
+      ]
+     ],
+     [
+      [
+       -86.170915,
+       39.778243
+      ],
+      [
+       -86.171015,
+       39.778145
+      ],
+      [
+       -86.173853,
+       39.779853
+      ],
+      [
+       -86.174069,
+       39.779975
+      ],
+      [
+       -86.174174,
+       39.779985
+      ],
+      [
+       -86.174857,
+       39.780439
+      ],
+      [
+       -86.175663,
+       39.78084
+      ],
+      [
+       -86.176287,
+       39.780855
+      ],
+      [
+       -86.176663,
+       39.780789
+      ],
+      [
+       -86.177891,
+       39.780256
+      ],
+      [
+       -86.17883,
+       39.780007
+      ],
+      [
+       -86.179395,
+       39.779929
+      ],
+      [
+       -86.180738,
+       39.779885
+      ],
+      [
+       -86.181203,
+       39.779819
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/relation/9715953"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://cdn.prod.website-files.com/60e86456955487486ef5835e/618adb14b3253ef12b51b368_Gallery-5.jpg",
+    "type": "photo",
+    "caption": "ทางจักรยานและทางเดินปูบล็อกแยกกันด้วยแปลงปลูกไม้พุ่มและหญ้าประดับ บริเวณป้าย Glick Peace Walk มีผู้คนเข็นรถเข็นเด็ก ปั่นจักรยาน และนั่งพักข้างงานประติมากรรม",
+    "credit": "Rundell Ernstberger Associates",
+    "source": "https://www.reasite.com/projects/indianapolis-cultural-trail"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/60e86456955487486ef5835e/618adbf3a19c48245aa0ab71_Gallery-8.jpg",
+    "type": "photo",
+    "caption": "นักปั่นบนเส้นทางที่ปูบล็อกสีแดงอิฐ ผ่านหน้าร้านค้าและศาลาที่พักผู้โดยสารพร้อมที่จอดจักรยาน มีตึกสูงใจกลางเมืองเป็นฉากหลัง",
+    "credit": "Rundell Ernstberger Associates",
+    "source": "https://www.reasite.com/projects/indianapolis-cultural-trail"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/60e86456955487486ef5835e/618adc0860bec95859704fe5_Gallery-6.jpg",
+    "type": "photo",
+    "caption": "ครอบครัวเดินบนลานปูบล็อกหน้าย่าน Fountain Square ปลายแนว Virginia Avenue โดยมีทางจักรยานทาสีเขียวตัดผ่านทางแยก",
+    "credit": "Rundell Ernstberger Associates",
+    "source": "https://www.reasite.com/projects/indianapolis-cultural-trail"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/60e86456955487486ef5835e/618adc148b2dac34573cb729_Gallery-2.jpg",
+    "type": "photo",
+    "caption": "ผู้คนเดินบนทางกว้างที่ปูบล็อกลวดลายต่อเนื่อง มีเหรียญโลโก้ของเส้นทางฝังบนพื้นและไม้ยืนต้นริมทาง",
+    "credit": "Rundell Ernstberger Associates",
+    "source": "https://www.reasite.com/projects/indianapolis-cultural-trail"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/60e86456955487486ef5835e/618adc2e1bf78a630e9ae3f1_Gallery-7.jpg",
+    "type": "photo",
+    "caption": "เส้นทางเลียบหน้าอาคารเก่าในย่านใจกลางเมือง มีม้านั่งสแตนเลส เสาป้ายวงกลมของเส้นทาง และนักปั่นสองคนที่ใช้ทางจักรยานแยกจากถนน",
+    "credit": "Rundell Ernstberger Associates",
+    "source": "https://www.reasite.com/projects/indianapolis-cultural-trail"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/60e86456955487486ef5835e/618adbfe1bf78ae3be9ac08b_Gallery-18.jpg",
+    "type": "photo",
+    "caption": "บรรยากาศกลางคืนบนเส้นทาง ผู้คนเดินลอดซุ้มโครงเหล็กที่ส่องไฟ ขนาบด้วยแปลงหญ้าประดับสูง",
+    "credit": "Rundell Ernstberger Associates",
+    "source": "https://www.reasite.com/projects/indianapolis-cultural-trail"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/60e86456955487486ef5835e/618adbdd29a43463c5c7ede7_Gallery-3.jpg",
+    "type": "photo",
+    "caption": "ลานจอดจักรยานและแปลงปลูกพืชริมเส้นทาง ผู้คนนั่งพักบนม้านั่งหน้าร้านกาแฟ มีอาคารสูงคู่ของย่านใจกลางเมืองเป็นฉากหลัง",
+    "credit": "Rundell Ernstberger Associates",
+    "source": "https://www.reasite.com/projects/indianapolis-cultural-trail"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/60e86456955487486ef5835e/61a6356d17cd958935c84585_Gallery-10_crop.jpg",
+    "type": "photo",
+    "caption": "คนเดินออกกำลังกายบนเส้นทางที่ขนาบด้วยแปลงไม้พุ่มและไม้ยืนต้น ข้างงานศิลปะสาธารณะรูปทรงโค้งและอาคารหินเก่า",
+    "credit": "Rundell Ernstberger Associates",
+    "source": "https://www.reasite.com/projects/indianapolis-cultural-trail"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Care-Don%27t_Care_by_Jamie_Pawlus.jpg/1280px-Care-Don%27t_Care_by_Jamie_Pawlus.jpg",
+    "type": "photo",
+    "caption": "ทางจักรยานคดโค้งระหว่างแปลงพืชพรรณที่ทางแยกริม Massachusetts Avenue มีงานศิลปะป้ายไฟ 'Care/Don't Care' ของ Jamie Pawlus อยู่ริมทาง",
+    "credit": "Eric Fischer (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Care-Don%27t_Care_by_Jamie_Pawlus.jpg",
+    "year": 2012
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Indianapolis_Cultural_Trail_at_Alabama_and_Market_July_2022.jpg/1280px-Indianapolis_Cultural_Trail_at_Alabama_and_Market_July_2022.jpg",
+    "type": "photo",
+    "caption": "เส้นทางที่ทางแยก Alabama กับ Market Street ทางจักรยานปูบล็อกแถบสีเข้มแยกจากทางเท้า ขนาบด้วยแปลงปลูกพืชและป้ายจราจรเฉพาะจักรยาน",
+    "credit": "IndyTaylor (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Indianapolis_Cultural_Trail_at_Alabama_and_Market_July_2022.jpg",
+    "year": 2022
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/SAM_1813_%281%29culture_trail.jpg/1280px-SAM_1813_%281%29culture_trail.jpg",
+    "type": "photo",
+    "caption": "ทางจักรยานปูบล็อกลายหกเหลี่ยมพร้อมแนวขอบหินตัด แยกจากถนนด้วยแปลงไม้พุ่ม มองไปยังตึกสูงใจกลางเมือง",
+    "credit": "Ken Ratcliff (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:SAM_1813_(1)culture_trail.jpg",
+    "year": 2013
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Indianapolis_Cultural_Trail_%2835337%29.jpg/1280px-Indianapolis_Cultural_Trail_%2835337%29.jpg",
+    "type": "photo",
+    "caption": "รายละเอียดบล็อกปูพื้นลายหกเหลี่ยมสลับสีซึ่งเป็นเอกลักษณ์ของเส้นทาง และเหรียญโลโก้ฝังบนทางเท้าคอนกรีต",
+    "credit": "Rhododendrites (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Indianapolis_Cultural_Trail_(35337).jpg",
+    "year": 2024
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Indianapolis_Cultural_Trail_paver_pattern.jpg/1280px-Indianapolis_Cultural_Trail_paver_pattern.jpg",
+    "type": "photo",
+    "caption": "ลวดลายบล็อกหกเหลี่ยมผิวกรวดล้างแทรกกลางผืนบล็อกสีแดงอิฐบนทางจักรยาน",
+    "credit": "IndyTaylor (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Indianapolis_Cultural_Trail_paver_pattern.jpg",
+    "year": 2022
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Downtown_Indianapolis_-_2013-12-16_-_Gurpreet_Singh_01.jpg/1280px-Downtown_Indianapolis_-_2013-12-16_-_Gurpreet_Singh_01.jpg",
+    "type": "photo",
+    "caption": "ทางข้ามบนเส้นทางยามค่ำ ปูบล็อกลวดลายกรอบเส้นสีเขียวและแผ่นโลโก้ Cultural Trail ฝังบนผิวทาง",
+    "credit": "zoxcleb (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Downtown_Indianapolis_-_2013-12-16_-_Gurpreet_Singh_01.jpg",
+    "year": 2013
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Indy_Cultural_Trail_-_Crosswalk_-_2008.jpg/1280px-Indy_Cultural_Trail_-_Crosswalk_-_2008.jpg",
+    "type": "photo",
+    "caption": "ทางข้ามถนนของเส้นทางช่วงแรกที่สร้างเสร็จ ผิวทางปูบล็อกลวดลายเส้นสีเขียวและสัญลักษณ์จักรยานสีขาว",
+    "credit": "Jerome Strauss (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Indy_Cultural_Trail_-_Crosswalk_-_2008.jpg",
+    "year": 2008
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Mass_Ave_-_2013_August_-_02.jpg/1280px-Mass_Ave_-_2013_August_-_02.jpg",
+    "type": "photo",
+    "caption": "ทางจักรยานริม Massachusetts Avenue พร้อมแปลงพืชกักเก็บน้ำฝน ป้ายสัญญาณจักรยาน และงานศิลปะป้ายไฟ 'Care/Don't Care'",
+    "credit": "Jordan Ewbank (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Mass_Ave_-_2013_August_-_02.jpg",
+    "year": 2013
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Cultural_Trail%2C_Indianapolis%2C_Indiana.jpg/1280px-Cultural_Trail%2C_Indianapolis%2C_Indiana.jpg",
+    "type": "photo",
+    "caption": "เส้นทางเลียบถนนในย่านใจกลางเมือง มีเสาป้ายวงกลม ม้านั่ง และทางจักรยานที่แยกจากช่องจราจรรถยนต์",
+    "credit": "Adjoajo (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Cultural_Trail,_Indianapolis,_Indiana.jpg",
+    "year": 2024
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Indianapolis%2C_October_2%2C_2024_-_082.jpg/1280px-Indianapolis%2C_October_2%2C_2024_-_082.jpg",
+    "type": "photo",
+    "caption": "ทางเดินและทางจักรยานกว้างเลียบอาคารสำนักงาน แยกเป็นแถบด้วยบล็อกสีต่างกันและมีเสาป้ายของเส้นทาง",
+    "credit": "Another Believer (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Indianapolis,_October_2,_2024_-_082.jpg",
+    "year": 2024
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Indianapolis%2C_October_2%2C_2024_-_092.jpg/1280px-Indianapolis%2C_October_2%2C_2024_-_092.jpg",
+    "type": "photo",
+    "caption": "เส้นทางผ่านใต้อาคารจอดรถ โดยมีแนวแปลงหญ้าประดับกั้นระหว่างทางจักรยานกับถนน",
+    "credit": "Another Believer (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Indianapolis,_October_2,_2024_-_092.jpg",
+    "year": 2024
+   }
+  ],
+  "research": [
+   {
+    "title": "The Indianapolis Cultural Trail: Ten Years of Context Sensitive Design Connecting Communities",
+    "authors": "Federal Highway Administration (FHWA)",
+    "year": 2024,
+    "journal": "FHWA Livability Program (FHWA-HEP-24-043), ROSA P",
+    "url": "https://rosap.ntl.bts.gov/view/dot/77752/dot_77752_DS1.pdf",
+    "note_th": "กรณีศึกษาทบทวนสิบปีของเส้นทาง: การใช้งาน ผลทางเศรษฐกิจ (การก่อสร้างใหม่ 300 ล้านดอลลาร์ งานใหม่ 40–50 ตำแหน่ง) โมเดลการเงิน 27.5+35.5 ล้านดอลลาร์ และบทเรียนด้านการบำรุงรักษา"
+   },
+   {
+    "title": "Assessment of the Impact of the Indianapolis Cultural Trail: A Legacy of Gene and Marilyn Glick",
+    "authors": "Sue Burow, Jessica Majors",
+    "year": 2015,
+    "journal": "Indiana University Public Policy Institute (รายงาน 15-C02)",
+    "url": "https://archives.indianapolis.iu.edu/items/8fd71b46-725a-4042-a992-dd9633a677d7",
+    "note_th": "รายงานประเมินผลกระทบด้วยการนับผู้ใช้ แบบสำรวจผู้ใช้และธุรกิจ และมูลค่าประเมินทรัพย์สินในระยะ 500 ฟุตจากเส้นทาง ซึ่งเพิ่มขึ้นราว 1,000 ล้านดอลลาร์ช่วงปี 2008–2014"
+   },
+   {
+    "title": "Expanding The Indianapolis Cultural Trail: A Health Impact Assessment",
+    "authors": "Lisa G. Yazel-Smith, Andrew Merkley, Robin L. Danek, Cynthia Stone",
+    "year": 2018,
+    "journal": "Chronicles of Health Impact Assessment",
+    "url": "https://doi.org/10.18060/22312",
+    "note_th": "การประเมินผลกระทบด้านสุขภาพแบบเร่งด่วนต่อโครงการขยายเส้นทาง Cultural Trail โดยความร่วมมือระหว่างมหาวิทยาลัยกับองค์กรชุมชน"
+   },
+   {
+    "title": "From Public City to “Philanthropolis”: The Making of the Indianapolis Cultural Trail",
+    "authors": "Jeremy Lahey, Elliot Boyle, Jessica Inabnitt",
+    "year": 2015,
+    "journal": "IU Indianapolis ScholarWorks",
+    "url": "https://hdl.handle.net/1805/9229",
+    "note_th": "ศึกษากระบวนการสร้างเส้นทางที่ขับเคลื่อนโดยมูลนิธิเอกชน (CICF) โดยมีเมืองเป็นผู้ร่วมมือ และผลต่อการกำหนดแนวเส้นทางและมาตรฐานการออกแบบ"
+   },
+   {
+    "title": "Placing E Pluribus Unum on the Indianapolis Cultural Trail",
+    "authors": "Owen J. Dwyer, Matt McCourt",
+    "year": 2014,
+    "journal": "Indiana Magazine of History",
+    "url": "https://doi.org/10.5378/indimagahist.110.1.0047",
+    "note_th": "บทความภาพถ่ายวิเคราะห์บริบทเมืองและข้อมูลสำมะโนประชากรตามแนวเส้นทาง เพื่ออธิบายความขัดแย้งเรื่องงานศิลปะสาธารณะ E Pluribus Unum ที่ไม่ได้สร้าง"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Rundell Ernstberger Associates — Indianapolis Cultural Trail, A Legacy of Gene & Marilyn Glick",
+    "url": "https://www.reasite.com/projects/indianapolis-cultural-trail"
+   },
+   {
+    "title": "Rundell Ernstberger Associates — Indianapolis Cultural Trail Expansion",
+    "url": "https://www.reasite.com/projects/indianapolis-cultural-trail-expansion"
+   },
+   {
+    "title": "Indianapolis Cultural Trail — History",
+    "url": "https://indyculturaltrail.org/about/history/"
+   },
+   {
+    "title": "Indianapolis Cultural Trail — About",
+    "url": "https://indyculturaltrail.org/about/"
+   },
+   {
+    "title": "FHWA — The Indianapolis Cultural Trail: Ten Years of Context Sensitive Design Connecting Communities (2024)",
+    "url": "https://rosap.ntl.bts.gov/view/dot/77752/dot_77752_DS1.pdf"
+   },
+   {
+    "title": "Wikipedia — Indianapolis Cultural Trail",
+    "url": "https://en.wikipedia.org/wiki/Indianapolis_Cultural_Trail"
+   },
+   {
+    "title": "Encyclopedia of Indianapolis — Indianapolis Cultural Trail",
+    "url": "https://indyencyclopedia.org/indianapolis-cultural-trail/"
+   },
+   {
+    "title": "Inside INdiana Business — Cultural Trail Earns International Honor",
+    "url": "https://www.insideindianabusiness.com/articles/cultural-trail-earns-international-honor"
+   },
+   {
+    "title": "OpenStreetMap — Indianapolis Cultural Trail (route relation)",
+    "url": "https://www.openstreetmap.org/relation/9715953"
+   },
+   {
+    "title": "Wikimedia Commons — Category:Indianapolis Cultural Trail",
+    "url": "https://commons.wikimedia.org/wiki/Category:Indianapolis_Cultural_Trail"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-25",
+  "category": "cycleways"
+ },
+ {
+  "id": "gardens-by-the-bay-bay-south-singapore",
+  "name": "Gardens by the Bay — Bay South Garden",
+  "name_local": "滨海湾花园 · Taman di Persisiran",
+  "designer": "Grant Associates (ภูมิสถาปนิกผู้นำทีมและผังแม่บท) ร่วมกับ Wilkinson Eyre Architects (เรือนกระจก), Atelier Ten (วิศวกรรมสิ่งแวดล้อม), Atelier One (วิศวกรรมโครงสร้าง)",
+  "client": "National Parks Board (NParks), Singapore",
+  "city": "Singapore (Marina South)",
+  "country": "Singapore",
+  "lat": 1.2814,
+  "lng": 103.864,
+  "year": 2012,
+  "area": "540,000 sq. m. (337.5 ไร่) — Bay South Garden หนึ่งในสามสวนของ Gardens by the Bay (รวม 105 เฮกตาร์)",
+  "area_sqm": 540000,
+  "categories": [
+   "public-parks",
+   "interior-planting",
+   "recreation",
+   "flood-suds"
+  ],
+  "tags": [
+   "botanic garden",
+   "waterfront",
+   "reclaimed land",
+   "vertical gardens",
+   "Supertrees",
+   "conservatories",
+   "lake water treatment",
+   "biomass energy",
+   "City in a Garden",
+   "tourism",
+   "tropical horticulture",
+   "night landscape"
+  ],
+  "awards": [
+   "World Building of the Year 2012 — World Architecture Festival (เรือนกระจก Cooled Conservatories)",
+   "RIBA Lubetkin Prize (เรือนกระจก)",
+   "Landscape Institute Awards — Best Large Scale Public Development",
+   "President's Design Award Singapore — Design of the Year",
+   "IFLA Parks and Open Space Outstanding Award",
+   "WAN Landscape Award (รางวัลครั้งแรก)",
+   "BCA Green Mark Platinum"
+  ],
+  "wikipedia": "Gardens_by_the_Bay",
+  "summary_th": "สวนพฤกษศาสตร์สาธารณะขนาด 54 เฮกตาร์บนพื้นที่ถมทะเลริมอ่าว Marina ของสิงคโปร์ ออกแบบผังโดย Grant Associates จากแนวคิดดอกกล้วยไม้ โดดเด่นด้วย Supertree 18 ต้นที่เป็นสวนแนวตั้งและเครื่องจักรสิ่งแวดล้อม เรือนกระจกเย็นสองหลัง และระบบทะเลสาบที่บำบัดน้ำ เปิดในปี 2012",
+  "description_th": "Gardens by the Bay เป็นส่วนหนึ่งของนโยบายเปลี่ยนสิงคโปร์จาก 'Garden City' สู่ 'City in a Garden' ซึ่งนายกรัฐมนตรีลี เซียนลุง ประกาศในปี 2005 ให้เป็นพื้นที่นันทนาการกลางแจ้งหลักและสัญลักษณ์ใหม่ของประเทศ โครงการตั้งอยู่บนพื้นที่ถมทะเลติดกับอ่างเก็บน้ำ Marina Reservoir ประกอบด้วยสวนสามแห่งรวม 105 เฮกตาร์ ในปี 2006 มีการประกวดแบบนานาชาติที่มีผู้ส่งผลงานกว่า 70 ชิ้นจาก 170 บริษัทใน 24 ประเทศ Grant Associates จากสหราชอาณาจักรชนะการออกแบบ Bay South Garden ซึ่งเป็นสวนแรกและใหญ่ที่สุด ขนาด 54 เฮกตาร์ ข้าง Marina Bay Sands โจทย์สำคัญคือการสร้างสวนพฤกษศาสตร์ระดับโลกบนดินถมที่ไม่มีต้นไม้เดิม ในภูมิอากาศเส้นศูนย์สูตรที่ร้อนชื้นตลอดปี\n\nผังแม่บทได้แรงบันดาลใจจากกล้วยไม้ ดอกไม้ประจำชาติสิงคโปร์ — ความงามของดอกกล้วยไม้ถ่ายทอดผ่านสวนเชิงธีมที่แผ่เป็นกลีบ ส่วน 'สรีระ' ของกล้วยไม้ (ราก ก้าน ใบ) กลายเป็นโครงข่ายทางเดินและโครงสร้างพื้นฐานที่จัดการพลังงาน น้ำ และของเสีย ผู้ออกแบบตั้งใจให้สวนเป็นทั้งแหล่งท่องเที่ยว แหล่งเรียนรู้ด้านพืช ('edutainment') และต้นแบบเทคโนโลยีที่ยั่งยืน\n\nสวนจัดเป็นเกาะสวนรูปใบไม้ที่เชื่อมกันด้วยทางเดินแตกแขนงเหมือนราก ใจกลางคือ Supertree Grove ซึ่งมี Supertree 12 ต้น ล้อมด้วยทางเดินมีหลังคายาว 300 ม. ที่ให้ร่มเงาและกันฝน ทะเลสาบ Dragonfly Lake ยาวราว 1 กม. เป็นฉากหน้าให้ Supertree และเรือนกระจก ขอบทะเลสาบมีทางเดินไม้ สวนพืชน้ำ และแปลงกรองน้ำซึ่งเป็นส่วนหนึ่งของระบบจัดการคุณภาพน้ำ ก่อนน้ำไหลลงอ่างเก็บน้ำ Marina Reservoir ซึ่งเป็นแหล่งน้ำดิบของเมือง สะพาน Dragonfly Bridge เชื่อมเมืองเข้าสู่สวน ทางเดินริมอ่าวยาว 1 กม. เชื่อมใจกลางเมืองกับ Marina Barrage ภายในยังมีสวนมรดก 4 แห่ง (มลายู อินเดีย จีน และอาณานิคม) สวน World of Plants 6 แห่ง สนามจัดงานรองรับคนได้กว่า 10,000 คน และสวนเด็ก Far East Organization Children's Garden (เปิด 2014)\n\nSupertree 18 ต้นสูง 25–50 ม. (9–16 ชั้น) เป็นสวนแนวตั้งที่ปลูกไม้เลื้อยออกดอก พืชอิงอาศัย เฟิร์น และสับปะรดสี บนแผงหุ้มลำต้น ขณะเดียวกันทำหน้าที่เครื่องจักรสิ่งแวดล้อม มีเซลล์แสงอาทิตย์ เก็บน้ำฝน และเป็นปล่องรับ/ระบายอากาศให้ระบบทำความเย็นของเรือนกระจก โดยเศษกิ่งไม้จากสวนถูกเผาเป็นชีวมวลเพื่อผลิตไฟฟ้าและความร้อนสำหรับการลดความชื้น ทางเดินลอยฟ้า OCBC Skyway สูงราว 20 ม. แขวนระหว่าง Supertree และยามค่ำมีการแสดงแสงสีเสียง Garden Rhapsody เรือนกระจก Flower Dome (1.2 เฮกตาร์ จำลองภูมิอากาศเมดิเตอร์เรเนียน) และ Cloud Forest (0.8 เฮกตาร์ จำลองป่าเมฆบนภูเขาเขตร้อน มี Cloud Mountain สูง 42 ม. และน้ำตก 35 ม.) ออกแบบโดย Wilkinson Eyre ร่วมกับ Grant Associates ซึ่งออกแบบสวนภายใน\n\nผลการศึกษาพลังงานที่ NParks ว่าจ้างระบุว่า ด้วยเทคโนโลยีทำความเย็นที่ใช้ เรือนกระจกใช้พลังงานใกล้เคียงอาคารพาณิชย์ทั่วไปในสิงคโปร์ที่มีขนาดเท่ากัน ค่าก่อสร้างทั้งโครงการอยู่ในงบ 1.035 พันล้านดอลลาร์สิงคโปร์ ค่าดำเนินงานคาดการณ์ราว 58 ล้านดอลลาร์ต่อปี (28 ล้านสำหรับเรือนกระจก) สวนมีผู้เข้าชม 1.7 ล้านคนในช่วงมิถุนายน–ตุลาคม 2012 และเกิน 50 ล้านคนภายในปี 2018 ปัจจุบัน Grant Associates ระบุว่ามีผู้มาเยือนกว่า 12 ล้านคนต่อปี พร้อมความหลากหลายทางชีวภาพที่เพิ่มขึ้น ทั้งนก แมลงปอ และนากใหญ่ขนเรียบ โครงการได้รับรางวัลจำนวนมาก รวมถึง World Building of the Year 2012 สำหรับเรือนกระจก",
+  "design_strategies": [
+   "ใช้แนวคิดเชิงสัญลักษณ์ของชาติ (ดอกกล้วยไม้) เป็นทั้งภาษาผังและตรรกะของโครงสร้างพื้นฐาน — กลีบดอกเป็นสวนธีม รากและก้านเป็นโครงข่ายทางเดินและระบบพลังงาน/น้ำ",
+   "ออกแบบ 'ต้นไม้เทียม' (Supertree) ให้เป็นสวนแนวตั้ง ร่มเงา ทางเดินลอยฟ้า และปล่องระบายอากาศ/เซลล์แสงอาทิตย์ในโครงสร้างเดียว เพื่อให้มีร่มเงาและภาพจำได้ทันทีบนดินถมที่ไม่มีต้นไม้ใหญ่",
+   "ใช้ระบบทะเลสาบ แปลงกรอง และพืชน้ำบำบัดน้ำผิวดินจากสวนก่อนปล่อยลงอ่างเก็บน้ำของเมือง พร้อมเก็บน้ำฝนจากหลังคาเรือนกระจกไปใช้รดน้ำ",
+   "ปิดวงจรทรัพยากร: นำเศษกิ่งไม้จากสวนไปเผาเป็นชีวมวลผลิตไฟฟ้าและความร้อน แล้วใช้ขี้เถ้าเป็นปุ๋ย",
+   "จัดสวนเชิงธีมที่เล่าเรื่องพืชกับวัฒนธรรมของกลุ่มชาติพันธุ์และระบบนิเวศป่าดิบชื้น เพื่อให้สวนเป็นพื้นที่เรียนรู้ ไม่ใช่เพียงสวนประดับ",
+   "ใช้ทางเดินมีหลังคา ร่มเงา และการแสดงแสงยามค่ำ เพื่อให้สวนใช้งานได้ในภูมิอากาศร้อนชื้นทั้งกลางวันและกลางคืน"
+  ],
+  "lessons_th": [
+   "สวนสาธารณะในเมืองร้อนชื้นอย่างกรุงเทพฯ ควรออกแบบร่มเงาและทางเดินกันฝนตั้งแต่วันแรก — เมื่อยังไม่มีต้นไม้ใหญ่ โครงสร้างให้ร่มที่ปลูกพืชได้ช่วยให้สวนใช้งานได้ระหว่างรอต้นไม้โต",
+   "บึงและทะเลสาบในสวนสาธารณะไทยสามารถออกแบบเป็นระบบบำบัดน้ำด้วยพืชและแปลงกรองก่อนปล่อยลงคลองหรือแหล่งน้ำ ทำหน้าที่ทั้งภูมิทัศน์และโครงสร้างพื้นฐานด้านน้ำ",
+   "ขยะกิ่งไม้ใบไม้จากสวนขนาดใหญ่ควรถูกวางแผนเป็นทรัพยากร (ปุ๋ยหมัก ชีวมวล) ตั้งแต่ขั้นผังแม่บท แทนการขนทิ้ง",
+   "การเล่าเรื่องพืชกับวิถีวัฒนธรรมท้องถิ่น (เช่น สวนสมุนไพร สวนพืชพื้นบ้านของแต่ละภาค) ช่วยเพิ่มคุณค่าการเรียนรู้และการท่องเที่ยวให้สวนสาธารณะไทย"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       103.859393,
+       1.27755
+      ],
+      [
+       103.861963,
+       1.275926
+      ],
+      [
+       103.864277,
+       1.279467
+      ],
+      [
+       103.865096,
+       1.280183
+      ],
+      [
+       103.865581,
+       1.28043
+      ],
+      [
+       103.866421,
+       1.280678
+      ],
+      [
+       103.867555,
+       1.280677
+      ],
+      [
+       103.868807,
+       1.280253
+      ],
+      [
+       103.869673,
+       1.279793
+      ],
+      [
+       103.869868,
+       1.27987
+      ],
+      [
+       103.870204,
+       1.280185
+      ],
+      [
+       103.870416,
+       1.280216
+      ],
+      [
+       103.869214,
+       1.280878
+      ],
+      [
+       103.869867,
+       1.282024
+      ],
+      [
+       103.869603,
+       1.282278
+      ],
+      [
+       103.869528,
+       1.282169
+      ],
+      [
+       103.869399,
+       1.282259
+      ],
+      [
+       103.869476,
+       1.28235
+      ],
+      [
+       103.868117,
+       1.283394
+      ],
+      [
+       103.867915,
+       1.283426
+      ],
+      [
+       103.867047,
+       1.284009
+      ],
+      [
+       103.865187,
+       1.285042
+      ],
+      [
+       103.864565,
+       1.285277
+      ],
+      [
+       103.862934,
+       1.285682
+      ],
+      [
+       103.862596,
+       1.28586
+      ],
+      [
+       103.861766,
+       1.286094
+      ],
+      [
+       103.861709,
+       1.284732
+      ],
+      [
+       103.861313,
+       1.282842
+      ],
+      [
+       103.860703,
+       1.281419
+      ],
+      [
+       103.859798,
+       1.279828
+      ],
+      [
+       103.860251,
+       1.279607
+      ],
+      [
+       103.860539,
+       1.279643
+      ],
+      [
+       103.860591,
+       1.279422
+      ],
+      [
+       103.859393,
+       1.27755
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/relation/10231144"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b2fb/28ba/0d18/3000/0e20/large_jpg/stringio.jpg",
+    "type": "photo",
+    "caption": "Supertree Grove ยามค่ำคืน โครงสร้าง Supertree ที่เปิดไฟสะท้อนเงาลงผิวน้ำทะเลสาบ มีอาคารเรือนกระจกและเส้นขอบฟ้าเมืองอยู่ด้านหลัง",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Flower_Dome_and_Cloud_Forest_Singapore_%2836712606096%29.jpg/1280px-Flower_Dome_and_Cloud_Forest_Singapore_%2836712606096%29.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงจากโดรน เรือนกระจก Flower Dome และ Cloud Forest ริมอ่างเก็บน้ำ Marina Reservoir ถัดไปคือสวนและ Supertree Grove ท่ามกลางทะเลสาบ",
+    "credit": "dronepicr (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Flower_Dome_and_Cloud_Forest_Singapore_(36712606096).jpg",
+    "year": 2017
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Supertree_Grove_Singapore_%2836623029551%29_%282%29.jpg/1280px-Supertree_Grove_Singapore_%2836623029551%29_%282%29.jpg",
+    "type": "photo",
+    "caption": "ภาพถ่ายดิ่งจากโดรนเหนือ Supertree Grove เห็นกลุ่มยอด Supertree ทางเดินลอยฟ้า OCBC Skyway สนามหญ้าวงกลม และทางเดินโค้งที่ร้อยลานต่าง ๆ ใต้เรือนยอดไม้",
+    "credit": "dronepicr (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Supertree_Grove_Singapore_(36623029551)_(2).jpg",
+    "year": 2017
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b35b/28ba/0d18/3000/0e30/large_jpg/stringio.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงยามโพล้เพล้ของ Bay South Garden บนพื้นที่ถมทะเล เรือนกระจกสองหลังริมช่องแคบ Marina Channel ทะเลสาบ Dragonfly Lake และ Supertree Grove ช่วงเปิดใหม่ปี 2012",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b34a/28ba/0d18/3000/0e2e/large_jpg/stringio.jpg",
+    "type": "photo",
+    "caption": "มองจากที่สูงเหนือสวน เห็นแนวต้นไม้เขตร้อน ทางเดินยกระดับ กลุ่ม Supertree และหลังคาเรือนกระจกที่ปลายสวน",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b345/28ba/0d18/3000/0e2d/large_jpg/stringio.jpg",
+    "type": "photo",
+    "caption": "ภาพพาโนรามาทะเลสาบและสะพานทางเดินที่ทอดผ่านพื้นที่ชุ่มน้ำ มีกลุ่ม Supertree และเรือนกระจกเป็นฉากหลัง",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b32f/28ba/0d18/3000/0e28/large_jpg/stringio.jpg",
+    "type": "photo",
+    "caption": "บนทางเดินลอยฟ้า OCBC Skyway ที่แขวนระหว่างลำต้น Supertree เหนือพื้นดินราว 20 ม. มองลงไปเห็นสวนและเรือนกระจก",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Singapore_%28SG%29%2C_Gardens_By_The_Bay_--_2019_--_4755.jpg/1280px-Singapore_%28SG%29%2C_Gardens_By_The_Bay_--_2019_--_4755.jpg",
+    "type": "photo",
+    "caption": "Supertree ร่วมกับทางเดินลอยฟ้าเหนือแนวปาล์มและไม้ยืนต้น หน้าน้ำพุในทะเลสาบที่ใช้เป็นส่วนหนึ่งของระบบน้ำของสวน",
+    "credit": "Dietmar Rabich (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Gardens_By_The_Bay_--_2019_--_4755.jpg",
+    "year": 2019
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b36a/28ba/0d18/3000/0e32/large_jpg/stringio.jpg",
+    "type": "photo",
+    "caption": "สะพานไม้ราวเหล็กสีม่วงทอดผ่านแนวไม้เขตร้อนนำสายตาไปสู่กลุ่ม Supertree",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b372/28ba/0d18/3000/0e33/large_jpg/stringio.jpg",
+    "type": "photo",
+    "caption": "มองขึ้นจากโคนลำต้น Supertree ที่ห่อด้วยแผงสวนแนวตั้งปลูกเฟิร์น ไม้เลื้อย และพืชอิงอาศัย ใต้เรือนยอดโครงเหล็กรูปร่ม",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b315/28ba/0d18/3000/0e24/large_jpg/stringio.jpg",
+    "type": "photo",
+    "caption": "ไม้ดัดทรงประติมากรรมรูปสัตว์บนสนามหญ้าในสวนเชิงธีม โดยมีกลุ่ม Supertree และอาคาร Marina Bay Sands อยู่ด้านหลัง",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b328/28ba/0d18/3000/0e27/large_jpg/stringio.jpg",
+    "type": "photo",
+    "caption": "ซุ้มประตูวงพระจันทร์สีแดงใน Chinese Garden หนึ่งในสวนมรดก (Heritage Gardens) จัดหินประดับและไม้พุ่ม มีอาคารสูงริมอ่าวอยู่ด้านหลัง",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b31d/28ba/0d18/3000/0e25/large_jpg/stringio.jpg",
+    "type": "photo",
+    "caption": "แปลงไม้ดอกสีชมพูสดใต้ซุ้มโครงเหล็กสีม่วงและร่มแบบเอเชีย ข้างศาลาหลังคาจั่ว แสดงการปลูกไม้ดอกเป็นกลุ่มใหญ่ในสวน",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5102/e3f9/b3fc/4b79/9200/0141/large_jpg/413P555_h.jpg",
+    "type": "photo",
+    "caption": "Supertree สามต้นและหลังคาเรือนกระจกสะท้อนเงาลงผิวน้ำนิ่งของทะเลสาบที่ขอบด้วยพืชน้ำและไม้ยืนต้น",
+    "credit": "Courtesy of Wilkinson Eyre Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/324309/cooled-conservatories-at-gardens-by-the-bay-wilkinson-eyre-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5102/e417/b3fc/4b79/9200/0143/large_jpg/413P558_H.jpg",
+    "type": "photo",
+    "caption": "เรือนกระจก Flower Dome และ Cloud Forest กับ Supertree ยามสายัณห์ สะท้อนเงาลงผิวน้ำอ่าว Marina",
+    "credit": "Courtesy of Wilkinson Eyre Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/324309/cooled-conservatories-at-gardens-by-the-bay-wilkinson-eyre-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5102/e3da/b3fc/4b79/9200/013d/large_jpg/413P547_h.jpg",
+    "type": "photo",
+    "caption": "มองจากฝั่งอ่าว Marina เห็นโครงซี่โค้งเหล็กของเรือนกระจกที่ตั้งอยู่ริมน้ำ",
+    "credit": "Courtesy of Wilkinson Eyre Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/324309/cooled-conservatories-at-gardens-by-the-bay-wilkinson-eyre-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5102/e38f/b3fc/4b79/9200/0136/large_jpg/413C445_H.jpg",
+    "type": "photo",
+    "caption": "ภายใน Flower Dome เรือนกระจกไร้เสาขนาด 1.2 เฮกตาร์ จำลองภูมิอากาศเมดิเตอร์เรเนียนแห้งเย็น มีลานไม้ดอกและทางเดินลดหลั่นเป็นขั้น",
+    "credit": "Courtesy of Wilkinson Eyre Architects (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/324309/cooled-conservatories-at-gardens-by-the-bay-wilkinson-eyre-architects"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b339/28ba/0d18/3000/0e2a/large_jpg/stringio.jpg",
+    "type": "photo",
+    "caption": "สวนต้นเบาบับและไม้อวบน้ำบนลานหินภายใน Flower Dome ใต้หลังคากระจกโค้ง",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cloud_Forest%2C_Gardens_by_the_Bay%2C_Singapore.jpg/1280px-Cloud_Forest%2C_Gardens_by_the_Bay%2C_Singapore.jpg",
+    "type": "photo",
+    "caption": "Cloud Mountain สูง 42 ม. ภายในเรือนกระจก Cloud Forest หุ้มด้วยพืชอิงอาศัย มีน้ำตกในอาคารและทางเดินวนรอบภูเขา",
+    "credit": "Basile Morin (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Cloud_Forest,_Gardens_by_the_Bay,_Singapore.jpg",
+    "year": 2018
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b386/28ba/0d18/3000/0e36/large_jpg/stringio.jpg",
+    "type": "photo",
+    "caption": "ทะเลสาบยามค่ำคืนกับสะพานโครงเหล็กสีแดงที่เปิดไฟ และ Supertree ที่ส่องสว่างอยู่หลังแนวต้นไม้",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b395/28ba/0d18/3000/0e38/large_jpg/stringio.jpg",
+    "type": "plan",
+    "caption": "ผังแม่บท Bay South ช่วงประกวดแบบ (2006) แนวคิดดอกกล้วยไม้: ทางเดินรูปรากและก้านกล้วยไม้เชื่อมเกาะสวน ทะเลสาบ Languid Lake ตามแนวขอบ เรือนกระจกสองหลังริม Marina Channel และกลุ่ม Supertree กลางสวน",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b39b/28ba/0d18/3000/0e39/large_jpg/stringio.jpg",
+    "type": "diagram",
+    "caption": "ทัศนียภาพแกนสามมิติของกลุ่ม Supertree เรือนกระจกสองหลัง และสวนเชิงธีมที่ปลายด้านริมน้ำของ Bay South",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b3a2/28ba/0d18/3000/0e3b/large_jpg/stringio.jpg",
+    "type": "diagram",
+    "caption": "แผนภาพระบบพลังงาน น้ำ และของเสียของสวน: ชีวมวลจากเศษกิ่งไม้ผลิตไฟฟ้าและความร้อน ก๊าซร้อนระบายผ่าน Supertree เก็บน้ำฝนบนเรือนกระจกเพื่อรดน้ำ และบ่อบำบัดก่อนปล่อยน้ำสะอาดลงอ่างเก็บน้ำ",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5031/b39d/28ba/0d18/3000/0e3a/large_jpg/stringio.jpg",
+    "type": "section",
+    "caption": "รูปตัดสามมิติของ Cloud Mountain ในเรือนกระจก Cloud Forest แสดงชั้นต่าง ๆ น้ำตก และทางเดินลอยฟ้าที่วนรอบภูเขา",
+    "credit": "Courtesy of Grant Associates (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   }
+  ],
+  "research": [
+   {
+    "title": "Gardens by the Bay: Ecologically Reflective Design",
+    "authors": "Meredith Davey",
+    "year": 2011,
+    "journal": "Architectural Design 81(6)",
+    "url": "https://doi.org/10.1002/ad.1327",
+    "note_th": "วิศวกรจาก Atelier Ten อธิบายแนวทางออกแบบระบบสิ่งแวดล้อมแบบบูรณาการของ Bay South โดยเฉพาะการสร้างสภาพอากาศภายในเรือนกระจกแบบเมดิเตอร์เรเนียนและป่าเมฆบนภูเขาในเขตร้อนอย่างประหยัดพลังงาน"
+   },
+   {
+    "title": "BOTANIC URBANISM: The Technopolitics of Controlled Environments in Singapore's Gardens by the Bay",
+    "authors": "Donald McNeill",
+    "year": 2021,
+    "journal": "International Journal of Urban and Regional Research",
+    "url": "https://doi.org/10.1111/1468-2427.13075",
+    "note_th": "วิเคราะห์โครงการในมิติการเมืองของเทคโนโลยี: การตั้งบนพื้นที่ถมทะเล ความสัมพันธ์กับความรู้พฤกษศาสตร์ยุคอาณานิคม และสวนในฐานะ 'การจัดแสดง' ความสามารถของรัฐในการควบคุมสิ่งแวดล้อม"
+   },
+   {
+    "title": "Gardens by the Bay – Designing A Nation's Garden in the Heart of Singapore's Downtown",
+    "authors": "Kenneth Er, Michelle Lim, Andrew Grant",
+    "year": 2010,
+    "journal": "CITYGREEN",
+    "url": "https://doi.org/10.3850/s2382581210010070",
+    "note_th": "บทความจากเจ้าของโครงการ (NParks) และ Andrew Grant ผู้ออกแบบ อธิบายแนวคิดและการออกแบบสวนระดับชาติกลางเมืองสิงคโปร์"
+   },
+   {
+    "title": "Managing Water Quality in Gardens by the Bay",
+    "authors": "Kenneth Er, Ng Boon Gee",
+    "year": 2012,
+    "journal": "CITYGREEN",
+    "url": "https://doi.org/10.3850/s2010098115000699",
+    "note_th": "อธิบายการจัดการคุณภาพน้ำของระบบทะเลสาบในสวนก่อนไหลลงอ่างเก็บน้ำ Marina Reservoir"
+   },
+   {
+    "title": "World Building of the Year: Cooled Conservatories at Gardens by the Bay",
+    "authors": "Kenneth Er, Ng Boon Gee, Matthew Potter",
+    "year": 2013,
+    "journal": "CITYGREEN",
+    "url": "https://doi.org/10.3850/s201009811500047x",
+    "note_th": "บทความเกี่ยวกับเรือนกระจกเย็นสองหลัง (Flower Dome และ Cloud Forest) ที่ได้รับรางวัล World Building of the Year 2012"
+   },
+   {
+    "title": "Utilising Collaborative Autoethnography in Exploring Affinity Tourism: Insights from Experiences in the Field at Gardens by the Bay",
+    "authors": "Josephine Pryce, Hayley Pryce",
+    "year": 2018,
+    "journal": "Asian Qualitative Research in Tourism (Springer)",
+    "url": "https://doi.org/10.1007/978-981-10-7491-2_11",
+    "note_th": "ใช้ Gardens by the Bay เป็นพื้นที่ศึกษาประสบการณ์ของนักท่องเที่ยวด้วยวิธีอัตชาติพันธุ์วรรณาแบบร่วมมือ"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia — Gardens by the Bay",
+    "url": "https://en.wikipedia.org/wiki/Gardens_by_the_Bay"
+   },
+   {
+    "title": "Grant Associates — Gardens by the Bay",
+    "url": "https://grant-associates.uk.com/projects/gardens-by-the-bay/"
+   },
+   {
+    "title": "Landezine — Gardens by The Bay by Grant Associates",
+    "url": "https://landezine.com/gardens-by-the-bay-by-grant-associates/"
+   },
+   {
+    "title": "ArchDaily — Gardens by the Bay / Grant Associates",
+    "url": "https://www.archdaily.com/254471/gardens-by-the-bay-grant-associates"
+   },
+   {
+    "title": "ArchDaily — Cooled Conservatories at Gardens by the Bay / Wilkinson Eyre Architects",
+    "url": "https://www.archdaily.com/324309/cooled-conservatories-at-gardens-by-the-bay-wilkinson-eyre-architects"
+   },
+   {
+    "title": "OpenStreetMap — Gardens by the Bay (Bay South Garden)",
+    "url": "https://www.openstreetmap.org/relation/10231144"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-26",
+  "category": "public-parks"
+ },
+ {
+  "id": "anillo-verde-vitoria-gasteiz",
+  "name": "Vitoria-Gasteiz Green Belt",
+  "name_local": "Anillo Verde de Vitoria-Gasteiz / Gasteizko Eraztun Berdea",
+  "designer": "Centro de Estudios Ambientales (CEA) — Ayuntamiento de Vitoria-Gasteiz (ปัจจุบันดูแลโดยหน่วย Anillo Verde y Biodiversidad ของเทศบาล)",
+  "client": "Ayuntamiento de Vitoria-Gasteiz",
+  "city": "Vitoria-Gasteiz (Álava, Basque Country)",
+  "country": "Spain",
+  "lat": 42.8588,
+  "lng": -2.636,
+  "year": 1993,
+  "area": "9 sq. km. (5,625 ไร่) — เทศบาลระบุว่าวงแหวนชานเมืองมีพื้นที่ 'มากกว่า 900 เฮกตาร์' ที่เชื่อมกันทางนิเวศ จากที่วางแผนไว้ราว 1,000 เฮกตาร์",
+  "area_sqm": 9000000,
+  "categories": [
+   "green-belt",
+   "flood-suds",
+   "forestry",
+   "recreation"
+  ],
+  "tags": [
+   "green infrastructure",
+   "peri-urban parks",
+   "wetland restoration",
+   "Ramsar site",
+   "Natura 2000",
+   "gravel pit restoration",
+   "landfill restoration",
+   "flood retention",
+   "ecological corridors",
+   "cycling and walking network",
+   "native planting",
+   "low-maintenance design",
+   "environmental education",
+   "European Green Capital",
+   "urban growth boundary"
+  ],
+  "awards": [
+   "European Green Capital 2012 — มอบให้เมือง Vitoria-Gasteiz โดยมีวงแหวนสีเขียวเป็นผลงานเด่น",
+   "หนึ่งใน 100 แนวปฏิบัติที่ดีที่สุด — การประกวดแนวปฏิบัติที่ดีนานาชาติครั้งที่ 3 ของสหประชาชาติ ดูไบ ปี 2000"
+  ],
+  "wikipedia": "Green_Belt_of_Vitoria-Gasteiz",
+  "summary_th": "วงแหวนสีเขียวรอบเมือง Vitoria-Gasteiz แคว้นบาสก์ ประเทศสเปน ที่เทศบาลและศูนย์ศึกษาสิ่งแวดล้อม (CEA) เริ่มฟื้นฟูตั้งแต่ปี 1993 โดยเปลี่ยนบ่อกรวด ที่ทิ้งขยะ และพื้นที่ชุ่มน้ำที่ถูกระบายน้ำออกรอบชายเมือง ให้เป็นเครือข่ายสวนชานเมือง ป่าโอ๊ก ลำน้ำ และบึงรับน้ำนองที่เชื่อมกันด้วยเส้นทางเดิน-ปั่นจักรยาน รวมมากกว่า 900 เฮกตาร์ และเป็นหัวใจที่ทำให้เมืองได้รับตำแหน่ง European Green Capital 2012",
+  "description_th": "ในช่วงทศวรรษ 1980 ชายขอบของเมือง Vitoria-Gasteiz เมืองหลวงของแคว้นบาสก์ (ประชากรราว 255,000 คน) เต็มไปด้วยพื้นที่เสื่อมโทรมจากการขยายตัวของเมืองและอุตสาหกรรม ทั้งบ่อขุดกรวด ที่ทิ้งขยะ พื้นที่ถูกไฟไหม้ และพื้นที่ชุ่มน้ำ Salburua ที่ถูกระบายน้ำออกเพื่อทำเกษตรตั้งแต่กลางศตวรรษที่ 20 ขณะที่ย่านอุตสาหกรรมทางตะวันออกและริมแม่น้ำ Zadorra ทางเหนือประสบน้ำท่วมเป็นระยะ แนวคิดวงแหวนสีเขียวจึงถูกวางไว้ในผังเมืองรวมปี 1986 และเริ่มลงมือจริงในปี 1993 (เดิมเรียกว่า 'Cinturón Verde Periurbano') โดยศูนย์ศึกษาสิ่งแวดล้อม Centro de Estudios Ambientales (CEA) ของเทศบาล\n\nแนวคิดหลักคือการเปลี่ยน 'ปัญหาชายเมือง' ให้เป็นโครงสร้างพื้นฐานสีเขียวที่ทำหน้าที่หลายอย่างพร้อมกัน ได้แก่ อนุรักษ์และฟื้นฟูนิเวศของพื้นที่ธรรมชาติรอบเมืองให้ต่อเนื่องเป็นผืนเดียว เชื่อมสวนชานเมืองเข้ากับโครงข่ายเมืองและภูมิทัศน์เกษตรโดยรอบ รองรับความต้องการพื้นที่นันทนาการกลางแจ้งของประชาชนเพื่อลดแรงกดดันต่อพื้นที่ธรรมชาติที่เปราะบางกว่า และใช้สวนเป็นห้องเรียนสิ่งแวดล้อมเพื่อให้พลเมืองมีส่วนร่วมดูแล วงแหวนจึงทำหน้าที่เป็น 'ระบบนิเวศรอยต่อ' (ecotone) ระหว่างเมืองกับชนบท และเป็นขอบเขตจำกัดการขยายตัวของเมืองไปพร้อมกัน\n\nวงแหวนประกอบด้วยสวนชานเมืองหลักที่เชื่อมกันด้วยทางเชื่อมนิเวศ-นันทนาการ ได้แก่ พื้นที่ชุ่มน้ำ Salburua ทางตะวันออก (ฟื้นฟูตั้งแต่ปี 1994 มีบึงหลัก Betoño, Arkaute, Larregana และ Duranzarra ศูนย์ข้อมูลธรรมชาติ Ataria ที่สร้างเสร็จปี 2008 และหอดูนก) สวน Zabalgana ทางตะวันตกที่สร้างบนบ่อกรวดและที่ทิ้งขยะเดิม ป่าโอ๊ก Armentia ทางตะวันตกเฉียงใต้ที่ทำหน้าที่ทางเชื่อมทางชีวภาพสู่เทือกเขา Montes de Vitoria สวน Olarizu ทางใต้ซึ่งมีสวนพฤกษศาสตร์ สวนริมแม่น้ำ Zadorra ทางเหนือ และทางน้ำ Alegría ที่เชื่อม Salburua กับ Zadorra เส้นทางเดินและปั่นจักรยานรอบวงแหวนทำให้ทุกย่านของเมืองเข้าถึงสวนชานเมืองได้ และเทศบาลระบุว่าประชากร 100% อาศัยอยู่ห่างพื้นที่สีเขียวไม่เกิน 300 เมตร ตำแหน่งพิกัดของโครงการนี้ใช้สวน Salburua ซึ่งเป็นสวนที่ใหญ่และเป็นตัวแทนของวงแหวน ส่วนขอบเขตบนแผนที่รวมสวนหลักหกแห่งตามที่ OpenStreetMap ระบุ (Salburua, Zabalgana, ป่า Armentia, Olarizu, Zadorra และแม่น้ำ Alegría)\n\nการฟื้นฟูยึดหลักปลูกพืชพื้นถิ่นเพื่อฟื้นป่าและพืชพรรณ ทั้งป่าโอ๊กพันธุ์ quejigo ทุ่งหญ้า ป่าริมน้ำ และพืชชุ่มน้ำ เช่น ดงกก Carex ใน Salburua และเน้นการดูแลรักษาต่ำ — สวนไม่มีไฟส่องสว่าง ใช้เฟอร์นิเจอร์จากวัสดุธรรมชาติที่ดูแลง่าย และรวมบริการอย่างลานจอดรถ ถังขยะ จุดข้อมูล และก๊อกน้ำไว้เฉพาะที่ทางเข้า ด้านน้ำมีการเปิดพื้นที่ราว 100 เฮกตาร์เป็นพื้นที่หน่วงน้ำ (laminación) บึง Arkaute และ Betoño รับน้ำนองจนแก้ปัญหาน้ำท่วมย่านอุตสาหกรรมใกล้เคียงได้ และโครงการปรับปรุงทางน้ำและฟื้นฟูริมแม่น้ำ Zadorra ช่วยลดผลกระทบจากน้ำหลากพร้อมสร้างทางเชื่อมนิเวศระหว่าง Salburua กับ Zabalgana\n\nผลลัพธ์คือวงแหวนชานเมืองที่เทศบาลระบุว่ามีพื้นที่มากกว่า 900 เฮกตาร์ที่เชื่อมโยงกันทางนิเวศ (จากที่วางแผนไว้ราว 1,000 เฮกตาร์) เส้นทางจักรยาน-เดินเท้ามากกว่า 90 กม. และทำให้เมืองมีพื้นที่สีเขียวราว 45 ตร.ม. ต่อคน Salburua ได้ขึ้นทะเบียนเป็นพื้นที่ชุ่มน้ำนานาชาติแรมซาร์ในปี 2002 และเป็นพื้นที่ Natura 2000 เช่นเดียวกับแม่น้ำ Zadorra เป็นแหล่งอาศัยของนกน้ำกว่า 70 ชนิด รวมถึงมิงค์ยุโรปที่ใกล้สูญพันธุ์ ข้อมูลของ Interreg Europe ระบุงบลงทุนปี 1993–2021 ราว 25 ล้านยูโร (ซื้อที่ดินราว 12 ล้านยูโร) และค่าดูแลราว 300,000 ยูโรต่อปี ส่วนการประเมินปี 2022 พบว่า Salburua ให้บริการทางนิเวศขั้นต่ำราว 8.25 ล้านยูโรต่อปี หรือราว 8 เท่าของค่าใช้จ่ายรายปี โครงการได้รับเลือกเป็นหนึ่งใน 100 แนวปฏิบัติที่ดีที่สุดของโลกจากการประกวดแนวปฏิบัติที่ดีนานาชาติครั้งที่ 3 ของสหประชาชาติที่ดูไบปี 2000 และเป็นเหตุผลหลักที่เมืองได้รับรางวัล European Green Capital 2012 อย่างไรก็ดี งานวิจัยชี้จุดอ่อนว่าวงแหวนไม่มีกฎหมายเฉพาะนอกเหนือผังเมืองรวม และยังต้องเชื่อมด้านใต้ให้ครบวง",
+  "design_strategies": [
+   "ใช้พื้นที่เสื่อมโทรมชายเมือง (บ่อกรวด ที่ทิ้งขยะ พื้นที่ชุ่มน้ำที่ถูกระบายน้ำ) เป็นวัตถุดิบในการสร้างสวนชานเมือง แทนการหาที่ดินใหม่",
+   "เชื่อมสวนแต่ละแห่งด้วยทางเชื่อมนิเวศ-นันทนาการและเส้นทางเดิน-ปั่นจักรยานรอบเมือง ให้ทุกย่านเข้าถึงได้และสัตว์ป่าเคลื่อนย้ายได้",
+   "ฟื้นฟูบึงและที่ราบน้ำท่วมให้เป็นพื้นที่หน่วงน้ำ (ราว 100 เฮกตาร์) แก้ปัญหาน้ำท่วมพร้อมสร้างถิ่นอาศัยนกน้ำ",
+   "ปลูกพืชพื้นถิ่น ไม่ติดไฟส่องสว่าง และรวมบริการไว้ที่ทางเข้า เพื่อลดค่าดูแลรักษาและรบกวนสัตว์ป่าน้อยที่สุด",
+   "ทำงานเป็นขั้นตอนต่อเนื่องหลายสิบปีโดยหน่วยงานเทศบาลเฉพาะ (CEA / หน่วยวงแหวนสีเขียว) ผูกกับผังเมืองรวม และระดมทุนจากยุโรป รัฐ และภาคเอกชน",
+   "ใช้สวนเป็นฐานการศึกษาสิ่งแวดล้อมและวิทยาศาสตร์พลเมือง ผ่านศูนย์ Ataria และ Casa de la Dehesa ให้ประชาชนรู้สึกเป็นเจ้าของ"
+  ],
+  "lessons_th": [
+   "เมืองไทยขนาดกลาง เช่น ขอนแก่น เชียงใหม่ หรือนครราชสีมา สามารถใช้บ่อดินเก่า ที่ราบลุ่มน้ำท่วมถึง และพื้นที่รกร้างชายเมือง ประกอบเป็น 'วงแหวนสีเขียว' แบบต่อเนื่อง โดยใช้งบลงทุนทีละสวนแทนโครงการใหญ่ครั้งเดียว",
+   "การฟื้นพื้นที่ชุ่มน้ำ/แก้มลิงชานเมืองให้เป็นทั้งพื้นที่หน่วงน้ำ ถิ่นอาศัยนก และสวนสาธารณะ ตอบโจทย์น้ำท่วมของเมืองไทยได้คุ้มค่ากว่าการสร้างเขื่อนกั้นอย่างเดียว ดังที่ Salburua ให้บริการทางนิเวศราว 8 เท่าของค่าใช้จ่าย",
+   "ออกแบบสวนชานเมืองแบบดูแลต่ำ (พืชพื้นถิ่น ไม่มีไฟ บริการรวมที่ทางเข้า) ช่วยให้ท้องถิ่นที่งบดูแลจำกัดรักษาสวนขนาดใหญ่ได้ในระยะยาว",
+   "ควรผูกแนววงแหวนสีเขียวเข้ากับผังเมืองรวมและกฎหมายให้มีผลบังคับ เพื่อป้องกันการรุกของการพัฒนา ซึ่งเป็นจุดอ่อนที่งานวิจัยของ Vitoria-Gasteiz เองชี้ไว้"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -2.652213,
+        42.858118
+       ],
+       [
+        -2.651262,
+        42.857388
+       ],
+       [
+        -2.65113,
+        42.857392
+       ],
+       [
+        -2.650571,
+        42.856864
+       ],
+       [
+        -2.648654,
+        42.855388
+       ],
+       [
+        -2.648397,
+        42.855131
+       ],
+       [
+        -2.648142,
+        42.854678
+       ],
+       [
+        -2.648075,
+        42.854161
+       ],
+       [
+        -2.648213,
+        42.853682
+       ],
+       [
+        -2.648316,
+        42.853699
+       ],
+       [
+        -2.648596,
+        42.853301
+       ],
+       [
+        -2.649768,
+        42.852352
+       ],
+       [
+        -2.647275,
+        42.851915
+       ],
+       [
+        -2.645161,
+        42.851785
+       ],
+       [
+        -2.643928,
+        42.851395
+       ],
+       [
+        -2.642653,
+        42.851107
+       ],
+       [
+        -2.642748,
+        42.851425
+       ],
+       [
+        -2.642614,
+        42.851653
+       ],
+       [
+        -2.643028,
+        42.852365
+       ],
+       [
+        -2.642786,
+        42.852663
+       ],
+       [
+        -2.642596,
+        42.853577
+       ],
+       [
+        -2.641408,
+        42.855018
+       ],
+       [
+        -2.640761,
+        42.855969
+       ],
+       [
+        -2.640656,
+        42.856006
+       ],
+       [
+        -2.639712,
+        42.855637
+       ],
+       [
+        -2.639696,
+        42.855947
+       ],
+       [
+        -2.639093,
+        42.856001
+       ],
+       [
+        -2.638801,
+        42.855765
+       ],
+       [
+        -2.638279,
+        42.855512
+       ],
+       [
+        -2.637988,
+        42.855122
+       ],
+       [
+        -2.637566,
+        42.854809
+       ],
+       [
+        -2.63744,
+        42.85447
+       ],
+       [
+        -2.637518,
+        42.854296
+       ],
+       [
+        -2.637054,
+        42.853668
+       ],
+       [
+        -2.637188,
+        42.853306
+       ],
+       [
+        -2.637127,
+        42.852473
+       ],
+       [
+        -2.637598,
+        42.852472
+       ],
+       [
+        -2.63767,
+        42.85221
+       ],
+       [
+        -2.637615,
+        42.852153
+       ],
+       [
+        -2.636996,
+        42.852138
+       ],
+       [
+        -2.636982,
+        42.851841
+       ],
+       [
+        -2.636829,
+        42.851781
+       ],
+       [
+        -2.636498,
+        42.851819
+       ],
+       [
+        -2.636124,
+        42.851697
+       ],
+       [
+        -2.634923,
+        42.852115
+       ],
+       [
+        -2.635061,
+        42.852197
+       ],
+       [
+        -2.635721,
+        42.851954
+       ],
+       [
+        -2.636224,
+        42.85198
+       ],
+       [
+        -2.636429,
+        42.852499
+       ],
+       [
+        -2.635816,
+        42.852638
+       ],
+       [
+        -2.635352,
+        42.852596
+       ],
+       [
+        -2.635271,
+        42.852883
+       ],
+       [
+        -2.635125,
+        42.852949
+       ],
+       [
+        -2.634765,
+        42.852693
+       ],
+       [
+        -2.634327,
+        42.852609
+       ],
+       [
+        -2.634163,
+        42.852491
+       ],
+       [
+        -2.634045,
+        42.852564
+       ],
+       [
+        -2.634437,
+        42.852868
+       ],
+       [
+        -2.63414,
+        42.853111
+       ],
+       [
+        -2.633898,
+        42.853195
+       ],
+       [
+        -2.633409,
+        42.853136
+       ],
+       [
+        -2.633202,
+        42.85298
+       ],
+       [
+        -2.633034,
+        42.852963
+       ],
+       [
+        -2.632885,
+        42.853086
+       ],
+       [
+        -2.632931,
+        42.853204
+       ],
+       [
+        -2.632781,
+        42.853297
+       ],
+       [
+        -2.632203,
+        42.85334
+       ],
+       [
+        -2.632755,
+        42.854465
+       ],
+       [
+        -2.632721,
+        42.854669
+       ],
+       [
+        -2.631072,
+        42.855031
+       ],
+       [
+        -2.630645,
+        42.854544
+       ],
+       [
+        -2.631051,
+        42.855381
+       ],
+       [
+        -2.630884,
+        42.855592
+       ],
+       [
+        -2.625091,
+        42.857367
+       ],
+       [
+        -2.62482,
+        42.85696
+       ],
+       [
+        -2.624689,
+        42.857127
+       ],
+       [
+        -2.624319,
+        42.857186
+       ],
+       [
+        -2.620174,
+        42.857686
+       ],
+       [
+        -2.62024,
+        42.85924
+       ],
+       [
+        -2.619788,
+        42.860184
+       ],
+       [
+        -2.619642,
+        42.860292
+       ],
+       [
+        -2.620147,
+        42.860377
+       ],
+       [
+        -2.622527,
+        42.861167
+       ],
+       [
+        -2.624659,
+        42.861635
+       ],
+       [
+        -2.62621,
+        42.861763
+       ],
+       [
+        -2.627484,
+        42.86169
+       ],
+       [
+        -2.628656,
+        42.861789
+       ],
+       [
+        -2.629404,
+        42.861691
+       ],
+       [
+        -2.632146,
+        42.862203
+       ],
+       [
+        -2.633646,
+        42.862016
+       ],
+       [
+        -2.634434,
+        42.862148
+       ],
+       [
+        -2.634533,
+        42.862821
+       ],
+       [
+        -2.634715,
+        42.863393
+       ],
+       [
+        -2.635812,
+        42.864383
+       ],
+       [
+        -2.635682,
+        42.864451
+       ],
+       [
+        -2.635939,
+        42.86483
+       ],
+       [
+        -2.636714,
+        42.866831
+       ],
+       [
+        -2.6374,
+        42.866582
+       ],
+       [
+        -2.637744,
+        42.866317
+       ],
+       [
+        -2.637981,
+        42.866299
+       ],
+       [
+        -2.638898,
+        42.865977
+       ],
+       [
+        -2.638279,
+        42.864025
+       ],
+       [
+        -2.638385,
+        42.863625
+       ],
+       [
+        -2.638328,
+        42.863544
+       ],
+       [
+        -2.638609,
+        42.862863
+       ],
+       [
+        -2.639011,
+        42.862345
+       ],
+       [
+        -2.639989,
+        42.861811
+       ],
+       [
+        -2.640716,
+        42.861239
+       ],
+       [
+        -2.641028,
+        42.861149
+       ],
+       [
+        -2.643202,
+        42.861004
+       ],
+       [
+        -2.643272,
+        42.86069
+       ],
+       [
+        -2.643829,
+        42.860697
+       ],
+       [
+        -2.644417,
+        42.860923
+       ],
+       [
+        -2.644478,
+        42.860713
+       ],
+       [
+        -2.644683,
+        42.860517
+       ],
+       [
+        -2.645192,
+        42.860411
+       ],
+       [
+        -2.645498,
+        42.860481
+       ],
+       [
+        -2.645889,
+        42.860694
+       ],
+       [
+        -2.646767,
+        42.860925
+       ],
+       [
+        -2.647267,
+        42.861533
+       ],
+       [
+        -2.647914,
+        42.861802
+       ],
+       [
+        -2.64931,
+        42.862187
+       ],
+       [
+        -2.652213,
+        42.858118
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -2.716239,
+        42.864581
+       ],
+       [
+        -2.716217,
+        42.864322
+       ],
+       [
+        -2.716067,
+        42.864078
+       ],
+       [
+        -2.714951,
+        42.864086
+       ],
+       [
+        -2.714724,
+        42.863934
+       ],
+       [
+        -2.714017,
+        42.863984
+       ],
+       [
+        -2.713583,
+        42.864108
+       ],
+       [
+        -2.713013,
+        42.864454
+       ],
+       [
+        -2.712956,
+        42.864631
+       ],
+       [
+        -2.712689,
+        42.864801
+       ],
+       [
+        -2.712317,
+        42.864777
+       ],
+       [
+        -2.707206,
+        42.866754
+       ],
+       [
+        -2.707024,
+        42.866759
+       ],
+       [
+        -2.706337,
+        42.867336
+       ],
+       [
+        -2.70577,
+        42.867379
+       ],
+       [
+        -2.702498,
+        42.868657
+       ],
+       [
+        -2.702307,
+        42.86883
+       ],
+       [
+        -2.701987,
+        42.868854
+       ],
+       [
+        -2.699904,
+        42.869688
+       ],
+       [
+        -2.699568,
+        42.870086
+       ],
+       [
+        -2.699342,
+        42.870213
+       ],
+       [
+        -2.698404,
+        42.870253
+       ],
+       [
+        -2.692989,
+        42.872369
+       ],
+       [
+        -2.692636,
+        42.872616
+       ],
+       [
+        -2.692074,
+        42.872773
+       ],
+       [
+        -2.691911,
+        42.872919
+       ],
+       [
+        -2.691866,
+        42.873182
+       ],
+       [
+        -2.692334,
+        42.874007
+       ],
+       [
+        -2.692967,
+        42.875509
+       ],
+       [
+        -2.693479,
+        42.876497
+       ],
+       [
+        -2.694733,
+        42.875357
+       ],
+       [
+        -2.695131,
+        42.874891
+       ],
+       [
+        -2.69552,
+        42.874204
+       ],
+       [
+        -2.695821,
+        42.873291
+       ],
+       [
+        -2.69585,
+        42.872448
+       ],
+       [
+        -2.696148,
+        42.872053
+       ],
+       [
+        -2.695163,
+        42.872276
+       ],
+       [
+        -2.695119,
+        42.872227
+       ],
+       [
+        -2.695637,
+        42.872008
+       ],
+       [
+        -2.69656,
+        42.871942
+       ],
+       [
+        -2.697821,
+        42.871642
+       ],
+       [
+        -2.699225,
+        42.871661
+       ],
+       [
+        -2.700377,
+        42.871977
+       ],
+       [
+        -2.701104,
+        42.872007
+       ],
+       [
+        -2.701447,
+        42.871773
+       ],
+       [
+        -2.702107,
+        42.870692
+       ],
+       [
+        -2.702924,
+        42.869714
+       ],
+       [
+        -2.703981,
+        42.869107
+       ],
+       [
+        -2.705586,
+        42.86834
+       ],
+       [
+        -2.706065,
+        42.868054
+       ],
+       [
+        -2.706681,
+        42.867537
+       ],
+       [
+        -2.707634,
+        42.867023
+       ],
+       [
+        -2.708076,
+        42.866822
+       ],
+       [
+        -2.708753,
+        42.866655
+       ],
+       [
+        -2.71283,
+        42.865903
+       ],
+       [
+        -2.713833,
+        42.865258
+       ],
+       [
+        -2.714406,
+        42.864989
+       ],
+       [
+        -2.716239,
+        42.864581
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -2.667543,
+        42.828746
+       ],
+       [
+        -2.66747,
+        42.828229
+       ],
+       [
+        -2.667365,
+        42.828031
+       ],
+       [
+        -2.666965,
+        42.827688
+       ],
+       [
+        -2.666379,
+        42.827417
+       ],
+       [
+        -2.663958,
+        42.827497
+       ],
+       [
+        -2.663774,
+        42.827633
+       ],
+       [
+        -2.663865,
+        42.827927
+       ],
+       [
+        -2.663251,
+        42.827898
+       ],
+       [
+        -2.663219,
+        42.827599
+       ],
+       [
+        -2.663811,
+        42.827562
+       ],
+       [
+        -2.663872,
+        42.82742
+       ],
+       [
+        -2.663206,
+        42.826603
+       ],
+       [
+        -2.662996,
+        42.826161
+       ],
+       [
+        -2.662791,
+        42.825928
+       ],
+       [
+        -2.661142,
+        42.825178
+       ],
+       [
+        -2.6587,
+        42.824271
+       ],
+       [
+        -2.657734,
+        42.824743
+       ],
+       [
+        -2.657691,
+        42.824847
+       ],
+       [
+        -2.656976,
+        42.824727
+       ],
+       [
+        -2.656593,
+        42.824908
+       ],
+       [
+        -2.656119,
+        42.825735
+       ],
+       [
+        -2.655156,
+        42.826935
+       ],
+       [
+        -2.654692,
+        42.827805
+       ],
+       [
+        -2.653236,
+        42.827815
+       ],
+       [
+        -2.653309,
+        42.828219
+       ],
+       [
+        -2.654608,
+        42.828251
+       ],
+       [
+        -2.655803,
+        42.828136
+       ],
+       [
+        -2.655831,
+        42.828251
+       ],
+       [
+        -2.65632,
+        42.828271
+       ],
+       [
+        -2.656624,
+        42.828512
+       ],
+       [
+        -2.657058,
+        42.828581
+       ],
+       [
+        -2.657731,
+        42.828922
+       ],
+       [
+        -2.659743,
+        42.830376
+       ],
+       [
+        -2.660063,
+        42.830286
+       ],
+       [
+        -2.660117,
+        42.830419
+       ],
+       [
+        -2.660014,
+        42.83155
+       ],
+       [
+        -2.660402,
+        42.831606
+       ],
+       [
+        -2.66027,
+        42.832539
+       ],
+       [
+        -2.660519,
+        42.832753
+       ],
+       [
+        -2.6607,
+        42.833505
+       ],
+       [
+        -2.661725,
+        42.834029
+       ],
+       [
+        -2.661869,
+        42.834007
+       ],
+       [
+        -2.661807,
+        42.833628
+       ],
+       [
+        -2.662011,
+        42.832959
+       ],
+       [
+        -2.66237,
+        42.832887
+       ],
+       [
+        -2.662745,
+        42.832455
+       ],
+       [
+        -2.663642,
+        42.832121
+       ],
+       [
+        -2.665617,
+        42.832202
+       ],
+       [
+        -2.665658,
+        42.832055
+       ],
+       [
+        -2.665878,
+        42.832101
+       ],
+       [
+        -2.667543,
+        42.828746
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -2.643461,
+        42.876856
+       ],
+       [
+        -2.642584,
+        42.875471
+       ],
+       [
+        -2.640584,
+        42.872659
+       ],
+       [
+        -2.640213,
+        42.871967
+       ],
+       [
+        -2.640345,
+        42.871954
+       ],
+       [
+        -2.64,
+        42.871524
+       ],
+       [
+        -2.639839,
+        42.871576
+       ],
+       [
+        -2.639414,
+        42.870952
+       ],
+       [
+        -2.639431,
+        42.870791
+       ],
+       [
+        -2.639507,
+        42.870749
+       ],
+       [
+        -2.639194,
+        42.870244
+       ],
+       [
+        -2.639064,
+        42.869803
+       ],
+       [
+        -2.639112,
+        42.869696
+       ],
+       [
+        -2.638903,
+        42.869158
+       ],
+       [
+        -2.63911,
+        42.868922
+       ],
+       [
+        -2.638792,
+        42.868788
+       ],
+       [
+        -2.638632,
+        42.868974
+       ],
+       [
+        -2.637939,
+        42.867401
+       ],
+       [
+        -2.638884,
+        42.866467
+       ],
+       [
+        -2.637876,
+        42.86688
+       ],
+       [
+        -2.637626,
+        42.866869
+       ],
+       [
+        -2.637431,
+        42.866706
+       ],
+       [
+        -2.636706,
+        42.866964
+       ],
+       [
+        -2.636928,
+        42.868035
+       ],
+       [
+        -2.637288,
+        42.869029
+       ],
+       [
+        -2.637704,
+        42.869877
+       ],
+       [
+        -2.63809,
+        42.87054
+       ],
+       [
+        -2.641096,
+        42.874899
+       ],
+       [
+        -2.6414,
+        42.876109
+       ],
+       [
+        -2.641934,
+        42.876441
+       ],
+       [
+        -2.642548,
+        42.877209
+       ],
+       [
+        -2.642859,
+        42.87745
+       ],
+       [
+        -2.643461,
+        42.876856
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -2.722893,
+        42.848149
+       ],
+       [
+        -2.722733,
+        42.847847
+       ],
+       [
+        -2.721398,
+        42.846792
+       ],
+       [
+        -2.721217,
+        42.846468
+       ],
+       [
+        -2.720782,
+        42.846162
+       ],
+       [
+        -2.720116,
+        42.845398
+       ],
+       [
+        -2.720422,
+        42.844508
+       ],
+       [
+        -2.719852,
+        42.843964
+       ],
+       [
+        -2.719483,
+        42.843711
+       ],
+       [
+        -2.718961,
+        42.843478
+       ],
+       [
+        -2.719762,
+        42.843998
+       ],
+       [
+        -2.719695,
+        42.844431
+       ],
+       [
+        -2.719772,
+        42.844891
+       ],
+       [
+        -2.720051,
+        42.845157
+       ],
+       [
+        -2.719995,
+        42.845517
+       ],
+       [
+        -2.719452,
+        42.846045
+       ],
+       [
+        -2.719526,
+        42.846532
+       ],
+       [
+        -2.71938,
+        42.846655
+       ],
+       [
+        -2.719095,
+        42.846512
+       ],
+       [
+        -2.719098,
+        42.846043
+       ],
+       [
+        -2.71944,
+        42.845236
+       ],
+       [
+        -2.71919,
+        42.844864
+       ],
+       [
+        -2.718628,
+        42.844207
+       ],
+       [
+        -2.717656,
+        42.843838
+       ],
+       [
+        -2.717219,
+        42.843479
+       ],
+       [
+        -2.717176,
+        42.843335
+       ],
+       [
+        -2.717416,
+        42.842902
+       ],
+       [
+        -2.717401,
+        42.842609
+       ],
+       [
+        -2.717536,
+        42.842404
+       ],
+       [
+        -2.71784,
+        42.842004
+       ],
+       [
+        -2.718954,
+        42.841102
+       ],
+       [
+        -2.719336,
+        42.840461
+       ],
+       [
+        -2.718972,
+        42.840521
+       ],
+       [
+        -2.718981,
+        42.840658
+       ],
+       [
+        -2.71772,
+        42.841738
+       ],
+       [
+        -2.717413,
+        42.84193
+       ],
+       [
+        -2.716789,
+        42.842133
+       ],
+       [
+        -2.716463,
+        42.842453
+       ],
+       [
+        -2.716103,
+        42.842561
+       ],
+       [
+        -2.71578,
+        42.842825
+       ],
+       [
+        -2.715666,
+        42.843019
+       ],
+       [
+        -2.715765,
+        42.843536
+       ],
+       [
+        -2.71638,
+        42.844079
+       ],
+       [
+        -2.717235,
+        42.845542
+       ],
+       [
+        -2.717258,
+        42.845727
+       ],
+       [
+        -2.716167,
+        42.845221
+       ],
+       [
+        -2.715934,
+        42.845187
+       ],
+       [
+        -2.715229,
+        42.844453
+       ],
+       [
+        -2.71466,
+        42.844124
+       ],
+       [
+        -2.714485,
+        42.843778
+       ],
+       [
+        -2.714476,
+        42.843568
+       ],
+       [
+        -2.714821,
+        42.843382
+       ],
+       [
+        -2.714913,
+        42.843238
+       ],
+       [
+        -2.714953,
+        42.84253
+       ],
+       [
+        -2.715309,
+        42.842088
+       ],
+       [
+        -2.715425,
+        42.84163
+       ],
+       [
+        -2.715612,
+        42.841323
+       ],
+       [
+        -2.715085,
+        42.841186
+       ],
+       [
+        -2.714085,
+        42.841247
+       ],
+       [
+        -2.71337,
+        42.841068
+       ],
+       [
+        -2.712865,
+        42.840753
+       ],
+       [
+        -2.712623,
+        42.840441
+       ],
+       [
+        -2.712731,
+        42.840227
+       ],
+       [
+        -2.713101,
+        42.840117
+       ],
+       [
+        -2.713209,
+        42.839842
+       ],
+       [
+        -2.713258,
+        42.839246
+       ],
+       [
+        -2.713153,
+        42.838829
+       ],
+       [
+        -2.713234,
+        42.838412
+       ],
+       [
+        -2.713429,
+        42.837806
+       ],
+       [
+        -2.713813,
+        42.837132
+       ],
+       [
+        -2.713864,
+        42.836759
+       ],
+       [
+        -2.714111,
+        42.836357
+       ],
+       [
+        -2.71414,
+        42.836012
+       ],
+       [
+        -2.714891,
+        42.83493
+       ],
+       [
+        -2.714752,
+        42.834547
+       ],
+       [
+        -2.711976,
+        42.83531
+       ],
+       [
+        -2.711441,
+        42.835524
+       ],
+       [
+        -2.711208,
+        42.835731
+       ],
+       [
+        -2.711085,
+        42.83605
+       ],
+       [
+        -2.711339,
+        42.836797
+       ],
+       [
+        -2.711766,
+        42.838617
+       ],
+       [
+        -2.71187,
+        42.839424
+       ],
+       [
+        -2.711829,
+        42.840635
+       ],
+       [
+        -2.711991,
+        42.840877
+       ],
+       [
+        -2.711685,
+        42.841233
+       ],
+       [
+        -2.711397,
+        42.842325
+       ],
+       [
+        -2.711476,
+        42.842406
+       ],
+       [
+        -2.711289,
+        42.843078
+       ],
+       [
+        -2.711183,
+        42.843074
+       ],
+       [
+        -2.710954,
+        42.843858
+       ],
+       [
+        -2.712445,
+        42.843829
+       ],
+       [
+        -2.712795,
+        42.844448
+       ],
+       [
+        -2.713531,
+        42.845321
+       ],
+       [
+        -2.714384,
+        42.845879
+       ],
+       [
+        -2.714688,
+        42.846228
+       ],
+       [
+        -2.714783,
+        42.847006
+       ],
+       [
+        -2.715314,
+        42.848208
+       ],
+       [
+        -2.71547,
+        42.849069
+       ],
+       [
+        -2.715393,
+        42.849341
+       ],
+       [
+        -2.715254,
+        42.849429
+       ],
+       [
+        -2.714619,
+        42.849506
+       ],
+       [
+        -2.714666,
+        42.849688
+       ],
+       [
+        -2.721996,
+        42.850796
+       ],
+       [
+        -2.722439,
+        42.850569
+       ],
+       [
+        -2.72273,
+        42.849428
+       ],
+       [
+        -2.722216,
+        42.849208
+       ],
+       [
+        -2.722136,
+        42.8491
+       ],
+       [
+        -2.722718,
+        42.848769
+       ],
+       [
+        -2.722856,
+        42.848473
+       ],
+       [
+        -2.722893,
+        42.848149
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -2.72385,
+        42.811105
+       ],
+       [
+        -2.723601,
+        42.810778
+       ],
+       [
+        -2.723652,
+        42.810333
+       ],
+       [
+        -2.723764,
+        42.810333
+       ],
+       [
+        -2.723287,
+        42.809983
+       ],
+       [
+        -2.72315,
+        42.810337
+       ],
+       [
+        -2.721721,
+        42.810815
+       ],
+       [
+        -2.721761,
+        42.810884
+       ],
+       [
+        -2.722675,
+        42.810621
+       ],
+       [
+        -2.722735,
+        42.810904
+       ],
+       [
+        -2.722614,
+        42.811345
+       ],
+       [
+        -2.722383,
+        42.811606
+       ],
+       [
+        -2.721694,
+        42.811842
+       ],
+       [
+        -2.720916,
+        42.81226
+       ],
+       [
+        -2.720653,
+        42.812781
+       ],
+       [
+        -2.72054,
+        42.813208
+       ],
+       [
+        -2.720111,
+        42.813332
+       ],
+       [
+        -2.72005,
+        42.813564
+       ],
+       [
+        -2.719604,
+        42.813714
+       ],
+       [
+        -2.719492,
+        42.813562
+       ],
+       [
+        -2.719556,
+        42.813235
+       ],
+       [
+        -2.719081,
+        42.813851
+       ],
+       [
+        -2.718741,
+        42.814009
+       ],
+       [
+        -2.717952,
+        42.814042
+       ],
+       [
+        -2.717577,
+        42.814157
+       ],
+       [
+        -2.717475,
+        42.813277
+       ],
+       [
+        -2.717516,
+        42.812945
+       ],
+       [
+        -2.717738,
+        42.812419
+       ],
+       [
+        -2.717928,
+        42.812313
+       ],
+       [
+        -2.717882,
+        42.812277
+       ],
+       [
+        -2.715505,
+        42.812548
+       ],
+       [
+        -2.715192,
+        42.81281
+       ],
+       [
+        -2.71512,
+        42.812899
+       ],
+       [
+        -2.715243,
+        42.812973
+       ],
+       [
+        -2.716431,
+        42.812834
+       ],
+       [
+        -2.716555,
+        42.812943
+       ],
+       [
+        -2.716289,
+        42.813573
+       ],
+       [
+        -2.716108,
+        42.813792
+       ],
+       [
+        -2.716012,
+        42.814157
+       ],
+       [
+        -2.714853,
+        42.81338
+       ],
+       [
+        -2.71477,
+        42.813261
+       ],
+       [
+        -2.714984,
+        42.813066
+       ],
+       [
+        -2.715018,
+        42.812849
+       ],
+       [
+        -2.714205,
+        42.812652
+       ],
+       [
+        -2.714052,
+        42.812829
+       ],
+       [
+        -2.714199,
+        42.813053
+       ],
+       [
+        -2.715827,
+        42.814191
+       ],
+       [
+        -2.716,
+        42.814389
+       ],
+       [
+        -2.716153,
+        42.814672
+       ],
+       [
+        -2.716072,
+        42.81512
+       ],
+       [
+        -2.715956,
+        42.81522
+       ],
+       [
+        -2.715688,
+        42.815252
+       ],
+       [
+        -2.715556,
+        42.815414
+       ],
+       [
+        -2.715361,
+        42.815264
+       ],
+       [
+        -2.714742,
+        42.815134
+       ],
+       [
+        -2.714732,
+        42.815638
+       ],
+       [
+        -2.713909,
+        42.816075
+       ],
+       [
+        -2.713783,
+        42.81606
+       ],
+       [
+        -2.713694,
+        42.815906
+       ],
+       [
+        -2.713576,
+        42.815139
+       ],
+       [
+        -2.71473,
+        42.815107
+       ],
+       [
+        -2.71474,
+        42.815054
+       ],
+       [
+        -2.7136,
+        42.815009
+       ],
+       [
+        -2.713574,
+        42.815066
+       ],
+       [
+        -2.712702,
+        42.815174
+       ],
+       [
+        -2.711605,
+        42.815535
+       ],
+       [
+        -2.711495,
+        42.815749
+       ],
+       [
+        -2.711262,
+        42.815787
+       ],
+       [
+        -2.711521,
+        42.816272
+       ],
+       [
+        -2.711463,
+        42.816949
+       ],
+       [
+        -2.711078,
+        42.816874
+       ],
+       [
+        -2.710731,
+        42.817448
+       ],
+       [
+        -2.710751,
+        42.817531
+       ],
+       [
+        -2.711026,
+        42.817533
+       ],
+       [
+        -2.710929,
+        42.817358
+       ],
+       [
+        -2.711094,
+        42.817237
+       ],
+       [
+        -2.711288,
+        42.817232
+       ],
+       [
+        -2.710903,
+        42.817934
+       ],
+       [
+        -2.708598,
+        42.819786
+       ],
+       [
+        -2.708277,
+        42.81985
+       ],
+       [
+        -2.708431,
+        42.819609
+       ],
+       [
+        -2.708166,
+        42.819909
+       ],
+       [
+        -2.707722,
+        42.819869
+       ],
+       [
+        -2.707024,
+        42.819964
+       ],
+       [
+        -2.706676,
+        42.820677
+       ],
+       [
+        -2.70621,
+        42.821126
+       ],
+       [
+        -2.706125,
+        42.821408
+       ],
+       [
+        -2.706231,
+        42.821444
+       ],
+       [
+        -2.706237,
+        42.821765
+       ],
+       [
+        -2.706115,
+        42.821813
+       ],
+       [
+        -2.706124,
+        42.82201
+       ],
+       [
+        -2.705841,
+        42.821945
+       ],
+       [
+        -2.705795,
+        42.822019
+       ],
+       [
+        -2.705786,
+        42.822466
+       ],
+       [
+        -2.70549,
+        42.823059
+       ],
+       [
+        -2.705154,
+        42.823255
+       ],
+       [
+        -2.705027,
+        42.823516
+       ],
+       [
+        -2.704765,
+        42.823765
+       ],
+       [
+        -2.704236,
+        42.823609
+       ],
+       [
+        -2.704045,
+        42.823663
+       ],
+       [
+        -2.703544,
+        42.824633
+       ],
+       [
+        -2.702173,
+        42.826849
+       ],
+       [
+        -2.702366,
+        42.826956
+       ],
+       [
+        -2.70252,
+        42.826756
+       ],
+       [
+        -2.702682,
+        42.826324
+       ],
+       [
+        -2.703095,
+        42.825769
+       ],
+       [
+        -2.70346,
+        42.824908
+       ],
+       [
+        -2.703758,
+        42.824625
+       ],
+       [
+        -2.704015,
+        42.824122
+       ],
+       [
+        -2.704174,
+        42.824119
+       ],
+       [
+        -2.704285,
+        42.824888
+       ],
+       [
+        -2.70435,
+        42.824917
+       ],
+       [
+        -2.704289,
+        42.824119
+       ],
+       [
+        -2.704464,
+        42.824035
+       ],
+       [
+        -2.705624,
+        42.823976
+       ],
+       [
+        -2.705687,
+        42.824777
+       ],
+       [
+        -2.705804,
+        42.825052
+       ],
+       [
+        -2.705692,
+        42.825572
+       ],
+       [
+        -2.705302,
+        42.827011
+       ],
+       [
+        -2.704793,
+        42.827747
+       ],
+       [
+        -2.704777,
+        42.827874
+       ],
+       [
+        -2.705405,
+        42.826944
+       ],
+       [
+        -2.705817,
+        42.825255
+       ],
+       [
+        -2.706259,
+        42.82537
+       ],
+       [
+        -2.706157,
+        42.825786
+       ],
+       [
+        -2.706114,
+        42.826864
+       ],
+       [
+        -2.706034,
+        42.827328
+       ],
+       [
+        -2.705727,
+        42.828012
+       ],
+       [
+        -2.705521,
+        42.828214
+       ],
+       [
+        -2.705136,
+        42.828366
+       ],
+       [
+        -2.705183,
+        42.828466
+       ],
+       [
+        -2.705449,
+        42.828502
+       ],
+       [
+        -2.705419,
+        42.828353
+       ],
+       [
+        -2.705754,
+        42.82812
+       ],
+       [
+        -2.705933,
+        42.827857
+       ],
+       [
+        -2.706151,
+        42.827406
+       ],
+       [
+        -2.70621,
+        42.826954
+       ],
+       [
+        -2.706419,
+        42.826436
+       ],
+       [
+        -2.706542,
+        42.826368
+       ],
+       [
+        -2.707187,
+        42.826521
+       ],
+       [
+        -2.707097,
+        42.826732
+       ],
+       [
+        -2.70712,
+        42.827122
+       ],
+       [
+        -2.706819,
+        42.827454
+       ],
+       [
+        -2.706459,
+        42.828179
+       ],
+       [
+        -2.706093,
+        42.828399
+       ],
+       [
+        -2.705252,
+        42.828605
+       ],
+       [
+        -2.705476,
+        42.828695
+       ],
+       [
+        -2.705763,
+        42.828683
+       ],
+       [
+        -2.705805,
+        42.828569
+       ],
+       [
+        -2.706061,
+        42.828555
+       ],
+       [
+        -2.7061,
+        42.828594
+       ],
+       [
+        -2.705995,
+        42.828705
+       ],
+       [
+        -2.705855,
+        42.828723
+       ],
+       [
+        -2.706071,
+        42.828895
+       ],
+       [
+        -2.707608,
+        42.828625
+       ],
+       [
+        -2.707952,
+        42.828497
+       ],
+       [
+        -2.709751,
+        42.828396
+       ],
+       [
+        -2.713261,
+        42.826909
+       ],
+       [
+        -2.713609,
+        42.826855
+       ],
+       [
+        -2.713716,
+        42.825722
+       ],
+       [
+        -2.714444,
+        42.825631
+       ],
+       [
+        -2.714718,
+        42.825845
+       ],
+       [
+        -2.714769,
+        42.825786
+       ],
+       [
+        -2.714637,
+        42.825716
+       ],
+       [
+        -2.714703,
+        42.825565
+       ],
+       [
+        -2.714249,
+        42.82524
+       ],
+       [
+        -2.713944,
+        42.824429
+       ],
+       [
+        -2.713771,
+        42.823682
+       ],
+       [
+        -2.713621,
+        42.82372
+       ],
+       [
+        -2.713535,
+        42.823407
+       ],
+       [
+        -2.713422,
+        42.82337
+       ],
+       [
+        -2.713658,
+        42.822791
+       ],
+       [
+        -2.713733,
+        42.822792
+       ],
+       [
+        -2.713602,
+        42.82328
+       ],
+       [
+        -2.713782,
+        42.823493
+       ],
+       [
+        -2.713718,
+        42.823591
+       ],
+       [
+        -2.714087,
+        42.823697
+       ],
+       [
+        -2.714264,
+        42.823854
+       ],
+       [
+        -2.714387,
+        42.824309
+       ],
+       [
+        -2.714892,
+        42.825158
+       ],
+       [
+        -2.714974,
+        42.825155
+       ],
+       [
+        -2.714839,
+        42.824955
+       ],
+       [
+        -2.715082,
+        42.824847
+       ],
+       [
+        -2.715483,
+        42.825191
+       ],
+       [
+        -2.715655,
+        42.825495
+       ],
+       [
+        -2.715691,
+        42.825722
+       ],
+       [
+        -2.715334,
+        42.825773
+       ],
+       [
+        -2.715134,
+        42.825502
+       ],
+       [
+        -2.715063,
+        42.825507
+       ],
+       [
+        -2.715185,
+        42.825821
+       ],
+       [
+        -2.715097,
+        42.825839
+       ],
+       [
+        -2.715422,
+        42.826164
+       ],
+       [
+        -2.715409,
+        42.826269
+       ],
+       [
+        -2.715223,
+        42.826244
+       ],
+       [
+        -2.715064,
+        42.826002
+       ],
+       [
+        -2.714828,
+        42.826023
+       ],
+       [
+        -2.714923,
+        42.826496
+       ],
+       [
+        -2.715375,
+        42.827222
+       ],
+       [
+        -2.716784,
+        42.827789
+       ],
+       [
+        -2.716965,
+        42.827615
+       ],
+       [
+        -2.717543,
+        42.827837
+       ],
+       [
+        -2.717751,
+        42.827799
+       ],
+       [
+        -2.718113,
+        42.827947
+       ],
+       [
+        -2.718497,
+        42.828253
+       ],
+       [
+        -2.718964,
+        42.828331
+       ],
+       [
+        -2.719241,
+        42.828531
+       ],
+       [
+        -2.72038,
+        42.828926
+       ],
+       [
+        -2.720644,
+        42.82919
+       ],
+       [
+        -2.720473,
+        42.82933
+       ],
+       [
+        -2.718623,
+        42.830015
+       ],
+       [
+        -2.718444,
+        42.829269
+       ],
+       [
+        -2.718151,
+        42.828575
+       ],
+       [
+        -2.717972,
+        42.828398
+       ],
+       [
+        -2.717776,
+        42.828407
+       ],
+       [
+        -2.71774,
+        42.828603
+       ],
+       [
+        -2.717814,
+        42.828674
+       ],
+       [
+        -2.717605,
+        42.828728
+       ],
+       [
+        -2.717789,
+        42.828925
+       ],
+       [
+        -2.717927,
+        42.829961
+       ],
+       [
+        -2.717682,
+        42.830394
+       ],
+       [
+        -2.717658,
+        42.830723
+       ],
+       [
+        -2.718041,
+        42.830454
+       ],
+       [
+        -2.71803,
+        42.830337
+       ],
+       [
+        -2.717913,
+        42.830429
+       ],
+       [
+        -2.717827,
+        42.830385
+       ],
+       [
+        -2.718049,
+        42.830044
+       ],
+       [
+        -2.718082,
+        42.829571
+       ],
+       [
+        -2.718138,
+        42.829561
+       ],
+       [
+        -2.718292,
+        42.829873
+       ],
+       [
+        -2.718249,
+        42.830069
+       ],
+       [
+        -2.718376,
+        42.829985
+       ],
+       [
+        -2.718522,
+        42.830008
+       ],
+       [
+        -2.718592,
+        42.83024
+       ],
+       [
+        -2.719003,
+        42.830179
+       ],
+       [
+        -2.718657,
+        42.830139
+       ],
+       [
+        -2.71919,
+        42.829927
+       ],
+       [
+        -2.719239,
+        42.82984
+       ],
+       [
+        -2.719344,
+        42.82997
+       ],
+       [
+        -2.719413,
+        42.829955
+       ],
+       [
+        -2.719354,
+        42.829854
+       ],
+       [
+        -2.720032,
+        42.829585
+       ],
+       [
+        -2.720121,
+        42.829724
+       ],
+       [
+        -2.719931,
+        42.829734
+       ],
+       [
+        -2.720052,
+        42.829871
+       ],
+       [
+        -2.720252,
+        42.829734
+       ],
+       [
+        -2.720147,
+        42.829561
+       ],
+       [
+        -2.720752,
+        42.829313
+       ],
+       [
+        -2.721198,
+        42.829571
+       ],
+       [
+        -2.720247,
+        42.829979
+       ],
+       [
+        -2.721406,
+        42.829589
+       ],
+       [
+        -2.721014,
+        42.829376
+       ],
+       [
+        -2.72047,
+        42.828855
+       ],
+       [
+        -2.719878,
+        42.82872
+       ],
+       [
+        -2.717927,
+        42.827745
+       ],
+       [
+        -2.717227,
+        42.827639
+       ],
+       [
+        -2.716045,
+        42.827188
+       ],
+       [
+        -2.715736,
+        42.827002
+       ],
+       [
+        -2.715695,
+        42.826878
+       ],
+       [
+        -2.715749,
+        42.826318
+       ],
+       [
+        -2.715662,
+        42.82608
+       ],
+       [
+        -2.715865,
+        42.825673
+       ],
+       [
+        -2.715826,
+        42.825239
+       ],
+       [
+        -2.716507,
+        42.82567
+       ],
+       [
+        -2.717233,
+        42.826334
+       ],
+       [
+        -2.717302,
+        42.826316
+       ],
+       [
+        -2.717286,
+        42.825935
+       ],
+       [
+        -2.717777,
+        42.82581
+       ],
+       [
+        -2.717541,
+        42.825333
+       ],
+       [
+        -2.717541,
+        42.825198
+       ],
+       [
+        -2.717676,
+        42.825123
+       ],
+       [
+        -2.717617,
+        42.825003
+       ],
+       [
+        -2.717188,
+        42.824799
+       ],
+       [
+        -2.71723,
+        42.824417
+       ],
+       [
+        -2.716775,
+        42.823597
+       ],
+       [
+        -2.716709,
+        42.823342
+       ],
+       [
+        -2.716758,
+        42.822857
+       ],
+       [
+        -2.716845,
+        42.822887
+       ],
+       [
+        -2.716778,
+        42.823391
+       ],
+       [
+        -2.71687,
+        42.823526
+       ],
+       [
+        -2.716904,
+        42.82289
+       ],
+       [
+        -2.717027,
+        42.822538
+       ],
+       [
+        -2.717345,
+        42.821912
+       ],
+       [
+        -2.717707,
+        42.82136
+       ],
+       [
+        -2.717853,
+        42.82127
+       ],
+       [
+        -2.718123,
+        42.821173
+       ],
+       [
+        -2.718318,
+        42.821258
+       ],
+       [
+        -2.718484,
+        42.82145
+       ],
+       [
+        -2.718448,
+        42.821666
+       ],
+       [
+        -2.718592,
+        42.821782
+       ],
+       [
+        -2.718853,
+        42.821638
+       ],
+       [
+        -2.718735,
+        42.821143
+       ],
+       [
+        -2.71882,
+        42.820941
+       ],
+       [
+        -2.71939,
+        42.820801
+       ],
+       [
+        -2.719718,
+        42.820503
+       ],
+       [
+        -2.719541,
+        42.820109
+       ],
+       [
+        -2.719941,
+        42.819705
+       ],
+       [
+        -2.719867,
+        42.819587
+       ],
+       [
+        -2.719658,
+        42.819522
+       ],
+       [
+        -2.719915,
+        42.819321
+       ],
+       [
+        -2.719873,
+        42.81918
+       ],
+       [
+        -2.719481,
+        42.819403
+       ],
+       [
+        -2.718935,
+        42.819182
+       ],
+       [
+        -2.718726,
+        42.818921
+       ],
+       [
+        -2.719119,
+        42.81863
+       ],
+       [
+        -2.719006,
+        42.818531
+       ],
+       [
+        -2.719297,
+        42.818367
+       ],
+       [
+        -2.719242,
+        42.818229
+       ],
+       [
+        -2.719063,
+        42.818009
+       ],
+       [
+        -2.71892,
+        42.81795
+       ],
+       [
+        -2.718247,
+        42.817937
+       ],
+       [
+        -2.718973,
+        42.818007
+       ],
+       [
+        -2.719071,
+        42.818122
+       ],
+       [
+        -2.718939,
+        42.818089
+       ],
+       [
+        -2.718891,
+        42.818266
+       ],
+       [
+        -2.718955,
+        42.818339
+       ],
+       [
+        -2.718797,
+        42.818459
+       ],
+       [
+        -2.718188,
+        42.81828
+       ],
+       [
+        -2.718092,
+        42.818331
+       ],
+       [
+        -2.718019,
+        42.818505
+       ],
+       [
+        -2.717767,
+        42.818664
+       ],
+       [
+        -2.71763,
+        42.818866
+       ],
+       [
+        -2.717657,
+        42.819417
+       ],
+       [
+        -2.717367,
+        42.81948
+       ],
+       [
+        -2.716879,
+        42.819388
+       ],
+       [
+        -2.716852,
+        42.81927
+       ],
+       [
+        -2.717003,
+        42.819179
+       ],
+       [
+        -2.717021,
+        42.819004
+       ],
+       [
+        -2.717231,
+        42.818869
+       ],
+       [
+        -2.717233,
+        42.818764
+       ],
+       [
+        -2.717072,
+        42.818613
+       ],
+       [
+        -2.717164,
+        42.818365
+       ],
+       [
+        -2.717408,
+        42.818164
+       ],
+       [
+        -2.717601,
+        42.818223
+       ],
+       [
+        -2.717829,
+        42.818176
+       ],
+       [
+        -2.718179,
+        42.817938
+       ],
+       [
+        -2.717845,
+        42.817912
+       ],
+       [
+        -2.717487,
+        42.817959
+       ],
+       [
+        -2.717126,
+        42.818192
+       ],
+       [
+        -2.716665,
+        42.819142
+       ],
+       [
+        -2.716418,
+        42.819935
+       ],
+       [
+        -2.716292,
+        42.820088
+       ],
+       [
+        -2.715959,
+        42.820136
+       ],
+       [
+        -2.715207,
+        42.819798
+       ],
+       [
+        -2.715106,
+        42.819699
+       ],
+       [
+        -2.715175,
+        42.819659
+       ],
+       [
+        -2.715227,
+        42.819323
+       ],
+       [
+        -2.715232,
+        42.819138
+       ],
+       [
+        -2.715144,
+        42.81911
+       ],
+       [
+        -2.715315,
+        42.818732
+       ],
+       [
+        -2.715256,
+        42.818492
+       ],
+       [
+        -2.715326,
+        42.818333
+       ],
+       [
+        -2.715908,
+        42.817491
+       ],
+       [
+        -2.715893,
+        42.817079
+       ],
+       [
+        -2.716313,
+        42.816547
+       ],
+       [
+        -2.716739,
+        42.816379
+       ],
+       [
+        -2.716782,
+        42.816251
+       ],
+       [
+        -2.716683,
+        42.815819
+       ],
+       [
+        -2.717201,
+        42.815704
+       ],
+       [
+        -2.717273,
+        42.815572
+       ],
+       [
+        -2.717188,
+        42.815368
+       ],
+       [
+        -2.7173,
+        42.81526
+       ],
+       [
+        -2.717283,
+        42.815052
+       ],
+       [
+        -2.717485,
+        42.814922
+       ],
+       [
+        -2.717552,
+        42.814562
+       ],
+       [
+        -2.719307,
+        42.813973
+       ],
+       [
+        -2.719414,
+        42.81379
+       ],
+       [
+        -2.719741,
+        42.813887
+       ],
+       [
+        -2.719964,
+        42.813759
+       ],
+       [
+        -2.720106,
+        42.813779
+       ],
+       [
+        -2.720235,
+        42.813934
+       ],
+       [
+        -2.720425,
+        42.813733
+       ],
+       [
+        -2.720688,
+        42.813678
+       ],
+       [
+        -2.720672,
+        42.813603
+       ],
+       [
+        -2.720905,
+        42.813423
+       ],
+       [
+        -2.721155,
+        42.81306
+       ],
+       [
+        -2.720771,
+        42.813094
+       ],
+       [
+        -2.721173,
+        42.812368
+       ],
+       [
+        -2.721544,
+        42.812065
+       ],
+       [
+        -2.722539,
+        42.811764
+       ],
+       [
+        -2.722863,
+        42.811392
+       ],
+       [
+        -2.722949,
+        42.811109
+       ],
+       [
+        -2.722946,
+        42.810567
+       ],
+       [
+        -2.723338,
+        42.810461
+       ],
+       [
+        -2.723368,
+        42.810237
+       ],
+       [
+        -2.723502,
+        42.810286
+       ],
+       [
+        -2.723507,
+        42.810951
+       ],
+       [
+        -2.723688,
+        42.811075
+       ],
+       [
+        -2.723661,
+        42.811158
+       ],
+       [
+        -2.723767,
+        42.811201
+       ],
+       [
+        -2.72385,
+        42.811105
+       ]
+      ],
+      [
+       [
+        -2.706178,
+        42.822128
+       ],
+       [
+        -2.706086,
+        42.822664
+       ],
+       [
+        -2.705911,
+        42.822731
+       ],
+       [
+        -2.705838,
+        42.822677
+       ],
+       [
+        -2.706021,
+        42.822138
+       ],
+       [
+        -2.706178,
+        42.822128
+       ]
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/27083922",
+    "https://www.openstreetmap.org/way/45017050",
+    "https://www.openstreetmap.org/way/45099839",
+    "https://www.openstreetmap.org/way/291175247",
+    "https://www.openstreetmap.org/way/587305695",
+    "https://www.openstreetmap.org/relation/11856266"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Salburua_01.jpg/1280px-Salburua_01.jpg",
+    "type": "photo",
+    "caption": "ทะเลสาบในพื้นที่ชุ่มน้ำ Salburua ใกล้จุดชมนก ผืนน้ำตื้นสลับกอพืชน้ำ มีแนวเขา Elgea และ Aizkorri ที่ปกคลุมหิมะเป็นฉากหลัง",
+    "credit": "Basotxerri (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Salburua_01.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Vitoria_05_2012_Anillo_Verde_1922.JPG/1280px-Vitoria_05_2012_Anillo_Verde_1922.JPG",
+    "type": "photo",
+    "caption": "บึงใน Salburua ที่ฟื้นฟูแล้ว มีดอกไอริสสีเหลืองและพืชชายน้ำ โดยมีอาคารที่พักอาศัยของย่านใหม่ฝั่งตะวันออกของเมืองอยู่ติดขอบวงแหวน",
+    "credit": "Mariordo (Mario Roberto Duran Ortiz) (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitoria_05_2012_Anillo_Verde_1922.JPG",
+    "year": 2012
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vitoria_05_2012_Green_Belt_Panorama_1913.jpg/1280px-Vitoria_05_2012_Green_Belt_Panorama_1913.jpg",
+    "type": "photo",
+    "caption": "ภาพพาโนรามาของวงแหวนสีเขียวฝั่ง Salburua ทุ่งหญ้าเขียวและบ่อน้ำที่ล้อมด้วยแนวป่าละเมาะ",
+    "credit": "Mariordo (Mario Roberto Duran Ortiz) (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitoria_05_2012_Green_Belt_Panorama_1913.jpg",
+    "year": 2012
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Salburuako_hezegunea.jpg/1280px-Salburuako_hezegunea.jpg",
+    "type": "photo",
+    "caption": "พื้นที่ชุ่มน้ำ Salburua ในฤดูใบไม้ผลิ ดงกกและพืชน้ำขึ้นหนาแน่นในบึงตื้น มีเทือกเขาอยู่ไกลออกไป",
+    "credit": "Gartxoak (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Salburuako_hezegunea.jpg",
+    "year": 2011
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Salburuako_putzu_urdinak.jpg/1280px-Salburuako_putzu_urdinak.jpg",
+    "type": "photo",
+    "caption": "บึงน้ำเปิดของ Salburua ใต้ท้องฟ้าใส ขอบบึงเป็นแนวต้นไม้และพืชชายน้ำ",
+    "credit": "Iratiaies (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Salburuako_putzu_urdinak.jpg",
+    "year": 2022
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Balsas_de_Salburua.JPG/1280px-Balsas_de_Salburua.JPG",
+    "type": "photo",
+    "caption": "บึง (balsa) ของ Salburua ล้อมด้วยแนวต้นป็อปลาร์และกอพืชชายน้ำ",
+    "credit": "Yrithinnd (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Balsas_de_Salburua.JPG",
+    "year": 2007
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ataria_-_Ataria_Interpretation_Centre_of_the_Salburua_wetlands_-_Tagzania_-_1778320438630.jpg/1280px-Ataria_-_Ataria_Interpretation_Centre_of_the_Salburua_wetlands_-_Tagzania_-_1778320438630.jpg",
+    "type": "photo",
+    "caption": "ศูนย์ข้อมูลธรรมชาติ Ataria อาคารโครงสร้างไม้ยื่นออกไปทางพื้นที่ชุ่มน้ำ Salburua พร้อมทางเดินลาดเข้าสู่อาคาร",
+    "credit": "Carlos (Tagzania user ID: 3182) (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Ataria_-_Ataria_Interpretation_Centre_of_the_Salburua_wetlands_-_Tagzania_-_1778320438630.jpg",
+    "year": 2026
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Vitoria_-_Salburua_-_Ataria_02.jpg/1280px-Vitoria_-_Salburua_-_Ataria_02.jpg",
+    "type": "photo",
+    "caption": "ม้านั่งในศาลาชมวิวคอนกรีตของศูนย์ Ataria มองออกไปยังผืนน้ำและแนวต้นไม้ของ Salburua",
+    "credit": "Basotxerri (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Salburua_-_Ataria_02.jpg",
+    "year": 2017
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ataria_-_Ataria_Interpretation_Centre_of_the_Salburua_wetlands_-_Tagzania_-_1778320439036.jpg/1280px-Ataria_-_Ataria_Interpretation_Centre_of_the_Salburua_wetlands_-_Tagzania_-_1778320439036.jpg",
+    "type": "photo",
+    "caption": "ทางเดินยกระดับ (boardwalk) เลียบบึงใน Salburua ใกล้ศูนย์ Ataria ท่ามกลางพืชชายน้ำและป่าริมน้ำ",
+    "credit": "Carlos (Tagzania user ID: 3182) (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Ataria_-_Ataria_Interpretation_Centre_of_the_Salburua_wetlands_-_Tagzania_-_1778320439036.jpg",
+    "year": 2026
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Vitoria_-_Parque_de_Armentia_10.jpg/1280px-Vitoria_-_Parque_de_Armentia_10.jpg",
+    "type": "photo",
+    "caption": "ทางจักรยานและทางเดินเท้าแยกกันในสวน Armentia ขนานแนวรั้วไม้ โดยมีอาคารชุดของย่านใหม่ทางใต้อยู่ด้านหลัง",
+    "credit": "Zarateman (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Armentia_10.jpg",
+    "year": 2018
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Vitoria_-_Parque_de_Armentia_06.jpg/1280px-Vitoria_-_Parque_de_Armentia_06.jpg",
+    "type": "photo",
+    "caption": "ทุ่งหญ้าและต้นไม้ปลูกใหม่ในสวน Armentia บริเวณรอยต่อกับย่านที่พักอาศัย",
+    "credit": "Zarateman (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Armentia_06.jpg",
+    "year": 2018
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Vitoria_-_Parque_de_Armentia_18.jpg/1280px-Vitoria_-_Parque_de_Armentia_18.jpg",
+    "type": "photo",
+    "caption": "ทุ่งหญ้าและกลุ่มต้นไม้ในสวน Armentia มีเนินเขาป่าทางใต้ของเมืองเป็นฉากหลัง",
+    "credit": "Zarateman (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Armentia_18.jpg",
+    "year": 2018
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Vitoria_-_Campas_de_Ol%C3%A1rizu_01.jpg/1280px-Vitoria_-_Campas_de_Ol%C3%A1rizu_01.jpg",
+    "type": "photo",
+    "caption": "ทุ่งหญ้ากว้าง (campas) ของสวน Olarizu ล้อมด้วยแถวต้นไม้ใหญ่",
+    "credit": "Basotxerri (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Campas_de_Ol%C3%A1rizu_01.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Vitoria_-_Jard%C3%ADn_bot%C3%A1nico_y_campas_de_Ol%C3%A1rizu_6.jpg/1280px-Vitoria_-_Jard%C3%ADn_bot%C3%A1nico_y_campas_de_Ol%C3%A1rizu_6.jpg",
+    "type": "photo",
+    "caption": "สนามหญ้าและทางเดินในสวนพฤกษศาสตร์และทุ่งหญ้า Olarizu มุ่งสู่เนิน Olarizu",
+    "credit": "Zarateman (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Jard%C3%ADn_bot%C3%A1nico_y_campas_de_Ol%C3%A1rizu_6.jpg",
+    "year": 2019
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Gasteiz_hiriaren_ikuspegia_olarizutik.jpg/1280px-Gasteiz_hiriaren_ikuspegia_olarizutik.jpg",
+    "type": "photo",
+    "caption": "ทิวทัศน์เมือง Vitoria-Gasteiz มองจากเนิน Olarizu ทุ่งเกษตรและแนวต้นไม้ของวงแหวนคั่นระหว่างเมืองกับชนบท ผู้คนเดินบนทางเดิน",
+    "credit": "Asier Sarasua Garmendia, Assar (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gasteiz_hiriaren_ikuspegia_olarizutik.jpg",
+    "year": 2008
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Vitoria_-_Anillo_Verde_en_la_ribera_del_r%C3%ADo_Zadorra_03.jpg/1280px-Vitoria_-_Anillo_Verde_en_la_ribera_del_r%C3%ADo_Zadorra_03.jpg",
+    "type": "photo",
+    "caption": "แม่น้ำ Zadorra ทางเหนือของเมือง ช่วงที่วงแหวนสีเขียวเลียบริมฝั่ง มีพืชริมน้ำและทางเดินยกระดับ",
+    "credit": "Zarateman (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Anillo_Verde_en_la_ribera_del_r%C3%ADo_Zadorra_03.jpg",
+    "year": 2014
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Vitoria_-_el_r%C3%ADo_Zadorra_a_su_paso_por_Gamarra_Mayor.jpg/1280px-Vitoria_-_el_r%C3%ADo_Zadorra_a_su_paso_por_Gamarra_Mayor.jpg",
+    "type": "photo",
+    "caption": "แม่น้ำ Zadorra ไหลผ่าน Gamarra Mayor ริมฝั่งเป็นป่าริมน้ำและทุ่งหญ้าที่ปล่อยให้ขึ้นตามธรรมชาติ",
+    "credit": "Zarateman (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitoria_-_el_r%C3%ADo_Zadorra_a_su_paso_por_Gamarra_Mayor.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Vitoria_-_Bosque_de_Zabalgana_04.jpg/1280px-Vitoria_-_Bosque_de_Zabalgana_04.jpg",
+    "type": "photo",
+    "caption": "ทางเดินในป่าโอ๊ก Zabalgana ทางตะวันตกของเมือง ช่วงต้นฤดูใบไม้ผลิ",
+    "credit": "Zarateman (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Bosque_de_Zabalgana_04.jpg",
+    "year": 2020
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Vitoria_-_Anillo_Verde%2C_camino_de_Zuazo_2.jpg/1280px-Vitoria_-_Anillo_Verde%2C_camino_de_Zuazo_2.jpg",
+    "type": "photo",
+    "caption": "ทางเดิน-ปั่นจักรยานของวงแหวนสีเขียวบนเส้นทางไป Zuazo ทางตะวันตกของเมือง ลอดใต้ร่มไม้หนาทึบ",
+    "credit": "Zarateman (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Anillo_Verde,_camino_de_Zuazo_2.jpg",
+    "year": 2025
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Puente_Anillo_Verde_01.jpg/1280px-Puente_Anillo_Verde_01.jpg",
+    "type": "photo",
+    "caption": "สะพานไม้ข้ามลำรางบนเส้นทางวงแหวนสีเขียว ทางเดินปูผิวเชื่อมสวนชานเมืองกับทุ่งเกษตร",
+    "credit": "Basotxerri (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Puente_Anillo_Verde_01.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Eraztun_berdea.png/1280px-Eraztun_berdea.png",
+    "type": "plan",
+    "caption": "แผนที่วงแหวนสีเขียวของ Vitoria-Gasteiz (Gasteizko eraztun berdea) แสดงสวนชานเมือง ป่า และทางเชื่อมสีเขียวที่ล้อมรอบเขตเมือง เช่น Salburua ทางตะวันออก Zabalgana และ Armentia ทางตะวันตก Olarizu ทางใต้ และแม่น้ำ Zadorra ทางเหนือ",
+    "credit": "Theklan (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Eraztun_berdea.png",
+    "year": 2021
+   }
+  ],
+  "research": [
+   {
+    "title": "El anillo verde de Vitoria-Gasteiz",
+    "authors": "Blanca Marañón",
+    "year": 2001,
+    "journal": "Informes de la Construcción 53(475)",
+    "url": "https://doi.org/10.3989/ic.2001.v53.i475.657",
+    "note_th": "บทความจากนักวางแผนของ CEA อธิบายที่มา เป้าหมาย และการฟื้นฟูนิเวศ-ภูมิทัศน์ของพื้นที่เสื่อมโทรมชายเมืองจนกลายเป็น 'วงแหวนสีเขียวอเนกประสงค์' และประโยชน์ด้านสิ่งแวดล้อม สังคม และเศรษฐกิจ"
+   },
+   {
+    "title": "El anillo verde de Vitoria-Gasteiz. Una práctica exitosa para un planeamiento urbano sostenible",
+    "authors": "Itziar Aguado Moralejo, José M. Barrutia, Carmen Echebarria",
+    "year": 2013,
+    "journal": "Boletín de la Asociación de Geógrafos Españoles 61",
+    "url": "https://doi.org/10.21138/bage.1548",
+    "note_th": "สรุปวงแหวนในฐานะแนวปฏิบัติที่ดีด้านการวางแผนเมืองยั่งยืน ทั้งการฟื้น Salburua การปรับปรุงแม่น้ำ Zadorra การออกแบบดูแลต่ำ และชี้จุดอ่อนเรื่องการไม่มีกฎหมายเฉพาะและแรงกดดันจากการใช้งาน"
+   },
+   {
+    "title": "Funzioni ecologiche ed infrastrutture verdi in città: Vitoria-Gasteiz",
+    "authors": "Rafael Córdoba Hernández, María Victoria Fernández Áñez, Francesca Lotta",
+    "year": 2015,
+    "journal": "Scienze del Territorio",
+    "url": "https://doi.org/10.13128/scienze_territorio-16276",
+    "note_th": "วิเคราะห์หน้าที่ทางนิเวศและโครงสร้างพื้นฐานสีเขียวของ Vitoria-Gasteiz รวมถึงวงแหวนสีเขียว ในฐานะกรณีศึกษาเมืองขนาดกลางของยุโรปตอนใต้หลังได้ตำแหน่ง European Green Capital"
+   },
+   {
+    "title": "Análisis y caracterización geoespacial del modelo de cinturón verde en Vitoria-Gasteiz: Cambio, complejidad y oportunidad en el borde urbano (1993-2018)",
+    "authors": "Rebeca Dios Lema",
+    "year": 2020,
+    "journal": "Territorios en Formación 17",
+    "url": "https://doi.org/10.20868/tf.2020.17.4499",
+    "note_th": "วิเคราะห์เชิงพื้นที่จากแผนที่และข้อมูลเวกเตอร์ 25 ปีแรกของวงแหวน (1993–2018) เพื่อทบทวนกระบวนการ กลยุทธ์ การออกแบบ และการจัดการของขอบเมือง"
+   },
+   {
+    "title": "Desarrollo y evolución diacrónica de los usos del suelo del Anillo Verde de Vitoria-Gasteiz (País Vasco)",
+    "authors": "Peio Lozano Valencia, Oihane Bejarano-Gubia",
+    "year": 2023,
+    "journal": "Ciudad y Territorio Estudios Territoriales",
+    "url": "https://doi.org/10.37230/cytet.2023.215.6",
+    "note_th": "ศึกษาการเปลี่ยนแปลงการใช้ที่ดินของวงแหวนตั้งแต่เริ่มโครงการจนปัจจุบัน จากภาพถ่ายทางอากาศหลายช่วงเวลาและเอกสารของเทศบาล"
+   },
+   {
+    "title": "Quince años de regeneración en el Anillo Verde de Vitoria-Gasteiz: proyecto y realidad de la conectividad entre el Bosque de Armentia y el Río Zadorra",
+    "authors": "Elena Escudero López, Pedro García Martínez, Irene Zúñiga Sagredo",
+    "year": 2025,
+    "journal": "ZARCH",
+    "url": "https://doi.org/10.26754/ojs_zarch/zarch.20252511772",
+    "note_th": "เปรียบเทียบเอกสารโครงการกับสภาพจริง 15 ปีหลังก่อสร้าง ของช่วงวงแหวนด้านตะวันตกที่เชื่อมป่า Armentia กับแม่น้ำ Zadorra"
+   },
+   {
+    "title": "Nitrate attenuation in the Salburua wetland (Basque Country). Hydrogeological context",
+    "authors": "Iñaki Antigüedad, Miren Martínez-Santos, et al.",
+    "year": 2009,
+    "journal": "Boletín Geológico y Minero 120(3)",
+    "url": "https://doi.org/10.21701/bolgeomin.120.3.006",
+    "note_th": "ศึกษาอุทกธรณีของพื้นที่ชุ่มน้ำ Salburua ที่ฟื้นฟูแล้ว พบว่าช่วยลดไนเตรตในน้ำใต้ดินจากพื้นที่เกษตร (เกิน 50 มก./ล.) โดยเฉพาะผ่านกระบวนการดีไนตริฟิเคชัน"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia — Green Belt of Vitoria-Gasteiz",
+    "url": "https://en.wikipedia.org/wiki/Green_Belt_of_Vitoria-Gasteiz"
+   },
+   {
+    "title": "Wikipedia (es) — Anillo Verde de Vitoria",
+    "url": "https://es.wikipedia.org/wiki/Anillo_Verde_de_Vitoria"
+   },
+   {
+    "title": "Wikipedia (es) — Humedales de Salburua",
+    "url": "https://es.wikipedia.org/wiki/Humedales_de_Salburua"
+   },
+   {
+    "title": "Agustí Agut Escrig (Unidad de Anillo Verde y Biodiversidad, Ayuntamiento de Vitoria-Gasteiz) — El Anillo Verde de Vitoria-Gasteiz, ponencia CENEAM 2026",
+    "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/grupos-de-trabajo-y-seminarios/equipamientos-de-educacion-ambiental/2026/PONENCIA%20AYTO-AGUSTI.pdf"
+   },
+   {
+    "title": "Ayuntamiento de Vitoria-Gasteiz — Estudio de movilidad y espacio público: Verde urbano / El Anillo Verde (PDF)",
+    "url": "https://www.vitoria-gasteiz.org/http/wb021/contenidosEstaticos/adjuntos/es/39/17/23917.pdf"
+   },
+   {
+    "title": "Interreg Europe — Good practice: Green Belt of Vitoria-Gasteiz (2021)",
+    "url": "https://www.interregeurope.eu/good-practices/green-belt-of-vitoria-gasteiz"
+   },
+   {
+    "title": "Gasteiz Hoy — El Anillo Verde de Vitoria-Gasteiz: el germen de la Green Capital (2018)",
+    "url": "https://www.gasteizhoy.com/anillo-verde-25-anos-vitoria/"
+   },
+   {
+    "title": "Aguado, Barrutia & Echebarria (2013) — BAGE 61 (PDF)",
+    "url": "https://bage.age-geografia.es/ojs/index.php/bage/article/download/1548/1468/1534"
+   },
+   {
+    "title": "Turismo Euskadi — Zabalgana, Salburua, Olarizu and Armentia: The green ring of Vitoria-Gasteiz",
+    "url": "https://tourism.euskadi.eus/en/routes/zabalgana-salburua-olarizu-and-armentia-the-green-ring-of-vitoria-gasteiz/webtur00-contrutas/en/"
+   },
+   {
+    "title": "Wikimedia Commons — Category:Green Belt of Vitoria-Gasteiz",
+    "url": "https://commons.wikimedia.org/wiki/Category:Green_Belt_of_Vitoria-Gasteiz"
+   },
+   {
+    "title": "OpenStreetMap — Salburuko parkea",
+    "url": "https://www.openstreetmap.org/way/27083922"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-26",
+  "category": "green-belt"
+ },
+ {
+  "id": "sitio-roberto-burle-marx-rio",
+  "name": "Sítio Roberto Burle Marx",
+  "name_local": "Sítio Roberto Burle Marx (เดิม Sítio Santo Antônio da Bica)",
+  "designer": "Roberto Burle Marx (พัฒนาร่วมกับ Guilherme Siegfried Burle Marx ผู้เป็นน้องชายและเจ้าของร่วม)",
+  "client": "Roberto และ Guilherme Siegfried Burle Marx (เจ้าของ); ปัจจุบันเป็นหน่วยงานพิเศษของ IPHAN",
+  "city": "Barra de Guaratiba, Rio de Janeiro",
+  "country": "Brazil",
+  "lat": -23.0239,
+  "lng": -43.5447,
+  "year": 1949,
+  "area": "405,300 sq. m. (253 ไร่) — พื้นที่แหล่งมรดกโลก 40.53 เฮกตาร์ เขตกันชน 575 เฮกตาร์; ราว 60% เป็นป่าเหนือระดับ 100 ม. ที่รวมอยู่ในอุทยานรัฐ Pedra Branca",
+  "area_sqm": 405300,
+  "categories": [
+   "private-gardens",
+   "historic",
+   "forestry"
+  ],
+  "tags": [
+   "UNESCO World Heritage",
+   "cultural landscape",
+   "living plant collection",
+   "tropical modernism",
+   "landscape laboratory",
+   "plant nursery",
+   "Atlantic Forest",
+   "salvaged stonework",
+   "water gardens",
+   "ex situ conservation",
+   "house museum",
+   "Latin America"
+  ],
+  "awards": [
+   "มรดกโลก UNESCO ปี 2021 (หมายเลข 1620) ประเภทภูมิทัศน์วัฒนธรรม เกณฑ์ (ii) และ (iv)"
+  ],
+  "wikipedia": "Sítio_Roberto_Burle_Marx",
+  "summary_th": "บ้านสวนและแหล่งรวบรวมพืชมีชีวิตของ Roberto Burle Marx บนลาดเขาที่ Barra de Guaratiba นครริโอเดจาเนโร ซึ่งเขาใช้เป็น \"ห้องปฏิบัติการภูมิทัศน์\" ทดลองพืชพื้นถิ่นเขตร้อนกับแนวคิดศิลปะสมัยใหม่ตั้งแต่ปี 1949 จนถึงแก่กรรมในปี 1994 มอบให้รัฐในปี 1985 และขึ้นทะเบียนมรดกโลกในปี 2021",
+  "description_th": "Sítio Roberto Burle Marx ตั้งอยู่บนลาดด้านตะวันตกของเทือกเขา Serra Geral de Guaratiba (เนิน Morro de Santo Antônio da Bica ในเทือกเขา Pedra Branca) ทางตะวันตกของนครริโอเดจาเนโร ห่างใจกลางเมืองราว 50 กม. พื้นที่ไล่ระดับจาก 5 ถึงราว 395 ม. เหนือระดับน้ำทะเล ภูมิอากาศร้อนชื้นมีฤดูแล้ง อุณหภูมิเฉลี่ย 23.3 °C ฝนราว 1,130 มม./ปี และแวดล้อมด้วยระบบนิเวศป่าชายเลน เรสติงกา (ป่าบนสันทรายชายฝั่ง) และป่าแอตแลนติก เดิมเป็นไร่ Sítio Santo Antônio da Bica ซึ่ง Roberto Burle Marx และน้องชาย Guilherme Siegfried ซื้อในปี 1949 เพื่อเก็บรวบรวมพืช ทดลองการจัดกลุ่มพืช และเพาะกล้าสำหรับโครงการภูมิทัศน์ จากนั้นจึงซื้อที่ดินข้างเคียงเพิ่ม\n\nแนวคิดของ Sítio ไม่ใช่ \"สวนที่ออกแบบเสร็จครั้งเดียว\" แต่เป็นพื้นที่ทดลองที่เติบโตต่อเนื่องกว่า 40 ปี (1949–1994) Burle Marx นำพืชจากการสำรวจป่าทั่วบราซิลและต่างประเทศ รวมถึงพืชที่ได้จากการแลกเปลี่ยน มาปลูกเลี้ยง ศึกษาพฤติกรรม แล้วนำไปใช้ในงานออกแบบสวนสาธารณะและสวนส่วนตัวจำนวนมาก เขาค้นพบพืชชนิดใหม่กว่า 30 ชนิด หลายชนิดได้รับการตั้งชื่อตามเขา UNESCO จึงยกย่องพื้นที่นี้ในฐานะห้องปฏิบัติการของ \"สวนเขตร้อนสมัยใหม่\" ที่ผสานแนวคิดศิลปะโมเดิร์นเข้ากับพืชพื้นถิ่น และงานวิชาการบางชิ้นเสนอให้มองว่าเป็น \"สตูดิโอพืช\" มากกว่าห้องทดลองเชิงวิทยาศาสตร์\n\nการวางผังแบ่งตามระดับความสูงเป็น 4 เขต: เขต 1–3 (5–100 ม.) เป็นส่วนล่างที่มีการเพาะปลูกและอาคาร ส่วนเขต 4 (เหนือ 100 ม.) เป็นป่าที่รวมเข้ากับอุทยานรัฐ Pedra Branca และครอบคลุมราว 60% ของพื้นที่ สวนประวัติศาสตร์ 4 แห่งที่ได้รับการยอมรับในการขึ้นทะเบียนมรดกโลก ได้แก่ เรือนเพาะชำร่มเงา (Shadehouses) สวนทะเลสาบ สวนบ้านพักหลัก และสวนห้องทำงาน (Ateliê) เชื่อมกันด้วยเส้นทางชมปูผิวยาวราว 2.2 กม. ในพื้นที่มีเรือนเพาะชำ ทะเลสาบ 6 แห่ง และอาคาร 7 หลัง เช่น บ้านพักหลักที่ปรับปรุงจากบ้านไร่เดิม โลจเจีย ห้องโถงจัดเลี้ยง (Cozinha de Pedra) บ้านหิน อาคารบริหาร และห้องทำงานจิตรกรรมซึ่งสร้างต้นทศวรรษ 1990 เป็นงานสุดท้ายของเขาที่นี่ รวมถึงโบสถ์น้อยซานโต อันโตนิโอ ดา บิกา จากศตวรรษที่ 17 ที่ได้รับการบูรณะและยังใช้โดยชุมชน\n\nจุดเด่นด้านพืชพรรณคือคอลเลกชันพืชเขตร้อนและกึ่งร้อนกว่า 3,500 ชนิด ปลูกเป็นกลุ่มก้อนขนาดใหญ่ตามลักษณะเด่นของ Burle Marx ทั้งสับปะรดสี ปาล์ม ปรง ฟิโลเดนดรอน เฮลิโคเนีย อะกาเว่ และพืชน้ำ งานสำรวจพืชอิงอาศัยตามเส้นทางชมพบ 68 แท็กซอน บนไม้ให้อาศัย 1,983 ต้น โดย 35.3% เป็นชนิดที่ถูกนำเข้ามา ด้านวัสดุ เขานำหินแกรนิตตัดจากอาคารที่ถูกรื้อถอนในตัวเมืองริโอมาประกอบเป็นผนังกันดิน กำแพงน้ำตก และอาคาร ควบคู่กับกระเบื้องเคลือบลายเรขาคณิตที่เขาออกแบบเอง นอกจากนี้ Sítio ยังเก็บคอลเลกชันพิพิธภัณฑ์กว่า 3,000 ชิ้น ทั้งงานศิลปะของ Burle Marx ศิลปะก่อนโคลัมบัส ศิลปะศาสนาและศิลปะพื้นบ้านบราซิล\n\nBurle Marx อาศัยอยู่ที่นี่ระหว่างปี 1973–1994 และมอบที่ดินให้รัฐบาลกลางในปี 1985 เพื่อการอนุรักษ์ วิจัย และเปิดให้สาธารณชนเข้าถึง หลังเขาถึงแก่กรรมในปี 1994 IPHAN เข้าบริหารและเปลี่ยนเป็นศูนย์วัฒนธรรม ระหว่างตุลาคม 2018–กุมภาพันธ์ 2021 มีการปรับปรุงพื้นที่บริการผู้เยี่ยมชม การเข้าถึง และพื้นที่วิจัยด้วยงบสนับสนุนจาก BNDES ราว 5.4 ล้านเรียล วันที่ 27 กรกฎาคม 2021 คณะกรรมการมรดกโลกสมัยที่ 44 ขึ้นทะเบียนพื้นที่ 40.53 เฮกตาร์ (เขตกันชน 575 เฮกตาร์) เป็นมรดกโลกประเภทภูมิทัศน์วัฒนธรรม ลำดับที่ 23 ของบราซิล ปัจจุบันงานวิจัยต่อเนื่องทั้งการทำทะเบียนสวน การจัดการคอลเลกชันพืช และการอนุรักษ์อาคารสมัยใหม่ ทำให้ Sítio เป็นทั้งมรดกทางการออกแบบและแหล่งอนุรักษ์พืชนอกถิ่นที่อยู่ที่เชื่อมต่อกับผืนป่าแอตแลนติก",
+  "design_strategies": [
+   "ใช้สวนเป็นพื้นที่ทดลองระยะยาว: เพาะเลี้ยงและสังเกตพืชพื้นถิ่นก่อนนำไปใช้จริงในโครงการ ทำให้การเลือกพืชอิงประสบการณ์ตรง",
+   "ปลูกพืชเป็นกลุ่มก้อนขนาดใหญ่ชนิดเดียวเพื่อสร้างมวลสีและพื้นผิว เช่น แถบสับปะรดสี แปลงอะกาเว่ และไม้คลุมดิน",
+   "วางผังตามระดับความสูงของภูมิประเทศ: สวนและอาคารอยู่ส่วนล่าง ส่วนบนคงเป็นป่าที่เชื่อมกับอุทยานรัฐ Pedra Branca",
+   "นำหินแกรนิตตัดจากอาคารที่ถูกรื้อถอนมาใช้ใหม่เป็นผนัง กำแพงน้ำตก และอาคาร ผสานกับกระเบื้องเคลือบลวดลายสมัยใหม่",
+   "ใช้น้ำเป็นแกนของสวน: ทะเลสาบ 6 แห่ง สระเรขาคณิต และน้ำตกจากผนังหิน เพื่อรองรับพืชน้ำและสร้างจุดเด่น",
+   "เก็บรักษามรดกเดิม (โบสถ์ศตวรรษที่ 17 และบ้านไร่) ไว้เป็นส่วนหนึ่งของภูมิทัศน์และยังเปิดให้ชุมชนใช้งาน"
+  ],
+  "lessons_th": [
+   "ภูมิสถาปนิกและหน่วยงานไทยควรมี \"แปลงทดลอง/เรือนเพาะชำ\" ของตนเองเพื่อทดสอบไม้พื้นถิ่นไทย (เช่น ไม้ป่า ไม้ชายเลน ไม้อิงอาศัย) ก่อนใช้จริง ลดการพึ่งพาไม้ต่างถิ่นจากตลาด",
+   "บ้านหรือสวนของนักออกแบบ/ผู้รวบรวมพืชในไทยที่มีคุณค่า สามารถส่งต่อสู่สาธารณะผ่านการมอบให้รัฐหรือมูลนิธิ พร้อมทะเบียนพืชและแผนจัดการที่ชัดเจน เพื่อเป็นทั้งพิพิธภัณฑ์และแหล่งอนุรักษ์พืช",
+   "วัสดุจากอาคารเก่าที่ถูกรื้อ เช่น หิน อิฐ ไม้ นำกลับมาใช้เป็นผนังกันดิน ขั้นบันได และงานน้ำในสวนได้ ช่วยลดขยะก่อสร้างและเก็บความทรงจำของเมือง",
+   "การปลูกไม้เป็นกลุ่มก้อนชนิดเดียวด้วยไม้ใบ สับปะรดสี และไม้อวบน้ำ เหมาะกับภูมิอากาศร้อนชื้นของไทยและดูแลง่ายกว่าการผสมหลายชนิดกระจัดกระจาย"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -43.547301,
+       -23.023276
+      ],
+      [
+       -43.544027,
+       -23.027031
+      ],
+      [
+       -43.540078,
+       -23.032574
+      ],
+      [
+       -43.539558,
+       -23.032316
+      ],
+      [
+       -43.539398,
+       -23.030441
+      ],
+      [
+       -43.539193,
+       -23.029159
+      ],
+      [
+       -43.538941,
+       -23.028819
+      ],
+      [
+       -43.537654,
+       -23.028149
+      ],
+      [
+       -43.540645,
+       -23.025797
+      ],
+      [
+       -43.542969,
+       -23.02358
+      ],
+      [
+       -43.544271,
+       -23.022221
+      ],
+      [
+       -43.546002,
+       -23.020737
+      ],
+      [
+       -43.546302,
+       -23.021031
+      ],
+      [
+       -43.546397,
+       -23.021274
+      ],
+      [
+       -43.546412,
+       -23.021835
+      ],
+      [
+       -43.546521,
+       -23.022138
+      ],
+      [
+       -43.547301,
+       -23.023276
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/987000028"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/S%C3%ADtio_Roberto_Burle_Marx_-_55374375602.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_-_55374375602.jpg",
+    "type": "photo",
+    "caption": "สวนน้ำบริเวณอาคารระเบียงโค้ง: สระน้ำเรขาคณิตมีบัวสาย ล้อมด้วยแปลงไม้ใบสีเหลือง-เขียวและสับปะรดสีเรียงเป็นแถบ ตัดกับผนังหินแกรนิตตกแต่งด้านหลัง",
+    "credit": "xiquinhosilva (CC BY 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_-_55374375602.jpg",
+    "year": 2025
+   },
+   {
+    "url": "https://mdpi-res.com/jzbg/jzbg-07-00054/article_deploy/html/images/jzbg-07-00054-g002.png",
+    "type": "plan",
+    "caption": "ผังพื้นที่ Sítio แสดงเส้นชั้นความสูง เขตระดับความสูง 4 เขต (5, 20, 45 และ 100 ม.) พื้นที่ป่าเหนือระดับ 100 ม. ที่รวมกับอุทยานรัฐ Pedra Branca เส้นทางชมสวน (สีเหลือง) และขอบเขตสวนประวัติศาสตร์ 4 แห่งตามการขึ้นทะเบียน UNESCO (เรือนเพาะชำร่มเงา สวนทะเลสาบ สวนบ้านพักหลัก สวนห้องทำงาน)",
+    "credit": "Plumm, Gonzaga & Sakuragui 2026 / SRBM-IPHAN Collection (CC BY 4.0)",
+    "source": "https://www.mdpi.com/2673-5636/7/4/54",
+    "year": 2026
+   },
+   {
+    "url": "https://mdpi-res.com/jzbg/jzbg-07-00054/article_deploy/html/images/jzbg-07-00054-g001.png",
+    "type": "diagram",
+    "caption": "แผนที่ตำแหน่งจากระดับประเทศถึงระดับพื้นที่: ขอบเขตแปลง Sítio (เส้นแดง) เขตกันชนตามการขึ้นทะเบียน UNESCO 2021 และพื้นที่สวนกับอาคารในส่วนล่าง (เขียวเข้ม) เทียบกับป่าส่วนบนที่รวมกับอุทยานรัฐ Pedra Branca (เขียวอ่อน)",
+    "credit": "Plumm, Gonzaga & Sakuragui 2026 / IPHAN (CC BY 4.0)",
+    "source": "https://www.mdpi.com/2673-5636/7/4/54",
+    "year": 2026
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/OSM_Map_1620_S%C3%ADtio_Roberto_Burle_Marx.svg/960px-OSM_Map_1620_S%C3%ADtio_Roberto_Burle_Marx.svg.png",
+    "type": "plan",
+    "caption": "แผนที่ขอบเขตแหล่งมรดกโลกหมายเลข 1620 Sítio Roberto Burle Marx บนฐานข้อมูล OpenStreetMap แสดงตำแหน่งบนลาดเขาเหนือย่าน Barra de Guaratiba",
+    "credit": "OpenStreetMap contributors (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:OSM_Map_1620_S%C3%ADtio_Roberto_Burle_Marx.svg"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/S%C3%ADtio_Roberto_Burle_Marx_-_55375313916.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_-_55375313916.jpg",
+    "type": "photo",
+    "caption": "อาคารระเบียงโค้งก่อหินแกรนิต (โลจเจีย) ตั้งบนเนินสนามหญ้า ขนาบด้วยปาล์มและแถบสับปะรดสีสีเหลืองตามแนวไม้พุ่มแบบเป็นกลุ่มก้อน",
+    "credit": "xiquinhosilva (CC BY 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_-_55375313916.jpg",
+    "year": 2025
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/S%C3%ADtio_Roberto_Burle_Marx_27.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_27.jpg",
+    "type": "photo",
+    "caption": "สวนน้ำบริเวณบ้าน: สระน้ำล้อมด้วยผนังหินเรียงชั้น ปรง ไม้ใบสีแดงและสับปะรดสี ปลูกเป็นกลุ่มก้อนลดหลั่นจากสนามหญ้าลงสู่ผิวน้ำ",
+    "credit": "Halley Pacheco de Oliveira (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_27.jpg",
+    "year": 2009
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/A_natureza_e_seus_reflexos_OHL1262.jpg/1280px-A_natureza_e_seus_reflexos_OHL1262.jpg",
+    "type": "photo",
+    "caption": "บึงบัวในสวนบริเวณทะเลสาบ ด้านหลังเป็นก้อนหินแกรนิตธรรมชาติขนาดใหญ่ กลุ่มอะกาเว่ และป่าแอตแลนติกบนลาดเขา",
+    "credit": "Oscar liberal (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:A_natureza_e_seus_reflexos_OHL1262.jpg",
+    "year": 2014
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/S%C3%ADtio_Roberto_Burle_Marx_33.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_33.jpg",
+    "type": "photo",
+    "caption": "ทะเลสาบในหุบที่ต่ำของ Sítio ผิวน้ำปกคลุมด้วยพืชน้ำ ริมฝั่งเป็นไม้ใบเขียวและม่วงเข้มปลูกเป็นผืนกว้าง ล้อมด้วยแนวไม้ใหญ่",
+    "credit": "Halley Pacheco de Oliveira (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_33.jpg",
+    "year": 2009
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/S%C3%ADtio_Roberto_Burle_Marx_-_55375494324.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_-_55375494324.jpg",
+    "type": "photo",
+    "caption": "ผนังกันดินจากหินแกรนิตตัดเหลี่ยมที่เก็บมาจากอาคารรื้อถอนในเมือง เรียงเป็นแท่นปลูกสับปะรดสีด้านบน มีปาล์มหลากชนิดเป็นฉากหลัง",
+    "credit": "xiquinhosilva (CC BY 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_-_55375494324.jpg",
+    "year": 2025
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/S%C3%ADtio_Roberto_Burle_Marx_06.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_06.jpg",
+    "type": "photo",
+    "caption": "กำแพงน้ำตกจากหินเรียงชั้นที่น้ำไหลรินลงสู่บ่อด้านล่าง ล้อมด้วยไผ่ อะกาเว่ และไม้คลุมดินใบเขียวแน่น",
+    "credit": "Halley Pacheco de Oliveira (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_06.jpg",
+    "year": 2009
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/S%C3%ADtio_Roberto_Burle_Marx_30.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_30.jpg",
+    "type": "photo",
+    "caption": "น้ำพุพุ่งสูงกลางบ่อน้ำในหุบร่มรื่น ท่ามกลางก้อนหินขนาดใหญ่และพืชพื้นล่างใบกว้างใต้เรือนยอดไม้",
+    "credit": "Halley Pacheco de Oliveira (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_30.jpg",
+    "year": 2009
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Geometria_e_luz_OHL4652.jpg/1280px-Geometria_e_luz_OHL4652.jpg",
+    "type": "photo",
+    "caption": "ระแนงไม้สีขาวทอดเงาเป็นแถบบนลานและแปลงไม้ร่มในเรือนเพาะชำร่มเงา (shadehouse) ซึ่งใช้เลี้ยงไม้ใบที่ต้องการแสงรำไร",
+    "credit": "Oscar liberal (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Geometria_e_luz_OHL4652.jpg",
+    "year": 2015
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/S%C3%ADtio_Roberto_Burle_Marx_41.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_41.jpg",
+    "type": "photo",
+    "caption": "ภายในอาคารห้องโถงที่ผนังประกอบจากก้อนหินแกรนิตตัดเหลี่ยมหลากขนาด มีเตาอบอิฐอยู่กลาง เปิดโล่งสู่สวนโดยรอบ",
+    "credit": "Halley Pacheco de Oliveira (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_41.jpg",
+    "year": 2009
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/S%C3%ADtio_Roberto_Burle_Marx_-_55375311591.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_-_55375311591.jpg",
+    "type": "photo",
+    "caption": "อาคารซุ้มโค้งสีขาวหลังคากระเบื้องดินเผา ผนังด้านในประดับกระเบื้องเคลือบลวดลายเรขาคณิต หน้าลานปูหิน ต้นไม้ใหญ่มีพืชอิงอาศัยเกาะ",
+    "credit": "xiquinhosilva (CC BY 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_-_55375311591.jpg",
+    "year": 2025
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/S%C3%ADtio_Roberto_Burle_Marx_-_55374375342.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_-_55374375342.jpg",
+    "type": "photo",
+    "caption": "ผนังกระเบื้องเคลือบสีฟ้า-ขาวลายเรขาคณิตที่ Burle Marx ออกแบบ เป็นฉากหลังของประติมากรรมบนเสาหิน",
+    "credit": "xiquinhosilva (CC BY 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_-_55374375342.jpg",
+    "year": 2025
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/S%C3%ADtio_Roberto_Burle_Marx_-_55375444023.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_-_55375444023.jpg",
+    "type": "photo",
+    "caption": "ระเบียงยาวของบ้านพักหลัก หลังคาโครงไม้ เสาไม้สีแดง มีไม้กระถางและงานศิลปะพื้นบ้านจัดวางตามแนวระเบียงที่เปิดสู่สวน",
+    "credit": "xiquinhosilva (CC BY 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_-_55375444023.jpg",
+    "year": 2025
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/S%C3%ADtio_Roberto_Burle_Marx_-_55375495389.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_-_55375495389.jpg",
+    "type": "photo",
+    "caption": "สวนหน้าบ้านพักหลัก: ก้อนหิน อะกาเว่ สับปะรดสี และปาล์ม จัดเป็นกลุ่มก้อนบนลาด หน้าอาคารหลังคากระเบื้องดินเผา",
+    "credit": "xiquinhosilva (CC BY 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_-_55375495389.jpg",
+    "year": 2025
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/S%C3%ADtio_Roberto_Burle_Marx_-_55375493069.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_-_55375493069.jpg",
+    "type": "photo",
+    "caption": "ก้อนหินแกรนิตธรรมชาติขนาดใหญ่กลางสวน ล้อมด้วยกลุ่มอะกาเว่และไม้พุ่ม มีป่าแอตแลนติกเป็นฉากหลัง",
+    "credit": "xiquinhosilva (CC BY 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_-_55375493069.jpg",
+    "year": 2025
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Santo_Ant%C3%B4nio_da_Bica_church.JPG/1280px-Santo_Ant%C3%B4nio_da_Bica_church.JPG",
+    "type": "photo",
+    "caption": "โบสถ์น้อยซานโต อันโตนิโอ ดา บิกา (สร้างปี 1681) ที่ Burle Marx บูรณะ หน้าบันไดหินมีปาล์มขนาบข้าง ยังใช้ประกอบศาสนกิจของชุมชน",
+    "credit": "Eurico Zimbres (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Santo_Ant%C3%B4nio_da_Bica_church.JPG",
+    "year": 2009
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/S%C3%ADtio_Roberto_Burle_Marx_18.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_18.jpg",
+    "type": "photo",
+    "caption": "ทางเดินปูหินก้อนโค้งลอดแนวไม้ใหญ่เปลือกสีอ่อน พื้นล่างปลูกไม้คลุมดินใบเรียวเป็นผืนต่อเนื่อง",
+    "credit": "Halley Pacheco de Oliveira (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_18.jpg",
+    "year": 2009
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/S%C3%ADtio_Roberto_Burle_Marx_-_55375310796.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_-_55375310796.jpg",
+    "type": "photo",
+    "caption": "ต้นไทรรากแผ่กว้างบนสนามหญ้าในส่วนล่างของสวน ใต้ร่มเงาไม้ใหญ่ มีเนินเขาด้านหลัง",
+    "credit": "xiquinhosilva (CC BY 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_-_55375310796.jpg",
+    "year": 2025
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Cinquenta_tons_de_verde_I_OHL3435.jpg/1280px-Cinquenta_tons_de_verde_I_OHL3435.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมเงยของสวนพืชเขตร้อน: ปรง ไม้ใบเรียวยาว ปาล์ม และเรือนยอดไม้ใหญ่ตัดกับท้องฟ้า",
+    "credit": "Oscar liberal (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinquenta_tons_de_verde_I_OHL3435.jpg",
+    "year": 2015
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/S%C3%ADtio_Roberto_Burle_Marx_24.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_24.jpg",
+    "type": "photo",
+    "caption": "แปลงอะกาเว่ใบสีเงินปลูกหนาแน่นเป็นผืน ตัวอย่างการใช้พืชอวบน้ำเป็นมวลสีและพื้นผิวในสวน",
+    "credit": "Halley Pacheco de Oliveira (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_24.jpg",
+    "year": 2009
+   }
+  ],
+  "research": [
+   {
+    "title": "Living Collection of Vascular Epiphytes Along the Visitor Route of the Sítio Roberto Burle Marx, Rio de Janeiro, Brazil",
+    "authors": "Matheus Blezer Plumm, Diego Rafael Gonzaga, Cássia Mônica Sakuragui",
+    "year": 2026,
+    "journal": "Journal of Zoological and Botanical Gardens 7(4): 54",
+    "url": "https://doi.org/10.3390/jzbg7040054",
+    "note_th": "สำรวจพืชอิงอาศัยตลอดเส้นทางชมสวนยาว 2.2 กม. นาน 14 เดือน พบ 68 แท็กซอน บนไม้ให้อาศัย 1,983 ต้น โดย 35.3% เป็นชนิดที่ไม่ได้ขึ้นเองตามธรรมชาติในพื้นที่ (ถูกนำเข้ามาโดยมนุษย์) และระบุพื้นที่ Sítio ราว 40.5 เฮกตาร์ — เป็นฐานข้อมูลสำหรับจัดการคอลเลกชันพืชมีชีวิต"
+   },
+   {
+    "title": "The Sitio Roberto Burle Marx: A Case Study in the Garden as Scientific Laboratory or Vegetal Studio for a Moving Work of Art?",
+    "authors": "Julian Raxworthy",
+    "year": 2016,
+    "journal": "Landscape Review 16(2)",
+    "url": "https://doi.org/10.34900/lr.v16i2.956",
+    "note_th": "ตั้งคำถามว่าคำว่า \"ห้องปฏิบัติการภูมิทัศน์\" อธิบาย Sítio ได้ตรงหรือไม่ และเสนอให้มองสวนเป็น \"สตูดิโอพืช\" ที่นักออกแบบทดลองและเรียนรู้การใช้พืชอย่างสร้างสรรค์"
+   },
+   {
+    "title": "Metodologia de levantamento cadastral dos jardins do Sítio Roberto Burle Marx (SRBM)",
+    "authors": "Marlon da Costa Souza, Caetano Troncoso Oliveira, Fernanda Vieira Mello, Júlia da Cruz Gouveia de Barros Monteiro",
+    "year": 2022,
+    "journal": "Revista Científica ANAP Brasil",
+    "url": "https://doi.org/10.17271/19843240153620223366",
+    "note_th": "อธิบายวิธีสำรวจรังวัดและทำทะเบียนสวนของ Sítio ในปี 2020 เพื่อจัดทำเอกสารประกอบการเสนอชื่อมรดกโลกตามที่ ICOMOS ร้องขอ และใช้เป็นฐานการวางแผนจัดการสวนประวัติศาสตร์"
+   },
+   {
+    "title": "Acervo Botânico-paisagístico: Princípios para Conservação do Sítio Roberto Burle Marx (SRBM)",
+    "authors": "Fernanda Vieira Mello de Oliveira, Júlia da Cruz Gouveia de Barros Monteiro",
+    "year": 2020,
+    "journal": "Revista Nacional de Gerenciamento de Cidades",
+    "url": "https://doi.org/10.17271/2318847286220202485",
+    "note_th": "สังเคราะห์การปรับโครงสร้างการจัดการ \"คอลเลกชันพฤกษศาสตร์-ภูมิทัศน์\" ของ Sítio ชี้ว่าต้องบูรณาการความรู้ด้านพฤกษศาสตร์กับภูมิสถาปัตยกรรมในการกำหนดแนวทางอนุรักษ์"
+   },
+   {
+    "title": "As Cantarias do Sítio Roberto Burle Marx / RJ",
+    "authors": "Y. C. Haas",
+    "year": 2012,
+    "journal": "Anuário do Instituto de Geociências (UFRJ)",
+    "url": "https://doi.org/10.11137/2012_1_80_89",
+    "note_th": "ศึกษางานหินตัด (cantaria) ใน Sítio ผ่านเอกสารประวัติศาสตร์ สัมภาษณ์ การรังวัดและภาพถ่าย โดยเฉพาะการนำหินจากอาคารที่ถูกรื้อถอนมาใช้ในงานภูมิทัศน์สมัยใหม่"
+   },
+   {
+    "title": "Sítio Santo Antonio da Bica: As coleções de Roberto Burle Marx",
+    "authors": "Vera Beatriz Siqueira",
+    "year": 2017,
+    "journal": "MODOS: Revista de História da Arte 1(1)",
+    "url": "https://doi.org/10.24978/mod.v1i1.731",
+    "note_th": "วิเคราะห์ความสัมพันธ์ระหว่างคอลเลกชันพืชกับคอลเลกชันศิลปะของ Burle Marx และการใช้ \"การสะสม\" เป็นแบบแผนทางรูปทรงในงานออกแบบ ซึ่งอธิบายว่าทำไมเขาจึงกล่าวว่าไม่เคยสร้างสวนให้ตัวเอง"
+   },
+   {
+    "title": "Sítio Burle Marx: collection of aromatic Zingiberaceae plants",
+    "authors": "Cristiane Pimentel Victório, Rosani do Carmo de Oliveira Arruda",
+    "year": 2025,
+    "journal": "Nature and Conservation",
+    "url": "https://doi.org/10.6008/cbpc2318-2881.2025.001.0003",
+    "note_th": "สำรวจพืชวงศ์ขิง-ข่า (Zingiberaceae) ในคอลเลกชันของ Sítio และศึกษากายวิภาคใบ ชี้บทบาทของ Sítio ในฐานะศูนย์อนุรักษ์ความหลากหลายของพืชเขตร้อน"
+   },
+   {
+    "title": "Desafios da conservação do patrimônio moderno: o caso a laje de cobertura do Ateliê de Pintura de Roberto Burle Marx",
+    "authors": "Paula Linhares de Souza, Marcio Rodrigo Côelho de Carvalho",
+    "year": 2025,
+    "journal": "Revista Docomomo Brasil 8",
+    "url": "https://doi.org/10.59804/rdb.2025.v8.138",
+    "note_th": "วินิจฉัยสภาพแผ่นพื้นหลังคาของอาคารห้องทำงานจิตรกรรม (สร้างต้นทศวรรษ 1990 เป็นงานสุดท้ายของ Burle Marx ใน Sítio) และเสนอแนวทางซ่อมที่รักษาความแท้ของมรดกสมัยใหม่"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ArchDaily — Sítio Roberto Burle Marx Named UNESCO World Heritage Site (2021)",
+    "url": "https://www.archdaily.com/1127651/sitio-roberto-burle-marx-named-unesco-world-heritage-site"
+   },
+   {
+    "title": "Agência Brasil — Sítio Roberto Burle Marx chosen as Unesco world heritage (2021)",
+    "url": "https://agenciabrasil.ebc.com.br/en/geral/noticia/2021-07/sitio-roberto-burle-marx-chosen-unesco-world-heritage"
+   },
+   {
+    "title": "Wikipedia — Sítio Roberto Burle Marx",
+    "url": "https://en.wikipedia.org/wiki/S%C3%ADtio_Roberto_Burle_Marx"
+   },
+   {
+    "title": "Plumm, Gonzaga & Sakuragui (2026) Living Collection of Vascular Epiphytes… Sítio Roberto Burle Marx — J. Zool. Bot. Gard. (MDPI)",
+    "url": "https://www.mdpi.com/2673-5636/7/4/54"
+   },
+   {
+    "title": "Wikimedia Commons — Category:Sítio Roberto Burle Marx",
+    "url": "https://commons.wikimedia.org/wiki/Category:S%C3%ADtio_Roberto_Burle_Marx"
+   },
+   {
+    "title": "OpenStreetMap — Sítio Roberto Burle Marx (way 987000028)",
+    "url": "https://www.openstreetmap.org/way/987000028"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-26",
+  "category": "private-gardens"
+ },
+ {
+  "id": "unity-park-addis-ababa",
+  "name": "Unity Park (Andinet Park)",
+  "name_local": "አንድነት ፓርክ",
+  "designer": "ริเริ่มโดยสำนักนายกรัฐมนตรีเอธิโอเปีย (นายกฯ Abiy Ahmed) — ผู้ประสานงานโครงการ Tamrat Haile (PhD); งานภูมิทัศน์ก่อสร้างโดย ALEC Engineering & Contracting LLC (ดูไบ); บูรณะอาคารประวัติศาสตร์โดย Geom Luigi Varnero Impresa Costruzioni; ร่วมกับ Zoma Museum (Meskerem Assegued, Elias Sime) — แหล่งข่าวไม่ระบุชื่อสถาปนิกภูมิทัศน์ผู้ออกแบบ",
+  "client": "Office of the Prime Minister of Ethiopia",
+  "city": "Addis Ababa",
+  "country": "Ethiopia",
+  "lat": 9.0245,
+  "lng": 38.763,
+  "year": 2019,
+  "area": "200,000 sq. m. (125 ไร่) — ส่วนที่เปิดเป็นสวน (มากกว่าครึ่งหนึ่งของพื้นที่พระราชวังราว 400,000 ตร.ม.)",
+  "area_sqm": 200000,
+  "categories": [
+   "historic",
+   "recreation",
+   "public-parks"
+  ],
+  "tags": [
+   "palace grounds",
+   "heritage conservation",
+   "adaptive reuse",
+   "zoo",
+   "botanical garden",
+   "indigenous plants",
+   "Ethiopian lion",
+   "nation-building",
+   "tourism",
+   "Africa"
+  ],
+  "awards": [],
+  "wikipedia": "Unity Park",
+  "summary_th": "การเปลี่ยนพื้นที่ราว 20 เฮกตาร์ภายในพระราชวังใหญ่ของจักรพรรดิเมเนลิกที่ 2 (Grand Palace/Gebi) กลางกรุงแอดดิสอาบาบา ซึ่งปิดต่อสาธารณะมากว่า 130 ปี ให้เป็นสวนสาธารณะเชิงประวัติศาสตร์ที่รวมอาคารพระราชวังที่บูรณะแล้ว สวนพืชพื้นถิ่น สวนสิงโตแผงคอดำ สวนสัตว์ และศาลาภูมิภาคทั้งเก้า เปิดเมื่อเดือนตุลาคม 2019",
+  "description_th": "พระราชวังใหญ่ (Grand Palace หรือ Gebi) ย่าน Arat Kilo ก่อตั้งโดยจักรพรรดิเมเนลิกที่ 2 และจักรพรรดินีไตตูในช่วงการสถาปนากรุงแอดดิสอาบาบาราวปี 1887 เป็นศูนย์กลางอำนาจของจักรพรรดิมาตลอด และในยุคระบอบทหารเดิร์ก (Derg) ห้องใต้ดินของท้องพระโรงเคยถูกใช้เป็นที่คุมขังและทรมานนักโทษการเมือง พื้นที่ราว 40 เฮกตาร์ซึ่งยังเป็นที่ตั้งสำนักนายกรัฐมนตรีจึงเป็นพื้นที่ต้องห้ามสำหรับประชาชนมาโดยตลอด อาคารเก่าหลายหลังแม้เคยบูรณะโดยบริษัทอิตาลี Varnero ระหว่างปี 2014–2017 ก็ยังปิดและทรุดโทรมลง\n\nหลังนายกรัฐมนตรี Abiy Ahmed เข้ารับตำแหน่งในปี 2018 รัฐบาลริเริ่มโครงการเปิดพระราชวังส่วนหนึ่งเป็นสวนสาธารณะชื่อ Unity Park (Andinet Park) ภายใต้แนวคิด 'เมเดเมร์' (Medemer – การผสานรวม) โดยใช้ประวัติศาสตร์ของรัฐและความหลากหลายของภูมิภาคเป็นเนื้อหาหลักของภูมิทัศน์ ใช้งบประมาณราว 5,000 ล้านเบอร์ (ประมาณ 170 ล้านดอลลาร์สหรัฐ รวมการปรับปรุงสำนักนายกรัฐมนตรี) จากเงินบริจาคภายนอก ซึ่ง Capital Ethiopia รายงานว่าเป็นเงินช่วยเหลือจากสหรัฐอาหรับเอมิเรตส์ งานหลักใช้เวลาประมาณหกเดือนก่อนพิธีเปิดวันที่ 10 ตุลาคม 2019 และเปิดให้ประชาชนเข้าชมตั้งแต่ 14 ตุลาคม 2019\n\nแผนที่นำชมของสวนแบ่งพื้นที่เป็น 10 ส่วน ได้แก่ ลานสีเขียว (Green Area) พร้อมสนามเด็กเล่นและอัฒจันทร์ขนาดเล็ก สวนสิงโตแผงคอดำ (Black Lion Zoo) สวนพืชพื้นถิ่น กลุ่มพระราชวังเมเนลิกที่ 2 หอจดหมายเหตุ Unity Archive ท้องพระโรง (Zufan Bet) ศาลาจัดเลี้ยง Gibir Adarash สวนพฤกษศาสตร์ สวนสัตว์ และศาลาของภูมิภาคทั้งเก้า (เช่น ทิกราย อัมฮารา อาฟาร์ โซมาลี โอโรเมีย) เส้นทางเดินวนเชื่อมทุกส่วนจากทางเข้าด้านใต้ ทางเดินชมสิงโตเป็นอุโมงค์ยาวราว 174 ม. และการเยี่ยมชมโดยเฉลี่ยใช้เวลาราวสองชั่วโมงครึ่ง\n\nภูมิทัศน์เน้นสนามหญ้ากว้าง ไม้พุ่มตัดแต่ง แปลงไม้ดอก และการเก็บต้นไม้ใหญ่เดิมของพระราชวังไว้เป็นโครงร่มเงา งานปรับดินใช้ดินราว 6,000 เที่ยวรถบรรทุก สวนพืชพื้นถิ่น (Traditional Garden) รวบรวมพืชของเอธิโอเปียราว 43–45 ชนิดทั้งไม้ต้น ไม้พุ่ม และไม้สวน คอกสิงโตออกแบบเป็นถ้ำและผาหินเทียมเลียนแบบถิ่นอาศัยของสิงโตแผงคอดำซึ่งเป็นสัตว์ประจำชาติ ส่วนอาคารประวัติศาสตร์ เช่น ศาลาจัดเลี้ยงที่สร้างด้วยไม้และเชือกหนัง ได้รับการบูรณะโดยมีช่างจากรัฐคุชราตและปัญจาบของอินเดียร่วมด้วย และจัดแสดงวัตถุจากยุคจักรพรรดิมากกว่า 1,000 ชิ้น รวมถึงรถยนต์คันแรกของเมเนลิก\n\nเมื่อเปิด สวนรองรับผู้เข้าชมได้ราว 1,000–1,500 คนต่อวัน มีการจ้างงานประมาณ 200 คน และใช้แรงงานและผู้เชี่ยวชาญราว 1,600 คนในการก่อสร้าง ส่วนสวนสัตว์มีสัตว์ราว 300 ตัวจาก 46 ชนิด Unity Park กลายเป็นแหล่งท่องเที่ยวใหม่ของเมืองหลวง อย่างไรก็ดี งานวิจัยชี้ว่าการจัดแสดงอนุสาวรีย์จักรพรรดิและสัญลักษณ์ของรัฐในสวนเป็นเครื่องมือทางการเมืองเพื่อสร้างความชอบธรรมและชาตินิยมแบบรวมศูนย์ ซึ่งถูกโต้แย้งจากกลุ่มชาตินิยมชาติพันธุ์บางกลุ่ม",
+  "design_strategies": [
+   "เปิดพื้นที่ต้องห้ามของรัฐ (พระราชวังที่ยังเป็นที่ทำการนายกฯ) ให้เป็นสวนสาธารณะ โดยกันแนวเขตส่วนราชการออกจากเส้นทางผู้เข้าชม",
+   "ใช้อาคารประวัติศาสตร์ที่บูรณะแล้ว (ศาลาจัดเลี้ยง ท้องพระโรง ตำหนัก) เป็นจุดหมายหลักบนเส้นทางเดินวน เล่าเรื่องประวัติศาสตร์ชาติผ่านลำดับพื้นที่",
+   "แบ่งสวนเป็นสิบส่วนเชิงธีม ผสมมรดกวัฒนธรรม ธรรมชาติ และนันทนาการ (สวนพืชพื้นถิ่น สวนพฤกษศาสตร์ สวนสัตว์ สนามเด็กเล่น) เพื่อดึงผู้ใช้หลายกลุ่ม",
+   "จัดศาลาของภูมิภาคทั้งเก้าไว้ในกลุ่มเดียวกันเพื่อสื่อความเป็นเอกภาพในความหลากหลายของชาติ",
+   "สร้างถิ่นอาศัยจำลองแบบถ้ำ–ผาหินสำหรับสิงโตแผงคอดำพร้อมอุโมงค์ชมสัตว์ยาวราว 174 ม.",
+   "เก็บต้นไม้ใหญ่เดิมของพระราชวังไว้และเสริมสนามหญ้า ไม้พุ่มตัดแต่ง และพืชพื้นถิ่นราว 45 ชนิด"
+  ],
+  "lessons_th": [
+   "พื้นที่ราชการหรือวังเก่ากลางเมืองไทยที่ปิดอยู่ (เช่น บริเวณสถานที่ราชการที่ย้ายออก) สามารถเปิดบางส่วนเป็นสวนสาธารณะเชิงประวัติศาสตร์ได้ โดยแยกเส้นทางผู้เข้าชมออกจากพื้นที่ที่ยังใช้งานจริง",
+   "การบูรณะอาคารเก่าควบคู่กับภูมิทัศน์ใหม่ช่วยให้สวนมีเรื่องเล่าและเป็นแหล่งท่องเที่ยวได้ทันที แต่ควรเปิดให้นักประวัติศาสตร์และชุมชนหลากหลายร่วมกำหนดเนื้อหา เพื่อไม่ให้สวนกลายเป็นเครื่องมือเล่าประวัติศาสตร์ด้านเดียว",
+   "สวนพืชพื้นถิ่นภายในสวนเมืองเป็นช่องทางให้ความรู้เรื่องพรรณไม้ท้องถิ่นแก่คนเมือง — ในบริบทไทยอาจรวบรวมไม้ป่าพื้นถิ่นของแต่ละภาคไว้ในสวนสาธารณะของเมืองหลวงหรือเมืองหลักของภาค",
+   "โครงการที่เร่งก่อสร้างภายในเวลาสั้นด้วยเงินบริจาคก้อนใหญ่ต้องวางแผนการบริหารและค่าเข้าชมระยะยาวไว้ตั้งแต่ต้น เพื่อให้สวนยังเข้าถึงได้สำหรับประชาชนทั่วไป"
+  ],
+  "images": [
+   {
+    "url": "https://unitypark.et/landing%20image.jpg",
+    "type": "photo",
+    "caption": "ศาลาจัดเลี้ยง Gibir Adarash (Banquet Hall) ของจักรพรรดิเมเนลิกที่ 2 อาคารหน้าจั่วสามหลังเรียงกันโครงไม้ทาสีแดง หลังการบูรณะ ด้านหน้าเป็นสนามหญ้าตัดเรียบและไม้พุ่มทรงกรวย",
+    "credit": "Unity Park (unitypark.et)",
+    "source": "https://unitypark.et/"
+   },
+   {
+    "url": "https://unitypark.et/map.jpg",
+    "type": "plan",
+    "caption": "แผนที่นำชม (Journey Map) ของ Unity Park แสดง 10 ส่วนหลัก ได้แก่ ลานสีเขียว สวนสิงโตแผงคอดำ สวนพืชพื้นถิ่น กลุ่มพระราชวังเมเนลิกที่ 2 หอจดหมายเหตุ ท้องพระโรง ศาลาจัดเลี้ยง สวนพฤกษศาสตร์ สวนสัตว์ และศาลาภูมิภาคทั้งเก้า พร้อมเส้นทางเดิน ทางเข้า–ออก และจุดบริการ",
+    "credit": "Unity Park (unitypark.et)",
+    "source": "https://unitypark.et/"
+   },
+   {
+    "url": "https://unitypark.et/green%20v.jpg",
+    "type": "photo",
+    "caption": "มุมสูงของสวนภายในพระราชวัง เห็นอาคารหลังคาเขียวรูปดาว ทางเดินปูหิน ไม้พุ่มตัดแต่ง และแนวต้นไม้ใหญ่เดิม โดยมีตึกสูงของเมืองแอดดิสอาบาบาอยู่เบื้องหลัง",
+    "credit": "Unity Park (unitypark.et)",
+    "source": "https://unitypark.et/"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Unity_Park_Addis_Ababa_Ethiopia_1.jpg",
+    "type": "photo",
+    "caption": "ทางเดินปูบล็อกเลียบสนามหญ้าและโคมไฟสนามในช่วงเย็น มีไม้พุ่มทรงกรวยและแนวตึกสูงย่านใจกลางเมืองเป็นฉากหลัง",
+    "credit": "ምቅ37382 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Unity_Park_Addis_Ababa_Ethiopia_1.jpg",
+    "year": 2021
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Unity_Park_Addis_Ababa_Ethiopia_2.jpg",
+    "type": "photo",
+    "caption": "แปลงไม้พุ่มตัดแต่งเป็นลอนคลื่นต่อเนื่องในยามพระอาทิตย์ตก มีโคมไฟแบบคลาสสิกและเงาต้นไม้ใหญ่ตัดกับท้องฟ้า",
+    "credit": "ምቅ37382 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Unity_Park_Addis_Ababa_Ethiopia_2.jpg",
+    "year": 2021
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Unity_Park_Addis_Ababa_Ethiopia_3.jpg",
+    "type": "photo",
+    "caption": "ลานปูแผ่นคอนกรีตลายคลื่นสลับแถบหญ้า กระบะปลูกโค้งยกระดับขอบคอนกรีต และอาคารสีขาวหลังคาแดงในระยะไกล",
+    "credit": "ምቅ37382 (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Unity_Park_Addis_Ababa_Ethiopia_3.jpg",
+    "year": 2021
+   },
+   {
+    "url": "https://unitypark.et/subdestination-for-royal-palace.jpg",
+    "type": "photo",
+    "caption": "อาคารไม้สีขาวสองชั้นหลังคาโดมระเบียงรอบ หนึ่งในอาคารประวัติศาสตร์ของกลุ่มพระราชวังเมเนลิกที่ 2 ตั้งบนกำแพงกันดินหินพร้อมแปลงไม้ดอก",
+    "credit": "Unity Park (unitypark.et)",
+    "source": "https://unitypark.et/"
+   },
+   {
+    "url": "https://unitypark.et/palace%203.jpg",
+    "type": "photo",
+    "caption": "อาคารหินในกลุ่มพระราชวังที่มีบันไดคู่ขึ้นสู่ชั้นบนและหน้าต่างกระจกโค้งบานใหญ่ ด้านหน้าเป็นลานปูหินและกระถางไม้ดอก",
+    "credit": "Unity Park (unitypark.et)",
+    "source": "https://unitypark.et/"
+   },
+   {
+    "url": "https://unitypark.et/unity%20archive.jpg",
+    "type": "photo",
+    "caption": "ทางเข้า Unity Archive (หอจดหมายเหตุ) ซุ้มโค้งหินและบันไดหินขึ้นเนิน ขนาบด้วยผนังป้ายชื่อหินสีเทาและแปลงไม้พุ่ม ใต้ร่มไม้ใหญ่",
+    "credit": "Unity Park (unitypark.et)",
+    "source": "https://unitypark.et/"
+   },
+   {
+    "url": "https://unitypark.et/unity%20plant.jpg",
+    "type": "photo",
+    "caption": "อาคารสวนพฤกษศาสตร์ Unity Botanical Garden ผิวอาคารแผ่นโลหะสีทองแดงลายเพชร ต่อกับโดมกระจกโครงตาข่ายสีเขียว ป้ายชื่อภาษาอัมฮาริกและอังกฤษ",
+    "credit": "Unity Park (unitypark.et)",
+    "source": "https://unitypark.et/"
+   },
+   {
+    "url": "https://unitypark.et/unity%20h.webp",
+    "type": "photo",
+    "caption": "ป้ายชื่อ Unity Park ภาษาอัมฮาริกและอังกฤษพร้อมสัญลักษณ์มือประสานบนแผนที่แอฟริกา ข้างทางเดินใต้ร่มไม้",
+    "credit": "Unity Park (unitypark.et)",
+    "source": "https://unitypark.et/"
+   },
+   {
+    "url": "https://unitypark.et/ethio.jpg",
+    "type": "photo",
+    "caption": "ประติมากรรมตัวอักษร 'ETHIOPIA' และอักษรเกเอซบนสนามหญ้า ล้อมด้วยต้นสนไซเปรสทรงสูงและต้นปาล์ม",
+    "credit": "Unity Park (unitypark.et)",
+    "source": "https://unitypark.et/"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Unity_park.jpg",
+    "type": "photo",
+    "caption": "ประติมากรรมตัวอักษร I ♥ ETHIOPIA บนเนินหญ้า มีแนวธงผ้าหลากสีและต้นยูคาลิปตัสสูงเป็นฉากหลัง",
+    "credit": "Amanuelaw (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Unity_park.jpg"
+   },
+   {
+    "url": "https://unitypark.et/bira%20biro.jpg",
+    "type": "photo",
+    "caption": "ประติมากรรมผีเสื้อโลหะสีชมพูบนเนินหญ้า มีแถบไม้ดอกหลากสีไหลลงตามลาด ทางเดินและโคมไฟ โดยมีตึกสูงของเมืองอยู่ด้านหลัง",
+    "credit": "Unity Park (unitypark.et)",
+    "source": "https://unitypark.et/"
+   },
+   {
+    "url": "https://unitypark.et/geraffs.jpg",
+    "type": "photo",
+    "caption": "ยีราฟในคอกของส่วนสวนสัตว์ รั้วไม้ไผ่และอาคารพักสัตว์ด้านหลัง",
+    "credit": "Unity Park (unitypark.et)",
+    "source": "https://unitypark.et/"
+   }
+  ],
+  "research": [
+   {
+    "title": "The state, political trigger events and path creation in tourism destination in Ethiopia",
+    "authors": "Melese Belay; Emmanuel Akwasi Adu-Ampong",
+    "year": 2023,
+    "journal": "Tourism Geographies",
+    "url": "https://doi.org/10.1080/14616688.2023.2217537",
+    "note_th": "กรณีศึกษา Unity Park โดยตรง ใช้การสัมภาษณ์ผู้ให้ข้อมูลหลัก เอกสารนโยบาย และการสังเกต พบว่าแนวคิดแหล่งท่องเที่ยวนี้ค่อย ๆ ก่อตัวจากนโยบายสาธารณะ จนการเปลี่ยนผ่านทางการเมืองปี 2018 กลายเป็น 'เหตุการณ์จุดชนวน' ให้รัฐเร่งผลักดันจนเกิดขึ้นจริง"
+   },
+   {
+    "title": "The emperor, the lion and the peacock: Monuments and contested state sovereignty in contemporary Ethiopia",
+    "authors": "Asebe Regassa; Rony Emmenegger",
+    "year": 2023,
+    "journal": "Environment and Planning C: Politics and Space",
+    "url": "https://doi.org/10.1177/23996544231165448",
+    "note_th": "วิเคราะห์อนุสาวรีย์จักรพรรดิและรูปปั้นสัตว์ (สิงโต นกยูง) ภายในพระราชวังที่ปรับปรุงเป็น Unity Park ว่าเป็นเครื่องมือสร้างความชอบธรรมและอำนาจอธิปไตยของรัฐบาล ท่ามกลางความขัดแย้งทางชาติพันธุ์"
+   },
+   {
+    "title": "Der Palast und die Souveränität des Premierministers in Äthiopien",
+    "authors": "Rony Emmenegger; Asebe Regassa",
+    "year": 2023,
+    "journal": "sub\\urban. zeitschrift für kritische stadtforschung",
+    "url": "https://doi.org/10.36900/suburban.v11i3/4.861",
+    "note_th": "บทความภาษาเยอรมันที่ศึกษาการจัดฉากพระราชวังซึ่งเปลี่ยนชื่อเป็น Unity Park ในฐานะโครงการการเมืองเพื่อสร้างประวัติศาสตร์และชาตินิยมของรัฐ โดยเน้นรูปปั้นจักรพรรดิเมเนลิกที่ 2 และไฮเล เซลาสซีที่ 1"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia — Unity Park",
+    "url": "https://en.wikipedia.org/wiki/Unity_Park"
+   },
+   {
+    "title": "Wikipedia — Menelik Palace",
+    "url": "https://en.wikipedia.org/wiki/Menelik_Palace"
+   },
+   {
+    "title": "The Reporter — Addis adds Unity Park to its attractions (2019)",
+    "url": "https://www.thereporterethiopia.com/8747/"
+   },
+   {
+    "title": "Capital Ethiopia — Palace park opens to public (2019)",
+    "url": "https://capitalethiopia.com/2019/10/14/palace-park-opens-to-public/"
+   },
+   {
+    "title": "Addis Fortune — Grand Palace opens to tourists (2019)",
+    "url": "https://addisfortune.news/grand-palace-opens-to-tourists/"
+   },
+   {
+    "title": "Anadolu Agency — Ethiopia turns history-packed palace into tourist spot (2019)",
+    "url": "https://aa.com.tr/en/africa/ethiopia-turns-history-packed-palace-into-tourist-spot/1609473"
+   },
+   {
+    "title": "Unity Park — เว็บไซต์ทางการ (แผนที่นำชมและภาพ)",
+    "url": "https://unitypark.et/"
+   },
+   {
+    "title": "OpenStreetMap — Unity Park (relation 16249545)",
+    "url": "https://www.openstreetmap.org/relation/16249545"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-26",
+  "category": "historic"
+ },
+ {
+  "id": "ballast-point-park-sydney",
+  "name": "Ballast Point Park (Walama)",
+  "name_local": "Walama – Ballast Point Park",
+  "designer": "McGregor Coxall (ภูมิสถาปนิกและที่ปรึกษาหลัก) ร่วมกับ CHROFI (สถาปัตยกรรม) — ผังแม่บท 2003–06 โดย Anton James Design ร่วมกับ Context และ CAB Consulting; วิศวกรรม Northrop; แสงสว่าง Lighting, Art+Science; กราฟิก Deuce Design; ศิลปิน Robyn Backen",
+  "client": "Sydney Harbour Foreshore Authority (รัฐบาลรัฐนิวเซาท์เวลส์)",
+  "city": "Birchgrove, Sydney (New South Wales)",
+  "country": "Australia",
+  "lat": -33.8524,
+  "lng": 151.1894,
+  "year": 2009,
+  "area": "25,000 sq. m. (15.6 ไร่) — ตามผู้ออกแบบ; Government Architect NSW ระบุ 26,000 sq. m.",
+  "area_sqm": 25000,
+  "categories": [
+   "derelict-land",
+   "public-parks",
+   "flood-suds",
+   "historic"
+  ],
+  "tags": [
+   "post-industrial",
+   "brownfield",
+   "former oil terminal",
+   "waterfront",
+   "Sydney Harbour",
+   "adaptive reuse",
+   "recycled materials",
+   "gabion walls",
+   "wind turbines",
+   "renewable energy",
+   "WSUD",
+   "bioswales",
+   "rain gardens",
+   "contaminated land remediation",
+   "industrial heritage",
+   "Indigenous naming",
+   "native planting",
+   "nature play",
+   "community campaign",
+   "landscape performance"
+  ],
+  "awards": [
+   "AILA National Awards for Design 2010 (Australian Institute of Landscape Architects)",
+   "Waterfront Center (USA) Excellence on the Waterfront Awards 2010 — Top Honor (Park)",
+   "National Trust Heritage Awards 2010 — Commendation",
+   "AILA NSW Award for Design in Landscape Architecture 2009 พร้อม Special Jury Citation for New Directions",
+   "Chicago Athenaeum International Architecture Award 2011",
+   "CCAA Awards for Excellence in Concrete 2011 — NSW State Winner (Best Overall Project, Sustainable Design, Precincts)",
+   "AILA NSW Award for Excellence 2005 — ผังแม่บท"
+  ],
+  "wikipedia": "Ballast Point (New South Wales)",
+  "summary_th": "สวนริมอ่าวซิดนีย์ขนาด 2.5 เฮกตาร์บนที่ตั้งคลังน้ำมัน Caltex เดิม (1920s–2002) ที่ชุมชนรณรงค์จนรัฐซื้อคืนเป็นสวนสาธารณะ McGregor Coxall ออกแบบโดยเก็บถังน้ำมัน ผนังคอนกรีต และหน้าผาหินไว้ แล้วใช้เศษรื้อถอนกว่า 22,000 ตันอัดเป็นกำแพงหินกล่อง ติดกังหันลมบนโครง Tank 101 และบำบัดน้ำฝนก่อนลงอ่าว เปิดใช้ปี 2009",
+  "description_th": "Ballast Point เป็นแหลมหินทรายที่ปลายคาบสมุทร Balmain ในย่าน Birchgrove ทางตะวันตกของอ่าวซิดนีย์ บนผืนดินดั้งเดิมของชนพื้นเมือง Gadigal/Wangal ที่พูดภาษา Dharug หลังการตั้งถิ่นฐานของยุโรป แหลมนี้ถูกขุดหินไปใช้ถ่วงเรือ (ballast) ต่อมามีบ้านพัก 'Menevia' สร้างปี 1864 และตั้งแต่ปี 1928 Texaco/Caltex ใช้เป็นคลังน้ำมัน โรงผลิตและบรรจุน้ำมันหล่อลื่นจนปิดในปี 2002 ภูมิประเทศเดิมถูกขุดปรับจนพรุนด้วยฐานถังและอุโมงค์ และดินปนเปื้อน เมื่อ Caltex จะขายที่ดินให้ผู้พัฒนาที่อยู่อาศัย กลุ่ม 'Save Ballast Point' และสภาท้องถิ่นรณรงค์จนรัฐบาลนิวเซาท์เวลส์เวนคืนซื้อในปี 2002 ด้วยเงินราว 24 ล้านดอลลาร์ออสเตรเลีย เพื่อทำเป็นสวนสาธารณะในย่านที่หนาแน่นสูง\n\nโจทย์ที่ชุมชนเขียนร่วมกับ Sydney Harbour Foreshore Authority ต้องการสวนที่ตอบรับประวัติศาสตร์ของพื้นที่ ตอบสนองต่อสิ่งแวดล้อม และเป็นมาตรฐานใหม่ของสวนริมอ่าวซิดนีย์ ผังแม่บทตัดสินใจไม่ 'คืนสภาพธรรมชาติ' แบบจำลอง แต่เก็บลักษณะอุตสาหกรรมและโครงสร้างเดิมไว้จำนวนมาก แล้วซ้อนชั้นใหม่เป็นขั้นบันไดที่แข็งแรง McGregor Coxall ใช้แนวคิด 'ใช้ซากที่แตกหักของการใช้งานเดิมเป็นวัสดุก่อสร้างของสิ่งใหม่' ภายใต้กรอบความยั่งยืนแบบคาร์บอนต่ำและ cradle-to-cradle สวนได้ชื่อภาษาพื้นเมืองว่า Walama ซึ่งแปลว่า 'การกลับคืน'\n\nการวางผังใช้ระดับความชันของแหลมเป็นโครงสร้างหลัก ขั้นบันไดดินและกำแพงกันดินแบ่งสวนเป็นลานหลายระดับ ทั้งลานหญ้าใต้หน้าผาหินทราย ลานกรวดบนยอดแหลม และลานริมกำแพงกันคลื่น ทางเดิน บันไดเหล็ก และเส้นทางจักรยานไต่ลงจากยอดแหลมสู่ริมน้ำและเชื่อมกับถนนโดยรอบ ถังน้ำมันบางใบถูกเก็บไว้ในที่เดิม ขณะที่รอยฐานถังที่รื้อออกกลายเป็นลานวงกลมและแอ่งพืชพรรณ ระบบน้ำฝนนำน้ำจากพื้นที่ผ่านร่องพืชพรรณ (bioswale) สวนฝน และพื้นที่ชุ่มน้ำเพื่อกรองก่อนปล่อยลงอ่าว หรือเก็บไว้รดน้ำต้นไม้ ผู้ออกแบบไม่ใส่เครื่องเล่นสำเร็จรูป แต่ให้ทั้งสวนเป็นพื้นที่ผจญภัยและสำรวจ\n\nวัสดุเกือบทั้งหมดมาจากในพื้นที่ เศษอิฐ คอนกรีต และหินจากการรื้อถอนบรรจุเป็นกำแพงหินกล่อง (gabion) หน้ากำแพงดินเสริมแรงที่ใช้ดินในพื้นที่ ดิน มูลดิน และวัสดุคลุมดินนำกลับมาใช้ คอนกรีตผสมเถ้าลอยและตะกรันจากโรงไฟฟ้าถ่านหิน ม้านั่งและพื้นระเบียงทำจากไม้ Jarrah รีไซเคิล ร่มเงาบางส่วนใช้สายเข็มขัดนิรภัยรีไซเคิล โครงสร้าง Tank 101 สร้างจากเหล็กที่ได้จากการรื้อถอน ในตำแหน่งถังน้ำมันใหญ่ที่สุดเดิม ติดกังหันลมแกนตั้งขนาด 1 กิโลวัตต์ 8 ตัว และแผ่นเหล็กเจาะตัวอักษรบทกวีของ Les Murray พืชพรรณเป็นพันธุ์พื้นถิ่นที่เพาะในท้องถิ่น ลดพื้นที่สนามหญ้า ฐานรากบ้าน Menevia ที่ขุดพบระหว่างก่อสร้างถูกจัดแสดงพร้อมตู้กระจกโบราณวัตถุ และประติมากรรม Delicate Balance ของ Robyn Backen สื่อถึงอดีตเหมืองหินถ่วงเรือ\n\nกรณีศึกษา Landscape Performance Series ของ Landscape Architecture Foundation (UTS, 2017) ประเมินว่าโครงการเบี่ยงเศษวัสดุก่อสร้างราว 22,200 ตันจากหลุมฝังกลบไปใช้ในกำแพงหินกล่อง ใช้เถ้าลอยและตะกรันราว 582 ตันในคอนกรีต และใช้ไม้ Jarrah รีไซเคิลแทนไม้ใหม่ราว 30,620 ฟุตยาว (ประมาณ 9,333 ม.) สวนเปิดให้เข้าถึงริมน้ำที่เคยปิดมากว่า 70 ปี และราคาที่อยู่อาศัยในรัศมีราว 500 หลาเพิ่มขึ้นกว่า 50% ขณะเดียวกันรายงานบันทึกบทเรียนว่า กังหันลมผลิตไฟได้ต่ำกว่าคาดเพราะลมปั่นป่วนจากภูมิประเทศและการกัดกร่อนจากไอเกลือ ต้องติดตั้งระบบรดน้ำให้สนามหญ้าหลักภายหลังเพราะมีผู้ใช้มากกว่าคาด โครงการ (มูลค่าราว 6.6–10 ล้านดอลลาร์ตามแต่ละแหล่ง) เปิดเมื่อ 11 กรกฎาคม 2009 และได้รางวัล AILA ระดับชาติปี 2010 และรางวัล Top Honor จาก Waterfront Center",
+  "design_strategies": [
+   "เก็บโครงสร้างอุตสาหกรรม (ถังน้ำมัน ผนังคอนกรีต ฐานราก หน้าผาจากการขุดหิน) และตีความรอยถังที่รื้อออกเป็นลานวงกลมและแอ่งพืชพรรณ เพื่อเล่าประวัติศาสตร์หลายชั้นของพื้นที่",
+   "หมุนเวียนวัสดุในพื้นที่แทบทั้งหมด — เศษรื้อถอนบรรจุกำแพงหินกล่อง ดินในพื้นที่ทำกำแพงดินเสริมแรง เหล็กเก่าสร้าง Tank 101 ไม้ Jarrah รีไซเคิลทำม้านั่งและพื้น",
+   "ใช้ขั้นบันไดดินและกำแพงกันดินจัดการความชันของแหลม สร้างลานหลายระดับ จุดชมวิว และทางเดิน/ทางจักรยานลงสู่ริมน้ำที่เชื่อมกับถนนโดยรอบ",
+   "บำบัดน้ำฝนด้วยร่องพืชพรรณ สวนฝน และพื้นที่ชุ่มน้ำก่อนปล่อยลงอ่าว ใช้พืชพื้นถิ่นที่ต้องการน้ำน้อยและลดสนามหญ้า",
+   "ใช้พลังงานหมุนเวียนเป็นสัญลักษณ์ของการเปลี่ยนผ่านจากเชื้อเพลิงฟอสซิล — กังหันลม 8 ตัวบนโครงถังน้ำมันเดิม",
+   "ให้ทั้งสวนเป็นพื้นที่เล่นและสำรวจแทนเครื่องเล่นสำเร็จรูป และสื่อความหมายด้วยศิลปะ บทกวี ป้าย และการตั้งชื่อภาษาพื้นเมือง"
+  ],
+  "lessons_th": [
+   "ที่ดินอุตสาหกรรมริมน้ำที่เลิกใช้ในไทย เช่น คลังน้ำมัน ท่าเรือ หรือโรงงานริมเจ้าพระยา สามารถเป็นสวนสาธารณะได้หากชุมชนและท้องถิ่นรวมพลังผลักดันให้รัฐซื้อคืนก่อนถูกพัฒนาเป็นที่อยู่อาศัย",
+   "เศษคอนกรีตและอิฐจากการรื้อถอนในโครงการไทยนำมาบรรจุกำแพงหินกล่องเป็นกำแพงกันดินหรือผนังสวนได้ ลดค่าขนทิ้งและการใช้วัสดุใหม่ พร้อมเก็บความทรงจำของพื้นที่",
+   "การเก็บโครงสร้างเก่าบางส่วนไว้เป็นแลนด์มาร์ก (ถัง เสา ผนัง) ช่วยให้สวนมีเอกลักษณ์และต้นทุนต่ำกว่าการรื้อทั้งหมด แต่ต้องออกแบบให้ยืดหยุ่นและปรับระหว่างก่อสร้างเมื่อพบสิ่งใหม่ใต้ดิน",
+   "เทคโนโลยีพลังงานในสวนริมทะเลต้องคำนึงถึงไอเกลือ ลมปั่นป่วน และงบบำรุงรักษา — บทเรียนกังหันลมที่ผลิตไฟต่ำกว่าคาดเตือนว่าควรประเมินประสิทธิภาพจริงก่อนใช้เป็นจุดขาย"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       151.187675,
+       -33.852089
+      ],
+      [
+       151.188257,
+       -33.85228
+      ],
+      [
+       151.188411,
+       -33.853229
+      ],
+      [
+       151.189564,
+       -33.852839
+      ],
+      [
+       151.190384,
+       -33.852211
+      ],
+      [
+       151.190536,
+       -33.851771
+      ],
+      [
+       151.189031,
+       -33.851672
+      ],
+      [
+       151.188555,
+       -33.851827
+      ],
+      [
+       151.187898,
+       -33.851791
+      ],
+      [
+       151.187675,
+       -33.852089
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/82465736"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-1.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงของแหลม Ballast Point เมื่อสวนแล้วเสร็จ ลานริมน้ำที่ปลายแหลม ประติมากรรมทรงกระบอก Delicate Balance ที่ขอบน้ำ และแนวไม้พื้นถิ่นบนเนินกลางสวน โดยมีย่าน Balmain และเมืองซิดนีย์เป็นฉากหลัง",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-22.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณสวน แสดงขั้นบันไดหลายระดับ ลานวงกลมตามรอยถังน้ำมันที่รื้อออก ทางเดินคดเคี้ยวลงสู่ริมน้ำ และแนวกำแพงกันคลื่นรอบปลายแหลม",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/01/BallastPointPark_Resource-Diagram_verC.jpg",
+    "type": "diagram",
+    "caption": "แผนภาพ 'Cradle to Cradle' แสดงการหมุนเวียนวัสดุในโครงการ เช่น คอนกรีตผสมเถ้าลอยและตะกรัน เศษรื้อถอนอัดในกำแพงหินกล่อง ไม้รีไซเคิล ดินและวัสดุคลุมดินที่ผลิตในพื้นที่ และกังหันลม 8 กิโลวัตต์",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://landezine.com/wp-content/uploads/2010/11/Ballast-Point-Park-McGregor-Coxall-021.jpg",
+    "type": "section",
+    "caption": "รูปตัดรายละเอียดกำแพงแบบ C (มาตราส่วน 1:50) แสดงกำแพงหินกล่องบรรจุเศษวัสดุรีไซเคิลด้านหน้ากำแพงดินเสริมแรง พร้อมแผ่นคอนกรีตปิดหัวและราวกันตก",
+    "credit": "McGregor+Coxall / Landezine",
+    "source": "https://landezine.com/ballast-point-park-by-mcgregor-coxall-landscape-architecture/"
+   },
+   {
+    "url": "https://www.landscapeperformance.org/sites/default/files/styles/lightbox/public/11-Ballast%20Point-Wall%20Cutaway.jpg?itok=27vKH1uB",
+    "type": "diagram",
+    "caption": "ภาพตัดสามมิติของกำแพงกันดิน แสดงแผงดินเสริมแรงจากดินในพื้นที่ซ่อนอยู่หลังผิวกำแพงหินกล่อง และทางเดินยื่นบนยอดกำแพง",
+    "credit": "McGregor Coxall / Landscape Architecture Foundation",
+    "source": "https://www.landscapeperformance.org/case-study-briefs/ballast-point"
+   },
+   {
+    "url": "https://www.landscapeperformance.org/sites/default/files/styles/lightbox/public/02-Ballast%20Point-After.jpg?itok=DJbYd266",
+    "type": "photo",
+    "caption": "ภาพถ่ายทางอากาศของสวนที่เปิดใช้แล้ว สนามหญ้าขั้นบันไดหลายระดับ ทางเดินซิกแซกลงสู่ชายฝั่ง และลานริมกำแพงกันคลื่นรอบแหลม",
+    "credit": "McGregor Coxall / Landscape Architecture Foundation",
+    "source": "https://www.landscapeperformance.org/case-study-briefs/ballast-point"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-9.jpg",
+    "type": "photo",
+    "caption": "โครง Tank 101 ที่สร้างจากเหล็กรีไซเคิลตามแนวถังน้ำมันใหญ่ที่สุดเดิม มีกังหันลมแกนตั้งบนยอดและแผ่นเหล็กเจาะตัวอักษรบทกวีของ Les Murray ท่ามกลางแสงยามเย็น",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-7.jpg",
+    "type": "photo",
+    "caption": "ผู้คนเล่นเปตองบนลานกรวดใต้โครง Tank 101 โดยมีถังน้ำมันเก่าที่เก็บไว้และอ่าวซิดนีย์เป็นฉากหลัง",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-8.jpg",
+    "type": "photo",
+    "caption": "ถังน้ำมันเหล็กขึ้นสนิมที่เก็บไว้ในที่เดิมบนฐานคอนกรีตเก่า ข้างลานกรวดและขั้นบันไดใหม่",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-6.jpg",
+    "type": "photo",
+    "caption": "ลานหญ้าชั้นล่างใต้กำแพงดินอุตสาหกรรมเดิม บันไดเหล็กใหม่ไต่ขึ้นสู่หลังคาให้ร่มด้านบน และแปลงไม้พื้นถิ่นเลียบขอบลาน",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-4.jpg",
+    "type": "photo",
+    "caption": "สนามหญ้ายาวใต้หน้าผาหินทรายสีส้มที่เกิดจากการขุดหินถ่วงเรือในอดีต ด้านบนเป็นกำแพงหินกล่องต่อแนวหน้าผา",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-5.jpg",
+    "type": "photo",
+    "caption": "กำแพงหินกล่องลาดเอียงที่บรรจุเศษอิฐและคอนกรีตจากการรื้อถอน ต่อเนื่องกับหินทรายธรรมชาติ มีผู้คนยืนชมวิวบนยอดหน้าผา",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-3.jpg",
+    "type": "photo",
+    "caption": "ลานหญ้าริมอ่าวยามพระอาทิตย์ตก มองเห็นกำแพงหินกล่อง ลานริมน้ำ และสะพานฮาร์เบอร์ไกลออกไป",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://www.landscapeperformance.org/sites/default/files/styles/lightbox/public/09-Ballast%20Point-Fragments.JPG?itok=8_-yx29b",
+    "type": "photo",
+    "caption": "เด็กปีนเล่นบนขั้นบันไดคอนกรีตข้างกำแพงหินกล่องที่บรรจุเศษอิฐและหิน — ทั้งสวนออกแบบให้เป็นพื้นที่ผจญภัยแทนเครื่องเล่นสำเร็จรูป",
+    "credit": "McGregor Coxall / Landscape Architecture Foundation",
+    "source": "https://www.landscapeperformance.org/case-study-briefs/ballast-point"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-17.jpg",
+    "type": "photo",
+    "caption": "ภาพคู่: ศาลาหลังคาระแนงสีแดงส้มพร้อมม้านั่งไม้รีไซเคิลมองสะพานฮาร์เบอร์ และโครงเหล็ก Tank 101 กับป้ายสื่อความหมายประวัติพื้นที่",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-16.jpg",
+    "type": "photo",
+    "caption": "ภาพคู่: ม้านั่งไม้หน้ากำแพงคอนกรีตใต้กำแพงหินกล่องพร้อมต้นยูคาลิปตัสปลูกใหม่ และระเบียงชมวิวยื่นออกสู่อ่าวข้างกำแพงหินกล่อง",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-18.jpg",
+    "type": "photo",
+    "caption": "ภาพคู่: ซากฐานรากคอนกรีตของโรงงานเดิมที่เก็บไว้ข้างกำแพงหินกล่อง และรายละเอียดหินกล่องที่บรรจุเศษอิฐ หิน และกระป๋องโลหะเก่าที่ขุดพบในพื้นที่",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-19.jpg",
+    "type": "photo",
+    "caption": "ภาพคู่: จุดชมวิวบนยอดกำแพงหินกล่องเหนือหน้าผาหินทราย และกำแพงหินกล่องสูงข้างบันไดคอนกรีตพร้อมเสาไฟ",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-20.jpg",
+    "type": "photo",
+    "caption": "ภาพคู่: แผงเหล็กตั้งเรียงทอดเงายาวบนทางเดิน และขอบหินทรายเดิมข้างลานหญ้าที่มองเห็นสะพานฮาร์เบอร์",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-11.jpg",
+    "type": "photo",
+    "caption": "แอ่งพืชพรรณพื้นถิ่นและต้นไม้ปลูกใหม่ภายในขอบคอนกรีตวงกลมตามรอยถังน้ำมันเดิม โดยมีหน้าผาหินทรายและอ่าวเป็นฉากหลัง",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-10.jpg",
+    "type": "photo",
+    "caption": "ทางเดินกรวดโค้งผ่านแอ่งพืชพรรณพื้นถิ่นใต้กำแพงคอนกรีตเก่าที่ทาแถบเฉียง และโครง Tank 101 บนเนินด้านบน",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-12.jpg",
+    "type": "photo",
+    "caption": "จุดชมวิวบนยอดแหลม บันไดคอนกรีตลงสู่ริมน้ำข้างกำแพงหินกล่อง พร้อมม้านั่งและวิวอ่าว",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "url": "https://landezine.com/wp-content/uploads/2010/11/Ballast-Point-Park-McGregor-Coxall-012.jpg",
+    "type": "photo",
+    "caption": "ทางเดินตะแกรงเหล็กไต่ลงตามแนวกำแพงคอนกรีตเก่าใต้ร่มไม้ สู่ริมน้ำด้านล่าง",
+    "credit": "McGregor+Coxall / Landezine",
+    "source": "https://landezine.com/ballast-point-park-by-mcgregor-coxall-landscape-architecture/"
+   },
+   {
+    "url": "https://mcgregorcoxall.com/wp-content/uploads/2024/02/Ballast-Point-Park-Photo-13.jpg",
+    "type": "photo",
+    "caption": "ช่องระหว่างผนังคอนกรีตสูงของโครงสร้างเดิมเปิดกรอบวิวสู่อ่าวและสะพานฮาร์เบอร์",
+    "credit": "McGregor Coxall",
+    "source": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   }
+  ],
+  "research": [
+   {
+    "title": "Ballast Point Park (Landscape Performance Series case study)",
+    "authors": "Simon J. Kilbane, Andrew Toland, Kane Pham",
+    "year": 2017,
+    "journal": "Landscape Architecture Foundation — Landscape Performance Series",
+    "url": "https://doi.org/10.31353/cs1220",
+    "note_th": "กรณีศึกษาประเมินผลการทำงานของภูมิทัศน์โดยทีม UTS ระบุตัวเลขการใช้วัสดุรีไซเคิล (เศษก่อสร้าง 22,200 ตัน เถ้าลอย/ตะกรัน 582 ตัน ไม้รีไซเคิล) ผลด้านสังคม-เศรษฐกิจ และบทเรียน เช่น กังหันลมผลิตไฟต่ำกว่าคาด"
+   },
+   {
+    "title": "Renewable energy distribution in public spaces: analyzing the case of Ballast Point Park in Sydney, using a triple bottom line approach",
+    "authors": "Kaan Ozgun, Debra Flanders Cushing, Laurie R. Buys",
+    "year": 2015,
+    "journal": "Journal of Landscape Architecture",
+    "url": "https://doi.org/10.1080/18626033.2015.1058562",
+    "note_th": "วิเคราะห์การผลิตและกระจายพลังงานหมุนเวียน (กังหันลม) ในสวนด้วยกรอบ triple bottom line ชี้ว่าการออกแบบเน้นมิติสิ่งแวดล้อมแต่ละเลยมิติสังคมและเศรษฐกิจของไฟฟ้าที่ผลิตได้"
+   },
+   {
+    "title": "Towards a Sustainability Assessment Model for Urban Public Space Renewable Energy Infrastructure",
+    "authors": "Kaan Ozgun",
+    "year": 2020,
+    "journal": "Energies 13(13): 3428",
+    "url": "https://doi.org/10.3390/en13133428",
+    "note_th": "เสนอแบบจำลองประเมินความยั่งยืนของโครงสร้างพลังงานหมุนเวียนในพื้นที่สาธารณะ โดยใช้ Ballast Point Park เป็นกรณีทดสอบ พบว่ากลยุทธ์ด้านสิ่งแวดล้อมชัดเจน ด้านสังคมปานกลาง และด้านเศรษฐกิจยังขาด"
+   },
+   {
+    "title": "Ballast Point Park / Walama",
+    "authors": "Beattie Tow",
+    "year": 2019,
+    "journal": "NEW: Emerging Scholars in Australian Indigenous Studies 4(1)",
+    "url": "https://doi.org/10.5130/nesais.v4i1.1508",
+    "note_th": "บทความสะท้อนการเยือนสวน วิเคราะห์ว่าวัฒนธรรมชนพื้นเมือง (ชื่อ Walama และดินแดน Gadigal) ปรากฏในสวนอย่างแผ่วเบาเมื่อเทียบกับการนำเสนอประวัติศาสตร์อุตสาหกรรม"
+   },
+   {
+    "title": "Re-visiting Best Practice: Investigating Place Experience in the Nexus of Theory and Design",
+    "authors": "Aisan Kazerani, Heike Rahmann",
+    "year": 2021,
+    "journal": "Specifics (De Gruyter)",
+    "url": "https://doi.org/10.1515/9783868598803-050",
+    "note_th": "วิจารณ์งานออกแบบ Ballast Point Park ผ่านการบันทึกประสบการณ์เชิงประสาทสัมผัสในพื้นที่ 10 วัน (ภาพถ่าย การเขียน ภาพวาด เสียง) ร่วมกับสัมภาษณ์ผู้ออกแบบและผู้ใช้ เทียบกับเจตนาของผู้ออกแบบ"
+   }
+  ],
+  "sources": [
+   {
+    "title": "McGregor Coxall — Walama – Ballast Point Park",
+    "url": "https://mcgregorcoxall.com/projects/ballast-point-park/"
+   },
+   {
+    "title": "Landezine — Ballast Point Park by McGregor+Coxall Landscape Architecture (2010)",
+    "url": "https://landezine.com/ballast-point-park-by-mcgregor-coxall-landscape-architecture/"
+   },
+   {
+    "title": "Landscape Architecture Foundation — Landscape Performance Series: Ballast Point Park",
+    "url": "https://www.landscapeperformance.org/case-study-briefs/ballast-point"
+   },
+   {
+    "title": "Government Architect NSW — Ballast Point Park, Walama, Birchgrove (case study)",
+    "url": "https://www.planning.nsw.gov.au/government-architect-nsw/case-studies/ballast-point-park-walama-birchgrove"
+   },
+   {
+    "title": "Wikipedia — Ballast Point (New South Wales)",
+    "url": "https://en.wikipedia.org/wiki/Ballast_Point_(New_South_Wales)"
+   },
+   {
+    "title": "OpenStreetMap — Ballast Point Park",
+    "url": "https://www.openstreetmap.org/way/82465736"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-26",
+  "category": "derelict-land"
+ },
+ {
+  "id": "kamanar-secondary-school-thionck-essyl",
+  "name": "Kamanar Secondary School (CEM Kamanar)",
+  "name_local": "Collège d'Enseignement Moyen Kamanar",
+  "designer": "Dawoffice / David Garcia, Aina Tugores",
+  "client": "Foundawtion (มูลนิธิของ Dawoffice)",
+  "city": "Thionck Essyl (Ziguinchor region)",
+  "country": "Senegal",
+  "lat": 12.7956,
+  "lng": -16.5112,
+  "year": 2020,
+  "categories": [
+   "school-grounds",
+   "flood-suds"
+  ],
+  "tags": [
+   "tree preservation",
+   "courtyards",
+   "rainwater harvesting",
+   "earth architecture",
+   "compressed clay blocks",
+   "passive cooling",
+   "fruit trees",
+   "community participation",
+   "modular growth",
+   "tropical savanna",
+   "Casamance",
+   "Aga Khan Award"
+  ],
+  "awards": [
+   "Aga Khan Award for Architecture 2022 (รอบ 2020–2022) — ผู้ได้รับรางวัล"
+  ],
+  "summary_th": "โรงเรียนมัธยมสำหรับนักเรียนราว 500 คนในเมือง Thionck Essyl ทางใต้ของเซเนกัล ที่วางอาคารเรียนหลังคาโค้งดินเป็นหลังเล็กบนกริด หลบและเก็บต้นไม้เดิมทุกต้นไว้เป็นศูนย์กลางของ \"จัตุรัส\" ประจำชั้นปี พร้อมระบบรางน้ำฝนบนลานขั้นบันไดที่ใช้รดไม้ผล ได้รับรางวัล Aga Khan Award for Architecture 2022",
+  "description_th": "Thionck Essyl เป็นเมืองในแคว้น Casamance ทางตอนใต้ของเซเนกัล ซึ่งเดิมมีโรงเรียนมัธยมเพียงแห่งเดียวและแออัดมาก สถาปนิกจาก Dawoffice (David Garcia และ Aina Tugores ซึ่งเริ่มพัฒนาโครงการตั้งแต่วิทยานิพนธ์ปี 2015) จึงตั้งมูลนิธิ Foundawtion ขึ้นเพื่อสร้างโรงเรียนใหม่ CEM Kamanar สำหรับนักเรียนราว 500 คน โจทย์หลักคือความสบายเชิงภูมิอากาศและต้นทุนต่ำ ที่ดินได้มาจากเทศบาลและถูกเลือกเพราะอยู่ริมถนนสายหลัก เดินทางด้วยขนส่งสาธารณะได้ เพื่อให้นักเรียนทุกคนมาโรงเรียนได้ด้วยตนเอง ออกแบบช่วงปี 2014–2016 และก่อสร้างปี 2016–2021 (AKDN ระบุปีแล้วเสร็จ 2020)\n\nแนวคิดสำคัญคือให้ต้นไม้เป็นตัวจัดระเบียบผัง ที่ดินเดิมปกคลุมด้วยมะม่วง มะนาว ส้ม กระถินและปาล์ม สถาปนิกจึงไม่สร้างอาคารใหญ่หลังเดียว แต่แตกโปรแกรมเป็นอาคารเรียนเดี่ยวขนาดเล็กเรียกว่า \"awla\" วางบนกริดที่มองไม่เห็นซึ่งเลื่อนหลบต้นไม้ใหญ่ทุกต้น ต้นไม้เหล่านี้ได้รับการปกป้องและผนวกเข้ากับการออกแบบภูมิทัศน์ทั้งหมด\n\nในการวางผัง อาคารเรียนถูกจัดเป็นชุดตามชั้นปี ล้อมรอบ \"จัตุรัส\" ซึ่งแต่ละจัตุรัสมีต้นไม้เดิมหนึ่งต้นเป็นศูนย์กลาง ทำหน้าที่เป็นลานเล่นและลานพักของแต่ละชั้น พื้นที่ระหว่างอาคารกลายเป็นทางเดินร่มรื่นและจุดพักผ่อน ส่วนประกอบอื่นได้แก่ อาคารส่วนกลาง (ห้องชีววิทยา ห้องคอมพิวเตอร์ ห้องสมุด ห้องพักครู) อาคารบริหารสองหลัง ห้องน้ำ และพื้นที่ของมูลนิธิ บ่อดินที่ขุดเอาดินมาทำอิฐถูกเปลี่ยนเป็นสนามกีฬา ภายในที่ดินมีทั้งสนามวอลเลย์บอลและสนามฟุตบอล ผังแบบโมดูลยังเปิดให้เพิ่ม awla ใหม่ได้เมื่อจำนวนนักเรียนเพิ่มขึ้น\n\nระบบน้ำเป็นส่วนหนึ่งของภูมิทัศน์: ลานของแต่ละกลุ่มชั้นเรียนถูกปรับเป็นขั้นบันได และเชื่อมกันด้วยรางน้ำที่รับน้ำฝนจากหลังคาอาคารเรียนไหลผ่านลานไปยังบ่อเก็บน้ำ น้ำที่เก็บได้ใช้รดไม้ผลในโรงเรียน และผลไม้ที่เก็บเกี่ยวได้สามารถขายในตลาดท้องถิ่นเพื่อเป็นรายได้เสริมของโรงเรียน\n\nวัสดุและรายละเอียดมาจากพื้นที่: ผนังและหลังคาโค้งแบบ catenary ทำจากบล็อกดินอัดที่ผลิตในพื้นที่ด้วยแรงงานอาสาและเทคนิคท้องถิ่น ปลายอาคารปิดด้วยระแนงไม้ปรับได้ให้แสงและลมผ่านในแนวเหนือ–ใต้ ดินและระแนงทำงานเป็นระบบทำความเย็นด้วยการระเหยจึงไม่ต้องใช้เครื่องปรับอากาศ แผ่นเหล็กลูกฟอกคลุมด้านบนกันฝนและแดดและสร้างช่องอากาศให้ร่มเงา ขอบลาน ม้านั่ง และกระบะต้นไม้ปิดผิวด้วยกระเบื้องแตกเป็นรูปทรงเรขาคณิตสีขาว ระหว่างก่อสร้างมูลนิธิตั้งโรงช่างไม้ Atelier Bois ให้ช่างท้องถิ่นผลิตโครงหลังคาและเฟอร์นิเจอร์\n\nผลลัพธ์คือโรงเรียนที่ใช้งานได้ทั้งในอาคารและใต้ร่มไม้ พื้นที่อาคารชั้นล่างราว 1,900 ตร.ม. กระจายอยู่ในที่ดินที่ยังคงพืชพรรณเดิม โครงการได้รับรางวัล Aga Khan Award for Architecture รอบปี 2022 และถูกศึกษาในหนังสือ Learning Ecologies in Architecture (2025) ในฐานะตัวอย่างสถาปัตยกรรมที่สร้างความเป็นชุมชน",
+  "design_strategies": [
+   "สำรวจและเก็บต้นไม้ใหญ่ทุกต้นก่อนวางผัง แล้วใช้ต้นไม้เป็น \"จุดศูนย์กลาง\" ของลานแต่ละชั้นปี แทนการถางที่ดินแล้วปลูกใหม่",
+   "แตกอาคารเป็นหน่วยเล็กบนกริดยืดหยุ่น ให้ช่องว่างระหว่างอาคารกลายเป็นลาน ทางเดินร่ม และเปิดทางขยายโรงเรียนในอนาคต",
+   "ปรับระดับลานเป็นขั้นบันไดพร้อมรางน้ำเปิดที่ส่งน้ำฝนจากหลังคาไปบ่อเก็บ แล้วนำมารดไม้ผลซึ่งให้ผลผลิตเป็นรายได้แก่โรงเรียน",
+   "ใช้ดินจากพื้นที่ทำอาคาร และเปลี่ยนบ่อขุดดินเป็นสนามกีฬา ทำให้การขุดดินกลายเป็นพื้นที่นันทนาการ",
+   "ออกแบบขอบลาน ม้านั่ง และกระบะต้นไม้ผิวกระเบื้องแตกให้เป็นทั้งที่นั่ง ขอบเขตลาน และตัวป้องกันโคนต้นไม้",
+   "ให้ชุมชนมีส่วนร่วมในการผลิตอิฐดินและงานไม้ (Atelier Bois) เพื่อสร้างทักษะและความเป็นเจ้าของ"
+  ],
+  "lessons_th": [
+   "โรงเรียนในชนบทไทยที่มีไม้ใหญ่เดิม (มะม่วง ขนุน จามจุรี) สามารถวางอาคารเรียนแบบหลังเล็กหลบต้นไม้ และใช้ใต้ร่มไม้เป็นลานเรียนรู้/ลานพักของแต่ละชั้น ลดความร้อนโดยไม่ต้องพึ่งเครื่องปรับอากาศ",
+   "ลานโรงเรียนควรออกแบบเป็นระบบจัดการน้ำฝน — รางเปิด ลานขั้นบันได และบ่อเก็บน้ำ — ที่นำน้ำไปใช้กับแปลงไม้ผลหรือสวนเกษตรของโรงเรียน ซึ่งยังเป็นสื่อการสอนและแหล่งรายได้",
+   "ผังแบบโมดูลบนกริดช่วยให้โรงเรียนขนาดเล็กในไทยขยายได้ทีละหลังตามงบประมาณ โดยไม่ทำลายต้นไม้หรือลานเดิม",
+   "การใช้วัสดุจากพื้นที่และแรงงานชุมชนลดต้นทุน และทำให้ภูมิทัศน์กับอาคารเป็นเนื้อเดียวกัน"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -16.511778,
+       12.795941
+      ],
+      [
+       -16.511672,
+       12.795644
+      ],
+      [
+       -16.511641,
+       12.795652
+      ],
+      [
+       -16.511621,
+       12.795584
+      ],
+      [
+       -16.511573,
+       12.795589
+      ],
+      [
+       -16.511553,
+       12.795324
+      ],
+      [
+       -16.511321,
+       12.794726
+      ],
+      [
+       -16.511307,
+       12.794713
+      ],
+      [
+       -16.51127,
+       12.794714
+      ],
+      [
+       -16.51126,
+       12.794616
+      ],
+      [
+       -16.510484,
+       12.794905
+      ],
+      [
+       -16.510584,
+       12.795053
+      ],
+      [
+       -16.510495,
+       12.795266
+      ],
+      [
+       -16.510607,
+       12.795406
+      ],
+      [
+       -16.510635,
+       12.795636
+      ],
+      [
+       -16.51078,
+       12.796027
+      ],
+      [
+       -16.510826,
+       12.796015
+      ],
+      [
+       -16.510851,
+       12.796201
+      ],
+      [
+       -16.510924,
+       12.796196
+      ],
+      [
+       -16.510942,
+       12.79637
+      ],
+      [
+       -16.511232,
+       12.796259
+      ],
+      [
+       -16.511224,
+       12.796212
+      ],
+      [
+       -16.511376,
+       12.796202
+      ],
+      [
+       -16.511769,
+       12.796066
+      ],
+      [
+       -16.511762,
+       12.795947
+      ],
+      [
+       -16.511778,
+       12.795941
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/1590530000"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://static.the.akdn/53832/1663073037-p05366_sen_02.jpeg",
+    "type": "photo",
+    "caption": "ลานโล่งดินลูกรังที่จัดเป็นชุด \"จัตุรัส\" ประจำชั้นปี ขอบลานเป็นม้านั่งยาวผิวกระเบื้องแตกสีขาว มีอาคารเรียนหลังคาโค้งเรียงอยู่ใต้ร่มไม้ใหญ่ที่เก็บรักษาไว้",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1663073058-p05366_sen_dwg_sp.jpeg",
+    "type": "plan",
+    "caption": "ผังบริเวณ: อาคารเรียนและอาคารส่วนกลางวางบนกริดที่มองไม่เห็นทั่วที่ดิน หลบต้นไม้เดิม (วงกลม) และจัดเป็นชุดล้อมจัตุรัสของแต่ละชั้นปี เว้นพื้นที่ไว้ขยายในอนาคต",
+    "credit": "Dawoffice (courtesy of architect) via Aga Khan Award for Architecture",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1665134340-p05366_sen_09.jpg",
+    "type": "photo",
+    "caption": "ภาพรวมผังกริดของโรงเรียน: อาคารเรียน (awla) หลังคาโค้งวางห่างกันเป็นหลัง เว้นช่องให้ต้นไม้เดิมและลานกิจกรรม นักเรียนเดินผ่านลานดินกลางแจ้ง",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1656591730-p05366_sen_00.jpeg",
+    "type": "photo",
+    "caption": "ลานทางเข้าโรงเรียนใต้ร่มมะม่วงใหญ่ ผนังดินพร้อมป้ายชื่อ CEM KAMANAR และผนังบล็อกช่องลมด้านหลัง",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1663073048-p05366_sen_06.jpeg",
+    "type": "photo",
+    "caption": "นักเรียนฝึกกีฬาบนลานทราย ขอบลานเป็นอัฒจันทร์/ม้านั่งผิวกระเบื้องแตก ฉากหลังเป็นแนวต้นไม้และสนามกีฬา",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1663073055-p05366_sen_08.jpeg",
+    "type": "photo",
+    "caption": "ม้านั่งคอนกรีตผิวกระเบื้องแตกเลียบผนังบล็อกช่องลม ใต้ร่มไม้ใหญ่ที่ทอดเงาลงบนลานดิน",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1665134350-p05366_sen_11.jpg",
+    "type": "photo",
+    "caption": "ลานดินระหว่างอาคารเรียนหลังคาโค้ง ปลูกไม้ผลและไม้ยืนต้นต้นเล็กเรียงแถว ขอบลานยกระดับด้วยแนวคันกระเบื้องแตกสีขาว",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1665134331-p05366_sen_17.jpg",
+    "type": "photo",
+    "caption": "ต้นไม้ที่ปลูกในกระบะยกระดับขอบกระเบื้องแตกกลางลาน — ต้นไม้ทุกต้นในพื้นที่ได้รับการปกป้องและผนวกเข้ากับการออกแบบภูมิทัศน์",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1665134345-p05366_sen_10.jpg",
+    "type": "photo",
+    "caption": "อาคารเรียนหลังคาโค้งคู่ (vault) มองจากลานโล่ง โดดเด่นตัดกับท้องฟ้าและแนวต้นไม้รอบที่ดิน",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1663073040-p05366_sen_03.jpeg",
+    "type": "photo",
+    "caption": "นักเรียนรวมกลุ่มหน้าอาคารเรียนผนังระแนงไม้ใต้หลังคาโค้งอิฐดิน ข้างกระบะต้นไม้ขอบกระเบื้องแตก",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1665134321-p05366_sen_15.jpg",
+    "type": "photo",
+    "caption": "ลานขั้นบันไดระหว่างอาคารเรียนที่มีรางน้ำรับน้ำฝนจากหลังคาไหลผ่านลานไปยังบ่อเก็บน้ำ ข้างไม้ยืนต้นใบหนา",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1665134326-p05366_sen_16.jpg",
+    "type": "photo",
+    "caption": "ผนังอิฐดินอัดจากดินในพื้นที่และโครงไม้ค้ำของอาคารเรียน มองไปยังลานดินและอาคารหลังคาโค้งหลังอื่น",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1663073052-p05366_sen_07.jpeg",
+    "type": "photo",
+    "caption": "ทางเดินขอบกระเบื้องแตกระหว่างผนังดินโค้งของอาคารบริหารและห้องน้ำ",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1665134317-p05366_sen_14.jpg",
+    "type": "photo",
+    "caption": "รายละเอียดระแนงไม้ปรับได้ด้านข้างอาคารเรียน ช่วยรับแสงและระบายอากาศธรรมชาติ",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1663073043-p05366_sen_04.jpeg",
+    "type": "photo",
+    "caption": "ภายในห้องเรียนใต้หลังคาโค้งดิน มองออกไปยังต้นไม้ภายนอกผ่านช่องเปิดปลายอาคาร",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1665134313-p05366_sen_13.jpg",
+    "type": "photo",
+    "caption": "ห้องเรียนที่พื้นลาดเอียงลงสู่กระดาน ผนังโค้งดินฉาบและช่องเปิดระแนงด้านข้าง",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1663073046-p05366_sen_05.jpeg",
+    "type": "photo",
+    "caption": "ภายในอาคารโค้งดินกับระแนงไม้ ทำหน้าที่เป็นระบบทำความเย็นด้วยการระเหยโดยไม่ต้องใช้เครื่องปรับอากาศ",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1665134307-p05366_sen_12.jpg",
+    "type": "photo",
+    "caption": "ห้องสมุดใต้หลังคาโค้งยาว มีโต๊ะอ่านหนังสือไม้และชั้นหนังสือ เป็นพื้นที่ที่นักเรียนต่างชั้นปีพบกัน",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "url": "https://static.the.akdn/53832/1665134335-p05366_sen_18.jpg",
+    "type": "photo",
+    "caption": "รายละเอียดระแนงไม้และเฟอร์นิเจอร์ไม้ที่ผลิตโดยช่างไม้ท้องถิ่นใน Atelier Bois ระหว่างการก่อสร้าง",
+    "credit": "Aga Khan Trust for Culture / Amir Anoushfar",
+    "source": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   }
+  ],
+  "research": [
+   {
+    "title": "Connecting Every Curve: The Architecture of Community at Kamanar Secondary School",
+    "authors": "Deen Sharp",
+    "year": 2025,
+    "journal": "Learning Ecologies in Architecture (ArchiTangle)",
+    "url": "https://doi.org/10.2307/jj.43553406.9",
+    "note_th": "บทในหนังสือที่ศึกษาโรงเรียน Kamanar ในฐานะสถาปัตยกรรมที่สร้างชุมชน (มีฉบับภาษาฝรั่งเศส \"Tisser des liens\" ในหนังสือ Écologies d’apprentissage en architecture)"
+   },
+   {
+    "title": "Communautés locales : voix de Kamanar",
+    "authors": "Lamine Sambou, Oumy Sagna, Gaston, Tanta",
+    "year": 2025,
+    "journal": "Écologies d’apprentissage en architecture (ArchiTangle)",
+    "url": "https://doi.org/10.2307/jj.43553405.10",
+    "note_th": "บทที่รวบรวมเสียงของชุมชนท้องถิ่นเกี่ยวกับโรงเรียน Kamanar"
+   },
+   {
+    "title": "Escola secundària a Thionck Essyl, Senegal",
+    "authors": "Aina Tugores Garcia",
+    "year": 2015,
+    "journal": "Universitat Politècnica de Catalunya (UPCommons) — วิทยานิพนธ์",
+    "url": "http://hdl.handle.net/2099.1/25975",
+    "note_th": "วิทยานิพนธ์ของสถาปนิกผู้ร่วมออกแบบ ซึ่งเป็นงานออกแบบโรงเรียนมัธยมแห่งนี้ในระยะแรก (ตรวจได้เฉพาะเมทาดาทาจาก OpenAlex)"
+   },
+   {
+    "title": "Aulas que respiran: repensar la arquitectura escolar en el sur global",
+    "authors": "Abraham Miguel Fuentes Gómez",
+    "year": 2025,
+    "journal": "Universidad de La Laguna (RIULL) — วิทยานิพนธ์",
+    "url": "http://riull.ull.es/xmlui/handle/915/44822",
+    "note_th": "วิทยานิพนธ์ทบทวนสถาปัตยกรรมโรงเรียนในโลกใต้ โดยใช้ CEM Kamanar เป็นหนึ่งในกรณีศึกษา"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Kamanar Secondary School — Aga Khan Award for Architecture (AKDN)",
+    "url": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/kamanar-secondary-school"
+   },
+   {
+    "title": "Sustainable vaults. CEM Kamanar Secondary School by daw office — METALOCUS",
+    "url": "https://www.metalocus.es/en/news/sustainable-vaults-cem-kamanar-secondary-school-daw-office"
+   },
+   {
+    "title": "CEM Kamanar Secondary School Senegal building — e-architect",
+    "url": "https://e-architect.com/africa/cem-kamanar-secondary-school-senegal-building"
+   },
+   {
+    "title": "Dawoffice — Kamanar Secondary School — Divisare",
+    "url": "https://divisare.com/projects/466813-dawoffice-kamanar-secondary-school"
+   },
+   {
+    "title": "École CEM Kamanar — OpenStreetMap (way 1590530000)",
+    "url": "https://www.openstreetmap.org/way/1590530000"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-27",
+  "category": "school-grounds"
+ },
+ {
+  "id": "place-tapis-rouge-port-au-prince",
+  "name": "Place Tapis Rouge (Tapis Rouge public space)",
+  "name_local": "Tapi Wouj (ภาษาครีโอลเฮติ ตามข้อความบนจิตรกรรมฝาผนัง)",
+  "designer": "Emergent Vernacular Architecture (EVA Studio) — Andrea Panizzo (หัวหน้าทีม), Simone Pagani, Jeannie S. Lee, Gianluca Stefani และทีม; งานภูมิทัศน์ (softscape) โดย Ginkgo Landscape; วิศวกรรมโยธา Sisul Consulting; ศิลปิน Le Centre d'art และ Bault",
+  "client": "Global Communities (ผู้ดำเนินโครงการ LAMIKA) — ทุนจาก American Red Cross",
+  "city": "Port-au-Prince (Carrefour-Feuilles)",
+  "country": "Haiti",
+  "lat": 18.5241,
+  "lng": -72.3329,
+  "year": 2016,
+  "area": "1,300 sq. m. (0.81 ไร่) — ตามข้อมูลผู้ออกแบบ (Architectural Record ระบุราว 16,000 ตร.ฟุต)",
+  "area_sqm": 1300,
+  "categories": [
+   "urban-squares",
+   "recreation"
+  ],
+  "tags": [
+   "informal settlement",
+   "post-disaster recovery",
+   "participatory design",
+   "amphitheatre",
+   "community water kiosk",
+   "solar lighting",
+   "public art",
+   "murals",
+   "outdoor gym",
+   "Caribbean",
+   "social cohesion",
+   "slope site"
+  ],
+  "awards": [
+   "AJ Small Projects Awards — รายชื่อเข้ารอบ (shortlist) (ตามข้อมูล EVA Studio)"
+  ],
+  "summary_th": "ลานสาธารณะขนาดราว 1,300 ตร.ม. บนยอดเนินในย่านชุมชนไม่เป็นทางการ Carrefour-Feuilles กรุงปอร์โตแปรงซ์ ประเทศเฮติ ออกแบบโดย EVA Studio ร่วมกับชุมชน บนที่ดินที่เคยเป็นค่ายเต็นท์หลังแผ่นดินไหว 2010 โดยมีอัฒจันทร์กลางแจ้งรูปวงแหวน แปลงพืชขั้นบันได จิตรกรรมฝาผนัง ไฟพลังงานแสงอาทิตย์ และสถานีจ่ายน้ำที่นำรายได้มาดูแลพื้นที่ แล้วเสร็จปี 2016",
+  "description_th": "Carrefour-Feuilles เป็นหนึ่งในย่านชุมชนไม่เป็นทางการทางตอนใต้ของกรุงปอร์โตแปรงซ์ที่เสียหายหนักจากแผ่นดินไหวปี 2010 บ้านเรือนเกาะอยู่บนไหล่เขาริมหุบร่องน้ำ ขาดไฟฟ้า น้ำประปา และระบบสุขาภิบาล เข้าถึงได้ด้วยเครือข่ายทางเดินแคบที่คดเคี้ยวขึ้นเนิน ชีวิตทางสังคมจึงเกิดขึ้นตามซอกมุมและระหว่างผนังบ้าน พื้นที่สาธารณะที่มีอยู่ก็คับแคบและไม่ปลอดภัย ที่ตั้งของ Tapis Rouge อยู่บนยอดเนินที่มองเห็นหุบร่องน้ำทั้งสองฝั่ง เป็นจุดทางเข้าสู่ตรอกและบ้านเรือนด้านล่าง และหลังแผ่นดินไหวเคยถูกใช้เป็นค่ายเต็นท์ของผู้ไร้ที่อยู่\n\nโครงการเป็นหนึ่งในพื้นที่สาธารณะหลายแห่งที่สร้างภายใต้โปรแกรม LAMIKA (ย่อจากภาษาครีโอลเฮติ แปลว่า 'ชีวิตที่ดีขึ้นในละแวกบ้านของฉัน') ซึ่งได้ทุนจาก American Red Cross และดำเนินการโดย Global Communities เพื่อสร้างพื้นที่อเนกประสงค์ที่ส่งเสริมความสมานฉันท์ทางสังคม EVA Studio ได้รับมอบหมายให้ออกแบบและควบคุมงานก่อสร้างพื้นที่สาธารณะสามแห่งในย่านนี้ (Place Tapis Rouge, Place Kay Alfred และ Terrain Campeche) แนวคิดหลักมองพื้นที่สาธารณะเป็น 'พื้นดินเชิงมานุษยวิทยา' ที่อัตลักษณ์และความสัมพันธ์ทางสังคมงอกงาม โปรแกรมและแบบสถาปัตยกรรมจึงกำหนดร่วมกับชุมชนผ่านเวิร์กช็อปหลายขั้นตอน เป้าหมายคือสร้างสภาพแวดล้อมที่ปลอดภัยและสะอาดขึ้น ลดอาชญากรรมและความรุนแรง และให้ผู้อยู่อาศัยรู้สึกเป็นเจ้าของและภาคภูมิใจในย่านของตน\n\nใจกลางพื้นที่คืออัฒจันทร์กลางแจ้งสำหรับการชุมนุมของชุมชน วางเป็นวงแหวนซ้อนกันตามระดับเนิน วงแหวนชั้นนอกแบ่งพื้นที่ย่อยของลาน ส่วนหนึ่งเป็นโซนเครื่องออกกำลังกายกลางแจ้ง (ซึ่งชุมชนร้องขอ) พร้อมที่นั่ง อีกส่วนหนึ่งชิดผนังเป็นแปลงพืชขั้นบันไดที่ปลูกพืชต่างชนิดกันในแต่ละชั้น Architectural Record ระบุว่ามีพื้นที่สำหรับแผงค้าขายด้วย ด้านบนสุดของพื้นที่มีแนวต้นปาล์มบังถังเก็บน้ำของสถานีจ่ายน้ำที่อยู่ติดกัน ซึ่งสูบน้ำจากบ่อบาดาลลึก 100 ม. รายได้จากการขายน้ำนำกลับมาใช้บำรุงรักษาพื้นที่สาธารณะ แผนภาพของผู้ออกแบบยังแสดงบ่อซึม (dry well) และท่อระบายน้ำล้นใต้ลาน งานศึกษาของ Elewa (2019) ระบุว่าโครงการมุ่งลดความเสี่ยงจากน้ำท่วมและดินถล่ม และปรับปรุงการเข้าถึงและแสงสว่างของทางเดินเท้าในชุมชน\n\nรอบขอบที่นั่งอัฒจันทร์ปลูกต้นหางนกยูงฝรั่ง (Flamboyant) ซึ่งเมื่อโตเต็มที่จะให้ร่มเงาแก่ผู้ใช้ พื้นลานปูด้วยบล็อกคอนกรีตสำเร็จรูปที่ผลิตในเฮติโดย ARCOD ใช้สีสดที่ทดสอบร่วมกับผู้ผลิตและหารือกับชุมชน เพื่อให้ต่างจากผิวปูนเปลือยที่พบทั่วไปเพราะขาดงบตกแต่ง ไฟส่องสว่างใช้พลังงานแสงอาทิตย์ (Green Energy Solutions) เนื่องจากชุมชนเข้าถึงไฟฟ้าได้จำกัด ผนังที่ล้อมพื้นที่ถูกเปลี่ยนเป็นจิตรกรรมฝาผนังสีสันสดใส ซึ่งเกิดจากเวิร์กช็อปที่ศิลปินพูดคุยเรื่องคุณค่าของศิลปะกับชาวบ้าน แล้วเด็ก ผู้ปกครอง ศิลปินจาก Le Centre d'art และศิลปินฝรั่งเศส Bault ร่วมกันวาด สะท้อนขนบจิตรกรรมของเฮติ การก่อสร้างใช้ผู้รับเหมา วัสดุ และพืชพรรณท้องถิ่นเป็นหลัก\n\nงานก่อสร้างแล้วเสร็จในเดือนกันยายน 2016 รายงานที่ EVA Studio ส่งให้ Dubai International Award for Best Practices ระบุว่าหนึ่งปีหลังเสร็จ พื้นที่สาธารณะทั้งสามแห่งกลายเป็นที่แลกเปลี่ยนและทำกิจกรรมทางวัฒนธรรมของผู้อยู่อาศัย ช่วยจัดระเบียบเนื้อเมืองที่ถูกแปรเป็นพื้นที่ส่วนตัว และชดเชยการขาดพื้นที่ในบ้าน บทความวิชาการของ Elewa (2019) ใช้ Tapis Rouge เป็นกรณีศึกษา และชี้ว่าพื้นที่สาธารณะคุณภาพดีในชุมชนยากจนสร้างผลกระทบทางเมืองได้ลึกด้วยการลงทุนเพิ่มไม่มาก ไฟพลังงานแสงอาทิตย์ทำให้เด็กและครอบครัวใช้พื้นที่หลังพระอาทิตย์ตกได้อย่างปลอดภัยขึ้น และการพึ่งพาแรงงานและวัสดุท้องถิ่นช่วยเสริมเศรษฐกิจชุมชน โครงการได้รับการเผยแพร่ใน Architectural Review และเข้ารอบ AJ Small Projects Awards",
+  "design_strategies": [
+   "ออกแบบร่วมกับชุมชนตั้งแต่กำหนดโปรแกรม ผ่านเวิร์กช็อปหลายขั้นตอน (เช่น เครื่องออกกำลังกายที่ชาวบ้านร้องขอ) เพื่อสร้างความรู้สึกเป็นเจ้าของและลดปัญหาการดูแลรักษา",
+   "ใช้อัฒจันทร์วงแหวนซ้อนตามระดับเนินเป็นทั้งที่นั่ง ลานกิจกรรม และตัวจัดการความต่างระดับบนพื้นที่ลาดชัน",
+   "ผนวกโครงสร้างพื้นฐานจำเป็นเข้ากับพื้นที่สาธารณะ — บ่อบาดาลและสถานีจ่ายน้ำที่นำรายได้กลับมาเป็นงบดูแลพื้นที่ ไฟพลังงานแสงอาทิตย์ และบ่อซึม/ท่อระบายน้ำล้น",
+   "ใช้ศิลปะชุมชน (จิตรกรรมฝาผนังที่เด็ก ผู้ปกครอง และศิลปินวาดร่วมกัน) เป็นเครื่องมือสร้างอัตลักษณ์และความภาคภูมิใจ",
+   "เลือกวัสดุและผู้ผลิตท้องถิ่น (บล็อกปูพื้นสีผลิตในเฮติ) และพืชพรรณท้องถิ่น ปลูกไม้ให้ร่มเงา (หางนกยูงฝรั่ง) รอบที่นั่ง และแปลงพืชขั้นบันไดชิดผนัง"
+  ],
+  "lessons_th": [
+   "ชุมชนแออัดในเมืองไทยที่ขาดพื้นที่ส่วนกลาง ลานขนาดเล็กราว 1,000–2,000 ตร.ม. ที่ออกแบบดีและอเนกประสงค์ (ที่ชุมนุม ลานเด็ก ออกกำลังกาย) สร้างผลกระทบทางสังคมได้สูงด้วยงบไม่มาก",
+   "ควรออกแบบกลไกหารายได้เพื่อการดูแลรักษาไว้ในพื้นที่สาธารณะตั้งแต่แรก เช่น ตู้น้ำดื่มชุมชน แผงค้า หรือบริการอื่นที่ชุมชนบริหารเอง แทนการพึ่งงบท้องถิ่นอย่างเดียว",
+   "ไฟส่องสว่างพลังงานแสงอาทิตย์และการเปิดมุมมองให้มองเห็นได้ทั่วถึงช่วยเพิ่มความปลอดภัยในตรอกซอกซอยและลานชุมชนยามค่ำคืน",
+   "กระบวนการมีส่วนร่วมที่ลงมือทำจริง (เช่น ให้ชาวบ้านร่วมวาดผนังหรือปลูกต้นไม้) ช่วยให้พื้นที่ฟื้นฟูหลังภัยพิบัติหรือหลังไล่รื้อกลายเป็นพื้นที่ที่ชุมชนหวงแหนและดูแลเอง"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -72.333301,
+       18.524243
+      ],
+      [
+       -72.333051,
+       18.524086
+      ],
+      [
+       -72.33307,
+       18.524068
+      ],
+      [
+       -72.333082,
+       18.524045
+      ],
+      [
+       -72.333086,
+       18.52402
+      ],
+      [
+       -72.333082,
+       18.523995
+      ],
+      [
+       -72.333069,
+       18.523972
+      ],
+      [
+       -72.33305,
+       18.523954
+      ],
+      [
+       -72.332858,
+       18.523809
+      ],
+      [
+       -72.332788,
+       18.523857
+      ],
+      [
+       -72.332752,
+       18.523926
+      ],
+      [
+       -72.33274,
+       18.523993
+      ],
+      [
+       -72.33274,
+       18.524046
+      ],
+      [
+       -72.332755,
+       18.524095
+      ],
+      [
+       -72.332785,
+       18.524147
+      ],
+      [
+       -72.332827,
+       18.524184
+      ],
+      [
+       -72.332933,
+       18.524238
+      ],
+      [
+       -72.332962,
+       18.52419
+      ],
+      [
+       -72.333229,
+       18.524351
+      ],
+      [
+       -72.333301,
+       18.524243
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/489887964"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d1c7/e58e/ce3d/aa00/0082/large_jpg/TR_01.jpg",
+    "type": "photo",
+    "caption": "มุมมองหลักของ Place Tapis Rouge บนยอดเนิน ลานอัฒจันทร์วงกลมปูบล็อกคอนกรีตสีฟ้า-เทา เด็ก ๆ เล่นฟุตบอลกลางลาน ผนังจิตรกรรมฝาผนังสีสดด้านขวา และชุมชนบ้านเรือนหนาแน่นบนไหล่เขาเป็นฉากหลัง",
+    "credit": "Etienne Pernot du Breuil / EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d247/e58e/ce96/9a00/007d/large_jpg/TR_07.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงยามเช้า ลานวงแหวนและอัฒจันทร์กลางพื้นที่ แปลงพืชขั้นบันไดด้านขวา ต้นไม้ที่เพิ่งปลูกรอบขอบที่นั่ง แทรกตัวอยู่ระหว่างบ้านหลังคาสังกะสีของชุมชน",
+    "credit": "Gianluca Stefani / Etienne Pernot du Breuil — EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d2c9/e58e/ce3d/aa00/0089/large_jpg/TR_Site_Plan.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณ (site plan) แสดงลานอัฒจันทร์วงกลมซ้อนเป็นวงแหวน ทางเข้าเชิงลาดจากด้านบน อาคารสถานีจ่ายน้ำ และบ้านเรือนรอบพื้นที่ตามแนวเส้นชั้นความสูง",
+    "credit": "EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d2b8/e58e/ce3d/aa00/0088/large_jpg/TR_Diagram.jpg",
+    "type": "plan",
+    "caption": "แผนภาพไอโซเมตริกแสดงองค์ประกอบ: ผนังกราฟฟิตี ไฟพลังงานแสงอาทิตย์ แปลงพืชขั้นบันได ถังเก็บน้ำ ซุ้มขายน้ำ ปั๊ม บ่อบาดาลลึก 100 ม. บ่อซึม (dry well) และท่อระบายน้ำล้น",
+    "credit": "EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d2a4/e58e/ce96/9a00/0080/large_jpg/TR_Section.jpg",
+    "type": "plan",
+    "caption": "รูปตัดผ่านลานอัฒจันทร์ แสดงระดับพื้นที่ลดหลั่นตามเนินและต้นไม้ให้ร่มเงาที่ขอบลาน",
+    "credit": "EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d1d7/e58e/ce3d/aa00/0083/large_jpg/TR_02.jpg",
+    "type": "photo",
+    "caption": "ลานกลางอัฒจันทร์ปูบล็อกลายโปร่ง ล้อมด้วยขั้นบันไดที่นั่งคอนกรีตเป็นวงแหวน เด็ก ๆ วิ่งเล่นฟุตบอล มีผนังจิตรกรรมสีฟ้าและแปลงพืชเป็นฉากหลัง",
+    "credit": "Gianluca Stefani / Etienne Pernot du Breuil — EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d1f9/e58e/ce96/9a00/007b/large_jpg/TR_04.jpg",
+    "type": "photo",
+    "caption": "เด็กสองคนนั่งบนขั้นอัฒจันทร์ข้างต้นไม้ที่เพิ่งปลูก มองเห็นผนังจิตรกรรมฝาผนังและขั้นบันไดแปลงพืชด้านหลัง",
+    "credit": "Gianluca Stefani / Etienne Pernot du Breuil — EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d1e7/e58e/ce3d/aa00/0084/large_jpg/TR_03.jpg",
+    "type": "photo",
+    "caption": "เด็กชายเดาะลูกฟุตบอลกลางลานอัฒจันทร์ พื้นปูบล็อกคอนกรีตลายคลื่น มีเสาไฟพลังงานแสงอาทิตย์กลางลานและเทือกเขาเป็นฉากหลัง",
+    "credit": "Gianluca Stefani / Etienne Pernot du Breuil — EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d206/e58e/ce3d/aa00/0085/large_jpg/TR_05.jpg",
+    "type": "photo",
+    "caption": "ชาวบ้านและเด็ก ๆ ยืนนั่งพูดคุยหน้าผนังจิตรกรรมฝาผนังสีสันสดใสที่ชุมชนและศิลปินวาดร่วมกัน",
+    "credit": "Gianluca Stefani / Etienne Pernot du Breuil — EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d220/e58e/ce3d/aa00/0086/large_jpg/TR_17.jpg",
+    "type": "photo",
+    "caption": "โซนเครื่องออกกำลังกายกลางแจ้งบนลานปูบล็อก มีต้นไม้ปลูกใหม่ในหลุมปลูก และวิวชุมชนบนไหล่เขายามแดดเย็น",
+    "credit": "Gianluca Stefani / Etienne Pernot du Breuil — EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d214/e58e/ce96/9a00/007c/large_jpg/TR_16.jpg",
+    "type": "photo",
+    "caption": "แนวม้านั่งคอนกรีตและขั้นอัฒจันทร์ริมรั้วด้านลาดเขา มองออกไปเห็นบ้านเรือนหนาแน่นของ Carrefour-Feuilles บนไหล่เขาเขียว",
+    "credit": "Gianluca Stefani / Etienne Pernot du Breuil — EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d259/e58e/ce96/9a00/007e/large_jpg/TR_06.jpg",
+    "type": "photo",
+    "caption": "ภาพถ่ายทางอากาศ ลานวงกลมของ Tapis Rouge ท่ามกลางผืนบ้านหลังคาสังกะสีหนาแน่น ข้างลานดินโล่งและทางเดินแคบที่ลาดลงสู่หุบร่องน้ำ",
+    "credit": "Gianluca Stefani / Etienne Pernot du Breuil — EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d268/e58e/ce3d/aa00/0087/large_jpg/TR_08.jpg",
+    "type": "photo",
+    "caption": "ภาพทางอากาศยามค่ำคืน ลานที่ส่องสว่างด้วยไฟพลังงานแสงอาทิตย์เป็นจุดสว่างกลางชุมชนที่แทบไม่มีไฟฟ้า",
+    "credit": "Gianluca Stefani / Etienne Pernot du Breuil — EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/586e/d278/e58e/ce96/9a00/007f/large_jpg/TR_09.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงยามค่ำคืนของย่าน Carrefour-Feuilles เห็นแสงไฟจากพื้นที่สาธารณะและทางเดินที่ติดตั้งไฟพลังงานแสงอาทิตย์กระจายในความมืดของชุมชน",
+    "credit": "Gianluca Stefani / Etienne Pernot du Breuil — EVA Studio (ผ่าน ArchDaily)",
+    "source": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/56fb9ed707eaa0d753724e97/1588357768789-GJ282FK89I6WO316XF49/download.jpg",
+    "type": "photo",
+    "caption": "ภาพถ่ายดาวเทียม/ทางอากาศของบริบทย่านชุมชนไม่เป็นทางการบนเนินเขาระหว่างหุบร่องน้ำสองฝั่ง แสดงความหนาแน่นของบ้านเรือนรอบพื้นที่โครงการ",
+    "credit": "EVA Studio (Emergent Vernacular Architecture)",
+    "source": "https://www.evastudio.co.uk/tapis-rouge"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/56fb9ed707eaa0d753724e97/1483656152734-OSIH0SEPDLOJNCI2XFVP/IMG_0178.JPG",
+    "type": "photo",
+    "caption": "แปลงพืชขั้นบันไดที่ปลูกไม้พุ่มและไม้คลุมดินหน้าผนังจิตรกรรมสีฟ้าซึ่งวาดภาพวัวลายตารางและพืชพรรณ",
+    "credit": "EVA Studio (Emergent Vernacular Architecture)",
+    "source": "https://www.evastudio.co.uk/tapis-rouge"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/56fb9ed707eaa0d753724e97/1483552643808-6SUIB2QYRY6EJMBDFB6Z/P7060423.jpg",
+    "type": "photo",
+    "caption": "ศิลปินและเยาวชนในชุมชนช่วยกันวาดจิตรกรรมบนผนังรอบลาน โดยมีแปลงพืชที่เพิ่งปลูกอยู่ด้านหน้า",
+    "credit": "EVA Studio (Emergent Vernacular Architecture)",
+    "source": "https://www.evastudio.co.uk/tapis-rouge"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/56fb9ed707eaa0d753724e97/1483656144630-591RCZ6Q2IC9KE1RX9TF/FullSizeRender+%282%29.jpg",
+    "type": "photo",
+    "caption": "จิตรกรรมฝาผนังรูปสัตว์และพืชสีสดใสระหว่างการวาด สะท้อนขนบจิตรกรรมพื้นบ้านของเฮติ",
+    "credit": "EVA Studio (Emergent Vernacular Architecture)",
+    "source": "https://www.evastudio.co.uk/tapis-rouge"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/56fb9ed707eaa0d753724e97/1483656141023-0GO925CVG5P5BUOADOYZ/FullSizeRender+%283%29.jpg",
+    "type": "photo",
+    "caption": "ชาวบ้านกำลังลงสีจิตรกรรมบนผนังรอบลานในเวิร์กช็อปศิลปะร่วมกับชุมชน",
+    "credit": "EVA Studio (Emergent Vernacular Architecture)",
+    "source": "https://www.evastudio.co.uk/tapis-rouge"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/56fb9ed707eaa0d753724e97/1483552678198-QKRWD9BR23OWI6805ZFG/P7090111.jpg",
+    "type": "photo",
+    "caption": "ข้อความบนผนังบันทึกรายชื่อผู้ร่วมวาดจิตรกรรม ซึ่งศิลปิน Bault ทำร่วมกับเด็กและผู้ปกครองในชุมชน",
+    "credit": "EVA Studio (Emergent Vernacular Architecture)",
+    "source": "https://www.evastudio.co.uk/tapis-rouge"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/56fb9ed707eaa0d753724e97/1483552953677-I0Z0EZSGGMYM28F9VATF/File_000+%281%29.jpeg",
+    "type": "photo",
+    "caption": "ระหว่างก่อสร้าง: คนงานท้องถิ่นทำขั้นอัฒจันทร์วงแหวนและปลูกปาล์มแนวขอบ มองเห็นเมืองปอร์โตแปรงซ์และทะเลเป็นฉากหลัง",
+    "credit": "EVA Studio (Emergent Vernacular Architecture)",
+    "source": "https://www.evastudio.co.uk/tapis-rouge"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/56fb9ed707eaa0d753724e97/1463100034420-36KN7RF4LBOAS2UK42ZQ/File_000+%2823%29.jpeg",
+    "type": "photo",
+    "caption": "ระหว่างก่อสร้าง: การขึ้นรูปวงแหวนอัฒจันทร์บนพื้นที่ซึ่งเคยเป็นค่ายเต็นท์ผู้ประสบภัยหลังแผ่นดินไหว 2010",
+    "credit": "EVA Studio (Emergent Vernacular Architecture)",
+    "source": "https://www.evastudio.co.uk/tapis-rouge"
+   }
+  ],
+  "research": [
+   {
+    "title": "Unlocking the Potentials of Urban Architecture in Enhancing the Quality of Urban Life in Urban Poverty Areas through Community Projects",
+    "authors": "Ahmed Elewa",
+    "year": 2019,
+    "journal": "International Journal of Environmental Science & Sustainable Development 4(2): 121–135",
+    "url": "https://doi.org/10.21625/essd.v4i2.561",
+    "note_th": "ใช้ Tapis Rouge เป็นกรณีศึกษาหลัก วิเคราะห์บทบาทของสถาปัตยกรรมเมืองผ่านโครงการชุมชนในการยกระดับคุณภาพชีวิตในพื้นที่ยากจนไม่เป็นทางการ ทั้งกระบวนการมีส่วนร่วม โปรแกรมการใช้งาน ไฟพลังงานแสงอาทิตย์ บ่อน้ำ และบทเรียนด้านการลงทุนต่ำแต่ได้ผลกระทบสูง"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ArchDaily — Tapis Rouge public space in an informal neighborhood in Haiti / Emergent Vernacular Architecture (EVA Studio)",
+    "url": "https://www.archdaily.com/802993/tapis-rouge-emergent-vernacular-architecture"
+   },
+   {
+    "title": "EVA Studio — Tapis Rouge, Carrefour-Feuilles, Port-au-Prince, Haiti",
+    "url": "https://www.evastudio.co.uk/tapis-rouge"
+   },
+   {
+    "title": "Rethinking The Future — Place Tapis Rouge by Emergent Vernacular Architecture",
+    "url": "https://www.re-thinkingthefuture.com/?p=317945"
+   },
+   {
+    "title": "Jidipi — Tapis Rouge public space in an informal neighborhood in Haiti",
+    "url": "https://architectures.jidipi.com/j00026957/en/tapis-rouge-public-space-in-an-informal-neighborhood-in-haiti"
+   },
+   {
+    "title": "Architectural Record — Firm to Watch: Emergent Vernacular Architecture (2016)",
+    "url": "https://www.architecturalrecord.com/articles/11959-firm-to-watch-emergent-vernacular-architecture"
+   },
+   {
+    "title": "Metropolis — Emergent Vernacular Architecture Studio builds for community resilience",
+    "url": "https://metropolismag.com/profiles/emergent-vernacular-architecture-studio-builds-for-community-resilience/"
+   },
+   {
+    "title": "Dubai International Award for Best Practices — Three Public Spaces To Enhance Community Resilience (2017)",
+    "url": "https://www.dubaiaward.ae/three-public-spaces-to-enhance-community-resilience%E2%80%A8"
+   },
+   {
+    "title": "Elewa (2019), ESSD — Unlocking the Potentials of Urban Architecture … through Community Projects",
+    "url": "https://doi.org/10.21625/essd.v4i2.561"
+   },
+   {
+    "title": "OpenStreetMap — Place Tapis Rouge (way 489887964)",
+    "url": "https://www.openstreetmap.org/way/489887964"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-27",
+  "category": "urban-squares"
+ },
+ {
+  "id": "szell-kalman-square-budapest",
+  "name": "Széll Kálmán Square Renovation",
+  "name_local": "Széll Kálmán tér",
+  "designer": "Építész Stúdió (สถาปัตยกรรม: Tamás Fialovszky, Richárd Hőnich, Benedek Sólyom, Gergely Kenéz, Gergő Jedlicska) + Lépték-Terv (ภูมิสถาปัตยกรรม: Barnabás Szakács, Sándor Liziczai)",
+  "client": "BKK — Budapesti Közlekedési Központ (ศูนย์การขนส่งบูดาเปสต์)",
+  "city": "Budapest (District II, Buda)",
+  "country": "Hungary",
+  "lat": 47.5069,
+  "lng": 19.0245,
+  "year": 2016,
+  "area": "22,000 sq. m. (13.75 ไร่)",
+  "area_sqm": 22000,
+  "categories": [
+   "urban-squares",
+   "transport-corridors",
+   "urban-design"
+  ],
+  "tags": [
+   "transport hub",
+   "tram interchange",
+   "metro station",
+   "pedestrian priority",
+   "crowd-movement analysis",
+   "urban greening",
+   "accessibility",
+   "Soviet-era square renewal",
+   "design competition",
+   "night lighting"
+  ],
+  "awards": [
+   "ชนะเลิศการประกวดแบบแบบเปิด (Open Competition 1st Prize) ปี 2012"
+  ],
+  "wikipedia": "Széll_Kálmán_tér",
+  "summary_th": "การปรับปรุงจัตุรัส Széll Kálmán จุดเปลี่ยนถ่ายการเดินทางที่พลุกพล่านที่สุดฝั่งบูดาของบูดาเปสต์ (ราว 200,000 คนต่อวัน) ให้เป็นพื้นที่สาธารณะที่คนเดินเท้ามาก่อน โดยวางเกาะสีเขียวและที่นั่งพักตามผลวิเคราะห์การเคลื่อนที่ของฝูงชน ปลูกต้นไม้ใหม่ 182 ต้น แล้วเสร็จปี 2016",
+  "description_th": "Széll Kálmán tér เป็นจัตุรัสรูปสามเหลี่ยมบนพื้นที่ลาดชันในเขต II ฝั่งบูดา และเป็นจุดเปลี่ยนถ่ายการเดินทางที่พลุกพล่านที่สุดแห่งหนึ่งของเมือง มีรถไฟใต้ดินสาย M2 รถรางหลายสาย และรถเมล์กว่ายี่สิบสายมาบรรจบกัน ราว 200,000 คนผ่านจัตุรัสนี้ทุกวัน ในอดีตพื้นที่นี้เคยเป็นสนามกีฬาและบ่อกรวดเก่าที่ใช้เป็นลานสเก็ตน้ำแข็งในฤดูหนาว จัตุรัสถูกเปลี่ยนชื่อเป็น Moszkva tér (จัตุรัสมอสโก) ในปี 1951 อาคารทางเข้าสถานีรถไฟใต้ดินหลังคาทรงพัดเปิดใช้ในปี 1972 และได้ชื่อเดิมกลับคืนในปี 2011 ก่อนการปรับปรุง จัตุรัสถูกแบ่งเป็นชิ้น ๆ ด้วยป้ายรถเมล์สมัยโซเวียต แผงร้านค้าที่ไร้ระเบียบ และแนวรางรถราง จนเดินข้ามได้ยากและแทบไม่มีพื้นที่ให้นั่งพัก\n\nในปี 2012 สำนักงาน Építész Stúdió ร่วมกับภูมิสถาปนิก Lépték-Terv ชนะการประกวดแบบแบบเปิด เป้าหมายหลักคือจัดระเบียบพื้นที่ภายในให้เรียบง่ายและมีเหตุผลภายใต้ข้อจำกัดเคร่งครัดของแนวรางรถรางและถนน และเปลี่ยนจัตุรัสให้เป็นพื้นที่สาธารณะที่ให้ความสำคัญกับคนเดินเท้า พร้อมเพิ่มพื้นที่สีเขียวให้มากที่สุดโดยไม่ขวางทางผู้โดยสารที่กำลังเปลี่ยนสาย ตำแหน่งของพื้นที่พักผ่อนที่มีไม้พุ่ม ต้นไม้ น้ำพุ และม้านั่ง กำหนดจากการวิเคราะห์การเคลื่อนที่ของฝูงชน ให้แต่ละการเปลี่ยนถ่ายมีเส้นทางที่สั้นที่สุด และวางพื้นที่สีเขียวไว้ในจุดที่คนผ่านน้อย ส่วนแนวเชื่อมต่อที่คนใช้หนาแน่นถูกปล่อยให้โล่ง\n\nผู้ออกแบบรื้อป้ายรถเมล์ แผงค้า และแนวรางที่แบ่งจัตุรัสออก แล้วจัดป้ายรถรางและจุดจอดรถเมล์ใหม่โดยยึดผู้โดยสารเป็นหลัก อาคารเดิมที่เก็บไว้มีเพียงอาคารสถานีรถไฟใต้ดินทรงพัดจากทศวรรษ 1970 ซึ่งเคยถูกร้านค้าเล็ก ๆ เบียดเต็มพื้นที่ จึงถูกเปิดโล่งให้กลับมาเป็นจุดนัดพบที่โปร่งใส ด้านตะวันตกมีอาคารบริการและทางเข้าใหม่ ป้ายรถรางสามด้านของจัตุรัสมีหลังคาคอนกรีตเปลือยน้ำหนักเบาบนเสาเหล็กเรียว ทุกทิศทางเชื่อมต่อกันแบบไม่มีขั้นบันได มีบันไดเลื่อนและลิฟต์ขึ้นไปยังป้ายรถเมล์ถนน Várfok มีบันไดใหม่ที่มุมตะวันออกเฉียงใต้ขึ้นสู่ย่านปราสาท และมีทางจักรยานกับสถานีจักรยานสาธารณะ MOL Bubi ช่วยให้เดินถึงสวน Városmajor, Vérmező และ Millenáris ได้ง่ายขึ้น\n\nด้านพืชพรรณ โครงการปลูกต้นไม้ใหม่ 182 ต้น ไม้พุ่มและไม้คลุมดิน 32,721 ต้น ไม้ดอก 9,339 ต้น หญ้าประดับ 2,362 กอ และสนามหญ้ากว่า 700 ตร.ม. พื้นผิวเป็นหินธรรมชาติราว 16,000 ตร.ม. ที่บอกแนวทางเดิน และมีไฟเส้น LED ยาวราว 700 ม. ส่องนำทางในเวลากลางคืน อาคารบริการและป้ายรถรางใช้วัสดุดิบชุดเดียวกัน คือคอนกรีตเปลือยและเหล็ก มีงานผนังคอนกรีตนูนต่ำโดย Szövetség'39 นาฬิกาเก่าที่เป็นจุดนัดพบของนักเดินป่าถูกย้ายไปพิพิธภัณฑ์ Kiscelli และแทนด้วยเสานาฬิกา LED ใหม่สูงหกเมตร\n\nการก่อสร้างเริ่มเดือนมกราคม 2015 และส่งมอบเมื่อวันที่ 10 พฤษภาคม 2016 ใช้เวลา 403 วัน งบประมาณราว 5.3 พันล้านฟอรินต์ (สุทธิ) จากเทศบาล รัฐบาล และกองทุนสหภาพยุโรป มีการเปลี่ยนรางรถรางทั้งระบบ ซึ่งสอดคล้องกับการเชื่อมโครงข่ายรถรางฝั่งบูดา (Budai Fonódó) ในเดือนมกราคม 2016 และกันพื้นที่ไว้สำหรับสถานีปลายทางรถไฟฟันเฟืองในอนาคต ผลที่ได้คือจัตุรัสที่เขียวขึ้นและเชื่อมต่อกันดีขึ้นอย่างชัดเจน อย่างไรก็ตามมีนักวิจารณ์ตั้งข้อสังเกตว่าการคงสถานีปลายทางรถรางสาย 4 และ 6 ไว้ด้านเหนือซึ่งมีเสียงดัง ทำให้พลาดโอกาสปลดปล่อยพื้นที่ด้านนั้นคืนให้คนเดินเท้า",
+  "design_strategies": [
+   "วิเคราะห์การเคลื่อนที่ของฝูงชนก่อนวางผัง ให้เส้นทางเปลี่ยนสายที่สั้นที่สุดโล่งไว้ และวางเกาะสีเขียวกับที่นั่งพักในจุดที่คนผ่านน้อย",
+   "รื้อแผงค้า ป้ายรถเมล์ และสิ่งกีดขวางที่ทำให้จัตุรัสแตกเป็นชิ้น แล้วรวมป้ายรถรางและจุดจอดรถเมล์ให้เป็นระบบที่ยึดผู้โดยสารเป็นหลัก",
+   "เก็บอาคารสถานีทรงพัดยุค 1970 ไว้เป็นหมุดหมายและเปิดให้โปร่งใส แล้วออกแบบอาคารบริการและหลังคาป้ายรถรางใหม่ด้วยภาษาวัสดุเดียวกัน (คอนกรีตเปลือย เหล็ก)",
+   "ทำให้ทุกทิศทางเชื่อมต่อแบบไม่มีขั้นบันได พร้อมบันไดเลื่อน ลิฟต์ ทางจักรยาน และบันไดเชื่อมย่านปราสาทกับสวนข้างเคียง",
+   "ใช้แสงไฟเส้น LED บนพื้นและเพดานเป็นตัวนำทาง และใช้เสานาฬิกาใหม่เป็นจุดนัดพบที่สืบต่อความทรงจำของพื้นที่"
+  ],
+  "lessons_th": [
+   "จุดเปลี่ยนถ่ายระบบขนส่งในกรุงเทพฯ เช่น ใต้สถานี BTS/MRT หรือท่ารถตู้และรถเมล์ สามารถเพิ่มต้นไม้และที่นั่งได้มากโดยไม่ขวางทาง หากเริ่มจากข้อมูลการเคลื่อนที่จริงของผู้โดยสาร",
+   "การจัดระเบียบแผงค้าและป้ายรถที่กระจัดกระจายให้เป็นโครงสร้างชุดเดียว ช่วยคืนพื้นที่ให้ร่มไม้และคนเดินเท้า และทำให้ภาพรวมของพื้นที่อ่านง่ายขึ้น",
+   "หลังคาป้ายรถน้ำหนักเบาที่ต่อเนื่องกับเกาะต้นไม้ เหมาะกับภูมิอากาศร้อนฝนชุกของไทย ควรเลือกพรรณไม้ให้ร่มเงาและเว้นระยะปลูกให้เพียงพอให้ทรงพุ่มเติบโต"
+  ],
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/5805/7402/e58e/cec6/b400/0011/large_jpg/szellkalman_02.jpg",
+    "type": "photo",
+    "caption": "ภาพมุมสูงจากบันไดฝั่งเนินปราสาท มองเห็นจัตุรัสทั้งผืน แนวรางรถราง ป้ายรถรางหลังคาขาว เกาะต้นไม้ และอาคารสถานีรถไฟใต้ดินหลังคาพับทรงพัดด้านหลัง",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/7458/e58e/ce58/dd00/0011/large_jpg/szellkalman_06.jpg",
+    "type": "photo",
+    "caption": "ลานคนเดินหน้าอาคารสถานีรถไฟใต้ดิน มีแปลงไม้พุ่ม ต้นไม้ปลูกใหม่ ม้านั่ง และผู้คนสัญจรผ่านในวันปกติ",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/740b/e58e/ce58/dd00/000e/large_jpg/szellkalman_03.jpg",
+    "type": "photo",
+    "caption": "พื้นที่พักผ่อนบนเกาะกลางจัตุรัส ม้านั่งไม้ทรงเหลี่ยมบนพื้นผิวสีแดง ขั้นบันไดนั่ง แปลงหญ้าประดับ และต้นไม้อายุน้อย",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/7463/e58e/cec6/b400/0016/large_jpg/szellkalman_07.jpg",
+    "type": "photo",
+    "caption": "ลานกลางจัตุรัสที่มีละอองน้ำพ่นจากพื้น ต้นไม้ใบเหลืองในฤดูใบไม้ร่วง และอาคารประวัติศาสตร์ไปรษณีย์ทรงหอคอยด้านหลัง",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/74a4/e58e/cec6/b400/0019/large_jpg/szellkalman_11.jpg",
+    "type": "photo",
+    "caption": "ผู้คนนั่งพักบนม้านั่งไม้ยาวที่วางบนแท่นคอนกรีต ล้อมด้วยแปลงหญ้าประดับ โดยมีอาคารสถานีและป้ายรถเมล์เป็นฉากหลัง",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/748d/e58e/cec6/b400/0018/large_jpg/szellkalman_09.jpg",
+    "type": "photo",
+    "caption": "มุมมองผ่านร่มไม้จากเนินด้านใต้ เห็นบันไดเลื่อนและแปลงปลูกไม้ลาดเอียงที่เชื่อมจัตุรัสกับถนนด้านบน",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/7481/e58e/ce58/dd00/0013/large_jpg/szellkalman_08.jpg",
+    "type": "photo",
+    "caption": "กำแพงกันดินและแปลงไม้พุ่มริมทางลาดด้านใต้ มองข้ามรางรถรางไปยังอาคารไปรษณีย์เก่าทรงหอคอย",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/742c/e58e/cec6/b400/0013/large_jpg/szellkalman_04.jpg",
+    "type": "photo",
+    "caption": "ม้านั่งไม้หน้าอาคารสถานีหลังคาพับและกำแพงหินลายหินอ่อน โดยมีต้นไม้ปลูกใหม่ให้ร่มเงา",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/73f6/e58e/ce58/dd00/000d/large_jpg/szellkalman_01.jpg",
+    "type": "photo",
+    "caption": "เสานาฬิกาใหม่สูงหกเมตรสีเงินซึ่งเป็นจุดนัดพบ ตั้งอยู่หน้าหลังคาพับทรงพัดของสถานีรถไฟใต้ดิน",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/7437/e58e/ce58/dd00/0010/large_jpg/szellkalman_05.jpg",
+    "type": "photo",
+    "caption": "อาคารบริการรูปลิ่มคอนกรีตเปลือยผนังกระจก ใต้หลังคาคอนกรีตยื่นยาวของป้ายรถราง",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/74ba/e58e/ce58/dd00/0016/large_jpg/szellkalman_13.jpg",
+    "type": "photo",
+    "caption": "ทางเท้าหน้าอาคารสถานีผนังกระจก มีม้านั่งไม้ แปลงกุหลาบ และต้นไม้ในพื้นที่ปูพื้นสีแดง",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/74c4/e58e/cec6/b400/001a/large_jpg/szellkalman_14.jpg",
+    "type": "photo",
+    "caption": "รูปด้านยาวของอาคารสถานีรถไฟใต้ดินผนังกระจกโปร่งใสใต้หลังคาคอนกรีตเอียง พร้อมแปลงไม้พุ่มเตี้ยด้านหน้า",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/7498/e58e/ce58/dd00/0014/large_jpg/szellkalman_10.jpg",
+    "type": "photo",
+    "caption": "ชานชาลารถรางใต้หลังคาคอนกรีตบางยื่นยาวบนเสาเหล็กเรียว ขนาบด้วยแปลงไม้พุ่มริมราง",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/74ad/e58e/ce58/dd00/0015/large_jpg/szellkalman_12.jpg",
+    "type": "photo",
+    "caption": "ภายในโถงสถานีรถไฟใต้ดินที่ถูกเปิดโล่ง ผู้โดยสารขึ้นลงบันไดเลื่อนใต้โครงหลังคาพับและไฟเส้น LED",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/7509/e58e/ce58/dd00/0019/large_jpg/szellkalman_18.jpg",
+    "type": "photo",
+    "caption": "โถงสถานีรถไฟใต้ดินยามค่ำ แนวไฟเส้นบนเพดานพับและเส้นแสงบนพื้นช่วยนำทางผู้โดยสาร",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/74d1/e58e/ce58/dd00/0017/large_jpg/szellkalman_15.jpg",
+    "type": "photo",
+    "caption": "อาคารสถานีหลังคาพับทรงพัดยามพลบค่ำ มีละอองน้ำพ่นจากพื้นลานด้านหน้า",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/74ff/e58e/cec6/b400/001d/large_jpg/szellkalman_17.jpg",
+    "type": "photo",
+    "caption": "เสานาฬิกาและละอองน้ำบนลานยามพลบค่ำ พร้อมเส้นไฟ LED ฝังพื้นที่บอกแนวทางเดิน",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/74db/e58e/cec6/b400/001b/large_jpg/szellkalman_16.jpg",
+    "type": "photo",
+    "caption": "ป้ายรถรางยามค่ำ แสงไฟใต้หลังคาคอนกรีตส่องชานชาลาขณะรถรางสีเหลืองแล่นผ่าน",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/752a/e58e/cec6/b400/001f/large_jpg/szellkalman_19.jpg",
+    "type": "photo",
+    "caption": "แนวรางรถรางปูหินและป้ายรถรางสองฝั่งยามค่ำคืน แสดงการจัดแสงสว่างของพื้นที่เปลี่ยนถ่ายการเดินทาง",
+    "credit": "Gergely Kenéz (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/74e8/e58e/cec6/b400/001c/large_jpg/00_site_plan.jpg",
+    "type": "plan",
+    "caption": "ผังบริเวณ (site plan) ของจัตุรัส Széll Kálmán แสดงรูปทรงสามเหลี่ยมของจัตุรัส แนวรางรถราง ป้ายรถราง อาคารบริการ และกลุ่มพื้นที่พักผ่อนสีเขียวที่วางตามแนวการสัญจรของผู้โดยสาร",
+    "credit": "Építész Stúdió + Lépték-Terv (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/74f2/e58e/ce58/dd00/0018/large_jpg/01_fp_metro.jpg",
+    "type": "plan",
+    "caption": "ผังพื้นอาคารทางเข้าสถานีรถไฟใต้ดินสาย M2 ทรงพัดเดิม (ปี 1972) ที่ถูกรื้อร้านค้าย่อยออกและเปิดโล่งให้โปร่งใสอีกครั้ง",
+    "credit": "Építész Stúdió + Lépték-Terv (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/7514/e58e/cec6/b400/001e/large_jpg/03_fp_service.jpg",
+    "type": "plan",
+    "caption": "ผังพื้นอาคารบริการรูปลิ่มแหลมด้านทิศตะวันตก ซึ่งใช้วัสดุคอนกรีตเปลือยชุดเดียวกับหลังคาป้ายรถราง",
+    "credit": "Építész Stúdió + Lépték-Terv (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5805/7541/e58e/cec6/b400/0020/large_jpg/06_tram.jpg",
+    "type": "plan",
+    "caption": "ผังพื้น รูปด้าน และรูปตัดของหลังคาป้ายรถรางคอนกรีตเปลือยน้ำหนักเบาบนเสาเหล็กเรียว",
+    "credit": "Építész Stúdió + Lépték-Terv (via ArchDaily)",
+    "source": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "ArchDaily — Széll Kálmán Square / Építész Stúdió + Lépték-Terv",
+    "url": "https://www.archdaily.com/797567/szell-kalman-square-epitesz-studio-plus-leptek-terv"
+   },
+   {
+    "title": "e-architect — Széll Kálmán Square, Budapest",
+    "url": "https://e-architect.com/budapest/szell-kalman-square-in-budapest"
+   },
+   {
+    "title": "BKK — Újra a fővárosiaké Buda legforgalmasabb csomópontja, a megújult Széll Kálmán tér (2016)",
+    "url": "https://bkk.hu/kotottpalyas/szell_kalman/hirek/ujra-a-fovarosiake-buda-legforgalmasabb-csomopontja-a-megujult-szell-kalman-ter.php"
+   },
+   {
+    "title": "BKK — A Széll Kálmán tér faltól-falig felújítása",
+    "url": "https://bkk.hu/fejlesztesek/osszes-fejlesztesunk/a-szell-kalman-ter-faltol-falig-felujitasa-teljesen-megujult-ter-akadalymentesseg-megujult-villamosvaganyok.8066/"
+   },
+   {
+    "title": "Guiding Architects — Facelift for the Széll Kálmán Square in Budapest",
+    "url": "https://www.guiding-architects.net/en/news/szell-kalman-square-in-budapest"
+   },
+   {
+    "title": "Wikipedia — Széll Kálmán tér",
+    "url": "https://en.wikipedia.org/wiki/Sz%C3%A9ll_K%C3%A1lm%C3%A1n_t%C3%A9r"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-27",
+  "category": "urban-squares"
+ },
+ {
+  "id": "friendship-hospital-satkhira",
+  "name": "Friendship Hospital Satkhira",
+  "designer": "Kashef Chowdhury/URBANA (สถาปนิกหลัก Kashef Mahboob Chowdhury; ทีมออกแบบ Sharif Jahir Hossain, Anup Kumar Basak, Ahsan Habib)",
+  "client": "Friendship NGO",
+  "city": "Shyamnagar (Satkhira District)",
+  "country": "Bangladesh",
+  "lat": 22.3323,
+  "lng": 89.0799,
+  "year": 2018,
+  "categories": [
+   "hospital-gardens",
+   "flood-suds"
+  ],
+  "tags": [
+   "healthcare landscape",
+   "rainwater harvesting",
+   "canal",
+   "courtyards",
+   "climate adaptation",
+   "salinity",
+   "coastal delta",
+   "passive cooling",
+   "local brick",
+   "cyclone-affected region",
+   "rural"
+  ],
+  "awards": [
+   "RIBA International Prize 2021 (ประกาศมกราคม 2022)"
+  ],
+  "summary_th": "โรงพยาบาลชุมชน 80 เตียงในพื้นที่ชนบทชายฝั่งที่เคยถูกพายุไซโคลนถล่มทางตะวันตกเฉียงใต้ของบังกลาเทศ ออกแบบโดย Kashef Chowdhury/URBANA ให้กลุ่มอาคารอิฐเรียงรอบลานภายในหลายลาน โดยมี 'คลอง' รับน้ำฝนลากผ่านกลางผังทำหน้าที่ทั้งแบ่งโซน เก็บน้ำจืด และลดอุณหภูมิ ได้รับรางวัล RIBA International Prize 2021",
+  "description_th": "โรงพยาบาลตั้งอยู่ในอำเภอ Shyamnagar จังหวัด Satkhira ในแถบชายฝั่งทางใต้ของบังกลาเทศซึ่งอยู่แทบเสมอระดับน้ำทะเล เป็นพื้นที่ชนบทที่ได้รับผลกระทบหนักจากพายุไซโคลนครั้งใหญ่เพียงไม่กี่ปีก่อนการก่อสร้าง ภูมิทัศน์โดยรอบเต็มไปด้วยบ้านหลังคามุงจากและอาคารเตี้ย ๆ ขณะที่การเพิ่มขึ้นของระดับน้ำทะเลทำให้ที่นาเปลี่ยนเป็นบ่อเลี้ยงกุ้งและพื้นที่ชุ่มน้ำ ผู้ใจบุญในท้องถิ่นบริจาคที่ดินให้องค์กร Friendship (NGO ที่ทำงานกับชุมชนห่างไกล) สร้างโรงพยาบาล 80 เตียง ปัญหาสำคัญของพื้นที่คือน้ำบาดาลเค็มจนใช้ประโยชน์ส่วนใหญ่ไม่ได้ และภูมิอากาศร้อนชื้น\n\nผู้ออกแบบใช้ 'นามธรรมของภูมิทัศน์แม่น้ำเบงกอล' เป็นแนวคิดหลัก ให้วิทยาเขตกลมกลืนกับสัณฐานของหมู่บ้านโดยรอบ ในช่วงแรกความจำเป็นต้องแยกแผนกผู้ป่วยในกับผู้ป่วยนอกทำให้ที่ดินรูปยาวถูกแบ่งเป็นส่วน ๆ และการควบคุมการเข้าถึงกลายเป็นโจทย์ที่ขัดกับแนวคิดลานภายในที่เชื่อมต่อกัน ทางออกคือ 'คลอง' ที่เป็นทั้งแนวกั้นและยังคงความต่อเนื่องทางสายตา คลองนี้ลากผ่านพื้นที่ทั้งหมด ควบคุมการเข้าถึง เก็บน้ำฝน และทำให้ภูมิทัศน์ภายในมีชีวิตชีวา สถาปนิกระบุว่าได้นำภูมิปัญญาของชาวบ้านในการอยู่กับน้ำมาใช้ในการออกแบบ\n\nผังจัดเป็นลำดับของลานภายในขนาดเล็กหลายลานที่นำแสงและลมผ่านเข้าสู่ทุกหอผู้ป่วยและห้องตรวจ คลองแนวซิกแซกแบ่งโซนผู้ป่วยนอกออกจากส่วนผู้ป่วยใน ห้องผ่าตัดและพื้นที่จำกัด ส่วนบริการ และที่พักเจ้าหน้าที่ ปลายทั้งสองข้างของคลองมีบ่อ/ถังเก็บน้ำขนาดใหญ่สำหรับเก็บน้ำฝนที่เก็บเกี่ยวได้ น้ำผิวดินและน้ำฝนทั้งหมดไหลรวมในคลอง และน้ำล้นระบายลงบ่อน้ำเดิมของพื้นที่ ห้องที่ต้องปรับอากาศ เช่น ห้องผ่าตัด ถูกวางไว้ในเงาลม ส่วนพื้นที่อื่นพึ่งการระบายอากาศธรรมชาติ ทางเดินมีหลังคาลึกวิ่งตลอดแนวอาคารให้ร่มเงาจากแดดบ่าย และมีมุมนั่งรอกระจายตัวอยู่ทั่วโครงการ หอเก็บน้ำอิฐสูงทำหน้าที่เป็นหมุดหมายของภูมิทัศน์ภายใน\n\nวัสดุหลักคืออิฐทำมือในท้องถิ่นซึ่งทนทานและราคาถูก ก่อโดยช่างฝีมือท้องถิ่น ผนังเจาะช่องลายจาลีบังสายตาพื้นที่ส่วนตัวแต่ให้ลมผ่าน ช่องเปิดทุกช่องเว้นลึกหรือมีพื้นที่กันชนเพื่อบังแดด ขอบคลองเป็นชานอิฐแบบขั้นบันได คลองออกแบบให้ตื้นเพื่อความปลอดภัยของเด็ก ลานภายในปลูกหญ้าและไม้พุ่มเรียบง่าย ขณะที่ริมบ่อเดิมคงต้นมะพร้าวไว้ ศาลาและพื้นที่นั่งที่อยู่ติดสระได้ประโยชน์จากความเย็นของผิวน้ำ ผู้ป่วยมองเห็นทั้งลานภายในและทิวทัศน์ชนบทไกล ๆ\n\nโรงพยาบาลแล้วเสร็จในเดือนเมษายน 2018 มีพื้นที่อาคารราว 4,777 ตร.ม. (ArchDaily ระบุ 3,387 ตร.ม.) สถาปนิกระบุว่าคลองช่วยลดอุณหภูมิระดับจุลภูมิอากาศจนอาคารส่วนใหญ่ไม่ต้องใช้เครื่องปรับอากาศ โครงการได้รับรางวัล RIBA International Prize 2021 ในฐานะ 'อาคารใหม่ที่ดีที่สุดในโลก' คณะกรรมการชื่นชมการออกแบบภายใต้งบประมาณจำกัด การใช้ฝีมือช่างท้องถิ่น และการตอบสนองต่อภูมิอากาศ โดยมองว่าอาจเป็น 'พิมพ์เขียวที่ยั่งยืนและจ่ายได้' สำหรับสถานพยาบาลในชนบท ประธานคณะกรรมการ Odile Decq กล่าวว่าเป็น 'การเฉลิมฉลองอาคารที่อุทิศให้มนุษย์'",
+  "design_strategies": [
+   "ใช้ภูมิทัศน์น้ำ (คลอง) เป็นแนวควบคุมการเข้าถึงแทนรั้วหรือกำแพง แบ่งโซนผู้ป่วยนอก–ผู้ป่วยในโดยยังคงความต่อเนื่องทางสายตา",
+   "เก็บเกี่ยวน้ำฝนและน้ำผิวดินทั้งพื้นที่ลงคลองและบ่อเก็บน้ำที่ปลายทั้งสองข้าง เป็นแหล่งน้ำจืดในพื้นที่ที่น้ำบาดาลเค็ม และระบายน้ำล้นลงบ่อเดิม",
+   "จัดผังเป็นลำดับลานภายในขนาดเล็กเพื่อแสงธรรมชาติและการระบายอากาศข้ามห้อง วางห้องที่ต้องปรับอากาศไว้ในเงาลม",
+   "ใช้ผิวน้ำ ร่มเงาของทางเดินลึก และช่องลมอิฐจาลีเป็นระบบทำความเย็นแบบพาสซีฟ",
+   "ใช้อิฐทำมือและช่างท้องถิ่น ออกแบบคลองให้ตื้นปลอดภัยต่อเด็ก และสร้างหมุดหมาย (หอเก็บน้ำ) ให้ภูมิทัศน์ภายใน"
+  ],
+  "lessons_th": [
+   "สถานพยาบาลในพื้นที่ราบลุ่มของไทย (เช่น ภาคกลางหรือชายฝั่งที่มีปัญหาน้ำเค็มรุก) สามารถใช้คลอง/บ่อรับน้ำฝนเป็นทั้งโครงสร้างภูมิทัศน์ แหล่งน้ำสำรอง และองค์ประกอบบำบัดจิตใจได้พร้อมกัน",
+   "ภูมิสถาปนิกควรมองโจทย์ 'ความปลอดภัย/การควบคุมการเข้าถึง' ของโรงพยาบาลเป็นโอกาสออกแบบ เช่น ใช้น้ำ ระดับ หรือพืชพรรณแทนรั้ว เพื่อรักษาความโปร่งและการมองเห็น",
+   "ลานภายในขนาดเล็กหลายลานพร้อมร่มเงาลึกและผิวน้ำ ช่วยลดการพึ่งพาเครื่องปรับอากาศในภูมิอากาศร้อนชื้นแบบไทย และเหมาะกับโรงพยาบาลชุมชนงบจำกัด",
+   "การใช้วัสดุและช่างท้องถิ่นพร้อมดึงภูมิปัญญาการอยู่กับน้ำของชาวบ้าน ทำให้โครงการราคาต่ำ ดูแลง่าย และกลมกลืนกับบริบทชนบท"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       89.079025,
+       22.332193
+      ],
+      [
+       89.079502,
+       22.331995
+      ],
+      [
+       89.079451,
+       22.331825
+      ],
+      [
+       89.079863,
+       22.331658
+      ],
+      [
+       89.080297,
+       22.332597
+      ],
+      [
+       89.080197,
+       22.332635
+      ],
+      [
+       89.080295,
+       22.332888
+      ],
+      [
+       89.079946,
+       22.333109
+      ],
+      [
+       89.079589,
+       22.332249
+      ],
+      [
+       89.079111,
+       22.332408
+      ],
+      [
+       89.079025,
+       22.332193
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/1025086777"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/3216/284d/d134/0800/0123/large_jpg/17._The_court_of_the_residential_area.jpg",
+    "type": "photo",
+    "caption": "ลานกลางของส่วนที่พัก ทางเดินมีหลังคาอิฐสองฝั่งขนาบสนามหญ้า โดยมีสระน้ำตื้นสะท้อนท้องฟ้าอยู่ด้านหน้า",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://i0.wp.com/archeyes.com/wp-content/uploads/2021/11/Friendship-Hospital-Satkhira_Bangladesh_Kashef-Chowdhury_URBANA_drawing-courtesy-of-Kashef-Chowdhury_URBANA-5-1.jpg?quality=90&ssl=1",
+    "type": "plan",
+    "caption": "ผังบริเวณชั้นล่าง (site plan) แสดงคลองรับน้ำฝนแนวซิกแซกที่ลากผ่านกลางผัง แบ่งโซนผู้ป่วยนอกกับผู้ป่วยใน บ่อเก็บน้ำขนาดใหญ่ทางทิศใต้ และสภาพหมู่บ้าน ต้นไม้ และลำน้ำโดยรอบ",
+    "credit": "Courtesy of Kashef Chowdhury/URBANA",
+    "source": "https://archeyes.com/friendship-hospital-in-bangladesh-kashef-chowdhury-urbana/"
+   },
+   {
+    "url": "https://i0.wp.com/archeyes.com/wp-content/uploads/2021/11/Friendship-Hospital-Satkhira_Bangladesh_Kashef-Chowdhury_URBANA_drawing-courtesy-of-Kashef-Chowdhury_URBANA-3.jpg?quality=90&ssl=1",
+    "type": "plan",
+    "caption": "แผนภาพระบบเก็บเกี่ยวน้ำฝน (คลองรับน้ำ บ่อเดิม และสระเก็บน้ำ) คู่กับแผนภาพทิศทางลมและการระบายอากาศตามธรรมชาติผ่านลานภายใน",
+    "credit": "Courtesy of Kashef Chowdhury/URBANA",
+    "source": "https://archeyes.com/friendship-hospital-in-bangladesh-kashef-chowdhury-urbana/"
+   },
+   {
+    "url": "https://i0.wp.com/archeyes.com/wp-content/uploads/2021/11/Friendship-Hospital-Satkhira_Bangladesh_Kashef-Chowdhury_URBANA_drawing-courtesy-of-Kashef-Chowdhury_URBANA-6.jpg?quality=90&ssl=1",
+    "type": "plan",
+    "caption": "แผนภาพสามมิติการแบ่งโซนและการควบคุมการเข้าถึง: แถบผู้ป่วยนอก ผู้ป่วยใน ห้องผ่าตัด/พื้นที่จำกัด บริการ และที่พักเจ้าหน้าที่ โดยมีคลองเป็นเส้นแบ่ง",
+    "credit": "Courtesy of Kashef Chowdhury/URBANA",
+    "source": "https://archeyes.com/friendship-hospital-in-bangladesh-kashef-chowdhury-urbana/"
+   },
+   {
+    "url": "https://i0.wp.com/archeyes.com/wp-content/uploads/2021/11/Friendship-Hospital-Satkhira_Bangladesh_Kashef-Chowdhury_URBANA_drawing-courtesy-of-Kashef-Chowdhury_URBANA-4.jpg?quality=90&ssl=1",
+    "type": "plan",
+    "caption": "แผนภาพเรขาคณิตของลานภายในและรูปตัด AA' / BB' แสดงความสัมพันธ์ระหว่างอาคารชั้นเดียว–สองชั้น ลาน และระดับน้ำในคลอง",
+    "credit": "Courtesy of Kashef Chowdhury/URBANA",
+    "source": "https://archeyes.com/friendship-hospital-in-bangladesh-kashef-chowdhury-urbana/"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/30ae/284d/d134/0800/010e/large_jpg/01._The_hospital_complex_in_the_rural_landscape.jpg",
+    "type": "photo",
+    "caption": "ภาพถ่ายทางอากาศ: กลุ่มอาคารโรงพยาบาลท่ามกลางหมู่บ้าน ต้นไม้ บ่อเลี้ยงกุ้ง/บ่อน้ำ และลำน้ำของพื้นที่ชายฝั่งสามเหลี่ยมปากแม่น้ำ",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/3365/284d/d134/0800/012b/large_jpg/30._A_miniature_landscape_of_the_Bengal_delta.jpg",
+    "type": "photo",
+    "caption": "มุมมองจากที่สูงเห็นคลองแนวหักมุมไหลระหว่างอาคารอิฐ คล้าย 'ภูมิทัศน์จำลอง' ของสามเหลี่ยมปากแม่น้ำเบงกอล โดยมีทุ่งและแนวต้นไม้เป็นฉากหลัง",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/30bd/284d/d1ca/5000/0056/large_jpg/03._Surface_and_rain_water_is_collected_in_the__canal__which_traverses_the_entire_complex.jpg",
+    "type": "photo",
+    "caption": "คลองรับน้ำฝนและน้ำผิวดินที่ทอดผ่านทั้งโครงการ ขอบคลองปูอิฐ เงาอาคารสองชั้นสะท้อนบนผิวน้ำ",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/3334/284d/d1ca/5000/0063/large_jpg/28._View_from_entry_across_the__pond.jpg",
+    "type": "photo",
+    "caption": "ภาพยามค่ำ มองจากทางเข้าข้ามบ่อน้ำเดิมไปยังอาคารที่เปิดไฟ มีทิวมะพร้าวและพืชน้ำในบ่อ",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/3094/284d/d134/0800/010d/large_jpg/02._An_internal_landscape.jpg",
+    "type": "photo",
+    "caption": "ภูมิทัศน์ภายใน: หอเก็บน้ำอิฐสูงเป็นจุดหมายตา ลานปูอิฐ แปลงหญ้าและไม้พุ่มเล็ก ริมคลองแนวเฉียง",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/3127/284d/d1ca/5000/0059/large_jpg/07._The_water_body_provides_access_control_while_offering_visual_integration.jpg",
+    "type": "photo",
+    "caption": "แนวคลองทำหน้าที่เป็นรั้วควบคุมการเข้าถึง แต่ยังเปิดมุมมองต่อเนื่องไปยังอาคารผู้ป่วยในสองชั้นที่มีระเบียงทางเดิน",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/30f0/284d/d1ca/5000/0058/large_jpg/05._The_courtyards_give_shape_to_attendant_forms.jpg",
+    "type": "photo",
+    "caption": "ผนังอิฐรูปทรงเฉียงที่เกิดจากเรขาคณิตของลาน ขนาบช่องน้ำแคบ มีต้นมะพร้าวโผล่เหนือผนัง",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/31b1/284d/d1ca/5000/005c/large_jpg/13._The_water_meanders_through_the_entire_campus__collecting_rain_water_and_surface_run_off.jpg",
+    "type": "photo",
+    "caption": "น้ำในคลองคดเคี้ยวผ่านลานหญ้าระหว่างอาคาร เก็บน้ำฝนและน้ำไหลบ่าผิวดิน หอเก็บน้ำอยู่ด้านหลัง",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/3197/284d/d1ca/5000/005b/large_jpg/12.The_water_tower_is_a_marker_in_the_internalised_landscape.jpg",
+    "type": "photo",
+    "caption": "หอเก็บน้ำอิฐเป็นหมุดหมายในภูมิทัศน์ภายใน มองผ่านกรอบผนังอิฐริมคลอง",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/30d6/284d/d1ca/5000/0057/large_jpg/04._The__canal__separates_the_outdoor_and_in-patient_areas.jpg",
+    "type": "photo",
+    "caption": "คลองแบ่งพื้นที่ภายนอก (ผู้ป่วยนอก) กับส่วนผู้ป่วยใน ขอบคลองเป็นชานอิฐแบบขั้นบันได มีผู้ใช้เดินอยู่ริมน้ำ",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/31ff/284d/d1ca/5000/005e/large_jpg/16._Courtyards_and_buildings_are_interwoven_with_water.jpg",
+    "type": "photo",
+    "caption": "ลานและอาคารสอดประสานกับน้ำ ผนังอิฐและหน้าต่างไม้สะท้อนบนผิวน้ำนิ่ง",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/31cb/284d/d1ca/5000/005d/large_jpg/14._The__canal__provides_drainage_solution.jpg",
+    "type": "photo",
+    "caption": "คลองยาวตรงทำหน้าที่ระบายน้ำของพื้นที่ ขนาบด้วยแปลงหญ้าและอาคารชั้นเดียว",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/32ff/284d/d134/0800/0129/large_jpg/26._View_from_the_dining_pavilion.jpg",
+    "type": "photo",
+    "caption": "มุมมองจากศาลาโรงอาหาร: อาคารอิฐเรียงรายริมสระน้ำ มีหอเก็บน้ำและช่องลมอิฐเป็นฉากหลัง",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/3319/284d/d1ca/5000/0062/large_jpg/27._Overflow_drains_into_the_existing_pond.jpg",
+    "type": "photo",
+    "caption": "น้ำล้นจากระบบไหลลงบ่อน้ำเดิมของพื้นที่ ริมบ่อมีต้นมะพร้าวและเนินหญ้า อาคารชั้นเดียวอยู่ด้านหลัง",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/3161/284d/d134/0800/0120/large_jpg/10._Brick__jali__provide_screening_for_private_areas_while_allowing_air_flow.jpg",
+    "type": "photo",
+    "caption": "ผนังอิฐเจาะช่องลาย 'จาลี' ช่วยบังสายตาพื้นที่ส่วนตัวแต่ยังให้ลมผ่าน สะท้อนบนสระน้ำด้านหน้า",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/3142/284d/d1ca/5000/005a/large_jpg/08._Waiting_and_sitting_areas_are_dispersed_across_the_complex.jpg",
+    "type": "photo",
+    "caption": "มุมนั่งรอที่กระจายอยู่ทั่วโครงการ กรอบช่องเปิดอิฐลึกมองเห็นอาคารผู้ป่วยในอีกฝั่ง",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/3294/284d/d134/0800/0126/large_jpg/22._Service_corridors_run_along_the_entire_length_of_the_complex.jpg",
+    "type": "photo",
+    "caption": "ระเบียงทางเดินยาวมีหลังคาให้ร่มเงาลึก ขนานไปตามความยาวของกลุ่มอาคาร เปิดสู่สวนด้านข้าง",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/32ae/284d/d134/0800/0127/large_jpg/23._Pavilions_next_to_pools_benefit_from_micro-climatic_cooling.jpg",
+    "type": "photo",
+    "caption": "ศาลาริมสระน้ำ ได้รับความเย็นจากผิวน้ำ (micro-climatic cooling) มีแปลงหญ้าและไม้พุ่มริมขอบสระ",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "url": "https://images.adsttc.com/media/images/5d9f/334c/284d/d134/0800/012a/large_jpg/29._View_towards_the_in-patient_from_outdoor.jpg",
+    "type": "photo",
+    "caption": "ภาพยามค่ำ คลองที่มีไฟส่องสว่างนำสายตาไปยังส่วนผู้ป่วยใน โดยมีหอเก็บน้ำอยู่ไกล ๆ",
+    "credit": "© Asif Salman (via ArchDaily)",
+    "source": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   }
+  ],
+  "research": [],
+  "sources": [
+   {
+    "title": "ArchDaily — Friendship Hospital Satkhira / Kashef Chowdhury - URBANA",
+    "url": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana"
+   },
+   {
+    "title": "ArchDaily — A Hospital in Bangladesh Wins RIBA International Prize 2021",
+    "url": "https://www.archdaily.com/975795/a-hospital-in-bangladesh-wins-riba-international-prize-2021"
+   },
+   {
+    "title": "METALOCUS — Working in a landscape defined by water. Hospital Satkhira Friendship by Kashef Chowdhury/URBANA",
+    "url": "https://www.metalocus.es/en/news/working-a-landscape-defined-water-hospital-satkhira-friendship-kashef-chowdhuryurbana"
+   },
+   {
+    "title": "ArchEyes — Friendship Hospital in Bangladesh by Kashef Chowdhury/URBANA",
+    "url": "https://archeyes.com/friendship-hospital-in-bangladesh-kashef-chowdhury-urbana/"
+   },
+   {
+    "title": "Al Jazeera — In Pictures: World's best new building in Bangladesh",
+    "url": "https://www.aljazeera.com/gallery/2022/1/31/pictures-world-best-new-building-bangladesh-friendship-hospital-riba-award"
+   },
+   {
+    "title": "OpenStreetMap — Friendship Hospital Shyamnagar",
+    "url": "https://www.openstreetmap.org/way/1025086777"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-27",
+  "category": "hospital-gardens"
+ },
+ {
+  "id": "tree-mountain-ylojarvi",
+  "name": "Tree Mountain – A Living Time Capsule",
+  "name_local": "Puuvuori",
+  "designer": "Agnes Denes (ศิลปินแนวความคิดและแลนด์อาร์ต ผู้ออกแบบ)",
+  "client": "กระทรวงสิ่งแวดล้อมฟินแลนด์ (Ministry of the Environment), โครงการสิ่งแวดล้อมแห่งสหประชาชาติ (UNEP) และเทศบาลเมือง Ylöjärvi",
+  "city": "Ylöjärvi (Pinsiö / Julkujärvi)",
+  "country": "Finland",
+  "lat": 61.571,
+  "lng": 23.4772,
+  "year": 1996,
+  "categories": [
+   "land-art",
+   "forestry",
+   "derelict-land"
+  ],
+  "tags": [
+   "land art",
+   "environmental art",
+   "reforestation",
+   "gravel pit reclamation",
+   "mine land rehabilitation",
+   "golden ratio",
+   "Fibonacci spiral",
+   "pine forest",
+   "groundwater protection",
+   "community planting",
+   "400-year stewardship",
+   "time capsule"
+  ],
+  "awards": [],
+  "summary_th": "ภูเขาเทียมรูปวงรีบนบ่อกรวดร้างใกล้เมือง Ylöjärvi ประเทศฟินแลนด์ ออกแบบโดยศิลปิน Agnes Denes ปลูกต้นสนราว 11,000 ต้นโดยผู้คนราว 11,000 คนเรียงเป็นลายก้นหอยตามสัดส่วนทองคำ สร้างระหว่างปี 1992–1996 และกำหนดให้คุ้มครองไว้ 400 ปีเพื่อให้กลายเป็นป่าดั้งเดิมที่มนุษย์สร้างขึ้น",
+  "description_th": "Tree Mountain (ภาษาฟินแลนด์: Puuvuori) ตั้งอยู่บนพื้นที่บ่อกรวด Pinsiö ในเขตเมือง Ylöjärvi ใกล้เมือง Tampere ทางตะวันตกเฉียงใต้ของฟินแลนด์ พื้นที่เดิมเป็นแหล่งขุดกรวดที่ป่าถูกตัดและผิวดินถูกทำลายจากการทำเหมือง Agnes Denes ศิลปินแนวความคิดชาวอเมริกันเชื้อสายฮังการี เริ่มคิดโครงการนี้ตั้งแต่ปี 1982 และใช้เวลาราวสิบปีกว่าจะได้รับการสนับสนุน จนรัฐบาลฟินแลนด์ประกาศเป็นผู้สนับสนุนโครงการในการประชุม Earth Summit ที่นครรีโอเดจาเนโรในปี 1992 ร่วมกับโครงการสิ่งแวดล้อมแห่งสหประชาชาติ (UNEP) กระทรวงสิ่งแวดล้อม และเทศบาล Ylöjärvi\n\nแนวคิดของงานคือการใช้ศิลปะเป็นเครื่องมือฟื้นฟูภูมิทัศน์ที่เสื่อมโทรมจากการสกัดทรัพยากร และสร้าง 'แคปซูลเวลาที่มีชีวิต' ที่ไม่ได้อุทิศให้อัตตาของมนุษย์ แต่เพื่อคนรุ่นหลัง ต้นไม้ต้องอยู่ร่วมกันโดยไม่ถูกรบกวนเป็นเวลา 400 ปี เพื่อให้กลายเป็นป่าดั้งเดิม (old-growth) ที่ช่วยลดการพังทลายของดิน เพิ่มออกซิเจน ช่วยการเกิดน้ำใต้ดินที่สะอาด และคืนถิ่นที่อยู่ให้สัตว์ป่า Denes เรียกงานนี้ว่า 'ป่าบริสุทธิ์แห่งแรกที่มนุษย์สร้างขึ้น'\n\nตัวงานเป็นเนินดินเทียมรูปวงรียาว 420 เมตร กว้าง 270 เมตร (แหล่งข้อมูลระบุความสูงต่างกัน คือ 28 เมตรตาม Visit Tampere และ Il Post หรือ 38 เมตรตามเว็บไซต์เมือง Ylöjärvi) ก่อขึ้นระหว่างปี 1992–1996 และเปิดอย่างเป็นทางการเมื่อวันที่ 14 มิถุนายน 1996 ต้นไม้ถูกปลูกตามผังทางคณิตศาสตร์ที่ผสานสัดส่วนทองคำ (golden section) เข้ากับลายเกลียวของสับปะรดและดอกทานตะวัน เมื่อมองจากมุมสูงจึงเห็นเป็นลายก้นหอยคล้ายลายนิ้วมือขนาดยักษ์ ส่วนเมื่อมองด้านข้างแนวต้นไม้เป็นเส้นโค้งไต่ขึ้นสู่ยอดเนิน พื้นที่โดยรอบยังคงเป็นลานทรายกรวดของบ่อกรวดเดิมพร้อมถนนดินที่เข้าถึงได้ และมีป้ายข้อมูลที่ทางเข้าซึ่งแสดงผังการปลูกและตำแหน่งประตู\n\nพืชพรรณหลักคือต้นสน (pine) ประมาณ 11,000 ต้น (ป้ายข้อมูลในพื้นที่ระบุมากกว่า 10,600 ต้น) ปลูกด้วยมือโดยผู้คนราว 11,000 คนจากหลายประเทศ ผู้ปลูกแต่ละคนได้รับใบประกาศลงนามโดยศิลปินและเจ้าหน้าที่เทศบาลให้เป็น 'ผู้พิทักษ์' ต้นไม้ของตนตลอดอายุโครงการ 400 ปี ซึ่งสืบทอดให้ลูกหลานได้ถึง 20 ชั่วรุ่น ต้นไม้ห้ามย้ายออก และตัวเนินไม่สามารถเป็นเจ้าของหรือซื้อขายได้ตลอดระยะเวลาดังกล่าว ผู้พิทักษ์ที่มีชื่อเสียงได้แก่อดีตนายกรัฐมนตรีอังกฤษ John Major และอดีตประธานาธิบดีไอซ์แลนด์ Vigdís Finnbogadóttir\n\nภาพถ่ายปี 1992 เทียบกับปี 2013 แสดงให้เห็นว่าเนินกรวดโล่งได้เปลี่ยนเป็นป่าสนหนาทึบ ปัจจุบันพื้นที่เปิดให้เดินชมได้ มีการนำชมและกิจกรรมอาสาสมัครเก็บขยะ และจะยังคงเป็นพื้นที่คุ้มครองไปอีกหลายศตวรรษ งานนี้ยังเป็นต้นแบบให้ Denes สร้างงานปลูกป่าเชิงศิลปะต่อ เช่นการปลูกต้นไม้พันธุ์ใกล้สูญพันธุ์ราว 6,000 ต้นเป็นรูปพีระมิดขั้นบันไดใกล้โรงบำบัดน้ำที่เมลเบิร์นในปี 1998 และได้รับการศึกษาในเชิงวิชาการด้านศิลปะสิ่งแวดล้อมในฐานะ 'เทอร์โมมิเตอร์' ที่วัดผลของการเปลี่ยนแปลงภูมิอากาศและการแทรกแซงของมนุษย์ข้ามศตวรรษ",
+  "design_strategies": [
+   "ใช้ภูมิประเทศที่ถูกทำลายจากการขุดกรวดเป็นผืนผ้าใบ ปั้นดินเป็นเนินวงรีแล้วปลูกป่าทับ เพื่อเปลี่ยนแผลของการทำเหมืองให้เป็นงานศิลปะและระบบนิเวศใหม่",
+   "จัดผังปลูกด้วยสูตรคณิตศาสตร์ (สัดส่วนทองคำและลายเกลียวแบบสับปะรด/ทานตะวัน) ให้รูปแบบอ่านได้ทั้งจากมุมสูงและมุมด้านข้าง เป็นการแสดง 'สติปัญญามนุษย์ที่กลมกลืนกับธรรมชาติ'",
+   "ให้ประชาชนนับหมื่นคนมีส่วนร่วมปลูกด้วยมือ และมอบสถานะ 'ผู้พิทักษ์' ต้นไม้ที่สืบทอดได้ 20 ชั่วรุ่น เพื่อสร้างความผูกพันและความรับผิดชอบระยะยาว",
+   "กำหนดกรอบเวลาคุ้มครอง 400 ปี ห้ามย้ายต้นไม้และห้ามซื้อขายพื้นที่ เพื่อปล่อยให้ป่าพัฒนาเป็นป่าดั้งเดิมโดยไม่ถูกรบกวน",
+   "ผูกโครงการกับเวทีนโยบายระดับโลก (Earth Summit 1992, UNEP) และหน่วยงานรัฐท้องถิ่น ทำให้งานศิลปะได้ทั้งงบประมาณ สถานะทางกฎหมาย และการดูแลพื้นที่"
+  ],
+  "lessons_th": [
+   "บ่อดิน บ่อลูกรัง และเหมืองหินร้างจำนวนมากในประเทศไทยสามารถฟื้นฟูด้วยการปั้นภูมิประเทศและปลูกป่าที่มีผังเชิงศิลปะ ทำให้งานฟื้นฟูมีคุณค่าทั้งด้านนิเวศ การท่องเที่ยว และอัตลักษณ์ท้องถิ่น",
+   "การให้ประชาชนเป็น 'ผู้พิทักษ์ต้นไม้' แบบมีใบประกาศและสืบทอดได้ เป็นแนวทางที่นำมาใช้กับโครงการปลูกป่าชุมชนหรือป่าในเมืองของไทยเพื่อแก้ปัญหาปลูกแล้วไม่มีคนดูแล",
+   "การกำหนดสถานะคุ้มครองระยะยาวมากและห้ามเปลี่ยนการใช้ที่ดินตั้งแต่แรก สำคัญกว่าจำนวนต้นไม้ที่ปลูก เพราะป่าต้องใช้เวลาหลายชั่วอายุคนกว่าจะเป็นระบบนิเวศสมบูรณ์",
+   "ผังปลูกที่มีรูปแบบชัดเจน (ลายเกลียว แถวโค้ง) ช่วยให้พื้นที่ปลูกป่าใหม่ซึ่งต้นไม้ยังเล็กดูมีการออกแบบและน่าเยี่ยมชมตั้งแต่ปีแรก"
+  ],
+  "boundary": {
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       23.473467,
+       61.571031
+      ],
+      [
+       23.473494,
+       61.570835
+      ],
+      [
+       23.473666,
+       61.570664
+      ],
+      [
+       23.473993,
+       61.57047
+      ],
+      [
+       23.474443,
+       61.570273
+      ],
+      [
+       23.474899,
+       61.570132
+      ],
+      [
+       23.475393,
+       61.570038
+      ],
+      [
+       23.476208,
+       61.569946
+      ],
+      [
+       23.476589,
+       61.569905
+      ],
+      [
+       23.477217,
+       61.56989
+      ],
+      [
+       23.478038,
+       61.569916
+      ],
+      [
+       23.478499,
+       61.569944
+      ],
+      [
+       23.478885,
+       61.569995
+      ],
+      [
+       23.479411,
+       61.570161
+      ],
+      [
+       23.479953,
+       61.570378
+      ],
+      [
+       23.480591,
+       61.57072
+      ],
+      [
+       23.480774,
+       61.570845
+      ],
+      [
+       23.480881,
+       61.571029
+      ],
+      [
+       23.480859,
+       61.571192
+      ],
+      [
+       23.480709,
+       61.571374
+      ],
+      [
+       23.480414,
+       61.571542
+      ],
+      [
+       23.480065,
+       61.571693
+      ],
+      [
+       23.479652,
+       61.571838
+      ],
+      [
+       23.479073,
+       61.571959
+      ],
+      [
+       23.478327,
+       61.572056
+      ],
+      [
+       23.477555,
+       61.572114
+      ],
+      [
+       23.476841,
+       61.572096
+      ],
+      [
+       23.475881,
+       61.572035
+      ],
+      [
+       23.474417,
+       61.571775
+      ],
+      [
+       23.474004,
+       61.571619
+      ],
+      [
+       23.473848,
+       61.571491
+      ],
+      [
+       23.473633,
+       61.571302
+      ],
+      [
+       23.473575,
+       61.571223
+      ],
+      [
+       23.473467,
+       61.571031
+      ]
+     ]
+    ]
+   },
+   "source": [
+    "https://www.openstreetmap.org/way/1160657151"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://cdn-datahub.visitfinland.com/images/8ad657e0-6e1e-11ec-90a2-458adb631f40-P1460509.MP4.00_04_29_44.Still005-5.jpg?s=1200",
+    "type": "photo",
+    "caption": "ภาพมุมสูงจากโดรนของ Tree Mountain ในฤดูร้อน — เนินดินรูปวงรีปกคลุมด้วยป่าสนที่ปลูกเป็นแถวโค้งเต็มพื้นที่ ตัดกับลานกรวดและป่าสนธรรมชาติโดยรอบ",
+    "credit": "Jacob Hansen / Ylöjärven Yrityspalvelu Oy via Visit Finland",
+    "source": "https://visitfinland.com/en/product/7c4e3be8-c54d-4f54-beb4-a1b5ed26417e/tree-mountain"
+   },
+   {
+    "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2025/03/24/1742803775-pianta-tree-mountain.jpg",
+    "type": "plan",
+    "caption": "ผังการปลูกต้นไม้ของ Tree Mountain — จุดต้นไม้นับหมื่นจัดเรียงเป็นลายก้นหอยภายในวงรี ตามสูตรที่ผสานสัดส่วนทองคำกับลายของสับปะรด/ดอกทานตะวัน (ภาพวาดของศิลปิน)",
+    "credit": "Agnes Denes (via Il Post)",
+    "source": "https://www.ilpost.it/2025/03/24/tree-mountain-agnes-denes-finlandia/"
+   },
+   {
+    "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2025/03/24/1742805037-tree-mountain.jpg",
+    "type": "plan",
+    "caption": "ภาพชุดของศิลปิน: ภาพด้านของเนินที่แสดงแนวต้นไม้เป็นเส้นโค้ง (กลาง) ประกอบภาพเนินช่วงปลูกใหม่ (บน) และเมื่อป่าเติบโตแล้ว (ล่าง)",
+    "credit": "Agnes Denes, courtesy Leslie Tonkonow Artworks + Projects (via Il Post)",
+    "source": "https://www.ilpost.it/2025/03/24/tree-mountain-agnes-denes-finlandia/"
+   },
+   {
+    "url": "https://cdn-datahub.visitfinland.com/images/914fc0c0-6e1e-11ec-90a2-458adb631f40-P1460509.MP4.00_01_31_43.Still007-2.jpg?s=1200",
+    "type": "photo",
+    "caption": "มุมมองจากด้านบนลงสู่ยอดเนิน เห็นแนวต้นสนเรียงเป็นวงก้นหอยตามสูตรคณิตศาสตร์ และพื้นทรายกรวดของบ่อกรวดเดิมรอบขอบเนิน",
+    "credit": "Jacob Hansen / Ylöjärven Yrityspalvelu Oy via Visit Finland",
+    "source": "https://visitfinland.com/en/product/7c4e3be8-c54d-4f54-beb4-a1b5ed26417e/tree-mountain"
+   },
+   {
+    "url": "https://img.atlasobscura.com/5BcXxcyUsS2qH1oZm9eLIanZo8yhcYrQ9Gfd8doTTjs/rt:fit/w:1200/q:80/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hMmM4/YjBlMGUyM2JlZTkx/MDVfOTM3MzgzMTEx/MF9iM2IzOGY5OGU2/X2suanBn.jpg",
+    "type": "photo",
+    "caption": "เนิน Tree Mountain สูงขึ้นเหนือแนวต้นสนอ่อนรอบฐาน มองจากระยะไกลจะเห็นรูปทรงภูเขาเทียมเด่นชัดกลางพื้นที่ราบของบ่อกรวด",
+    "credit": "Strata Suomi (Flickr) via Atlas Obscura",
+    "source": "https://www.atlasobscura.com/places/tree-mountain"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Puuvuori_-_Tree_Mountain_5_-_panoramio.jpg/960px-Puuvuori_-_Tree_Mountain_5_-_panoramio.jpg",
+    "type": "photo",
+    "caption": "แถวต้นสนที่ปลูกเป็นแนวตรงเรียงเข้าหาเนินกลาง เงาของต้นไม้ทอดยาวบนพื้นทรายที่ยังมีพืชคลุมดินน้อย",
+    "credit": "Harri Hedman (CC BY 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Puuvuori_-_Tree_Mountain_5_-_panoramio.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Puuvuori_-_Tree_Mountain_6_-_panoramio.jpg/960px-Puuvuori_-_Tree_Mountain_6_-_panoramio.jpg",
+    "type": "photo",
+    "caption": "เนินสนทางซ้ายของภาพกับแนวต้นสนอ่อนที่ปลูกเป็นแถว ริมถนนดินทรายที่เลี้ยวโค้งรอบพื้นที่โครงการ",
+    "credit": "Harri Hedman (CC BY 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Puuvuori_-_Tree_Mountain_6_-_panoramio.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Puuvuori_-_Tree_Mountain_4_-_panoramio.jpg/960px-Puuvuori_-_Tree_Mountain_4_-_panoramio.jpg",
+    "type": "photo",
+    "caption": "ยอดเนิน Tree Mountain มองผ่านแนวต้นสนสูงโปร่งที่ปลูกเป็นแถวบนลานทรายของบ่อกรวดเดิม",
+    "credit": "Harri Hedman (CC BY 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Puuvuori_-_Tree_Mountain_4_-_panoramio.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Puuvuori_-_Tree_Mountain_1_-_panoramio.jpg/960px-Puuvuori_-_Tree_Mountain_1_-_panoramio.jpg",
+    "type": "photo",
+    "caption": "ลานทรายกว้างของบ่อกรวดเดิมด้านหน้า กับแนวป่าสนปลูกและเนิน Tree Mountain ทางขวาของภาพ",
+    "credit": "Harri Hedman (CC BY 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Puuvuori_-_Tree_Mountain_1_-_panoramio.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Puuvuori_-_Tree_Mountain_2_-_panoramio.jpg/960px-Puuvuori_-_Tree_Mountain_2_-_panoramio.jpg",
+    "type": "photo",
+    "caption": "ถนนดินทรายเข้าสู่พื้นที่ ขนาบด้วยป่าสนปลูกทั้งสองข้าง เนินสนอยู่ทางขวา",
+    "credit": "Harri Hedman (CC BY 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Puuvuori_-_Tree_Mountain_2_-_panoramio.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Puuvuori_-_Tree_Mountain_3_-_panoramio.jpg/960px-Puuvuori_-_Tree_Mountain_3_-_panoramio.jpg",
+    "type": "photo",
+    "caption": "ทางดินโค้งเลียบแนวต้นสนอ่อน มองเห็นยอดเนินอยู่ไกลกลางภาพ",
+    "credit": "Harri Hedman (CC BY 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Puuvuori_-_Tree_Mountain_3_-_panoramio.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Puuvuori_-_Tree_Mountain_7_-_panoramio.jpg/960px-Puuvuori_-_Tree_Mountain_7_-_panoramio.jpg",
+    "type": "photo",
+    "caption": "ถนนกรวดตรงยาวผ่านพื้นที่บ่อกรวดเดิม สองข้างเป็นต้นสนอ่อนที่ฟื้นตัวบนดินทรายที่มีอินทรียวัตถุน้อย",
+    "credit": "Harri Hedman (CC BY 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Puuvuori_-_Tree_Mountain_7_-_panoramio.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Puuvuori_-_Tree_Mountain_8_-_panoramio.jpg/960px-Puuvuori_-_Tree_Mountain_8_-_panoramio.jpg",
+    "type": "photo",
+    "caption": "ระยะใกล้ของต้นสนอ่อนที่ขึ้นบนพื้นทรายกรวด เห็นพืชคลุมดินเริ่มกลับมาระหว่างต้น",
+    "credit": "Harri Hedman (CC BY 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Puuvuori_-_Tree_Mountain_8_-_panoramio.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Puuvuori_-_Tree_Mountain_9_-_panoramio.jpg/960px-Puuvuori_-_Tree_Mountain_9_-_panoramio.jpg",
+    "type": "photo",
+    "caption": "ร่องล้อบนถนนทรายผ่านแนวป่าสนปลูก แสดงสภาพดินทรายของบ่อกรวดที่โครงการเข้ามาฟื้นฟู",
+    "credit": "Harri Hedman (CC BY 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Puuvuori_-_Tree_Mountain_9_-_panoramio.jpg",
+    "year": 2016
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tree_Mountain.jpg/960px-Tree_Mountain.jpg",
+    "type": "photo",
+    "caption": "Tree Mountain ในฤดูหนาว ปกคลุมด้วยหิมะ แนวต้นสนเรียงเป็นทางนำสายตาเข้าสู่เนิน",
+    "credit": "Strata Suomi (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Tree_Mountain.jpg",
+    "year": 2013
+   },
+   {
+    "url": "https://img.atlasobscura.com/LQwYUWeerIfeqnG3-rDi2g4AHy2YDES6yjOv0zvQMTU/rt:fit/w:1200/q:80/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hMmM4/YjBlMGUyM2JlZTkx/MDVfOTM3MTEwMjg5/OV9kMjdjMjBhMGRh/X2suanBn.jpg",
+    "type": "photo",
+    "caption": "ภายในป่าสนที่โตแล้ว ลำต้นเรียงเป็นแถวตามผังปลูก แสงลอดผ่านทรงพุ่มลงสู่พื้นหญ้าและมอส",
+    "credit": "Strata Suomi (Flickr) via Atlas Obscura",
+    "source": "https://www.atlasobscura.com/places/tree-mountain"
+   },
+   {
+    "url": "https://img.atlasobscura.com/bDudkr8YiWzY47BxdqkIcCV6h0x4t1JU0pJeKxZONBw/rt:fit/w:1200/q:80/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy80ZGQz/NWIyYi0xZjRkLTQ3/MjQtOWQ4ZS02MzQ0/ZTkzOWY2NGE2NTkz/NjhmZDZiYTg5Zjlh/NjVfdHJlZS1tb3Vu/dGFpbi10cmVlcy0x/LmpwZw.jpg",
+    "type": "photo",
+    "caption": "มุมมองจากยอดเนิน ลำต้นสนสีน้ำตาลแดงเรียงเป็นแนวลาดลงตามไหล่เนิน พื้นปกคลุมด้วยใบสนแห้ง",
+    "credit": "matthewhollett / Atlas Obscura User",
+    "source": "https://www.atlasobscura.com/places/tree-mountain"
+   },
+   {
+    "url": "https://img.atlasobscura.com/Ikf36YYjkemqFrVIZt8u-ApoUvooTkoHQf6adijHmLI/rt:fit/w:1200/q:80/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9kZTVm/YjEyYy0yMzA1LTRm/NDctODFmOS0wNTRm/ZjIxYjFhYjNlNGZj/Y2UwYjEzMmE1NjEy/ZTlfcHV1dnVvcmky/LnBuZw.png",
+    "type": "photo",
+    "caption": "แถวต้นสนตรงยาวบนไหล่เนิน เห็นระยะปลูกที่สม่ำเสมอและพื้นป่าที่มีมอสและไลเคนเริ่มปกคลุม",
+    "credit": "miiro / Atlas Obscura User",
+    "source": "https://www.atlasobscura.com/places/tree-mountain"
+   },
+   {
+    "url": "https://img.atlasobscura.com/yupYRRfzZ57MBlFNcFqhIVdn94SDTCpo5t4jt6hhb3I/rt:fit/w:1200/q:80/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy85Y2I2/MGQ0Yi04ZmZiLTQ3/OWQtODJiZS1mNDg1/ODcyZDYxYThmMGI0/MzkzM2M0NmE1ZThh/YjNfcHV1dnVvcmkx/LnBuZw.png",
+    "type": "photo",
+    "caption": "ทางเข้าโครงการ ถนนกรวดนำไปสู่ป้ายข้อมูลและเนิน Tree Mountain ที่อยู่ด้านหลัง",
+    "credit": "miiro / Atlas Obscura User",
+    "source": "https://www.atlasobscura.com/places/tree-mountain"
+   },
+   {
+    "url": "https://cdn-datahub.visitfinland.com/images/796073a0-bbbd-11ec-8dbc-bd98fe95bcdb.jpeg?s=1200",
+    "type": "photo",
+    "caption": "ป้ายข้อมูล \"Puuvuori – Tree Mountain\" ที่ทางเข้า พร้อมทางเดินเท้าเล็กๆ มุ่งสู่เนินสนด้านหลัง",
+    "credit": "Ylöjärven Yrityspalvelu Oy via Visit Finland",
+    "source": "https://visitfinland.com/en/product/7c4e3be8-c54d-4f54-beb4-a1b5ed26417e/tree-mountain"
+   },
+   {
+    "url": "https://img.atlasobscura.com/_fMej1y6ow445CQwrDGjNhOUIyVxcofvfyFCqky7idk/rt:fit/w:1200/q:80/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8yYTI3/NjU4OC1mYmZiLTRl/M2ItYWNjNS04ZjU4/NDBhOTA0MTU2NTkz/NjhmZDZiYTg5Zjlh/NjVfdHJlZS1tb3Vu/dGFpbi1zaWduLTIu/anBn.jpg",
+    "type": "photo",
+    "caption": "รายละเอียดป้ายข้อมูลที่ฐานเนิน แสดงผังการปลูกรูปวงรีลายก้นหอยและตำแหน่ง \"คุณอยู่ที่นี่\" ระบุว่าปลูกต้นสนมากกว่า 10,600 ต้นตามสูตรคณิตศาสตร์",
+    "credit": "matthewhollett / Atlas Obscura User",
+    "source": "https://www.atlasobscura.com/places/tree-mountain"
+   }
+  ],
+  "research": [
+   {
+    "title": "Wheatfield/Tree Mountain",
+    "authors": "Agnes Denes",
+    "year": 1992,
+    "journal": "Art Journal 51(2): 22",
+    "url": "https://doi.org/10.2307/777388",
+    "note_th": "บทความของศิลปินเองที่อธิบายแนวคิดของงาน Wheatfield และข้อเสนอโครงการ Tree Mountain ในปีที่รัฐบาลฟินแลนด์รับเป็นผู้สนับสนุน"
+   },
+   {
+    "title": "Regeneration on Tree Mountain",
+    "authors": "Robert Chianese",
+    "year": 2013,
+    "journal": "American Scientist 101(5): 350",
+    "url": "https://doi.org/10.1511/2013.104.350",
+    "note_th": "บทความใน American Scientist ที่มีชื่อเรื่องว่าด้วยการฟื้นตัว (regeneration) ของ Tree Mountain ในฐานะงานศิลปะเชิงนิเวศ ตีพิมพ์ราวสองทศวรรษหลังการปลูก (ตรวจสอบได้เฉพาะข้อมูลบรรณานุกรม ไม่ได้อ่านเนื้อหาเต็ม)"
+   },
+   {
+    "title": "“The Future Is Always Vulnerable and Unused”: Ecological and Social Futures in Agnes Denes’s Pyramid Series and Large-Scale Environmental Works",
+    "authors": "Aurea Klarskov",
+    "year": 2026,
+    "journal": "Extrapolation 67(2-3): 173–194",
+    "url": "https://doi.org/10.3828/extr.2026.11",
+    "note_th": "บทความวิชาการที่วิเคราะห์ Tree Mountain และ A Forest for Australia ในฐานะ 'เทอร์โมมิเตอร์ (ศิลปะ) แบบเวลาจริง' ที่วัดผลของการเปลี่ยนแปลงภูมิอากาศและการแทรกแซงของมนุษย์ข้ามศตวรรษ และพัฒนาการแนวคิดของ Denes สู่ระบบเปิด"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Visit Tampere — Tree Mountain",
+    "url": "https://visittampere.fi/en/destination/tree-mountain/"
+   },
+   {
+    "title": "Visit Finland — Tree Mountain",
+    "url": "https://visitfinland.com/en/product/7c4e3be8-c54d-4f54-beb4-a1b5ed26417e/tree-mountain"
+   },
+   {
+    "title": "Ylöjärvi city — Tree Mountain",
+    "url": "https://ylojarvi.fi/?p=13073"
+   },
+   {
+    "title": "Mental Floss — This Man-Made Mountain in Finland Serves as an 11,000-Tree Time Capsule (2018)",
+    "url": "https://www.mentalfloss.com/art/man-made-mountain-finland-serves-11000-tree-time-capsule"
+   },
+   {
+    "title": "Il Post — Una foresta che è un'opera d'arte (2025)",
+    "url": "https://www.ilpost.it/2025/03/24/tree-mountain-agnes-denes-finlandia/"
+   },
+   {
+    "title": "Middlebury College Museum of Art (Land and Lens) — Tree Mountain",
+    "url": "https://sites.middlebury.edu/landandlens/?p=1190"
+   },
+   {
+    "title": "Atlas Obscura — Tree Mountain",
+    "url": "https://www.atlasobscura.com/places/tree-mountain"
+   },
+   {
+    "title": "OpenStreetMap — Puuvuori (way 1160657151)",
+    "url": "https://www.openstreetmap.org/way/1160657151"
+   },
+   {
+    "title": "Wikimedia Commons — Tree Mountain.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tree_Mountain.jpg"
+   }
+  ],
+  "found_via": "press",
+  "added_week": "2026-W52",
+  "added_date": "2026-12-27",
+  "category": "land-art"
  }
 ];

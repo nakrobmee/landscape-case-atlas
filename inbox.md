@@ -42,23 +42,22 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
-- 2026-12-24 · https://www.instagram.com/share/GGpjkz4ip → staged: ueberlandpark-zurich-schwamendingen (Ueberlandpark, Zürich-Schwamendingen)
-- 2026-12-24 · https://www.instagram.com/share/FYQqTNg4k → staged: triangle-park-urban-forest-cambridge (Triangle Park Urban Forest, Cambridge MA)
-- 2026-12-23 · https://www.instagram.com/share/DucL4T2XE → staged: ford-foundation-atrium-garden-new-york (Ford Foundation Atrium Garden, New York)
-- 2026-12-23 · https://www.instagram.com/share/EPnZkFjWO → staged: grand-chemin-est-ensemble (Le Grand Chemin, Est Ensemble)
-- 2026-12-23 · https://www.instagram.com/share/F6bXwKsjf → update: new-sydney-fish-market-public-domain (เพิ่มลิงก์โพสต์ ASPECT และรางวัล National Award for Commercial Architecture 2026)
-- 2026-12-23 · https://www.instagram.com/share/RNvYCsHNV → update: doca-linear-park-belem (เพิ่มลิงก์โพสต์ v2com เป็นแหล่งอ้างอิง)
-- 2026-12-22 · https://www.instagram.com/p/De0-F_lEdjn/?img_index=10&cplk=aW52bWkwY3p0bnFn → staged: amphia-hospital-breda-landscape (Amphia Hospital Outdoor Space and Patio Gardens, Breda)
-- 2026-12-21 · https://www.instagram.com/share/FRAYa0v8- → staged: shenzhen-natural-history-museum (Shenzhen Natural History Museum)
-- 2026-12-21 · https://www.instagram.com/share/GHspGI5Bw → staged: longyou-railway-heritage-park (Railway Heritage Park, Longyou)
-- 2026-12-21 · https://www.instagram.com/share/FzgaMoUpG → staged: pflegeheim-herose-aarau (Pflegeheim Areal Herosé, Aarau)
-- 2026-12-21 · https://www.instagram.com/share/GHWOOelSS → staged: feldstrasse-hubelstrasse-sempach (Wohnüberbauung Feldstrasse/Hubelstrasse, Sempach)
-- 2026-12-21 · https://www.instagram.com/p/DfXxUxMKbyL/?rpxt=MWxvdGthNW1xcWo1Nw== → staged: parque-paisajes-del-agua-rionegro (Parque Paisajes del Agua, Rionegro)
-- 2026-12-21 · https://www.instagram.com/p/DfpMnGtm1rv/?img_index=3&evlk=MW5uZ3o0ZWpuaHNhag== → staged: parque-paisajes-del-agua-rionegro (Parque Paisajes del Agua, Rionegro)
-
 
 ## ดำเนินการแล้ว
 
+- 2026-12-27 · https://www.instagram.com/share/GGpjkz4ip → ขึ้นเว็บแล้ว: ueberlandpark-zurich-schwamendingen
+- 2026-12-27 · https://www.instagram.com/share/FYQqTNg4k → ขึ้นเว็บแล้ว: triangle-park-urban-forest-cambridge
+- 2026-12-27 · https://www.instagram.com/share/DucL4T2XE → ขึ้นเว็บแล้ว: ford-foundation-atrium-garden-new-york
+- 2026-12-27 · https://www.instagram.com/share/EPnZkFjWO → ขึ้นเว็บแล้ว: grand-chemin-est-ensemble
+- 2026-12-27 · https://www.instagram.com/share/F6bXwKsjf → อัปเดตแล้ว: new-sydney-fish-market-public-domain
+- 2026-12-27 · https://www.instagram.com/share/RNvYCsHNV → อัปเดตแล้ว: doca-linear-park-belem
+- 2026-12-27 · https://www.instagram.com/p/De0-F_lEdjn/?img_index=10&cplk=aW52bWkwY3p0bnFn → ขึ้นเว็บแล้ว: amphia-hospital-breda-landscape
+- 2026-12-27 · https://www.instagram.com/share/FRAYa0v8- → ขึ้นเว็บแล้ว: shenzhen-natural-history-museum
+- 2026-12-27 · https://www.instagram.com/share/GHspGI5Bw → ขึ้นเว็บแล้ว: longyou-railway-heritage-park
+- 2026-12-27 · https://www.instagram.com/share/FzgaMoUpG → ขึ้นเว็บแล้ว: pflegeheim-herose-aarau
+- 2026-12-27 · https://www.instagram.com/share/GHWOOelSS → ขึ้นเว็บแล้ว: feldstrasse-hubelstrasse-sempach
+- 2026-12-27 · https://www.instagram.com/p/DfXxUxMKbyL/?rpxt=MWxvdGthNW1xcWo1Nw== → ขึ้นเว็บแล้ว: parque-paisajes-del-agua-rionegro
+- 2026-12-27 · https://www.instagram.com/p/DfpMnGtm1rv/?img_index=3&evlk=MW5uZ3o0ZWpuaHNhag== → ขึ้นเว็บแล้ว: parque-paisajes-del-agua-rionegro
 - 2026-12-22 · https://www.instagram.com/p/DewQdUWDgvi/?rpxt=YjIxd3hoN3dleGJi → ข้าม: ตรวจครบ 4 ครั้ง ยืนยันได้ว่าลาน Statholdervej (MASU Planning) สร้างเสร็จ แต่ไม่มีหน้าโครงการหรือภาพที่ลิงก์ได้จากแหล่งนอกโซเชียล
 - 2026-12-22 · https://www.instagram.com/p/DfJ_mktkRGZ/?img_index=10&vrfl=cmlxM3hoajMwMml0 → ข้าม: ตรวจครบ 4 ครั้ง ไม่พบแหล่งยืนยัน Parc de Can Badell (Aquidos) นอกโซเชียล
 - 2026-12-22 · https://www.instagram.com/p/De-cDePkYEr/?img_index=8&obrf=MXJiYjRkMHh4MHlkdg== → ข้าม: ตรวจครบ 4 ครั้ง เป็นวิสัยทัศน์แผนแม่บท Parque Cuscatlán ไม่พบหลักฐานว่าส่วนใดของแผน UDEB สร้างจริง
