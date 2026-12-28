@@ -552,6 +552,17 @@
     "tree-mountain-ylojarvi"
    ],
    "note": "No new inbox links (24 pending app docs, all re-checks). Re-checked 3 oldest (Fukuoka City Museum garden, Garden of the Land, Namdo K-Garden nursery) -> still unverified, checks 3. Press (5, parallel subagents): Kamanar Secondary School Senegal (AKAA 2022), Place Tapis Rouge Haiti (EVA Studio), Szell Kalman ter Budapest (Lepték-Terv), Friendship Hospital Satkhira (RIBA Intl Prize 2021), Tree Mountain Ylöjärvi (Agnes Denes). Caveats: Kamanar area omitted (only OSM-measured; Archnet 429), only 1 drawing, UPC thesis verified via OpenAlex metadata only; Tapis Rouge area 1,300 m2 per designer vs ~16,000 sq ft Arch Record, 4 photos show construction/mural painting; Szell Kalman no boundary (OSM polygon ~2x design area), no research; Friendship site area unpublished (floor area 4,777 vs 3,387 m2); Tree Mountain area unpublished, height/tree count vary by source, Atlas Obscura photos credited to uploaders without licence."
+  },
+  {
+   "date": "2026-12-28",
+   "staged": [
+    "maternity-waiting-village-kasungu",
+    "jardin-de-las-mariposas-santo-domingo",
+    "patina-maldives-fari-islands",
+    "namestie-slobody-bratislava",
+    "train-track-park-jerusalem"
+   ],
+   "note": "No new inbox links (24 pending app docs, all re-checks). Searched Bebe's/Rimram and Palava Quarry Park again: still unverified. Facebook share links not readable. App link-doc updates were blocked by auto mode, so app link docs were not changed this run (weekly status doc updated). Press (5, parallel subagents): Maternity Waiting Village Kasungu (MASS), Jardin de las Mariposas Santo Domingo, Patina Maldives (VDLA/Studio MK27), Namestie slobody Bratislava (2021 architekti + LABAK), Train Track Park Jerusalem (Tichnun-Nof). Caveats: Kasungu area omitted (only building floor area published), coords at hospital node; Mariposas area 720 m2 (ArchDaily) vs 6-7,000 m2 press; Patina area is ArchDaily project area, tree counts vary; Bratislava photo years removed (inferred), no boundary; Jerusalem only 2 drawings, no boundary (OSM partial)."
   }
  ]
 }
