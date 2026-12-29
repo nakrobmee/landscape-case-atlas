@@ -27,7 +27,6 @@
 - https://www.instagram.com/p/Df6mLZuiOMz/?img_index=5&lqvp=MXF2YWZ0OG8zZWN5Yg== | Orientkaj, Nordhavn Copenhagen (SLETH) — ยังรอดำเนินการ: DAC ยืนยันว่า SLETH เป็นภูมิสถาปนิกของสถานี Orientkaj (Cobe + Polyform, 2020) แต่ยังไม่พบรายละเอียดงานภูมิทัศน์ ขนาด และชุดภาพพื้นที่เมือง (ตรวจล่าสุด 2026-12-25)
 - https://www.facebook.com/share/p/1MipetVn7F/?mibextid=wwXIfr | Taru Villas Maia, Habarana (Palinda Kannangara Architects) — ยังรอดำเนินการ: ยังไม่พบแหล่งระบุผู้ออกแบบ Maia พบเพียง 'Wellness Retreat at Habarana' ของสำนักงานนี้ซึ่งน่าจะเป็นคนละโครงการ (ตรวจล่าสุด 2026-12-26)
 - https://www.instagram.com/p/Df_q0CIFC80/?utm_source=ig_web_copy_link&lqvp=NTc4MTIwNjQ2YQ== | SH Yongsan PR Center exterior space, Seoul (CA Landscape) — ยังรอดำเนินการ: พบเพียงข้อมูลว่างานภูมิทัศน์รอบศาลาประชาสัมพันธ์ยงซานแล้วเสร็จ แต่ไม่ระบุผู้ออกแบบ ขนาด และชุดภาพ (ตรวจล่าสุด 2026-12-26)
-- https://www.instagram.com/p/DfZxXjxlmse/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ== | Praça Saldanha Marinho revitalization, Santa Maria RS (Escritório Burle Marx) — ยังรอดำเนินการ: ตรวจซ้ำแล้วยังพบเพียงข่าวติดไฟ LED และร่างกฎหมายเขตประวัติศาสตร์ ไม่มีแหล่งยืนยันงานของ Escritório Burle Marx (ตรวจล่าสุด 2026-12-16)
 - https://www.instagram.com/p/DfUU8GCkzmi/?img_index=7&fqnt=MTFyYzRmcnlnc3V5ZA== | สวนศิลปิน 'อากิ คาโอรี Nursery' งาน 2026 Namdo K-Garden Festival, ถนนวัฒนธรรมยอมุน เมืองยอซู (최다빈) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ไม่พบหลักฐานว่าสวนคงอยู่ถาวรหลังเทศกาล (11 ก.ย.–31 ต.ค. 2026) ครั้งหน้าหากยังไม่พบจะข้าม (ตรวจล่าสุด 2026-12-27)
 - https://www.instagram.com/p/DgDFKq-EztY/?img_index=14&cnvx=MXZ6ODc4ZWN0MHpvcA== | สวนใหม่ของ Fukuoka City Museum (福岡市博物館) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว เอกสารเมืองยืนยันเพียงองค์ประกอบของ 博物館ガーデン ที่เปิด 18 ต.ค. 2026 ยังไม่พบชื่อผู้ออกแบบ พื้นที่ และชุดภาพจากแหล่งนอกโซเชียล (ตรวจล่าสุด 2026-12-27)
 - https://www.instagram.com/p/Df3RJrlDPQD/?img_index=6&knvt=dndjbHptbHhveHJt | 땅의 정원 (Garden of the Land) — ออกแบบโดย 김종보 (นิตยสาร 환경과조경 ฉบับ พ.ย. 2026) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ไม่พบข้อมูลนอกโพสต์นิตยสาร จึงยังไม่ทราบที่ตั้ง ปี ขนาด และภาพ (ตรวจล่าสุด 2026-12-27)
@@ -36,8 +35,8 @@
 - https://www.instagram.com/share/_qjgf8H03 | La Possonnière Town Hall Square (Résonance Urbanisme & Paysage), ฝรั่งเศส — ยังรอดำเนินการ: ยังไม่พบหน้าโครงการของ Résonance หรือข่าวเทศบาลที่ยืนยันการแล้วเสร็จ (เว็บไซต์ทั้งสองเชื่อมต่อจาก cloud ไม่ได้) (ตรวจล่าสุด 2026-12-16)
 - https://www.instagram.com/share/BAG7zMAAae | Hefei Vanke Langshi Senyu (A&N Shangyuan Landscape), เหอเฝย — ยังรอดำเนินการ: พบเพียงข่าวว่าโครงการ 万科朗拾 เขตเปาเหอ ส่งมอบบ้านชุดแรก 30 พ.ย. 2024 ยังไม่พบแหล่งยืนยันผู้ออกแบบภูมิทัศน์ ขนาด และที่ตั้งแน่ชัด (ตรวจล่าสุด 2026-12-20)
 - https://www.instagram.com/p/DgalvclCGUP/ | Heerhugowaard 1865 (DELVA), เนเธอร์แลนด์ — ยังรอดำเนินการ: พบเพียงแบบผังในเอกสารราชการ (HHW-1865-PRO6) ยังไม่พบหน้าโครงการ DELVA หรือข่าวยืนยันการส่งมอบ ที่ตั้ง และชุดภาพ (ตรวจล่าสุด 2026-12-16)
-- https://www.instagram.com/p/DgN2Drwo5ka/?img_index=7&gwpx=OGJxOXY5aHVxMHk1 | Parque San Francisco, Malagueño, Córdoba (IASE) — ยังรอดำเนินการ: ยังไม่พบข่าวเปิดใช้และแหล่งที่ยืนยันว่า IASE เป็นผู้ออกแบบ (มีเพียงข่าวเริ่มก่อสร้าง 28 พ.ค. 2026) (ตรวจล่าสุด 2026-12-16)
-- https://www.instagram.com/reel/Dgmb-a4sAL2/ | สะพานคนเดิน Seri Negara – Perdana Botanical Garden, Kuala Lumpur — ยังรอดำเนินการ: ยืนยันแล้วว่าสะพานยาว 626 ม. เปิดเมื่อ 6 ธ.ค. 2026 (สร้างโดย Pengurusan Aset Warisan/Khazanah ดูแลโดย DBKL) แต่ยังไม่พบชื่อผู้ออกแบบและชุดภาพที่เพียงพอ (ตรวจล่าสุด 2026-12-16)
+- https://www.instagram.com/p/DgN2Drwo5ka/?img_index=7&gwpx=OGJxOXY5aHVxMHk1 | Parque San Francisco, Malagueño, Córdoba (IASE) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ยังไม่พบข่าวเปิดใช้และแหล่งนอกโซเชียลที่ยืนยันว่า IASE เป็นผู้ออกแบบ (ตรวจล่าสุด 2026-12-29)
+- https://www.instagram.com/reel/Dgmb-a4sAL2/ | สะพานคนเดิน Seri Negara – Perdana Botanical Garden, Kuala Lumpur — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ข่าวเปิดสะพาน (Malay Mail, The Star, Khazanah Dana Warisan Phase 1B) ไม่ระบุชื่อผู้ออกแบบ (ตรวจล่าสุด 2026-12-29)
 - https://www.instagram.com/p/DgpScM6EeQB/ | Chengdu CMSK · Times Park (Jia Lian Design) — ยังรอดำเนินการ: mooool ระบุว่าส่วนจัดแสดง 招商·时代公园 อยู่เขตเทียนฝู่ใหม่ ออกแบบโดย MAXI Studio ยังไม่พบแหล่งยืนยันบทบาทของ Jia Lian Design (ตรวจล่าสุด 2026-12-20)
 
 ## รอขึ้นเว็บวันอาทิตย์
@@ -45,6 +44,7 @@
 
 ## ดำเนินการแล้ว
 
+- 2026-12-29 · https://www.instagram.com/p/DfZxXjxlmse/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ== → ข้าม: ตรวจครบ 4 ครั้ง ไม่พบแหล่งยืนยันว่า Escritório Burle Marx ออกแบบปรับปรุง Praça Saldanha Marinho (Santa Maria)
 - 2026-12-27 · https://www.instagram.com/share/GGpjkz4ip → ขึ้นเว็บแล้ว: ueberlandpark-zurich-schwamendingen
 - 2026-12-27 · https://www.instagram.com/share/FYQqTNg4k → ขึ้นเว็บแล้ว: triangle-park-urban-forest-cambridge
 - 2026-12-27 · https://www.instagram.com/share/DucL4T2XE → ขึ้นเว็บแล้ว: ford-foundation-atrium-garden-new-york

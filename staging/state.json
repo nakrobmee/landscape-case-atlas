@@ -563,6 +563,17 @@
     "train-track-park-jerusalem"
    ],
    "note": "No new inbox links (24 pending app docs, all re-checks). Searched Bebe's/Rimram and Palava Quarry Park again: still unverified. Facebook share links not readable. App link-doc updates were blocked by auto mode, so app link docs were not changed this run (weekly status doc updated). Press (5, parallel subagents): Maternity Waiting Village Kasungu (MASS), Jardin de las Mariposas Santo Domingo, Patina Maldives (VDLA/Studio MK27), Namestie slobody Bratislava (2021 architekti + LABAK), Train Track Park Jerusalem (Tichnun-Nof). Caveats: Kasungu area omitted (only building floor area published), coords at hospital node; Mariposas area 720 m2 (ArchDaily) vs 6-7,000 m2 press; Patina area is ArchDaily project area, tree counts vary; Bratislava photo years removed (inferred), no boundary; Jerusalem only 2 drawings, no boundary (OSM partial)."
+  },
+  {
+   "date": "2026-12-29",
+   "staged": [
+    "botswana-innovation-hub-gaborone",
+    "memorial-ex-penal-punta-carretas-montevideo",
+    "heritance-kandalama-dambulla",
+    "broken-landscape-gordan-lederer-memorial",
+    "tunisian-hammamet-street-gardens-aqaba"
+   ],
+   "note": "No new inbox links (24 pending app docs). Re-checked 7 oldest: Praca Saldanha Marinho skipped (4 checks); Bebe's/Rimram, Parque San Francisco, Seri Negara bridge, Vardasveien, 2 Facebook links still unverified (checks updated in app). Press (5, parallel subagents): Botswana Innovation Hub (GREENinc), Punta Carretas memorial Montevideo (TATU), Heritance Kandalama (Bawa), Broken Landscape Hrvatska Kostajnica (NFO), Hammamet Street Gardens Aqaba (Sanabel/Tibah). Caveats: Botswana no plan/area, coords read off satellite, landscape credit GREENinc vs Hood Design (competition); Montevideo coords estimated ~10-20 m, 2nd Montevideo memorial; Kandalama no area, year 1994 vs 1995; Croatia area 600 m2 from paper; Aqaba year/area differ LILA (2005, 60,064 m2) vs Tibah (2001, 100,000 m2), no research."
   }
  ]
 }
