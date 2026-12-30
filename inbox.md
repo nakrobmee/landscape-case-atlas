@@ -32,15 +32,17 @@
 - https://www.instagram.com/p/Df3RJrlDPQD/?img_index=6&knvt=dndjbHptbHhveHJt | 땅의 정원 (Garden of the Land) — ออกแบบโดย 김종보 (นิตยสาร 환경과조경 ฉบับ พ.ย. 2026) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ไม่พบข้อมูลนอกโพสต์นิตยสาร จึงยังไม่ทราบที่ตั้ง ปี ขนาด และภาพ (ตรวจล่าสุด 2026-12-27)
 
 - https://www.instagram.com/share/BAYgWFqMzt | Shenyang CR Land Zhonghuan Yuefu Exhibition Hall (Change Studio) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว archiposition ยืนยันโครงการ (0.9 เฮกตาร์, ปี 2024) แต่ไม่ระบุถนนหรือที่ตั้ง จึงยังหาพิกัดแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-12-17)
-- https://www.instagram.com/share/_qjgf8H03 | La Possonnière Town Hall Square (Résonance Urbanisme & Paysage), ฝรั่งเศส — ยังรอดำเนินการ: ยังไม่พบหน้าโครงการของ Résonance หรือข่าวเทศบาลที่ยืนยันการแล้วเสร็จ (เว็บไซต์ทั้งสองเชื่อมต่อจาก cloud ไม่ได้) (ตรวจล่าสุด 2026-12-16)
+- https://www.instagram.com/share/_qjgf8H03 | La Possonnière Town Hall Square (Résonance Urbanisme & Paysage), ฝรั่งเศส — ยังรอดำเนินการ: ตรวจซ้ำแล้ว พบเพียงโครงการลาน Vivy ของ Résonance ยังไม่พบหน้าโครงการหรือข่าวเทศบาลยืนยันลานศาลากลาง La Possonnière (ตรวจล่าสุด 2026-12-30)
 - https://www.instagram.com/share/BAG7zMAAae | Hefei Vanke Langshi Senyu (A&N Shangyuan Landscape), เหอเฝย — ยังรอดำเนินการ: พบเพียงข่าวว่าโครงการ 万科朗拾 เขตเปาเหอ ส่งมอบบ้านชุดแรก 30 พ.ย. 2024 ยังไม่พบแหล่งยืนยันผู้ออกแบบภูมิทัศน์ ขนาด และที่ตั้งแน่ชัด (ตรวจล่าสุด 2026-12-20)
-- https://www.instagram.com/p/DgalvclCGUP/ | Heerhugowaard 1865 (DELVA), เนเธอร์แลนด์ — ยังรอดำเนินการ: พบเพียงแบบผังในเอกสารราชการ (HHW-1865-PRO6) ยังไม่พบหน้าโครงการ DELVA หรือข่าวยืนยันการส่งมอบ ที่ตั้ง และชุดภาพ (ตรวจล่าสุด 2026-12-16)
+- https://www.instagram.com/p/DgalvclCGUP/ | Heerhugowaard 1865 (DELVA), เนเธอร์แลนด์ — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ยังไม่พบหน้าโครงการ DELVA หรือข่าวยืนยันการส่งมอบนอกเอกสารราชการ (ตรวจล่าสุด 2026-12-30)
 - https://www.instagram.com/p/DgN2Drwo5ka/?img_index=7&gwpx=OGJxOXY5aHVxMHk1 | Parque San Francisco, Malagueño, Córdoba (IASE) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ยังไม่พบข่าวเปิดใช้และแหล่งนอกโซเชียลที่ยืนยันว่า IASE เป็นผู้ออกแบบ (ตรวจล่าสุด 2026-12-29)
 - https://www.instagram.com/reel/Dgmb-a4sAL2/ | สะพานคนเดิน Seri Negara – Perdana Botanical Garden, Kuala Lumpur — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ข่าวเปิดสะพาน (Malay Mail, The Star, Khazanah Dana Warisan Phase 1B) ไม่ระบุชื่อผู้ออกแบบ (ตรวจล่าสุด 2026-12-29)
 - https://www.instagram.com/p/DgpScM6EeQB/ | Chengdu CMSK · Times Park (Jia Lian Design) — ยังรอดำเนินการ: mooool ระบุว่าส่วนจัดแสดง 招商·时代公园 อยู่เขตเทียนฝู่ใหม่ ออกแบบโดย MAXI Studio ยังไม่พบแหล่งยืนยันบทบาทของ Jia Lian Design (ตรวจล่าสุด 2026-12-20)
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-30 · https://www.instagram.com/share/FuPoVoS_7 → staged: ortspark-kirchheim (Urban Park Kirchheim)
+- 2026-12-30 · https://www.instagram.com/share/F6EYiK8xA → staged: gabriel-orozco-garden-leeum (Gabriel Orozco Garden, Leeum)
 
 ## ดำเนินการแล้ว
 

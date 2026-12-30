@@ -574,6 +574,17 @@
     "tunisian-hammamet-street-gardens-aqaba"
    ],
    "note": "No new inbox links (24 pending app docs). Re-checked 7 oldest: Praca Saldanha Marinho skipped (4 checks); Bebe's/Rimram, Parque San Francisco, Seri Negara bridge, Vardasveien, 2 Facebook links still unverified (checks updated in app). Press (5, parallel subagents): Botswana Innovation Hub (GREENinc), Punta Carretas memorial Montevideo (TATU), Heritance Kandalama (Bawa), Broken Landscape Hrvatska Kostajnica (NFO), Hammamet Street Gardens Aqaba (Sanabel/Tibah). Caveats: Botswana no plan/area, coords read off satellite, landscape credit GREENinc vs Hood Design (competition); Montevideo coords estimated ~10-20 m, 2nd Montevideo memorial; Kandalama no area, year 1994 vs 1995; Croatia area 600 m2 from paper; Aqaba year/area differ LILA (2005, 60,064 m2) vs Tibah (2001, 100,000 m2), no research."
+  },
+  {
+   "date": "2026-12-30",
+   "staged": [
+    "ortspark-kirchheim",
+    "gabriel-orozco-garden-leeum",
+    "bay-of-luanda-waterfront",
+    "leon-levy-native-plant-preserve-eleuthera",
+    "former-presidential-residence-square-almaty"
+   ],
+   "note": "2 new inbox links (app; Instagram share links resolved via login-redirect shortcode, then ig_read): Urban Park Kirchheim (SINAI) and Gabriel Orozco Garden (Leeum) -> staged. Re-checked La Possonniere and Heerhugowaard 1865: still unverified (checks 3). Press (3, parallel subagents): Bay of Luanda Waterfront (COSTALOPES+Landplan, Angola), Leon Levy Native Plant Preserve (Raymond Jungles, Bahamas), Former Presidential Residence Square Almaty (Basire Design, Kazakhstan). Caveats: Kirchheim no research; Leeum coords at museum, pine count 17 vs 15, no landscape architect named; Luanda OSM boundary dropped (covers ~1/3 of 510,000 m2), cycle path 3,200 m; Leon Levy year 2011 (phase 1) / 2013, size 25-30 acres; Almaty designer confirmed only by firm's WA submission, area 4.16 ha (akimat) vs 4.97 ha (WA), year 2025 vs 2024 (WA), only concept sketch as plan."
   }
  ]
 }
