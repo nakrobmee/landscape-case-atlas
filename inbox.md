@@ -41,11 +41,13 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2026-12-31 · https://www.instagram.com/share/Gf-hEIoEU → staged: beijing-finance-street-central-park (Beijing Finance Street Central Park)
 - 2026-12-30 · https://www.instagram.com/share/FuPoVoS_7 → staged: ortspark-kirchheim (Urban Park Kirchheim)
 - 2026-12-30 · https://www.instagram.com/share/F6EYiK8xA → staged: gabriel-orozco-garden-leeum (Gabriel Orozco Garden, Leeum)
 
 ## ดำเนินการแล้ว
 
+- 2026-12-31 · https://www.instagram.com/share/EKX8U7mMv → ข้าม: ผลงานส่งประกวดแบบศิลปะสาธารณะ Eulsukdo (2026) ยังไม่ได้สร้างจริง
 - 2026-12-29 · https://www.instagram.com/p/DfZxXjxlmse/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ== → ข้าม: ตรวจครบ 4 ครั้ง ไม่พบแหล่งยืนยันว่า Escritório Burle Marx ออกแบบปรับปรุง Praça Saldanha Marinho (Santa Maria)
 - 2026-12-27 · https://www.instagram.com/share/GGpjkz4ip → ขึ้นเว็บแล้ว: ueberlandpark-zurich-schwamendingen
 - 2026-12-27 · https://www.instagram.com/share/FYQqTNg4k → ขึ้นเว็บแล้ว: triangle-park-urban-forest-cambridge

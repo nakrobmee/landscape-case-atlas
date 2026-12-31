@@ -585,6 +585,17 @@
     "former-presidential-residence-square-almaty"
    ],
    "note": "2 new inbox links (app; Instagram share links resolved via login-redirect shortcode, then ig_read): Urban Park Kirchheim (SINAI) and Gabriel Orozco Garden (Leeum) -> staged. Re-checked La Possonniere and Heerhugowaard 1865: still unverified (checks 3). Press (3, parallel subagents): Bay of Luanda Waterfront (COSTALOPES+Landplan, Angola), Leon Levy Native Plant Preserve (Raymond Jungles, Bahamas), Former Presidential Residence Square Almaty (Basire Design, Kazakhstan). Caveats: Kirchheim no research; Leeum coords at museum, pine count 17 vs 15, no landscape architect named; Luanda OSM boundary dropped (covers ~1/3 of 510,000 m2), cycle path 3,200 m; Leon Levy year 2011 (phase 1) / 2013, size 25-30 acres; Almaty designer confirmed only by firm's WA submission, area 4.16 ha (akimat) vs 4.97 ha (WA), year 2025 vs 2024 (WA), only concept sketch as plan."
+  },
+  {
+   "date": "2026-12-31",
+   "staged": [
+    "beijing-finance-street-central-park",
+    "parque-las-vegas-portoviejo",
+    "aghlabid-basins-kairouan",
+    "unit-city-kyiv",
+    "tonsley-innovation-district-mab-forests"
+   ],
+   "note": "3 new app links (share links resolved via login-redirect shortcode): SWA Beijing Finance Street -> staged; Eulsukdo competition entry -> skipped (unbuilt); 2nd Quarry Park Palava post -> pending (duplicate lead, still unverified; original link checks 2). Press (4, parallel subagents): Las Vegas Park Portoviejo (Ecuador, flood-suds), Aghlabid Basins Kairouan (Tunisia, historic), UNIT.City Kyiv (Ukraine, KOTSIUBA), Tonsley MAB Forests Adelaide (Oxigen, interior-planting). Caveats: Finance Street no plan, no research, ULI award label unconfirmed, area 30,048 m2 from Xicheng gov; Kyiv area = 24 ha district; Tonsley boundary omitted, forest count 3 vs 4; Portoviejo area 107,000 vs 11 ha. Other pending re-checks not done today (quota)."
   }
  ]
 }
