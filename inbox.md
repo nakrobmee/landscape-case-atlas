@@ -19,10 +19,8 @@
 
 ## กำลังตรวจสอบ (ยังยืนยันข้อมูลไม่ได้ — งานรายวันจะตรวจซ้ำ)
 
-- https://www.instagram.com/p/DgerA-XEZ8U/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ== | Changsha Luyin Qingzhuhu (长沙麓隐青竹湖, Weimar Group) — ยังรอดำเนินการ: ยืนยันโครงการจาก mooool ได้ (ภูมิทัศน์ราว 20,000 ตร.ม., เปิด ส.ค. 2024) แต่ยังหาพิกัดที่ตั้งที่แน่นอนไม่ได้ (ตรวจล่าสุด 2026-12-17)
-- https://www.instagram.com/p/DfrNtZ9IH7c/?img_index=7&vrfl=MXNyejcwOGlybGs4Mw== | SKMS Institute, Icheon (ภูมิทัศน์โดย BEOH) — ยังรอดำเนินการ: พบหน้า WA Award ของอาคาร (สถาปนิก Chang Hyun Park, 2007–2008) แต่ยังไม่มีแหล่งนอกโซเชียลยืนยันงานภูมิทัศน์ของ BEOH ปี และขนาด (ตรวจล่าสุด 2026-12-23)
+- https://www.instagram.com/p/DgerA-XEZ8U/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ== | Changsha Luyin Qingzhuhu (长沙麓隐青竹湖, Weimar Group) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว พบเพียงว่าอยู่ชุมชนไท่หยางซาน เขตชิงจู๋หู ยังไม่มีตำแหน่งที่ยืนยันได้สำหรับกำหนดพิกัด (ตรวจล่าสุด 2027-01-01)
 - https://www.instagram.com/p/Df09T5PDknb/?img_index=9&vrfl=bDM3b245MnIzaGx0 | Blossom Gully, Yichang (HID Landscape Architecture) — ยังรอดำเนินการ: OSM มีเพียง 运河公园 ช่วงเขตซีหลิง ส่วนช่วงเขตอี๋หลิงริมถนนตงฟางตาม gooood ยังไม่มีในแผนที่ จึงยังหาพิกัดแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-12-24)
-- https://www.instagram.com/p/Df4kgJvodHo/?img_index=9&jplx=OHFod2hheW40M2Rs | Elyson / Adventure Point, Katy TX (SWA) — ยังรอดำเนินการ: Community Impact ระบุว่า Adventure Point กำหนดเปิดฤดูใบไม้ผลิ 2026 แต่ยังไม่พบแหล่งยืนยันว่า SWA ออกแบบ ขนาด และชุดภาพ (ตรวจล่าสุด 2026-12-23)
 - https://www.instagram.com/p/DfinOUNCEvq/?img_index=10&gwpx=MTZnanZqbXRha2M5YQ== | Luxe Lakes Eco-City, Chengdu (10 Design) — ยังรอดำเนินการ: หน้า 10 Design บรรยายกลุ่มอาคารพักอาศัย/ร้านค้า ไม่ใช่งานภูมิทัศน์ และไม่ระบุปีแล้วเสร็จ (ตรวจล่าสุด 2026-12-26)
 - https://www.instagram.com/p/Df6mLZuiOMz/?img_index=5&lqvp=MXF2YWZ0OG8zZWN5Yg== | Orientkaj, Nordhavn Copenhagen (SLETH) — ยังรอดำเนินการ: DAC ยืนยันว่า SLETH เป็นภูมิสถาปนิกของสถานี Orientkaj (Cobe + Polyform, 2020) แต่ยังไม่พบรายละเอียดงานภูมิทัศน์ ขนาด และชุดภาพพื้นที่เมือง (ตรวจล่าสุด 2026-12-25)
 - https://www.facebook.com/share/p/1MipetVn7F/?mibextid=wwXIfr | Taru Villas Maia, Habarana (Palinda Kannangara Architects) — ยังรอดำเนินการ: ยังไม่พบแหล่งระบุผู้ออกแบบ Maia พบเพียง 'Wellness Retreat at Habarana' ของสำนักงานนี้ซึ่งน่าจะเป็นคนละโครงการ (ตรวจล่าสุด 2026-12-26)
@@ -31,13 +29,13 @@
 - https://www.instagram.com/p/DgDFKq-EztY/?img_index=14&cnvx=MXZ6ODc4ZWN0MHpvcA== | สวนใหม่ของ Fukuoka City Museum (福岡市博物館) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว เอกสารเมืองยืนยันเพียงองค์ประกอบของ 博物館ガーデン ที่เปิด 18 ต.ค. 2026 ยังไม่พบชื่อผู้ออกแบบ พื้นที่ และชุดภาพจากแหล่งนอกโซเชียล (ตรวจล่าสุด 2026-12-27)
 - https://www.instagram.com/p/Df3RJrlDPQD/?img_index=6&knvt=dndjbHptbHhveHJt | 땅의 정원 (Garden of the Land) — ออกแบบโดย 김종보 (นิตยสาร 환경과조경 ฉบับ พ.ย. 2026) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ไม่พบข้อมูลนอกโพสต์นิตยสาร จึงยังไม่ทราบที่ตั้ง ปี ขนาด และภาพ (ตรวจล่าสุด 2026-12-27)
 
-- https://www.instagram.com/share/BAYgWFqMzt | Shenyang CR Land Zhonghuan Yuefu Exhibition Hall (Change Studio) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว archiposition ยืนยันโครงการ (0.9 เฮกตาร์, ปี 2024) แต่ไม่ระบุถนนหรือที่ตั้ง จึงยังหาพิกัดแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-12-17)
+- https://www.instagram.com/share/BAYgWFqMzt | Shenyang CR Land Zhonghuan Yuefu Exhibition Hall (Change Studio) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว แหล่งข่าวระบุที่ตั้งไม่ตรงกัน จึงยังหาพิกัดแน่ชัดไม่ได้ (ตรวจล่าสุด 2027-01-01)
 - https://www.instagram.com/share/_qjgf8H03 | La Possonnière Town Hall Square (Résonance Urbanisme & Paysage), ฝรั่งเศส — ยังรอดำเนินการ: ตรวจซ้ำแล้ว พบเพียงโครงการลาน Vivy ของ Résonance ยังไม่พบหน้าโครงการหรือข่าวเทศบาลยืนยันลานศาลากลาง La Possonnière (ตรวจล่าสุด 2026-12-30)
-- https://www.instagram.com/share/BAG7zMAAae | Hefei Vanke Langshi Senyu (A&N Shangyuan Landscape), เหอเฝย — ยังรอดำเนินการ: พบเพียงข่าวว่าโครงการ 万科朗拾 เขตเปาเหอ ส่งมอบบ้านชุดแรก 30 พ.ย. 2024 ยังไม่พบแหล่งยืนยันผู้ออกแบบภูมิทัศน์ ขนาด และที่ตั้งแน่ชัด (ตรวจล่าสุด 2026-12-20)
+- https://www.instagram.com/share/BAG7zMAAae | Hefei Vanke Langshi Senyu (A&N Shangyuan Landscape), เหอเฝย — ยังรอดำเนินการ: พบที่ตั้ง (แยกถนนลี่โข่ว–ไท่ผิงหู เขตเปาเหอ) แต่ยังไม่พบแหล่งยืนยันผู้ออกแบบภูมิทัศน์และขนาด (ตรวจล่าสุด 2027-01-01)
 - https://www.instagram.com/p/DgalvclCGUP/ | Heerhugowaard 1865 (DELVA), เนเธอร์แลนด์ — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ยังไม่พบหน้าโครงการ DELVA หรือข่าวยืนยันการส่งมอบนอกเอกสารราชการ (ตรวจล่าสุด 2026-12-30)
 - https://www.instagram.com/p/DgN2Drwo5ka/?img_index=7&gwpx=OGJxOXY5aHVxMHk1 | Parque San Francisco, Malagueño, Córdoba (IASE) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ยังไม่พบข่าวเปิดใช้และแหล่งนอกโซเชียลที่ยืนยันว่า IASE เป็นผู้ออกแบบ (ตรวจล่าสุด 2026-12-29)
 - https://www.instagram.com/reel/Dgmb-a4sAL2/ | สะพานคนเดิน Seri Negara – Perdana Botanical Garden, Kuala Lumpur — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ข่าวเปิดสะพาน (Malay Mail, The Star, Khazanah Dana Warisan Phase 1B) ไม่ระบุชื่อผู้ออกแบบ (ตรวจล่าสุด 2026-12-29)
-- https://www.instagram.com/p/DgpScM6EeQB/ | Chengdu CMSK · Times Park (Jia Lian Design) — ยังรอดำเนินการ: mooool ระบุว่าส่วนจัดแสดง 招商·时代公园 อยู่เขตเทียนฝู่ใหม่ ออกแบบโดย MAXI Studio ยังไม่พบแหล่งยืนยันบทบาทของ Jia Lian Design (ตรวจล่าสุด 2026-12-20)
+- https://www.instagram.com/p/DgpScM6EeQB/ | Chengdu CMSK · Times Park (Jia Lian Design) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว mooool ยังระบุ MAXI Studio เป็นผู้ออกแบบส่วนจัดแสดง ไม่พบแหล่งยืนยันบทบาทของ Jia Lian Design (ตรวจล่าสุด 2027-01-01)
 
 ## รอขึ้นเว็บวันอาทิตย์
 
@@ -47,6 +45,8 @@
 
 ## ดำเนินการแล้ว
 
+- 2027-01-01 · https://www.instagram.com/p/DfrNtZ9IH7c/?img_index=7&vrfl=MXNyejcwOGlybGs4Mw== → ข้าม: ตรวจครบ 4 ครั้ง ไม่พบแหล่งนอกโซเชียลยืนยันงานภูมิทัศน์ของ BEOH ที่ SKMS Institute อีชอน
+- 2027-01-01 · https://www.instagram.com/p/Df4kgJvodHo/?img_index=9&jplx=OHFod2hheW40M2Rs → ข้าม: ตรวจครบ 4 ครั้ง ไม่พบแหล่งยืนยันว่า Adventure Point (Elyson, Katy) เปิดใช้แล้วและออกแบบโดย SWA
 - 2026-12-31 · https://www.instagram.com/share/EKX8U7mMv → ข้าม: ผลงานส่งประกวดแบบศิลปะสาธารณะ Eulsukdo (2026) ยังไม่ได้สร้างจริง
 - 2026-12-29 · https://www.instagram.com/p/DfZxXjxlmse/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ== → ข้าม: ตรวจครบ 4 ครั้ง ไม่พบแหล่งยืนยันว่า Escritório Burle Marx ออกแบบปรับปรุง Praça Saldanha Marinho (Santa Maria)
 - 2026-12-27 · https://www.instagram.com/share/GGpjkz4ip → ขึ้นเว็บแล้ว: ueberlandpark-zurich-schwamendingen

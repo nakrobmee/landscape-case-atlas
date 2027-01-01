@@ -596,6 +596,17 @@
     "tonsley-innovation-district-mab-forests"
    ],
    "note": "3 new app links (share links resolved via login-redirect shortcode): SWA Beijing Finance Street -> staged; Eulsukdo competition entry -> skipped (unbuilt); 2nd Quarry Park Palava post -> pending (duplicate lead, still unverified; original link checks 2). Press (4, parallel subagents): Las Vegas Park Portoviejo (Ecuador, flood-suds), Aghlabid Basins Kairouan (Tunisia, historic), UNIT.City Kyiv (Ukraine, KOTSIUBA), Tonsley MAB Forests Adelaide (Oxigen, interior-planting). Caveats: Finance Street no plan, no research, ULI award label unconfirmed, area 30,048 m2 from Xicheng gov; Kyiv area = 24 ha district; Tonsley boundary omitted, forest count 3 vs 4; Portoviejo area 107,000 vs 11 ha. Other pending re-checks not done today (quota)."
+  },
+  {
+   "date": "2027-01-01",
+   "staged": [
+    "vancouver-convention-centre-west-living-roof",
+    "organoponico-vivero-alamar-havana",
+    "zealandia-te-mara-a-tane",
+    "shazdeh-garden-mahan",
+    "pot-path-of-remembrance-ljubljana"
+   ],
+   "note": "No new inbox links. Re-checked 6 oldest pending app links: SKMS Icheon (BEOH) and Elyson Adventure Point (SWA) -> skipped after 4 checks; Changsha Luyin, Shenyang Zhonghuan Yuefu, Chengdu CMSK Times Park, Hefei Vanke Langshi -> still pending (checks 3). Others not re-checked (quota). Press (5, parallel subagents): Vancouver Convention Centre West living roof (Canada), Organoponico Vivero Alamar (Cuba, community-gardens), Zealandia (NZ, forestry), Shazdeh Garden Mahan (Iran, private-gardens), POT Ljubljana (Slovenia, green-belt). Caveats: Alamar/Shazdeh no plan, Alamar area 10.7 ha vs 25 ha; Zealandia/POT plans are OSM-based maps; POT no area; Vancouver area 2.4 vs 2.6 ha, boundary = building outline; Shazdeh year approx."
   }
  ]
 }
