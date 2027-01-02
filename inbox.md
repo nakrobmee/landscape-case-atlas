@@ -20,11 +20,6 @@
 ## กำลังตรวจสอบ (ยังยืนยันข้อมูลไม่ได้ — งานรายวันจะตรวจซ้ำ)
 
 - https://www.instagram.com/p/DgerA-XEZ8U/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ== | Changsha Luyin Qingzhuhu (长沙麓隐青竹湖, Weimar Group) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว พบเพียงว่าอยู่ชุมชนไท่หยางซาน เขตชิงจู๋หู ยังไม่มีตำแหน่งที่ยืนยันได้สำหรับกำหนดพิกัด (ตรวจล่าสุด 2027-01-01)
-- https://www.instagram.com/p/Df09T5PDknb/?img_index=9&vrfl=bDM3b245MnIzaGx0 | Blossom Gully, Yichang (HID Landscape Architecture) — ยังรอดำเนินการ: OSM มีเพียง 运河公园 ช่วงเขตซีหลิง ส่วนช่วงเขตอี๋หลิงริมถนนตงฟางตาม gooood ยังไม่มีในแผนที่ จึงยังหาพิกัดแน่ชัดไม่ได้ (ตรวจล่าสุด 2026-12-24)
-- https://www.instagram.com/p/DfinOUNCEvq/?img_index=10&gwpx=MTZnanZqbXRha2M5YQ== | Luxe Lakes Eco-City, Chengdu (10 Design) — ยังรอดำเนินการ: หน้า 10 Design บรรยายกลุ่มอาคารพักอาศัย/ร้านค้า ไม่ใช่งานภูมิทัศน์ และไม่ระบุปีแล้วเสร็จ (ตรวจล่าสุด 2026-12-26)
-- https://www.instagram.com/p/Df6mLZuiOMz/?img_index=5&lqvp=MXF2YWZ0OG8zZWN5Yg== | Orientkaj, Nordhavn Copenhagen (SLETH) — ยังรอดำเนินการ: DAC ยืนยันว่า SLETH เป็นภูมิสถาปนิกของสถานี Orientkaj (Cobe + Polyform, 2020) แต่ยังไม่พบรายละเอียดงานภูมิทัศน์ ขนาด และชุดภาพพื้นที่เมือง (ตรวจล่าสุด 2026-12-25)
-- https://www.facebook.com/share/p/1MipetVn7F/?mibextid=wwXIfr | Taru Villas Maia, Habarana (Palinda Kannangara Architects) — ยังรอดำเนินการ: ยังไม่พบแหล่งระบุผู้ออกแบบ Maia พบเพียง 'Wellness Retreat at Habarana' ของสำนักงานนี้ซึ่งน่าจะเป็นคนละโครงการ (ตรวจล่าสุด 2026-12-26)
-- https://www.instagram.com/p/Df_q0CIFC80/?utm_source=ig_web_copy_link&lqvp=NTc4MTIwNjQ2YQ== | SH Yongsan PR Center exterior space, Seoul (CA Landscape) — ยังรอดำเนินการ: พบเพียงข้อมูลว่างานภูมิทัศน์รอบศาลาประชาสัมพันธ์ยงซานแล้วเสร็จ แต่ไม่ระบุผู้ออกแบบ ขนาด และชุดภาพ (ตรวจล่าสุด 2026-12-26)
 - https://www.instagram.com/p/DfUU8GCkzmi/?img_index=7&fqnt=MTFyYzRmcnlnc3V5ZA== | สวนศิลปิน 'อากิ คาโอรี Nursery' งาน 2026 Namdo K-Garden Festival, ถนนวัฒนธรรมยอมุน เมืองยอซู (최다빈) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ไม่พบหลักฐานว่าสวนคงอยู่ถาวรหลังเทศกาล (11 ก.ย.–31 ต.ค. 2026) ครั้งหน้าหากยังไม่พบจะข้าม (ตรวจล่าสุด 2026-12-27)
 - https://www.instagram.com/p/DgDFKq-EztY/?img_index=14&cnvx=MXZ6ODc4ZWN0MHpvcA== | สวนใหม่ของ Fukuoka City Museum (福岡市博物館) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว เอกสารเมืองยืนยันเพียงองค์ประกอบของ 博物館ガーデン ที่เปิด 18 ต.ค. 2026 ยังไม่พบชื่อผู้ออกแบบ พื้นที่ และชุดภาพจากแหล่งนอกโซเชียล (ตรวจล่าสุด 2026-12-27)
 - https://www.instagram.com/p/Df3RJrlDPQD/?img_index=6&knvt=dndjbHptbHhveHJt | 땅의 정원 (Garden of the Land) — ออกแบบโดย 김종보 (นิตยสาร 환경과조경 ฉบับ พ.ย. 2026) — ยังรอดำเนินการ: ตรวจซ้ำแล้ว ไม่พบข้อมูลนอกโพสต์นิตยสาร จึงยังไม่ทราบที่ตั้ง ปี ขนาด และภาพ (ตรวจล่าสุด 2026-12-27)
@@ -39,12 +34,18 @@
 
 ## รอขึ้นเว็บวันอาทิตย์
 
+- 2027-01-02 · https://www.instagram.com/share/EMLxMDAKV → update: parque-paisajes-del-agua-rionegro (เพิ่มลิงก์โพสต์ @landscape.first เป็นแหล่งข้อมูล)
 - 2026-12-31 · https://www.instagram.com/share/Gf-hEIoEU → staged: beijing-finance-street-central-park (Beijing Finance Street Central Park)
 - 2026-12-30 · https://www.instagram.com/share/FuPoVoS_7 → staged: ortspark-kirchheim (Urban Park Kirchheim)
 - 2026-12-30 · https://www.instagram.com/share/F6EYiK8xA → staged: gabriel-orozco-garden-leeum (Gabriel Orozco Garden, Leeum)
 
 ## ดำเนินการแล้ว
 
+- 2027-01-02 · https://www.instagram.com/p/Df09T5PDknb/?img_index=9&vrfl=bDM3b245MnIzaGx0 → ข้าม: ตรวจครบ 4 ครั้ง ยืนยันโครงการ Blossom Gully (HID) ได้ แต่ไม่มีแหล่งระบุตำแหน่งแน่ชัดริมถนนตงฟาง เขตอี๋หลิง จึงกำหนดพิกัดไม่ได้
+- 2027-01-02 · https://www.instagram.com/p/DfinOUNCEvq/?img_index=10&gwpx=MTZnanZqbXRha2M5YQ== → ข้าม: ตรวจครบ 4 ครั้ง เป็นงานสถาปัตยกรรมพักอาศัย/ร้านค้าของ 10 Design ใน Luxe Lakes ไม่ใช่งานภูมิทัศน์
+- 2027-01-02 · https://www.instagram.com/p/Df6mLZuiOMz/?img_index=5&lqvp=MXF2YWZ0OG8zZWN5Yg== → ข้าม: ตรวจครบ 4 ครั้ง พบเพียงว่า SLETH ร่วมออกแบบพื้นที่เมืองรอบสถานี Orientkaj ไม่มีรายละเอียดงานภูมิทัศน์ ขนาด และชุดภาพ
+- 2027-01-02 · https://www.facebook.com/share/p/1MipetVn7F/?mibextid=wwXIfr → ข้าม: ตรวจครบ 4 ครั้ง ไม่พบแหล่งยืนยันว่า Palinda Kannangara Architects ออกแบบ Taru Villas Maia
+- 2027-01-02 · https://www.instagram.com/p/Df_q0CIFC80/?utm_source=ig_web_copy_link&lqvp=NTc4MTIwNjQ2YQ== → ข้าม: ตรวจครบ 4 ครั้ง ไม่พบแหล่งนอกโซเชียลยืนยันงานภายนอกศาลาประชาสัมพันธ์ SH ยงซาน (CA Landscape)
 - 2027-01-01 · https://www.instagram.com/p/DfrNtZ9IH7c/?img_index=7&vrfl=MXNyejcwOGlybGs4Mw== → ข้าม: ตรวจครบ 4 ครั้ง ไม่พบแหล่งนอกโซเชียลยืนยันงานภูมิทัศน์ของ BEOH ที่ SKMS Institute อีชอน
 - 2027-01-01 · https://www.instagram.com/p/Df4kgJvodHo/?img_index=9&jplx=OHFod2hheW40M2Rs → ข้าม: ตรวจครบ 4 ครั้ง ไม่พบแหล่งยืนยันว่า Adventure Point (Elyson, Katy) เปิดใช้แล้วและออกแบบโดย SWA
 - 2026-12-31 · https://www.instagram.com/share/EKX8U7mMv → ข้าม: ผลงานส่งประกวดแบบศิลปะสาธารณะ Eulsukdo (2026) ยังไม่ได้สร้างจริง

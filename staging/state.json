@@ -607,6 +607,17 @@
     "pot-path-of-remembrance-ljubljana"
    ],
    "note": "No new inbox links. Re-checked 6 oldest pending app links: SKMS Icheon (BEOH) and Elyson Adventure Point (SWA) -> skipped after 4 checks; Changsha Luyin, Shenyang Zhonghuan Yuefu, Chengdu CMSK Times Park, Hefei Vanke Langshi -> still pending (checks 3). Others not re-checked (quota). Press (5, parallel subagents): Vancouver Convention Centre West living roof (Canada), Organoponico Vivero Alamar (Cuba, community-gardens), Zealandia (NZ, forestry), Shazdeh Garden Mahan (Iran, private-gardens), POT Ljubljana (Slovenia, green-belt). Caveats: Alamar/Shazdeh no plan, Alamar area 10.7 ha vs 25 ha; Zealandia/POT plans are OSM-based maps; POT no area; Vancouver area 2.4 vs 2.6 ha, boundary = building outline; Shazdeh year approx."
+  },
+  {
+   "date": "2027-01-02",
+   "staged": [
+    "grand-canal-square-dublin",
+    "emancipation-park-kingston",
+    "shinta-mani-wild-cardamom",
+    "akouedo-urban-park-abidjan",
+    "avenue-john-f-kennedy-kirchberg-boulevard"
+   ],
+   "note": "1 new app link: Rionegro 'Memories of Water' (@landscape.first) = already published parque-paisajes-del-agua-rionegro -> update queued (source only). Re-checked 5 oldest pending links at checks 3 -> skipped after 4 checks: Blossom Gully Yichang (no exact location), Orientkaj SLETH, SH Yongsan PR Center, Luxe Lakes 10 Design, Taru Villas Maia. Press (5, parallel subagents): Grand Canal Square Dublin (Ireland), Emancipation Park Kingston (Jamaica), Shinta Mani Wild (Cambodia, hotels-resorts), Akouedo Urban Park Abidjan (Cote d'Ivoire, derelict-land landfill), Avenue JFK Kirchberg (Luxembourg, Latz, transport-corridors). Caveats: Dublin/Jamaica/Akouedo no plan drawings; Dublin year 2007 vs 2008; Jamaica 7 vs 6 acres, landscape architect from one travel site only, 19 photos; Akouedo area 33 ha vs 30 ha, opening date unclear, Gregori images via i0.wp.com proxy; Shinta Mani area 350 vs 400 ha, no boundary; Kirchberg no area, 1993-2018 phases."
   }
  ]
 }
